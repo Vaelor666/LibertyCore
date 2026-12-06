@@ -1,0 +1,58 @@
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Logging;
+
+namespace LibertyCore.Shared.Persistence;
+
+/// <summary>
+/// Dependency injection registration helpers for LibertyCore persistence services.
+/// </summary>
+public static class PersistenceServiceCollectionExtensions
+{
+    public static IServiceCollection AddLibertyCorePersistence(
+        this IServiceCollection services,
+        IConfiguration configuration,
+        string? explicitPostgresConnectionString = null)
+    {
+        services.AddSingleton<ICharacterRepository>(sp =>
+        {
+            string? conn = ResolveConnectionString(configuration, explicitPostgresConnectionString);
+            ILogger<HybridCharacterRepository> logger =
+                sp.GetRequiredService<ILogger<HybridCharacterRepository>>();
+
+            return new HybridCharacterRepository(conn, warnLogger: msg => logger.LogWarning("{Message}", msg));
+        });
+
+        services.AddSingleton<IGameDataRepository>(sp =>
+        {
+            string? conn = ResolveConnectionString(configuration, explicitPostgresConnectionString);
+            ILogger<PostgresGameDataRepository> logger =
+                sp.GetRequiredService<ILogger<PostgresGameDataRepository>>();
+
+            return new PostgresGameDataRepository(conn, warnLogger: msg => logger.LogWarning("{Message}", msg));
+        });
+
+        return services;
+    }
+
+    public static string? ResolveConnectionString(IConfiguration configuration, string? explicitPostgresConnectionString = null) =>
+        !string.IsNullOrWhiteSpace(explicitPostgresConnectionString)
+            ? explicitPostgresConnectionString
+            : FirstNonEmpty(
+                configuration.GetConnectionString("DefaultConnection"),
+                configuration.GetConnectionString("Postgres"),
+                configuration.GetConnectionString("PostgreSQL"));
+
+    private static string? FirstNonEmpty(params string?[] candidates)
+    {
+        foreach (string? candidate in candidates)
+        {
+            if (!string.IsNullOrWhiteSpace(candidate))
+            {
+                return candidate;
+            }
+        }
+
+        return null;
+    }
+}

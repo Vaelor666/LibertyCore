@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE and editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs & captures (keep READMEs)
+*.log
+*.etl
+logs/
+captures/*.pcap
+captures/*.pcapng
+captures/*.bin
+captures/*.dmp
+captures/certs/
+captures/assets/
+captures/storage/
+
+# Local secret overrides
+appsettings.Development.json
+
+# Third-party tools (excluded from LibertyCore.sln)
+tools/FModel/
+
+# Exported Unreal DataTable JSON dumps & mapping files (copyrighted game assets)
+data/raw/
+data/client_dump/
+data/mappings/

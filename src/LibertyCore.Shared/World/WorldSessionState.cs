@@ -1,0 +1,239 @@
+using System.Diagnostics;
+using LibertyCore.Shared.Persistence;
+
+namespace LibertyCore.World.Networking;
+
+/// <summary>
+/// Per-connection mutable state tracked for an authenticated World TCP session (ports 11000 / 11003).
+/// </summary>
+public sealed class WorldSessionState(Guid sessionId, int listenPort)
+{
+    public Guid SessionId { get; } = sessionId;
+
+    public int ListenPort { get; } = listenPort;
+
+    public Stopwatch ConnectedTimer { get; } = Stopwatch.StartNew();
+
+    public bool KeyExchangeCompleted { get; set; }
+
+    public ulong EntityId { get; set; } = 26126126UL;
+
+    public ulong CharacterId { get; set; } = 31805081UL;
+
+    public string CharacterName { get; set; } = "Vaelor";
+
+    public int WorldId { get; set; } = 10858;
+
+    public int WorldCode { get; set; } = 84;
+
+    public int BodyType { get; set; } = 2;
+
+    public byte[] AppearanceBlob { get; set; } = new byte[200];
+
+    public uint ZoneId { get; set; } = 20202;
+
+    public float X { get; set; } = -856133.625f;
+
+    public float Y { get; set; } = 630478.1875f;
+
+    public float Z { get; set; } = -51117.01171875f;
+
+    public uint Heading { get; set; } = 37864;
+
+    public int CurrentHp { get; set; } = 5562;
+
+    public int MaxHp { get; set; } = 5562;
+
+    public int CurrentMp { get; set; } = 450;
+
+    public int MaxMp { get; set; } = 450;
+
+    public int CurrentStamina { get; set; } = 200;
+
+    public int MaxStamina { get; set; } = 200;
+
+    public float MoveSpeed { get; set; } = 600.0f;
+
+    public bool IsAlive => CurrentHp > 0;
+
+    public bool MapEnterAcked { get; set; }
+
+    public bool SetupEmitted { get; set; }
+
+    public bool PendingMapLoadedAck { get; set; }
+
+    public bool PostSpawnUnlocked { get; set; }
+
+    public bool CutsceneCompleted { get; set; }
+
+    public int TutorialStage { get; set; }
+
+    public int TutorialPromptIndex { get; set; }
+
+    public bool IsMorphed { get; set; }
+
+    public bool GodMode { get; set; }
+
+    public bool NoCooldown { get; set; }
+
+    public bool InfiniteMp { get; set; }
+
+    public bool FreezeAi { get; set; }
+
+    public uint ActiveMorphId { get; set; } = 1000202u;
+
+    public string ActiveCutsceneName { get; set; } = "SNR_FI_CS_01_Nightmare";
+
+    public HashSet<int> DefeatedTutorialNpcTemplates { get; } = [];
+
+    public IReadOnlyList<CharacterEquipmentEntity> Equipment { get; set; } = [];
+
+    public IReadOnlyList<CharacterInventoryEntity> Inventory { get; set; } = [];
+
+    public IReadOnlyList<CharacterSkillEntity> Skills { get; set; } = [];
+
+    public IReadOnlyDictionary<int, SkillTemplateEntity> SkillTemplates { get; set; } = new Dictionary<int, SkillTemplateEntity>();
+
+    public object SyncRoot { get; } = new();
+
+    public bool HasPlaintextPosition { get; set; }
+
+    public float EncryptedMoveCreditCm { get; set; }
+
+    public int EncryptedStepsWithoutCast { get; set; }
+
+    public DateTimeOffset LastMovePacketUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public float AnchorX { get; set; } = -856133.625f;
+
+    public float AnchorY { get; set; } = 630478.1875f;
+
+    public float AnchorZ { get; set; } = -51117.01171875f;
+
+    public bool InCombatStance { get; set; }
+
+    public DateTimeOffset? PendingCastEndAtUtc { get; set; }
+
+    public DateTimeOffset ActionLockUntilUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public DateTimeOffset LastSkillCastUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public DateTimeOffset LastAutoAttackUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public DateTimeOffset DashGraceUntilUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public DateTimeOffset BlockActiveUntilUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public int ActiveWeaponSlot { get; set; }
+
+    public int AutoAttackComboStep { get; set; }
+
+    public int HotbarCycleIndex { get; set; }
+
+    public DateTimeOffset GlobalCooldownUntilUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public Dictionary<uint, DateTimeOffset> SkillCooldownsUtc { get; } = [];
+
+    /// <summary>
+    /// Tracks active hotbar radial cooldowns for [S2C] 0x12346F72 (FeatureId -> DurationMs, ExpiresAtUtc)
+    /// so weapon swaps preserve remaining cooldown sweeps instead of wiping them.
+    /// </summary>
+    public Dictionary<int, (int DurationMs, DateTimeOffset ExpiresAtUtc)> ActiveFeatureCooldowns { get; } = [];
+
+    public uint MoveSequence { get; set; }
+
+    public uint NpcMoveSequence { get; set; } = 100;
+
+    public int CastSequence { get; set; } = 46;
+
+    public int ActionSlotSequence { get; set; } = 4;
+
+    public int ActorStateSequence { get; set; } = 88;
+
+    public int ActiveCastMontageSeq { get; set; }
+
+    public int MorphStateSeqA { get; set; }
+
+    public int MorphStateSeqB { get; set; }
+
+    public DateTimeOffset LastDamageTakenUtc { get; set; } = DateTimeOffset.MinValue;
+
+    public ulong CurrentTargetEntityId { get; set; }
+
+    public ulong PrimaryCombatNpcEntityId { get; set; }
+
+    public Dictionary<ulong, NpcRuntimeState> SpawnedNpcs { get; } = [];
+
+    public List<NpcRuntimeState> RespawningNpcs { get; } = [];
+
+    public List<PendingPlayerSkillImpact> PendingPlayerHits { get; } = [];
+}
+
+/// <summary>
+/// Scheduled player skill impact or multi-hit tick dispatched by <see cref="LibertyCore.World.Simulation.WorldSimulationEngine"/>
+/// after the cast animation wind-up completes.
+/// </summary>
+public sealed class PendingPlayerSkillImpact
+{
+    public required DateTimeOffset ExecSyncDueAtUtc { get; init; }
+    public bool ExecSyncSent { get; set; }
+    public required DateTimeOffset DueAtUtc { get; init; }
+    public required ulong TargetEntityId { get; init; }
+    public required int CastSequence { get; init; }
+    public required int ActionSlot3 { get; init; }
+    public required uint SkillHash { get; init; }
+    public required uint EffectId { get; init; }
+    public required int RawDamage { get; init; }
+    public required int HitTimeMs { get; init; }
+    public required int ReactionFlags { get; init; }
+    public required int CooldownFeatureId { get; init; }
+    public required bool IsFinalHitOfCast { get; init; }
+}
+
+/// <summary>
+/// 5-state tutorial/world NPC AI lifecycle: Idle -> Aggro -> Chase -> Attack -> Evade.
+/// </summary>
+public enum NpcAiState
+{
+    Idle = 0,
+    Aggro = 1,
+    Chase = 2,
+    Attack = 3,
+    Evade = 4
+}
+
+/// <summary>
+/// Runtime HP, transform, and tutorial AI combat state tracked per spawned NPC instance in a World session.
+/// </summary>
+public sealed class NpcRuntimeState
+{
+    public required ulong EntityId { get; init; }
+    public required int NpcTemplateId { get; init; }
+    public required int MaxHp { get; set; }
+    public int Level { get; init; } = 18;
+    public float MoveSpeed { get; set; } = 400.0f;
+    public float AggroRangeCm { get; init; } = 1200.0f;
+    public float CollisionRadiusCm { get; init; } = 50.0f;
+    public bool IsHostile { get; init; }
+    public NpcAiState AiState { get; set; } = NpcAiState.Idle;
+    public float HomeX { get; init; }
+    public float HomeY { get; init; }
+    public float HomeZ { get; init; }
+    public uint HomeHeading { get; init; }
+    public int CurrentHp { get; set; }
+    public float X { get; set; }
+    public float Y { get; set; }
+    public float Z { get; set; }
+    public uint Heading { get; set; }
+    public bool IsAggroed { get; set; }
+    public bool HasDiedOnce { get; set; }
+    public int NpcCastSequence { get; set; } = 6;
+    public DateTimeOffset NextMoveUtc { get; set; } = DateTimeOffset.MinValue;
+    public DateTimeOffset NextAttackUtc { get; set; } = DateTimeOffset.MinValue;
+    public DateTimeOffset? PendingHitAtUtc { get; set; }
+    public uint PendingSkillHash { get; set; }
+    public uint PendingEffectId { get; set; }
+    public int PendingDamage { get; set; }
+    public int PendingHitTimeMs { get; set; }
+    public DateTimeOffset? RespawnAtUtc { get; set; }
+}

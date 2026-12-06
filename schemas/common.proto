@@ -1,0 +1,12 @@
+// Phase 1 scaffolding schema to verify the Grpc.Tools / Google.Protobuf build pipeline.
+// No game wire opcodes or fields are defined here.
+// TODO: Unverified wire field — add verified message definitions from captures/ before assigning opcodes.
+syntax = "proto3";
+
+package libertycore.protocol;
+
+option csharp_namespace = "LibertyCore.Shared.Protocol";
+
+// Internal placeholder message used to verify proto3 code generation.
+// Not assigned to any wire opcode.
+message EmptyPayload {}

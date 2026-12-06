@@ -1,0 +1,52 @@
+{
+  "mode": "LocalEmulator",
+  "liveSteamAccountName": "bergvid",
+  "liveCapturePorts": [
+    10000,
+    11000,
+    11003
+  ],
+  "gameExePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Throne and Liberty\\TL\\Binaries\\Win64\\TL.exe",
+  "steamAppId": 2429640,
+  "launchViaSteamUri": true,
+  "processSpawnTimeoutSeconds": 120,
+  "processPollIntervalMs": 500,
+  "extraLaunchArgs": "",
+  "devCertPath": "captures/certs/libertycore-root-ca.cer",
+  "mergedCaBundlePath": "captures/certs/merged-ca-bundle.pem",
+  "patchGamePemBundles": true,
+  "hostMappings": [
+    {
+      "ip": "127.0.0.1",
+      "domain": "lagavulin.ncsoft.com"
+    },
+    {
+      "ip": "127.0.0.1",
+      "domain": "mobileappconfig.g.nc.com"
+    },
+    {
+      "ip": "127.0.0.1",
+      "domain": "api.g.nc.com"
+    },
+    {
+      "ip": "127.0.0.1",
+      "domain": "kilchoman.ncsoft.com"
+    },
+    {
+      "ip": "127.0.0.1",
+      "domain": "tlcrash.gg.nc.com"
+    }
+  ],
+  "loopbackIpAliases": [
+    {
+      "ip": "193.203.4.8",
+      "description": "Throne and Liberty Gate Server (TCP 10000)",
+      "enabled": true
+    },
+    {
+      "ip": "193.203.4.13",
+      "description": "Throne and Liberty World/Lobby Server (TCP 11000 / 11003)",
+      "enabled": true
+    }
+  ]
+}

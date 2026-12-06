@@ -1,0 +1,73 @@
+// Verified Lobby & Character Creation Gate TCP (port 10000) and World (port 11000) protocol messages.
+// Capture sources:
+//   - captures/tcp_10000_20261205_193535.log (0x1234F601, 0x1234F604, 0x1234F650)
+//   - captures/tcp_10000_live_20261205_225257.pcapng (0x1234F612, 0x1234F613)
+//   - captures/tcp_10000-11000-11003_live_20261205_231357.pcapng (0x12347F76/77, 0x12347F68/69)
+syntax = "proto3";
+
+package libertycore.protocol;
+
+option csharp_namespace = "LibertyCore.Shared.Protocol";
+
+import "gateway.proto";
+
+// [C2S] Wire opcode 0x1234F601 — Lobby screen state / exit notification.
+// Observed 08 01 when opening character creation and 0B (empty) when exiting lobby.
+message GateLobbyStateNotify {
+  int32 state = 1; // TODO: Unverified wire field — observed 1 on enter create screen, 0 on exit
+}
+
+// [C2S] Wire opcode 0x1234F604 — Unverified lobby telemetry/settings message sent before character name check.
+message GateLobbySettingNotify {
+  int32 unknown_field_1 = 1; // TODO: Unverified wire field — observed 9
+  int32 unknown_field_2 = 2; // TODO: Unverified wire field — observed 4
+}
+
+// [C2S] Wire opcode 0x1234F650 — Character name availability check request (0x1234F651 S2C uncaptured).
+// TODO: Unverified wire field — S2C 0x1234F651 response fields require live packet capture.
+message GateCharacterNameCheckRequest {
+  string character_name = 2; // Verified: requested character name (observed: "Vaelor")
+}
+
+// Customization payload nested inside GateCreateCharacterRequest (#3).
+message GateCreateCharacterData {
+  string character_name = 1; // Verified: character name string
+  int32 body_type = 2;       // TODO: Unverified wire field — observed 2
+  bytes appearance_blob = 10; // Verified: 200-byte binary character customization preset/sliders
+}
+
+// [C2S] Wire opcode 0x1234F612 — Create character request.
+message GateCreateCharacterRequest {
+  int32 world_code = 2;                    // Verified: matches GateWorldServerInfo.world_code (observed: 84)
+  GateCreateCharacterData character = 3;   // Verified: character name, body type, and 200B customization blob
+  int32 unknown_field_5 = 5;               // TODO: Unverified wire field — observed 40
+}
+
+// [S2C] Wire opcode 0x1234F613 — Create character response (always followed by S2C 0x1234F65E).
+message GateCreateCharacterResponse {
+  GateCharacterSummary character = 1; // Verified: created character summary including tutorial zone_position (20202)
+}
+
+// [C2S] Wire opcode 0x12347F76 (port 11000) — In-world tutorial character name availability check.
+// Note: Post-handshake C2S payload is stream-encrypted after 0x12347F78/0x12347F6F; exact request field numbers await C2S cipher key recovery.
+message ZoneNameCheckRequest {
+  string character_name = 2; // TODO: Unverified wire field — inferred 8B/11B length matching "Vaelor"/"Vaelor888"
+}
+
+// [S2C] Wire opcode 0x12347F77 (port 11000) — In-world character name availability result.
+message ZoneNameCheckResponse {
+  int32 error_code = 1;      // TODO: Unverified wire field — 7 when taken ("Vaelor"), 0/omitted when available ("Vaelor888")
+  string character_name = 2; // Verified: requested name string echoed in S2C ("Vaelor" / "Vaelor888")
+}
+
+// [C2S] Wire opcode 0x12347F68 (port 11000) — Confirm chosen character name at end of naming tutorial.
+// Note: Post-handshake C2S payload is stream-encrypted; exact request field numbers await C2S cipher key recovery.
+message ZoneCharacterNameConfirmRequest {
+  string character_name = 2; // TODO: Unverified wire field — observed 11B ciphertext for "Vaelor888"
+}
+
+// [S2C] Wire opcode 0x12347F69 (port 11000) — Confirmed character name acknowledgment.
+message ZoneCharacterNameConfirmResponse {
+  string character_name = 2; // Verified: confirmed character name ("Vaelor888")
+  int32 unknown_field_4 = 4; // TODO: Unverified wire field — observed varint 1
+}

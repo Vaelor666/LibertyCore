@@ -1,0 +1,1022 @@
+// Verified World Transfer (port 10000) and Unified Zone Server (port 11000) protocol messages.
+// Capture sources:
+//   - captures/tcp_10000_live_20261205_225257.pcapng (0x1234F622..2F Gate handoff)
+//   - captures/tcp_10000-11000-11003_live_20261205_231357.pcapng (port 11000 Tutorial & Open-World zone traffic)
+syntax = "proto3";
+
+package libertycore.protocol;
+
+option csharp_namespace = "LibertyCore.Shared.Protocol";
+
+import "gateway.proto";
+
+// [C2S] Wire opcode 0x1234F622 — Enter World request sent immediately after clicking Enter World / Start Tutorial.
+message GateEnterWorldRequest {
+  uint64 character_id = 1; // Verified: matches GateCharacterSummary.character_id (observed: 31805046)
+}
+
+// [S2C] Wire opcode 0x1234F623 — Enter World acknowledgment.
+message GateEnterWorldResponse {
+  int32 unknown_field_2 = 2; // TODO: Unverified wire field — observed 1
+  bytes unknown_field_4 = 4; // TODO: Unverified wire field — observed empty bytes
+}
+
+// [S2C] Wire opcode 0x1234F625 — Lobby/World transition readiness flag (0B on login, #2=1 on enter world).
+message GateTransitionStateNotify {
+  int32 unknown_field_2 = 2; // TODO: Unverified wire field — observed 0 (empty frame) on login, 1 before 0x1234F626
+}
+
+// Transfer ticket nested inside GateWorldTransferInfo (#8).
+message GateWorldTransferTicket {
+  string transfer_ticket = 1; // Verified: UUID ticket string (observed: "02712FBF-84B0-01DD-7019-040000005D15")
+  int32 unknown_field_2 = 2;  // TODO: Unverified wire field — observed 10938
+}
+
+// [S2C] Wire opcode 0x1234F626 — Target World/Zone server endpoint & transfer ticket.
+message GateWorldTransferInfo {
+  string world_host = 1;             // Verified: zone server IPv4 host (observed: "193.203.4.10")
+  int32 world_port_hint = 2;         // TODO: Unverified wire field — observed 22000 while TL.log opened TCP :11000
+  int32 zone_id = 4;                 // Verified: target zone ID (observed: 20202 opening tutorial)
+  GateTimestamp timestamp = 5;       // TODO: Unverified wire field — observed {seconds: 1729386381}
+  int32 unknown_field_6 = 6;         // TODO: Unverified wire field — observed 1
+  GateWorldTransferTicket ticket = 8; // Verified: transfer ticket UUID + channel/world numeric field
+}
+
+// Shared UE4 world 3D float vector observed across port 11000 zone/spawn/movement messages.
+message WorldVector3 {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+}
+
+// Position + packed yaw/heading observed in 0x12346F78 (#1), 0x12347A7B (#3), and 0x12344474 (#7).
+message WorldTransform {
+  WorldVector3 position = 1;
+  uint32 heading = 2; // TODO: Unverified wire field — observed 37864..109590
+}
+
+// [C2S] Wire opcode 0x12347F78 (port 11000, plaintext proto3) — Initial Zone handshake & transfer ticket verification.
+message ZoneEnterRequest {
+  int32 unknown_field_2 = 2;           // TODO: Unverified wire field — observed varint 1
+  bytes client_key_blob = 3;           // Verified: 176-byte Base64 asymmetric key exchange blob (0x80000000 + 128B)
+  string client_guid = 4;              // Verified: client machine/session GUID
+  string session_label = 6;            // TODO: Unverified wire field — observed "Virtue"
+  bytes auth_ticket_b64 = 7;           // Verified: Base64 session GUID pair matching GateAuthRequest
+  GateWorldTransferTicket ticket = 9;  // Verified: transfer ticket UUID + world_port_channel from 0x1234F626 #8
+}
+
+// [S2C] Wire opcode 0x12347F6F (port 11000, plaintext proto3) — Server key exchange reply seeding C2S stream cipher.
+message ZoneEnterKeyExchange {
+  bytes server_key_blob = 1; // Verified: 176-byte Base64 asymmetric key exchange blob (0x80000000 + 128B)
+}
+
+// [S2C] Wire opcode 0x12344C79 (port 11000) — Server monotonic microsecond heartbeat reply to [C2S] 0x12344C78.
+message ZoneServerSyncPing {
+  uint64 server_tick_us = 1; // Verified: monotonic 3s-incrementing microsecond counter
+}
+
+// [S2C] Wire opcode 0x12347F73 (port 11000) — Server 10s FILETIME keep-alive ping answered by [C2S] 0x12347F74.
+message ZoneServerFileTimePing {
+  int64 filetime_utc = 1; // Verified: Windows DateTime.UtcNow.ToFileTimeUtc()
+}
+
+// Base primary attribute cap entry nested inside ZonePlayerStats (#97).
+message ZoneStatCap {
+  int32 stat_id = 1;
+  int32 value = 2;
+}
+
+// Computed character stat entry nested inside ZonePlayerStats (#98) and ZonePlayerStatsUpdate.
+// Verified IDs: 14=MaxHp (5562), 16=HpRegen (404900), 28=MaxMp (3000), 29=MpRegen (630000), 168=MoveSpeed (1200, #2 base_value), 200=MaxStamina (200), 201=StaminaRegen (80000), 282=WalkSpeed (600, #5 bonus_b + #6 total_value).
+message ZoneStatEntry {
+  int32 stat_id = 1;
+  int64 base_value = 2;
+  int64 bonus_a = 4;
+  int64 bonus_b = 5;
+  int64 total_value = 6;
+}
+
+// Level/combat-power summary header nested inside ZonePlayerStats (#96).
+message ZonePlayerLevelValue {
+  int32 id = 1;
+  int32 value = 6;
+}
+
+message ZonePlayerLevelSummary {
+  ZonePlayerLevelValue summary = 1;
+  int32 tier = 2;
+}
+
+// Player vitals and stat block embedded in ZonePlayerLoadResponse (#47).
+message ZonePlayerStats {
+  int32 max_hp = 20;            // Verified: 5562 in live tutorial spawn (matches stat_id 14)
+  int32 life_state = 22;        // Verified: 2 = alive in initial spawn
+  int32 current_hp = 23;        // Verified: 5562 at full HP (0 triggers dead UI)
+  int32 current_mp = 24;        // Verified: 3000 at full MP (decreases on skill cast)
+  int32 current_stamina = 26;   // Verified: 200 at full stamina (decreases on sprint/dodge)
+  ZonePlayerLevelSummary level_summary = 96;
+  repeated ZoneStatCap base_caps = 97;
+  repeated ZoneStatEntry entries = 98;
+}
+
+// [S2C] Wire opcode 0x12344A7B (port 11000) — Actor state / life-mode notification also embedded in 0x12347F79 (#48) and 0x12346F78 (#4).
+message ZoneActorStateNotify {
+  uint32 state_hash = 1;        // Verified: 1803970572 initial alive/idle state
+  uint64 entity_id = 2;
+  uint32 slot_type = 3;         // TODO: Unverified wire field — observed 2, 4, 34, 44, 48, 54
+  uint64 target_entity_id = 4;
+  int32 state_flag_a = 5;       // TODO: Unverified wire field — observed 1, 2600, 6000
+  int32 state_flag_b = 6;       // TODO: Unverified wire field — observed 1, 2600, 6000
+  int32 life_mode = 7;          // TODO: Unverified wire field — observed 2 (alive)
+  WorldTransform transform = 9; // When sent standalone 0x12344A7B, carries world transform; when embedded in 0x12347F79 #48 / 0x12346F78 #4, carries scalar 2 (see ZoneActorStateInline).
+  int32 sequence = 10;          // TODO: Unverified wire field — observed 2..50
+  uint32 parent_hash = 12;      // TODO: Unverified wire field — observed skill hash during combat
+  int32 actor_flags = 13;       // TODO: Unverified wire field — observed 2
+  int32 anim_time = 14;         // TODO: Unverified wire field — observed 444, 674, 766
+  int32 flag_15 = 15;           // TODO: Unverified wire field — observed 1
+  int32 flag_16 = 16;           // TODO: Unverified wire field — observed 1
+}
+
+// Compact actor state embedded inside ZonePlayerLoadResponse (#48) and ZonePlayerAppearanceNotify (#4).
+message ZoneActorStateInline {
+  uint32 state_hash = 1;
+  uint64 entity_id = 2;
+  uint32 slot_type = 3;
+  int32 life_mode = 9;
+}
+
+// Skill ID wrapper nested inside ZonePlayerLoadResponse (#34) and ZoneSkillSummaryListNotify (#1).
+message ZoneSkillIdEntry {
+  uint32 skill_id = 1;
+}
+
+// Inventory / equipped item entry nested inside ZonePlayerLoadResponse (#35 and #37).
+message ZoneInventoryItem {
+  int32 item_template_id = 1;
+  uint64 item_guid = 2;
+  int32 container_type = 3; // Observed: 2 = gear/equipment, 1 = bag/consumable
+  int32 slot_index = 4;     // Observed: 0,2,8,10,12,14 for starter gear; 1 for bag potion
+  int32 quantity = 6;       // Observed: 1 for gear, 100 for starter potion
+  int32 unknown_field_26 = 26; // TODO: Unverified wire field — observed 2 on gear
+}
+
+// Skill specialization/variant entry nested inside ZoneSkillVariantTable (#2).
+message ZoneSkillVariantEntry {
+  uint32 skill_id = 1;
+  bytes packed_variant_ids = 2;
+}
+
+// Player skill specialization table nested inside ZonePlayerLoadResponse (#177).
+message ZoneSkillVariantTable {
+  int32 unknown_field_1 = 1; // TODO: Unverified wire field — observed 1
+  repeated ZoneSkillVariantEntry entries = 2;
+}
+
+// Small header/tab/limit entries observed on ZonePlayerLoadResponse (#144, #147, #154).
+message ZoneSlotTabEntry {
+  int32 tab_id = 1;
+}
+
+message ZoneLimitEntry {
+  int32 id = 1;
+  int32 value = 3;
+}
+
+message ZoneRegionFlagEntry {
+  uint32 region_id = 1;
+  int32 flag = 2;
+}
+
+message ZoneClientVersionInfo {
+  string client_build = 1; // Observed: "1.493.12.11094"
+  string bind_ip = 2;      // Observed: "0.0.0.0"
+}
+
+message ZoneBytePayloadWrapper {
+  bytes data = 1;
+}
+
+message ZoneUnlockedPresetsInfo {
+  int32 unknown_field_1 = 1; // Observed: 1
+  repeated ZoneSlotTabEntry entries = 3; // Observed: 1, 2, 3, 100, 101, 102
+}
+
+// [S2C] Wire opcode 0x12347F79 (port 11000, sent inside 0x12343987 LZ4 batch) — Initial player spawn & character load.
+// TODO: Unverified wire field — core identity/location/vitals/gear/skills fields verified; remaining quest/cosmetic blobs remain partially mapped.
+message ZonePlayerLoadResponse {
+  uint64 entity_id = 1;          // Verified: runtime world entity ID (observed: 26126126)
+  string character_name = 2;     // Verified: character name / creation placeholder
+  uint64 character_id = 3;       // Verified: persistent character ID (matches 0x1234F622 #1)
+  WorldVector3 spawn_pos = 5;    // Verified: initial spawn coordinates in zone
+  int32 world_id = 6;            // Verified: world ID (observed: 10870)
+  int32 world_code = 7;          // Verified: world code (observed: 1984 / 84)
+  int32 body_type = 8;           // TODO: Unverified wire field — observed varint 2
+  uint64 account_guid = 9;       // TODO: Unverified wire field — observed 2892950275074428375
+  int32 unknown_field_11 = 11;   // TODO: Unverified wire field — observed 2
+  int32 unknown_field_18 = 18;   // TODO: Unverified wire field — observed 1
+  int32 unknown_field_20 = 20;   // TODO: Unverified wire field — observed 2
+  int32 unknown_field_31 = 31;   // TODO: Unverified wire field — observed 1
+  repeated ZoneSkillIdEntry skill_refs = 34; // Verified: learned skill IDs (61 starter entries)
+  repeated ZoneInventoryItem gear_items = 35; // Verified: starter equipped gear items (20084002..21304002)
+  int32 unknown_field_36 = 36;   // TODO: Unverified wire field — observed 260
+  repeated ZoneInventoryItem bag_items = 37;  // Verified: bag consumables (30200004 x100)
+  int32 unknown_field_40 = 40;   // TODO: Unverified wire field — observed 40
+  bytes packed_skill_ids = 43;   // Verified: packed varint list matching skill_refs (#34)
+  ZonePlayerStats stats = 47;    // Verified: player HP/MP/Stamina & stat table (missing causes HP=0 dead spawn)
+  ZoneActorStateInline actor_state = 48; // Verified: initial actor alive state (1803970572)
+  int32 entity_index = 64;       // TODO: Unverified wire field — observed 182
+  int32 unknown_field_69 = 69;   // TODO: Unverified wire field — observed 6
+  int32 current_zone_id = 75;    // Verified: initial zone/subzone ID (observed: 1000402 / 20202)
+  string server_label = 98;      // TODO: Unverified wire field — observed "992"
+  GateTimestamp server_time = 99; // Verified: Unix seconds + nanos
+  ZoneClientVersionInfo client_version = 100; // TODO: Unverified wire field
+  int32 unknown_field_120 = 120; // TODO: Unverified wire field — observed 1080
+  int32 unknown_field_127 = 127; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_128 = 128; // TODO: Unverified wire field — observed 100010
+  int32 unknown_field_130 = 130; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_134 = 134; // TODO: Unverified wire field — observed 18
+  ZoneBytePayloadWrapper tutorial_flags_137 = 137; // TODO: Unverified wire field — 128B bitfield
+  ZoneBytePayloadWrapper tutorial_flags_138 = 138; // TODO: Unverified wire field — 256B bitfield
+  repeated ZoneSlotTabEntry slot_tabs_144 = 144; // TODO: Unverified wire field — 1..5
+  repeated ZoneLimitEntry limits_147 = 147;      // TODO: Unverified wire field
+  int32 unknown_field_149 = 149; // TODO: Unverified wire field — observed 120
+  repeated ZoneRegionFlagEntry region_flags_154 = 154; // TODO: Unverified wire field
+  int32 unknown_field_155 = 155; // TODO: Unverified wire field — observed 1
+  ZoneBytePayloadWrapper tutorial_flags_156 = 156; // TODO: Unverified wire field — 64B bitfield
+  bytes tutorial_flags_167 = 167; // TODO: Unverified wire field — 128B bitfield
+  bytes tutorial_flags_168 = 168; // TODO: Unverified wire field — 128B bitfield
+  ZoneSkillVariantTable skill_variants = 177;    // Verified: starter active skill specialization table
+  ZoneUnlockedPresetsInfo unlocked_presets_181 = 181; // TODO: Unverified wire field
+}
+
+// Wrapped single-int value used inside ZonePlayerStatsDelta (#20..#27).
+message ZoneStatIntValue {
+  int64 value = 1;
+}
+
+// Nested stat delta container inside ZonePlayerStatsUpdate (#1).
+message ZonePlayerStatsDelta {
+  ZoneStatIntValue max_hp = 20;
+  ZoneStatIntValue hp_regen = 21;
+  ZoneStatIntValue hp_state_or_current = 22;
+  ZoneStatIntValue current_hp = 23;
+  ZoneStatIntValue current_mp = 24;
+  ZoneStatIntValue mp_regen = 25;
+  ZoneStatIntValue current_stamina = 26;
+  ZoneStatIntValue stamina_regen = 27;
+  ZonePlayerLevelSummary level_summary = 96;
+  repeated ZoneStatEntry entries = 98;
+}
+
+// [S2C] Wire opcode 0x12346E77 (port 11000) — Player HP/MP/Stamina & stat delta update.
+message ZonePlayerStatsUpdate {
+  ZonePlayerStatsDelta delta = 1;
+  bytes unknown_field_2 = 2; // Verified: empty bytes observed on every live 0x12346E77
+}
+
+// [S2C] Wire opcode 0x12346870 (port 11000) — Entity index registration emitted at spawn.
+message ZoneEntityIndexNotify {
+  uint64 entity_id = 1;
+  int32 entity_index = 2; // TODO: Unverified wire field — observed 182
+}
+
+// Morph / safe-subzone entry nested inside ZoneMorphUnlockListNotify (#1).
+message ZoneMorphUnlockEntry {
+  uint32 morph_or_area_id = 1;
+}
+
+// [S2C] Wire opcode 0x12346F35 (port 11000) — Unlocked morph / safe-zone area IDs emitted on spawn.
+message ZoneMorphUnlockListNotify {
+  repeated ZoneMorphUnlockEntry entries = 1;
+}
+
+// [S2C] Wire opcode 0x12347F7E (port 11000) — Server formatted UTC timestamp string emitted on spawn.
+message ZoneServerTimeStringNotify {
+  string server_time_text = 1; // Verified: "YYYY-MM-DD HH:mm:ss"
+}
+
+// Bitmask/zone summary submessage inside ZonePlayerAppearanceNotify (#57).
+message ZoneAppearanceFlags {
+  int32 unknown_field_1 = 1; // TODO: Unverified wire field — observed 5
+  int32 unknown_field_2 = 2; // TODO: Unverified wire field — observed 18
+  int32 unknown_field_4 = 4; // TODO: Unverified wire field — observed 128
+  int32 unknown_field_5 = 5; // TODO: Unverified wire field — observed 128
+}
+
+// [S2C] Wire opcode 0x12346F78 (port 11000, sent inside 0x12343987 LZ4 batch) — Player transform, movement speed, and appearance.
+message ZonePlayerAppearanceNotify {
+  WorldTransform transform = 1; // Verified: world position & heading
+  float turn_or_scale = 2;      // TODO: Unverified wire field — observed 39.6f
+  int32 unknown_field_3 = 3;    // TODO: Unverified wire field — observed 2
+  repeated ZoneActorStateInline actor_states = 4; // Verified: initial actor states (alive=1803970572)
+  bytes appearance_blob = 12;   // Verified: 200-byte character appearance customization blob
+  float move_speed = 15;        // TODO: Unverified wire field — observed 600.0f
+  int32 unknown_field_17 = 17;  // TODO: Unverified wire field — observed 4
+  int32 unknown_field_28 = 28;  // TODO: Unverified wire field — observed 2
+  int32 unknown_field_30 = 30;  // TODO: Unverified wire field — observed 1
+  ZoneSlotTabEntry unknown_field_38 = 38; // TODO: Unverified wire field — observed {1:1} on live 0x12346F78
+  uint64 map_instance_id = 40;  // TODO: Unverified wire field
+  int32 world_code = 47;        // Verified: world code
+  int32 unknown_field_49 = 49;  // TODO: Unverified wire field — observed 261
+  repeated ZoneSlotTabEntry unknown_field_50 = 50; // TODO: Unverified wire field — observed {}, {1:1} on live 0x12346F78
+  int32 unknown_field_54 = 54;  // TODO: Unverified wire field — observed 261
+  GateTimestamp server_time = 55; // Verified: spawn timestamp
+  ZoneAppearanceFlags flags = 57; // TODO: Unverified wire field — observed {1:5, 4:128, 5:128}
+}
+
+// [S2C] Wire opcode 0x12347A7D (port 11000) — Zone load / map transition trigger (e.g. Tutorial 20202 -> Open World 20212).
+message ZoneMapEnterNotify {
+  uint32 zone_id = 1;            // Verified: destination zone ID (20202 tutorial, 20212 open world)
+  WorldVector3 position = 2;     // Verified: destination spawn coordinates
+  uint64 instance_guid = 4;      // TODO: Unverified wire field
+  uint32 previous_zone_id = 5;   // Verified: source zone ID (20202 -> 20212 transition)
+  WorldVector3 exit_position = 6; // Verified: prior zone exit coordinates (present on map transition)
+  int32 unknown_field_8 = 8;     // TODO: Unverified wire field — observed 1
+  int32 unknown_field_9 = 9;     // TODO: Unverified wire field — observed 7650000
+  uint32 heading = 10;           // TODO: Unverified wire field — observed 37864 / 109590
+}
+
+// [S2C] Wire opcode 0x12347A70 (port 11000) — Current zone confirmation (20202 tutorial, 20212 open world).
+message ZoneCurrentZoneNotify {
+  uint32 zone_id = 1; // Verified: current active zone ID
+}
+
+// [S2C] Wire opcode 0x12347A73 (port 11000) — Destination map preload notice emitted just before 0x12347A7D on open-world exit.
+message ZoneMapPreloadNotify {
+  uint32 zone_id = 1; // Verified: destination zone ID (observed: 20212)
+  float unknown_field_4 = 4; // TODO: Unverified wire field — observed 17.0f
+  int32 unknown_field_5 = 5; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_6 = 6; // TODO: Unverified wire field — observed 7650000
+}
+
+// Velocity / input vector nested inside ZoneMoveState (#2),
+// verified as protobuf zigzag sint32 from 231357.pcapng NPC move frames [564]/[595]/[598]/[602].
+message ZoneMoveVector {
+  sint32 x = 1;
+  sint32 y = 2;
+  sint32 z = 3;
+}
+
+// Movement transform & velocity state inside ZoneMoveSyncBroadcast (#2).
+message ZoneMoveState {
+  WorldVector3 position = 1; // Verified: entity world coordinates
+  ZoneMoveVector velocity = 2; // TODO: Unverified wire field — quantized movement delta
+  uint32 heading = 3;         // TODO: Unverified wire field — observed 36472..38022
+}
+
+// [S2C] Wire opcode 0x12347A78 (port 11000) — Player/entity movement broadcast (594 occurrences in 231357.pcapng).
+message ZoneMoveSyncBroadcast {
+  uint64 entity_id = 1;            // Verified: player/entity runtime ID
+  ZoneMoveState state = 2;         // Verified: position + quantized velocity + heading
+  uint32 speed = 3;                // Verified: movement speed (1200 player, 200/400 NPC)
+  ZoneSlotTabEntry move_detail_4 = 4; // TODO: Unverified wire field — optional {#2:42} during active dash/turn
+  uint32 move_mode = 5;            // TODO: Unverified wire field — incrementing move sequence (2, 4, 6...)
+  int32 unknown_field_6 = 6;       // TODO: Unverified wire field — observed 1 (player MOVE_Walking), 2 (NPC)
+}
+
+// [S2C] Wire opcode 0x12347A7B (port 11000) — Entity stop / orientation update.
+message ZoneEntityStopBroadcast {
+  uint64 entity_id = 1;         // Verified: entity runtime ID
+  uint32 sequence = 2;          // TODO: Unverified wire field
+  WorldTransform transform = 3; // Verified: final position & heading
+}
+
+// Spline/jump path sample nested inside ZoneSplineMoveBroadcast (#1).
+message ZoneSplineSample {
+  WorldVector3 position = 1; // Verified: spline waypoint position
+  uint32 time_offset_ms = 2; // TODO: Unverified wire field — observed 352..735ms
+  WorldVector3 velocity = 3; // Verified: float32 velocity vector
+  uint32 flags = 4;          // TODO: Unverified wire field — observed 1 / 4
+  uint32 heading = 5;        // TODO: Unverified wire field
+}
+
+// [S2C] Wire opcode 0x12347A69 (port 11000) — Jump / dodge / spline trajectory broadcast.
+message ZoneSplineMoveBroadcast {
+  repeated ZoneSplineSample samples = 1; // Verified: trajectory keyframes
+  uint32 action_flags = 3;               // TODO: Unverified wire field — observed 2 / 4
+}
+
+// --- Post-Spawn Control Unlock, Equipment Loadout, and Skill/Quickslot Bar Messages ---
+
+// [S2C] Wire opcode 0x12346F66 (port 11000) — Gameplay input & camera control toggle (#2=1 unlocked, empty=cutscene locked).
+message ZoneInputControlNotify {
+  int32 unknown_field_2 = 2; // Verified: 1 = player movement & camera unlocked
+}
+
+// Quickslot preset slot entry inside ZoneQuickslotBarPreset (#3 and #4).
+message ZoneQuickslotIndex {
+  int32 index = 1;
+}
+
+message ZoneQuickslotBarPreset {
+  int32 preset_id = 1;
+  repeated ZoneQuickslotIndex primary_slots = 3;   // Observed 1..10
+  repeated ZoneQuickslotIndex secondary_slots = 4; // Observed empty, 1..3
+}
+
+// [S2C] Wire opcode 0x12341E6B (port 11000) — Quickslot bar preset definitions.
+message ZoneQuickslotBarPresetsNotify {
+  repeated ZoneQuickslotBarPreset presets = 1; // Observed presets 1..3
+  repeated ZoneQuickslotIndex bar_pages = 2;   // Observed empty, 1..10
+}
+
+// [S2C] Wire opcode 0x12341E79 (port 11000) — Active quickslot bar preset index.
+message ZoneActiveQuickslotPresetNotify {
+  int32 preset_id = 2; // Verified: 1
+}
+
+// Equipment slot GUID reference inside ZoneEquipmentLoadoutBody (#7, #8, #11..#14).
+message ZoneEquippedItemRef {
+  uint64 item_guid = 1;
+}
+
+message ZoneEquipmentPresetHeader {
+  int32 slot_flag = 1;
+  int32 preset_flag = 3;
+}
+
+message ZoneEquipmentLoadoutBody {
+  ZoneEquippedItemRef weapon_1 = 7;  // Verified: 20084002 starter weapon slot 1
+  ZoneEquippedItemRef weapon_2 = 8;  // Verified: 20024002 starter weapon slot 2
+  ZoneEquippedItemRef armor_11 = 11; // Verified: 21244002
+  ZoneEquippedItemRef armor_12 = 12; // Verified: 21484002
+  ZoneEquippedItemRef armor_13 = 13; // Verified: 21264002
+  ZoneEquippedItemRef armor_14 = 14; // Verified: 21304002
+  repeated ZoneEquipmentPresetHeader preset_headers = 31;
+}
+
+// [S2C] Wire opcode 0x1234683A (port 11000) — Equipped starter weapons & armor slot assignment.
+message ZoneEquipmentLoadoutNotify {
+  ZoneEquipmentLoadoutBody body = 2;
+}
+
+// [S2C] Wire opcode 0x1234165C / 0x1234165B (port 11000) — Equipped weapon/preset visual GUID sync.
+message ZoneWeaponVisualSyncNotify {
+  bytes packed_visual_guids = 2;
+}
+
+// [S2C] Wire opcode 0x12341659 (port 11000) — Equipment preset window timestamps (reply to 0x12341658).
+message ZoneEquipmentPresetTimersBody {
+  uint64 preset_a = 1;
+  uint64 preset_b = 2;
+  GateTimestamp t3 = 3;
+  GateTimestamp t4 = 4;
+  GateTimestamp t5 = 5;
+  GateTimestamp t6 = 6;
+  GateTimestamp t7 = 7;
+  GateTimestamp t8 = 8;
+}
+
+message ZoneEquipmentPresetTimersNotify {
+  ZoneEquipmentPresetTimersBody body = 2;
+}
+
+// [S2C] Wire opcode 0x1234687B (port 11000) — Active weapon skill group IDs.
+message ZoneActiveSkillGroupNotify {
+  bytes packed_skill_group_ids = 2;
+}
+
+// Learned skill entry inside ZoneSkillListNotify (0x1234687A #1).
+message ZoneSkillRankEntry {
+  uint32 skill_id = 1;
+  int32 level = 2;
+  int32 unknown_field_4 = 4; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_6 = 6; // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x1234687A (port 11000) — Learned skill rank & unlock list.
+message ZoneSkillListNotify {
+  repeated ZoneSkillRankEntry skills = 1;
+}
+
+// [S2C] Wire opcode 0x12346879 (port 11000) — Learned skill ID summary list.
+message ZoneSkillSummaryListNotify {
+  repeated ZoneSkillIdEntry skills = 1;
+}
+
+// Active hotbar/equipped skill entry inside ZoneActiveSkillBarNotify (0x12346878 #2).
+message ZoneActiveSkillEntry {
+  uint32 skill_id = 1;
+  uint32 equipped_variant_or_flag = 2; // 1 = learned/default, or equipped skill variant/slot ID (e.g. 1936926228 for Greatsword Q Iron Point Parry)
+  int32 unknown_field_3 = 3;           // Verified: 1 on active weapon's auto-attack base entry
+  int32 unknown_field_6 = 6;           // Verified: 6 = inactive/wrong equipped weapon lock ("Skill cannot be used due to currently equipped weapon"); 5 = in-cast/busy; 8 = cutscene/disabled; 2 = cooldown/state
+}
+
+// [S2C] Wire opcode 0x12346878 (port 11000) — Active skill bar / equipped skills sync.
+message ZoneActiveSkillBarNotify {
+  int32 preset_id = 1; // Verified: 1
+  repeated ZoneActiveSkillEntry entries = 2;
+}
+
+// Camera / movement physics parameter entry inside ZoneMovementParamsNotify (0x12346F76).
+message ZoneMovementFloatPair {
+  float value_1 = 1;
+  float value_2 = 2;
+}
+
+message ZoneMovementParamBlock {
+  float base_speed = 1; // Observed: 650.0f
+  ZoneMovementFloatPair pair_2 = 2;
+  ZoneMovementFloatPair pair_3 = 3;
+  ZoneMovementFloatPair pair_4 = 4;
+  ZoneMovementFloatPair pair_5 = 5;
+}
+
+message ZoneMovementParamEntry {
+  uint32 param_id = 1;
+  ZoneMovementParamBlock block = 2;
+}
+
+// [S2C] Wire opcode 0x12346F76 (port 11000) — Player movement & camera physics parameters.
+message ZoneMovementParamsNotify {
+  repeated ZoneMovementParamEntry entries = 1;
+}
+
+// [S2C] Wire opcode 0x12346F5E (port 11000) — Gameplay limits/settings emitted on spawn.
+message ZoneGameplaySettingEntry {
+  int32 setting_id = 1;
+  int32 value = 3;
+}
+
+message ZoneGameplaySettingsNotify {
+  repeated ZoneGameplaySettingEntry entries = 1;
+}
+
+// Nested dash/charge motion payload inside ZoneEntityCombatStateNotify (0x12344474 #10),
+// verified from Precision Dash (1911937964) frames [646]/[974]/[2073] in 231357.pcapng.
+message ZoneDashMotion {
+  int32 duration_ms = 2;          // Verified: 270ms for Precision Dash
+  WorldTransform destination = 3; // Verified: floor-clamped dash destination & facing
+}
+
+// [S2C] Wire opcode 0x12344474 (port 11000) — Entity combat/spawn readiness & skill-cast start notification.
+message ZoneEntityCombatStateNotify {
+  uint64 entity_id = 1;
+  int32 sequence = 2;          // TODO: Unverified wire field — observed 34 post-spawn, 48/54/60 during skill cast
+  int32 action_slot_3 = 3;     // TODO: Unverified wire field — observed 4/6/8 during skill cast
+  uint32 state_hash = 4;       // Verified active skill / combo variant SkillId (e.g., 1895908316->1896825994->1896694938->1897088176)
+  int32 timer_a = 5;           // Verified skill animation / montage duration in ms (e.g., 1398/1200 LMB, 674/944/1350/2024 active, 4000 block)
+  int32 timer_b = 6;           // Verified base ActionSpeed / AttackSpeed ms matching 0x12347F79 StatId=10 (1350 on normal casts, 2000 on block)
+  WorldTransform transform = 7; // Verified required non-zero caster transform (omitting teleports actor to (0,0,0) in UE4)
+  WorldTransform position_only = 8; // Verified target / aim or dash destination world position
+  uint64 owner_or_flag = 9;    // TODO: Unverified wire field — observed 1 post-spawn/dash, target entity_id on single-target cast
+  ZoneDashMotion dash_motion = 10; // Verified on dash/charge skills (Precision Dash 1911937964)
+  int32 alive_flag = 20;       // Verified 0 on normal attack/skill casts, 1 on Q defense block (1936926228)
+  GateTimestamp server_time = 22;
+}
+
+// [S2C] Wire opcode 0x12347A3B (port 11000) — Player controller position release (post-spawn / post-cutscene).
+message ZonePlayerUnlockPosNotify {
+  uint64 entity_id = 1;
+  WorldVector3 position = 2;
+  uint32 heading = 3;
+}
+
+// [S2C] Wire opcode 0x12346F73 (port 11000) — Cutscene completion / stop notification.
+message ZoneCutsceneStopNotify {
+  string cutscene_name = 1; // Observed: "SNR_FI_CS_01_Nightmare"
+}
+
+// [S2C] Wire opcode 0x12346478 (port 11000) — Tutorial stage trigger releasing combat/movement controls.
+message ZoneTutorialStepNotify {
+  string step_name = 1; // Observed: "1_Tutorial_FI_Combat_00", "2_Tutorial_FI_Move_00"
+}
+
+// [S2C] Wire opcode 0x12346F72 (port 11000) — UI feature / HUD action unlock IDs.
+message ZoneFeatureUnlockEntry {
+  int32 feature_id = 1;
+  int32 duration_ms = 2;   // TODO: Unverified wire field — observed 18000/24000/48000 on 0x12346F72 skill charge/cooldown
+  int32 remaining_ms = 3;  // TODO: Unverified wire field — observed remaining cooldown ms on 0x12346F72
+}
+
+message ZoneTutorialFeatureUnlockNotify {
+  repeated ZoneFeatureUnlockEntry entries = 1;
+}
+
+// [S2C] Post-spawn readiness query replies (0x1234441D, 0x123478FF, 0x1234686E, 0x12347435, 0x1234682A).
+message ZoneReadyInt5Reply {
+  int32 value = 5; // Observed: 30 on 0x1234441D
+}
+
+message ZoneReadyInt1Reply {
+  int32 value = 1; // Observed: 2 on 0x123478FF
+}
+
+message ZoneAccountModeReply {
+  int32 world_label_num = 2; // Observed: 992 on 0x1234682A
+  uint64 character_id = 3;
+  ZoneSlotTabEntry nested = 4; // Observed { #1: 18 }
+}
+
+message ZoneGuildStubReply {
+  uint32 id_1 = 1; // Observed: 100311 on 0x12347435
+  uint32 id_2 = 2; // Observed: 50343939
+}
+
+// [S2C] Wire opcode 0x12344A7D (port 11000) — Actor attribute / state timer update paired with 0x12344A7B.
+message ZoneActorAttrTimerNotify {
+  uint32 attr_hash = 4;        // Observed: 1890502648, 4239782034
+  uint64 entity_id = 5;
+  int32 slot_type = 6;         // Observed: 10, 32, 34
+  uint64 target_entity_id = 7;
+  int64 value_a = 8;           // Observed: 2400, 20000
+  int64 value_b = 9;           // Observed: 2400, 20000
+  int32 flag_10 = 10;          // TODO: Unverified wire field — observed 2
+  int32 seq_a = 13;            // TODO: Unverified wire field — observed 2, 16, 22
+  int32 seq_b = 14;            // TODO: Unverified wire field — observed 16, 22, 26
+  uint32 parent_hash = 16;     // TODO: Unverified wire field — observed 1891038500
+  int32 flag_17 = 17;          // TODO: Unverified wire field — observed 2
+}
+
+// [S2C] Wire opcode 0x12344A7A (port 11000) — Actor state link/ack paired with 0x12344A7B.
+message ZoneActorStateLinkNotify {
+  uint32 state_hash = 1;
+  uint64 entity_id = 2;
+  int32 slot_type = 3;
+  uint64 target_entity_id = 4;
+  uint32 parent_hash = 6;
+}
+
+// [S2C] Wire opcode 0x12344437 (port 11000) — Stats delta reply to [C2S] 0x12344436.
+message ZoneReadyStatsContainer {
+  ZonePlayerStatsDelta stats = 6;
+  bytes empty_7 = 7;
+}
+
+message ZoneReadyStatsReply {
+  int32 status_code = 2; // TODO: Unverified wire field — observed 2 on 0x12344437 status/rejected reply
+  ZoneReadyStatsContainer container = 4;
+  int32 flag_5 = 5; // Observed: 2
+  int32 flag_6 = 6; // Observed: 1
+}
+
+// [S2C] Wire opcode 0x12346FB1 (port 11000) — Zone tick / frame sync marker.
+message ZoneTickMarkerNotify {
+  int32 tick_id = 1; // Observed: 261, 279
+  GateTimestamp server_time = 2;
+}
+
+// [S2C] Wire opcode 0x12346FCE (port 11000) — Post-spawn UI/HUD sync flags emitted alongside 0x12346FB1.
+message ZoneHudFlagsBody {
+  int32 f1 = 1; // Observed: 5
+  int32 f2 = 2; // Observed: 18
+  int32 f4 = 4; // Observed: 128
+  int32 f5 = 5; // Observed: 128
+}
+
+message ZoneHudFlagsNotify {
+  int32 tick_id = 1; // Observed: 279
+  ZoneHudFlagsBody body = 2;
+}
+
+// [S2C] Wire opcode 0x123474B4 (port 11000) — Reply to [C2S] 0x123474B3 schedule/reset timers.
+message ZoneScheduleTimersBody {
+  uint64 id = 1;
+  GateTimestamp t2 = 2;
+  GateTimestamp t3 = 3;
+  GateTimestamp t4 = 4;
+  GateTimestamp t5 = 5;
+  GateTimestamp t6 = 6;
+  int32 flag_7 = 7;
+  uint64 id_8 = 8;
+  GateTimestamp t9 = 9;
+}
+
+message ZoneScheduleTimersNotify {
+  ZoneScheduleTimersBody body = 1;
+}
+
+// [S2C] Wire opcode 0x12346579 / 0x12346552 / 0x1234657F (port 11000) — Paged ranking/leaderboard replies to 0x12346578 / 0x12346551 / 0x1234657E.
+message ZoneLeaderboardReply {
+  int32 page_size = 1; // Observed: 20
+  int32 max_count = 2; // Observed: 1000
+}
+
+// [S2C] Wire opcode 0x12346660 (port 11000) — Zone/world status byte reply.
+message ZoneStatusFlagNotify {
+  bytes value = 1; // Observed: 0x00
+}
+
+// [S2C] Wire opcode 0x12346F21 (port 11000) — Emitted alongside 0x12346F78 binding local player entity post-0x12347A7E.
+message ZonePlayerEntityReadyNotify {
+  int32 mode = 2; // TODO: Unverified wire field — observed 2 later in live
+  uint64 entity_id = 3; // Verified: player runtime entity ID
+}
+
+// [C2S/S2C] Wire opcode 0x12344C68 (port 11000) — Client security/telemetry FlatBuffers blob (C2S encrypted, S2C 215B challenge; no S2C reply to C2S reports).
+message ZoneSecurityTelemetryPacket {
+  bytes flatbuffers_blob = 1; // TODO: Unverified wire field — FlatBuffers anti-cheat/telemetry payload
+}
+
+// [S2C] Wire opcode 0x12346F9E (port 11000) — Cutscene sequence trigger (cleared by [C2S] 0x12346F6A -> [S2C] 0x12346F73).
+message ZoneCutsceneStartBody {
+  string cutscene_name = 1;
+  WorldVector3 position = 2;
+  uint32 heading = 3;
+  string extra_tag = 4;
+  GateTimestamp server_time = 5;
+  int32 flag_6 = 6; // TODO: Unverified wire field — observed 1
+}
+
+message ZoneCutsceneStartNotify {
+  ZoneCutsceneStartBody body = 1;
+}
+
+// [S2C] Wire opcode 0x12346D78 (port 11000) — World day/night & weather schedule intervals emitted at spawn.
+message ZoneWorldTimeWindow {
+  uint64 window_id = 1;
+  int32 flag_2 = 2;
+  int32 value_3 = 3;
+  GateTimestamp start_time = 4;
+  GateTimestamp end_time = 5;
+}
+
+message ZoneWorldTimeScheduleNotify {
+  repeated ZoneWorldTimeWindow group_1 = 1;
+  repeated ZoneWorldTimeWindow group_2 = 2;
+  repeated ZoneWorldTimeWindow group_3 = 3;
+}
+
+// [S2C] Wire opcode 0x12346F68 (port 11000) — Nearby NPC / companion entity spawn (seeded from static_npc_spawns + npc_templates).
+message ZoneNpcSpawnNotify {
+  uint64 entity_guid_a = 1;
+  uint64 entity_guid_b = 2;
+  uint64 entity_id = 3;
+  int32 npc_template_id = 4;
+  ZoneSlotTabEntry group_6 = 6;   // TODO: Unverified wire field — observed {1:1008}
+  ZoneSlotTabEntry group_7 = 7;   // TODO: Unverified wire field — observed {1:1008}
+  bytes empty_9 = 9;
+  ZoneSlotTabEntry flag_10 = 10;  // TODO: Unverified wire field — observed {1:2}
+  WorldTransform transform = 12;
+  float scale_or_yaw = 14;
+  int32 current_hp = 15;
+  ZoneNpcSpawnSub18 sub_18 = 18;   // TODO: Unverified wire field — observed {1:2, 4:1}
+  ZoneSlotTabEntry flag_21 = 21;  // TODO: Unverified wire field — observed {1:1}
+  int32 unknown_field_22 = 22;    // TODO: Unverified wire field — observed 148
+  int32 unknown_field_26 = 26;    // TODO: Unverified wire field — observed 1
+  int32 level = 27;
+  int32 unknown_field_29 = 29;
+  int32 unknown_field_30 = 30;
+  int32 zone_npc_id = 32;
+  int32 flag_46 = 46;
+  int32 hp_percent = 47;
+}
+
+message ZoneNpcSpawnSub18 {
+  int32 flag_1 = 1;
+  int32 flag_4 = 4;
+}
+
+// [S2C] Wire opcode 0x12346F2E (port 11000) — Target selection / combat lock broadcast (reply to [C2S] 0x12346F23).
+message ZoneTargetSelectNotify {
+  uint64 source_entity_id = 1;
+  uint64 target_entity_id = 2; // Target entity_id on lock, 1 on clear
+  int32 mode_3 = 3;            // TODO: Unverified wire field — observed 2
+  uint64 owner_entity_id = 4;  // Caster/player entity_id on lock, 1 on clear
+  int32 mode_5 = 5;            // TODO: Unverified wire field — observed 2 on lock
+}
+
+// [S2C] Wire opcode 0x1234446C (port 11000) — Target/NPC combat activation flag.
+message ZoneTargetRelationNotify {
+  uint64 entity_id = 1;
+  int32 flag_2 = 2; // TODO: Unverified wire field — observed 2
+}
+
+// [S2C] Wire opcode 0x12347A53 (port 11000) — NPC target position / facing notify.
+message ZoneNpcMoveToNotify {
+  uint64 entity_id = 1;
+  WorldTransform transform = 2;
+}
+
+// [S2C] Wire opcode 0x12344A7F (port 11000) — Skill hit, damage dealt, and remaining target HP notification.
+message ZoneSkillHitEffectNotify {
+  uint32 effect_id = 1;           // TODO: Unverified wire field — observed 1897039624
+  uint64 target_entity_id = 2;    // Verified: target entity receiving damage
+  uint64 attacker_entity_id = 3;  // Verified: caster/attacker entity
+  int32 cast_sequence = 4;        // Verified: matches 0x12344474 #2
+  ZoneStatIntValue raw_damage = 5;
+  int32 hit_count = 6;            // TODO: Unverified wire field — observed 1
+  int32 is_critical = 7;          // TODO: Unverified wire field — observed 1 on crit
+  ZoneStatIntValue applied_damage = 8;
+  ZoneStatIntValue remaining_hp = 9; // Verified: decrements target HP bar live (observed 880->740->608->484->356->2)
+  int32 reaction_flags = 12;      // TODO: Unverified wire field — observed 86..196
+  uint32 skill_hash = 15;         // Verified: matches 0x12344474 #4
+  WorldTransform target_transform = 17;
+  int32 hit_time_ms = 18;         // TODO: Unverified wire field — observed 444..984
+  int32 flag_21 = 21;             // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x12344479 (port 11000) — Combat skill combo / cooldown trigger emitted on hit.
+message ZoneSkillCooldownNotify {
+  uint64 target_entity_id = 1;
+  uint32 trigger_hash = 2;   // TODO: Unverified wire field — observed 1895278796 / skill_hash
+  int32 action_slot_3 = 3;   // TODO: Unverified wire field — observed 28..48 on player skills
+  int32 unknown_field_5 = 5; // TODO: Unverified wire field — observed 804
+  int32 unknown_field_7 = 7; // TODO: Unverified wire field — observed cast_sequence
+  uint64 caster_entity_id = 11;
+  int32 unknown_field_12 = 12; // TODO: Unverified wire field — observed 1/2/9
+}
+
+// [S2C] Wire opcode 0x1234443B (port 11000) — Skill instance completion notify.
+message ZoneSkillInstanceEndNotify {
+  uint32 instance_hash = 1; // TODO: Unverified wire field — observed 1897506892
+  int32 flag_2 = 2;         // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x1234444A (port 11000) — Caster action / skill cast completion notify.
+message ZoneSkillCastEndNotify {
+  uint64 entity_id = 1;
+  int32 flag_2 = 2; // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x12344A7C (port 11000) — Actor state removal / clear notify (removes cutscene/root states).
+message ZoneActorStateRemoveNotify {
+  uint32 state_hash = 1;
+  uint64 entity_id = 2;
+  uint32 slot_type = 3;
+  uint64 target_entity_id = 4;
+  int32 sequence = 5;
+  int32 flag_6 = 6; // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x12346F6D (port 11000) — Entity death/despawn state notification on killing blow.
+message ZoneNpcDeathSub4 {
+  int32 flag_1 = 1; // Observed: 2
+}
+
+message ZoneNpcDeathStateBody {
+  ZoneNpcDeathSub4 sub_4 = 4;
+  bytes empty_5 = 5;
+}
+
+message ZoneNpcDeathStateNotify {
+  uint64 entity_id = 1;
+  ZoneNpcDeathStateBody body = 2;
+}
+
+// [S2C] Wire opcode 0x12346F18 (port 11000) — Entity despawn/removal notify emitted alongside 0x12346F6D.
+message ZoneEntityRemoveNotify {
+  uint64 entity_id = 1;
+}
+
+// [S2C] Wire opcode 0x12346F55 (port 11000) — NPC kill credit notify emitted after 0x12346F6D/0x12346F18.
+message ZoneNpcKillCreditNotify {
+  uint64 target_entity_id = 1;
+  uint64 killer_entity_id = 2;
+  int32 cast_sequence = 3;
+  uint32 effect_id = 4;
+}
+
+// Nested caster/target link inside ZoneSkillExecSyncNotify (0x1234446E #4).
+message ZoneSkillExecTarget {
+  uint64 caster_entity_id = 1;
+  uint64 target_entity_id = 3;
+}
+
+// [S2C] Wire opcode 0x1234446E (port 11000) — Skill execution / animation sync trigger paired with 0x12344474.
+message ZoneSkillExecSyncNotify {
+  uint64 entity_id = 1;          // Verified: caster entity ID (player or NPC)
+  int32 sequence = 2;            // Verified: matches 0x12344474 #2 cast_sequence
+  uint32 skill_hash = 3;         // Verified: matches 0x12344474 #4 state_hash
+  ZoneSkillExecTarget target = 4;
+  int32 timer_ms = 5;            // TODO: Unverified wire field — observed 540..998 on player skills, 2000..2600 on NPCs
+}
+
+// [S2C] Wire opcode 0x12346F7C (port 11000) — World prop / barrier / fog-wall / door state transition.
+message ZonePropStateNotify {
+  uint64 prop_entity_id = 1; // Verified from 231357.pcapng (e.g. 8247672 fog wall, 26683464 forge door)
+  string state_name = 2;     // Verified: FOS_OneState_FogWall_kLeave, FOS_Toggle_ForgeSlidingDoor_kOn, etc.
+  int32 state_flag = 3;      // TODO: Unverified wire field — observed 2 (initial) or 4 (activated/cleared)
+}
+
+// [S2C] Wire opcode 0x12346F43 (port 11000) — Prop despawn/removal prepare notification.
+message ZonePropDespawnPrepareNotify {
+  uint64 prop_entity_id = 1;
+}
+
+// [S2C] Wire opcode 0x12346F7D (port 11000) — Prop despawn/removal notification.
+message ZonePropDespawnNotify {
+  uint64 prop_entity_id = 1;
+  int32 reason = 2; // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x12346F7B (port 11000) — Entity despawn/corpse cleanup notification.
+message ZoneEntityDespawnNotify {
+  uint64 entity_id = 1;
+  int32 reason_2 = 2; // TODO: Unverified wire field — observed 1
+  int32 reason_3 = 3; // TODO: Unverified wire field — observed 1
+}
+
+// [S2C] Wire opcode 0x12346EED (port 11000) — Tutorial codex / popup dialog prompt completion notify.
+message ZoneCodexDialogNotify {
+  string codex_id = 1; // Verified: CD_Tutorial_DefenceAction_001, CD_Tutorial_DashPolymorph_001, CD_Tutorial_PCName_001, CD_Tutorial_Map_001
+}
+
+// [S2C] Wire opcode 0x12346F50 (port 11000) — Scripted camera trigger cue.
+message ZoneCameraTriggerNotify {
+  string trigger_name = 1; // Verified: Cam_Trigger_Codex0_008_A / Cam_Trigger_Codex0_008_B
+}
+
+// [S2C] Wire opcode 0x12344454 (port 11000) — Scripted audio/environment cue.
+message ZoneAudioCueNotify {
+  string cue_name = 1; // Verified: CS_FI_FD_NightmareThunder, CS_FI_FD_NightmareBaseLight_Wall
+}
+
+// [S2C] Wire opcode 0x1234445D (port 11000) — Scripted NPC voice/dialog script line.
+message ZoneDialogScriptNotify {
+  string script_name = 1; // Verified: DS_L01N_Codex_001_C01_PastPeople_001, DS_L01N_Codex_001_C01_Yan_003
+}
+
+// [S2C] Wire opcodes 0x12344442 / 0x12346FAB / 0x12346FAD (port 11000) — Morph activate or equip ack.
+message ZoneMorphAckNotify {
+  uint32 morph_id = 2; // Verified: 1000202 (Dash Morph), 1000402 (Glide Morph)
+}
+
+// [S2C] Wire opcodes 0x1234177A / 0x12341771 (port 11000) — Quest accept / complete lifecycle notify.
+message ZoneQuestLifecycleNotify {
+  uint64 quest_id = 1; // Verified: 7015825462339568901 (tutorial codex), 7015827489580451970 (open world)
+}
+
+// [S2C] Wire opcodes 0x12341770 / 0x1234177C / 0x1234177D / 0x1234177E (port 11000) — Quest objective/stage notify.
+message ZoneQuestStepNotify {
+  uint64 objective_id = 1;
+  uint64 quest_id = 2;
+}
+
+// [S2C] Wire opcode 0x1234177F (port 11000) — Quest objective progress count notify.
+message ZoneQuestStepProgressNotify {
+  uint64 objective_id = 1;
+  int32 count = 2;
+  uint64 quest_id = 3;
+}
+
+// [S2C] Wire opcodes 0x12344629 / 0x1234462D (port 11000) — Quest/codex timestamp marker.
+message ZoneQuestTimestampNotify {
+  uint64 entry_id = 1;
+  GateTimestamp server_time = 2;
+}
+
+// [S2C] Wire opcode 0x12347A31 (port 11000) — Entity grapple / scripted warp position ack.
+message ZoneEntityWarpNotify {
+  uint64 entity_id = 1;
+  WorldTransform transform = 2;
+}
+
+// [S2C] Wire opcode 0x12346F92 (port 11000) — Cutscene sync/playback ack.
+message ZoneCutsceneSyncAck {
+  int32 stage = 1; // TODO: Unverified wire field — observed empty or 3
+}
+
+// Nested payload for 0x12347179 / 0x1234717B / 0x1234717D prop interaction replies.
+message ZonePropInteractDetail {
+  uint32 item_or_action_id = 1; // TODO: Unverified wire field — observed 9000004 or 18000008
+  uint32 param_2 = 2;           // TODO: Unverified wire field — observed 1751954361
+  bytes empty_3 = 3;
+}
+
+// [S2C] Wire opcodes 0x12347179 / 0x1234717B / 0x1234717D (port 11000) — World prop interaction reply.
+message ZonePropInteractReply {
+  uint64 prop_entity_id = 2;
+  int32 status_code = 4; // TODO: Unverified wire field — observed 414 on 0x1234717B
+  ZonePropInteractDetail detail_5 = 5;
+  ZonePropInteractDetail detail_6 = 6;
+}
+
+// [S2C] Wire opcode 0x12344444 (port 11000) — Skill charge / grapple channel ack (verified 231357.pcapng [1288]).
+message ZoneSkillChargeAck {
+  uint64 caster_entity_id = 1;
+  uint32 skill_hash = 2;         // Observed: 1929163952 (PowerShot/Channel)
+  int32 cast_sequence = 3;
+  int32 action_slot_3 = 4;
+  uint32 heading = 5;
+  uint64 target_entity_id = 6;
+  float range_cm = 7;            // Observed: 2172.0
+  WorldTransform transform = 8;  // Verified: non-zero caster transform
+  int32 timer_a = 10;            // TODO: Unverified wire field — observed 4860
+  int32 timer_b = 11;            // TODO: Unverified wire field — observed 2430
+  int32 timer_c = 13;            // TODO: Unverified wire field — observed 1350
+}
+
+// Nested float wrapper inside ZoneMorphPhysicsBlock (0x12346FD7 / 0x12346F36 #8).
+message ZoneMorphFloatVal {
+  float value = 1;
+}
+
+message ZoneMorphPhysicsBlock {
+  ZoneMorphFloatVal speed_scale = 2;  // Verified: 1.35f for Dash Morph (1000202)
+  ZoneMorphFloatVal height_scale = 3; // Verified: 1.0f
+}
+
+// [S2C] Wire opcode 0x12346FD7 (port 11000) — Dash Morph physics/speed multiplier (empty 0B on cancel).
+message ZoneMorphPhysicsNotify {
+  ZoneMorphPhysicsBlock physics = 1;
+}
+
+// [S2C] Wire opcode 0x12346F36 (port 11000) — Entity morph model & collision capsule swap
+// (verified 231357.pcapng [1626] morphId=1000202 wolf, [1522] morphId=2 human).
+message ZoneMorphTransformNotify {
+  uint64 entity_id = 1;
+  uint32 morph_id = 2;                // Verified: 1000202 (Dash Wolf), 2 (Human)
+  int32 flag_6 = 6;                   // TODO: Unverified wire field — observed 1
+  ZoneMorphPhysicsBlock physics = 8;  // Verified: present on morph activate (1.35f, 1.0f)
+}

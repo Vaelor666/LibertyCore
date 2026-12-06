@@ -1,0 +1,166 @@
+// Verified Gate TCP (port 10000) protocol messages reconstructed from captures/.
+// Capture sources:
+//   - captures/tcp_10000_20261205_182721.log ([C2S] 0x1234F65D, 0x1234F661)
+//   - captures/tcp_10000_20261205_190700.log ([C2S] 0x1234F67F)
+//   - captures/tcp_10000.pcapng & untruncated captures/tcp_10000_full.pcapng (193.203.4.8:10000 & 193.203.4.1:10000)
+syntax = "proto3";
+
+package libertycore.protocol;
+
+option csharp_namespace = "LibertyCore.Shared.Protocol";
+
+// Standard Unix timestamp submessage observed in GateAuthResponse (#2), GateCharacterListResponse (#4), and GateClientPing (#1).
+message GateTimestamp {
+  int64 seconds = 1;
+  int32 nanos = 2;
+}
+
+// Key/value server configuration entry observed inside GateWorldListBody (#1).
+// TODO: Unverified wire field — exact key semantics unverified (observed {8:120}, {10:1080}, {14:599}).
+message GateWorldConfigEntry {
+  int32 key = 1;
+  int32 value = 2;
+}
+
+// World / region entry observed inside GateWorldListBody (#2).
+message GateWorldServerInfo {
+  int32 world_id = 1;          // Observed AS: 10858, 10862, 10866, 10870; EU: 10874..10890
+  int32 world_code = 2;        // Verified: matches GateSelectWorldRequest (#1); AS: 84,86,1982,1984; EU: 210..218
+  int32 unknown_field_4 = 4;   // TODO: Unverified wire field — observed 1
+  int32 unknown_field_5 = 5;   // TODO: Unverified wire field — observed 1
+  int32 unknown_field_6 = 6;   // TODO: Unverified wire field — observed 1
+  int32 unknown_field_12 = 12; // TODO: Unverified wire field — observed 2
+  int32 unknown_field_13 = 13; // TODO: Unverified wire field — observed 20
+  int32 unknown_field_15 = 15; // TODO: Unverified wire field — observed 2
+  string region_code = 17;     // Verified: region identifier (observed: "AS", "EU")
+  int32 unknown_field_19 = 19; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_21 = 21; // TODO: Unverified wire field — observed 1600
+  int32 unknown_field_22 = 22; // TODO: Unverified wire field — observed AS: 118,146,20230,21008
+  int32 unknown_field_25 = 25; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_26 = 26; // TODO: Unverified wire field — observed 1
+  int32 unknown_field_28 = 28; // TODO: Unverified wire field — observed 1
+}
+
+// Lobby/world server TCP endpoint entry inside GateWorldListBody (#3).
+// Decoded from untruncated captures/tcp_10000_full.pcapng (193.203.4.13..10:11003 & 193.203.4.5..3:11003).
+message GateLobbyEndpoint {
+  string region_code = 1; // Verified: region identifier (observed: "AS", "EU")
+  string host = 2;        // Verified: server IPv4 host
+  int32 port = 3;         // Verified: TCP port (live observed: 11003; local emulator defaults to 10000)
+}
+
+// Nested body message inside GateWorldListResponse (#2) and GateCharacterListResponse (#5).
+message GateWorldListBody {
+  repeated GateWorldConfigEntry configs = 1;
+  repeated GateWorldServerInfo worlds = 2;
+  repeated GateLobbyEndpoint endpoints = 3;
+}
+
+// [S2C] Wire opcode 0x1234F65E — World, region config & lobby endpoint list (also sent immediately after 0x1234F65B).
+message GateWorldListResponse {
+  GateWorldListBody body = 2;
+}
+
+// [C2S] Wire opcode 0x1234F661 — Gate authentication request sent after POST /sessions/v1.0/authn_token.
+// Note: Fields 1, 2, 5, 8, 9, and 10 were not present in the captured payloads.
+message GateAuthRequest {
+  string authn_token = 3;      // Verified: Base64URL token issued by POST /sessions/v1.0/authn_token
+  string language_code = 4;    // Verified: client language code (observed: "en")
+  string client_guid = 6;      // TODO: Unverified wire field — persistent across launches ("9520CB18-4E37-F87D-A2A0-D5B91FD6C00F")
+  int32 unknown_field_7 = 7;   // TODO: Unverified wire field — observed varint 1
+  int32 unknown_field_11 = 11; // TODO: Unverified wire field — observed varint 2
+}
+
+// [S2C] Wire opcode 0x1234F658 — Gate authentication acknowledgment.
+message GateAuthResponse {
+  uint64 account_uid = 1;        // Verified: numeric account identifier (AS: 174322001/711124371; EU: 2321864325)
+  GateTimestamp server_time = 2; // Verified: Unix epoch timestamp
+  int32 unknown_field_3 = 3;     // TODO: Unverified wire field — observed varint 1
+  int32 unknown_field_4 = 4;     // TODO: Unverified wire field — observed varint 1080 (AS) / 120 (EU)
+}
+
+// Submessage observed inside GateCharacterSummary (#9); exact stat/appearance role unverified.
+message GateCharacterAttribute {
+  uint64 key = 1;  // TODO: Unverified wire field
+  int32 value = 2; // TODO: Unverified wire field
+}
+
+// Spawn / current world zone coordinates observed in 0x1234F613 (#1.#23) and 0x1234F65B (#2.#23).
+message GateZonePosition {
+  uint32 zone_id = 1; // Verified: opening tutorial zone 20202; world zone 16032 observed in full capture
+  float x = 2;        // Verified: IEEE-754 float32 (tutorial observed: -856133.625)
+  float y = 3;        // Verified: IEEE-754 float32 (tutorial observed: 630478.1875)
+  float z = 4;        // Verified: IEEE-754 float32 (tutorial observed: -51117.01171875)
+}
+
+// Character summary observed inside GateCharacterListResponse (#2) and GateCreateCharacterResponse (#1).
+// Capture sources: captures/tcp_10000_full.pcapng & captures/tcp_10000_live_20261205_225257.pcapng.
+message GateCharacterSummary {
+  int32 world_id = 1;                                         // Observed: 10858 / 10870
+  int32 unknown_field_2 = 2;                                  // TODO: Unverified wire field — observed world_code 84 (live) / 1984 (full)
+  uint64 character_id = 3;                                    // Verified: character slot/enter ID (matches 0x1234F622 #1; observed 31805046 / 7977130)
+  string character_name = 4;                                  // Verified: character name (observed: "DrakePwn" / create token string)
+  int32 unknown_field_5 = 5;                                  // TODO: Unverified wire field — observed 1
+  int32 unknown_field_7 = 7;                                  // TODO: Unverified wire field — observed 2 (new char) / 110 (full)
+  repeated GateCharacterAttribute unknown_attributes_9 = 9;   // TODO: Unverified wire field
+  uint64 character_guid = 10;                                 // TODO: Unverified wire field — observed 674757165567686427 / 384837935136078375
+  GateTimestamp created_at = 11;                              // TODO: Unverified wire field — observed {1796471937, 745495400}
+  GateTimestamp updated_at = 12;                              // TODO: Unverified wire field — observed {1796471937, 745495400}
+  string guild_name = 13;                                     // Verified: observed "Ebonsteel"
+  bytes unknown_field_14 = 14;                                // TODO: Unverified wire field — observed empty bytes
+  int32 unknown_field_17 = 17;                                // TODO: Unverified wire field — observed 2 on newly created character
+  bytes appearance_blob = 18;                                 // Verified: 200-byte character appearance customization blob
+  int32 unknown_field_19 = 19;                                // TODO: Unverified wire field — observed 2 on newly created character
+  bytes unknown_field_22 = 22;                                // TODO: Unverified wire field — observed empty bytes on new character
+  GateZonePosition zone_position = 23;                        // Verified: zone ID and spawn coordinates
+  bytes unknown_field_27 = 27;                                // TODO: Unverified wire field — observed empty bytes on new character
+}
+
+// Submessage inside GateCharacterListResponse (#6).
+// TODO: Unverified wire field — observed {1: 60, 2: 10} on both AS and EU.
+message GateCharacterListConfig6 {
+  int32 unknown_field_1 = 1;
+  int32 unknown_field_2 = 2;
+}
+
+// Submessage inside GateCharacterListResponse (#7).
+// TODO: Unverified wire field — observed repeated entries {2: 2} and {1: 1} on both AS and EU.
+message GateCharacterListFlag7 {
+  int32 unknown_field_1 = 1;
+  int32 unknown_field_2 = 2;
+}
+
+// [S2C] Wire opcode 0x1234F65B — Character list + embedded GateWorldListBody response for 0x1234F65A.
+message GateCharacterListResponse {
+  repeated GateCharacterSummary characters = 2;
+  int32 unknown_field_3 = 3;                 // TODO: Unverified wire field — observed 12 on EU (0 chars); absent/0 on AS
+  GateTimestamp server_time = 4;             // Verified: present on both AS and EU 0x1234F65B
+  GateWorldListBody world_list = 5;          // Verified: identical to GateWorldListResponse.body (#2)
+  GateCharacterListConfig6 config_6 = 6;     // TODO: Unverified wire field — observed {60, 10}
+  repeated GateCharacterListFlag7 flags_7 = 7; // TODO: Unverified wire field — observed [{2:2}, {1:1}]
+}
+
+// [C2S] Wire opcode 0x1234F653 — World selection request sent when clicking Select in Server Selection.
+message GateSelectWorldRequest {
+  int32 world_code = 1; // Verified: matches GateWorldServerInfo.world_code (observed: 212)
+}
+
+// [S2C] Wire opcode 0x1234F654 — World selection response prior to connecting to GateLobbyEndpoint.
+message GateSelectWorldResponse {
+  uint64 enter_token = 1; // TODO: Unverified wire field — observed varint 31804828
+}
+
+// [S2C] 0x1234F679 (ServerPing) & [C2S] 0x1234F67A (ClientPong) — Windows FILETIME UTC keep-alive (10-second cadence).
+message GateServerPing {
+  int64 filetime_utc = 1;
+}
+
+// [C2S] 0x1234F615 (ClientPing) & [S2C] 0x1234F616 (ServerPong) — Client timestamp keep-alive (3-second cadence).
+message GateClientPing {
+  GateTimestamp client_time = 1;
+}
+
+// [C2S] Wire opcode 0x1234F67F — Sent when the client exits cleanly (observed payload: 08 01).
+message GateDisconnectNotify {
+  int32 reason = 1; // TODO: Unverified wire field — observed varint 1 on normal client exit
+}
