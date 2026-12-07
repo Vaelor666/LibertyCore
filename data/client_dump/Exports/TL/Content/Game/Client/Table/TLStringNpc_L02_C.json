@@ -1,0 +1,1424 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringNpc_L02_C",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringNpc_L02_C",
+    "StringTable": {
+      "TableNamespace": "TLNpc_L02_C",
+      "KeysToEntries": {
+        "CCG_L02_CT_Penguin_HardBoiled_001_UIName": "하드보일드 퐁구",
+        "CCG_BD_Crow_001_UIName": "딘",
+        "CCG_BD_Crow_002_UIName": "샘",
+        "CCG_BD_GD_Cat_MaineCoon_001_UIName": "루미",
+        "CCG_BD_GD_Cat_MaineCoon_002_UIName": "루미",
+        "CCG_BD_Seagull_001_UIName": "까마귀",
+        "CCG_CT_GD_A02_Ghost_001_UIName": "떠도는 영혼",
+        "CCG_CT_GD_A02_Ghost_002_UIName": "떠도는 영혼",
+        "CCG_CT_GD_A02_Ghost_003_UIName": "떠도는 영혼",
+        "CCG_CT_GD_A02_Ghost_004_UIName": "떠도는 영혼",
+        "CCG_CT_GD_A02_Ghost_005_UIName": "떠도는 영혼",
+        "CCG_CT_GD_A02_Ghost_006_UIName": "떠도는 영혼",
+        "CCG_CT_GD_ChainMailGuard_FootManB_0001_002_UIName": "오귀스트",
+        "CCG_CT_GD_ChainMailGuard_FootManE_002_UIName": "제이딘",
+        "CCG_CT_GD_ChainMailGuard_FootManE_002_Subtitle": "캐슬러 마을 경비병",
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_001_Subtitle": "라슬란 저항군 분대장",
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_002_Subtitle": "라슬란 저항군 분대장",
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_003_UIName": "기스틸",
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100B_003_UIName": "지제로",
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100C_001_UIName": "브룬",
+        "CCG_CT_GD_ChainMailGuard_SpearManC_0002_001_UIName": "병사",
+        "CCG_CT_GD_ChainMailGuard_SpearManC_0002_001_Subtitle": "감시대 주둔지",
+        "CCG_CT_GD_DockWorker_MaleC_0002_002_UIName": "낙담한 석공",
+        "CCG_CT_GD_DwarfRepairman_MaleA_0001_002_UIName": "토마스",
+        "CCG_CT_GD_DwarfRepairman_MaleA_001_UIName": "토마스",
+        "CCG_CT_GD_DwarfRepairman_MaleA_002_UIName": "토마스",
+        "CCG_CT_GD_EventManager_MiddleMaleA_0001_001_UIName": "크리스",
+        "CCG_CT_GD_EventManager_MiddleMaleA_0001_001_Subtitle": "늑대 사냥 협회장 ",
+        "CCG_CT_GD_Farmer_FemaleD_0001_01_UIName": "여관 주인",
+        "CCG_CT_GD_Farmer_MaleA_0004_001_UIName": "돌프",
+        "CCG_CT_GD_Farmer_MaleA_0004_001_Subtitle": "박치기 챔피언",
+        "CCG_CT_GD_Farmer_MaleC_0001_001_UIName": "네드",
+        "CCG_CT_GD_Farmer_MaleC_0001_001_Subtitle": "만드라고라 재배지 관리인",
+        "CCG_CT_GD_Farmer_OldMaleA_0004_001_UIName": "베렌",
+        "CCG_CT_GD_Farmer_OldMaleA_0004_001_Subtitle": "농장 주인",
+        "CCG_CT_GD_Herbalist_MaleA_001_001_UIName": "올리버",
+        "CCG_CT_GD_Herbalist_MaleA_001_001_Subtitle": "약재상 제자",
+        "CCG_CT_GD_Herbalist_MiddleMaleA_0001_001_UIName": "윌슨",
+        "CCG_CT_GD_Herbalist_MiddleMaleA_0001_001_Subtitle": "약재상",
+        "CCG_CT_GD_Hunter_GirlA_0001_001_UIName": "소이리",
+        "CCG_CT_GD_Hunter_GirlA_0001_002_UIName": "소이리",
+        "CCG_CT_GD_Hunter_GirlA_0001_003_UIName": "소이리",
+        "CCG_CT_GD_Hunter_GirlA_S70A_001_UIName": "소이리",
+        "CCG_CT_GD_Hunter_GirlA_S70A_002_UIName": "어린 소녀",
+        "CCG_CT_GD_Hunter_MiddleMaleA_0001_002_Subtitle": "겁에 질린",
+        "CCG_CT_GD_LoyalGuard_CaptainA_0002_01_Subtitle": "라슬란 감시대 부관",
+        "CCG_CT_GD_LoyalGuard_CaptainA_0002_02_Subtitle": "라슬란 감시대 부관",
+        "CCG_CT_GD_Magician_FemaleC_0004_001_UIName": "리아나",
+        "CCG_CT_GD_Magician_FemaleC_0004_001_Subtitle": "오염된 비 연구원",
+        "CCG_CT_GD_Magician_FemaleC_0004_002_UIName": "리아나",
+        "CCG_CT_GD_Magician_FemaleC_0004_002_Subtitle": "오염된 비 연구원",
+        "CCG_CT_GD_Magician_MaleB_0001_002_UIName": "코비",
+        "CCG_CT_GD_Magician_MaleB_0001_002_Subtitle": "정화의 탑 생태 조사관",
+        "CCG_CT_GD_Magician_MaleB_0002_002_UIName": "기묘한 분위기의 마법사",
+        "CCG_CT_GD_Magician_MaleC_0002_002_UIName": "케일럼",
+        "CCG_CT_GD_Magician_MaleC_0002_002_Subtitle": "오염도 조사원",
+        "CCG_CT_GD_Magician_MaleC_0002_003_UIName": "케일럼",
+        "CCG_CT_GD_Magician_MaleC_0002_003_Subtitle": "오염도 조사원",
+        "CCG_CT_GD_MagicTrainee_BoyA_0003_001_UIName": "마을 아이",
+        "CCG_CT_GD_MagicTrainee_BoyA_0004_001_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MagicTrainee_GirlA_0003_001_UIName": "마을 아이",
+        "CCG_CT_GD_MagicTrainee_GirlA_0003_002_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MagicTrainee_GirlC_0001_002_UIName": "수리",
+        "CCG_CT_GD_MagicTrainee_GirlC_0001_003_UIName": "수리",
+        "CCG_CT_GD_Merchant_MaleA_0003_001_UIName": "머스크",
+        "CCG_CT_GD_Merchant_MaleA_0003_001_Subtitle": "공연 예술가",
+        "CCG_CT_GD_Merchant_MaleA_0004_001_UIName": "닐",
+        "CCG_CT_GD_Merchant_MaleA_0004_001_Subtitle": "괴로워하는 사내",
+        "CCG_CT_GD_MiddleClass_BoyA_0002_002_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_BoyB_0001_003_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_BoyB_0002_002_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_GirlA_0001_003_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_GirlB_0001_002_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_GirlB_0002_002_UIName": "납치 당한 아이",
+        "CCG_CT_GD_MiddleClass_MaleC_0004_001_UIName": "데이브",
+        "CCG_CT_GD_MiddleClass_MaleC_0004_001_Subtitle": "영주 보좌관",
+        "CCG_CT_GD_Midget_NormalA_001_UIName": "루비",
+        "CCG_CT_GD_Midget_NormalA_002_UIName": "루비",
+        "CCG_CT_GD_Midget_NormalA_003_UIName": "리치",
+        "CCG_CT_GD_Named_AriellaA_001_UIName": "아리엘라",
+        "CCG_CT_GD_Named_Ashien_001_UIName": "애시핸",
+        "CCG_CT_GD_Named_Ashien_002_UIName": "애시핸",
+        "CCG_CT_GD_Named_Luna17_001_UIName": "루나-17",
+        "CCG_CT_GD_Named_Luna17_002_UIName": "루나-17",
+        "CCG_CT_GD_Named_Luna17_003_UIName": "루나-17",
+        "CCG_CT_GD_Named_Luna17_004_UIName": "루나-17",
+        "CCG_CT_GD_Named_Watson_001_UIName": "샤일록",
+        "CCG_CT_GD_Named_Watson_001_Subtitle": "왓슨 상단 장남",
+        "CCG_CT_GD_Named_Watson_002_UIName": "제로이",
+        "CCG_CT_GD_Named_Watson_002_Subtitle": "왓슨 상단 차남",
+        "CCG_CT_GD_Named_Watson_003_UIName": "바니",
+        "CCG_CT_GD_Named_Watson_003_Subtitle": "왓슨 상단 막내",
+        "CCG_CT_GD_Prayer_FemaleA_001_UIName": "하니",
+        "CCG_CT_GD_Prayer_FemaleA_002_UIName": "하니",
+        "CCG_CT_GD_ResistanceOfficer_001_UIName": "애스턴",
+        "CCG_CT_GD_ResistanceOfficer_001_002_UIName": "애스턴",
+        "CCG_CT_GD_ResistanceOfficer_002_UIName": "에이다",
+        "CCG_CT_GD_ResistanceOfficer_002_002_UIName": "에이스",
+        "CCG_CT_GD_ResistanceOfficer_003_UIName": "아모스",
+        "CCG_CT_GD_ResistanceOfficer_003_002_UIName": "아모스",
+        "CCG_CT_GD_ResistanceOfficer_004_UIName": "모린",
+        "CCG_CT_GD_ResistanceOfficer_004_002_UIName": "모린",
+        "CCG_CT_GD_ResistanceOfficer_005_UIName": "이멜른",
+        "CCG_CT_GD_ResistanceOfficer_006_UIName": "마이아",
+        "CCG_CT_GD_ResistanceOfficer_007_UIName": "몽크",
+        "CCG_CT_GD_ResistanceOfficer_008_UIName": "카밀라",
+        "CCG_CT_GD_ResistanceOfficer_009_UIName": "알렉시아",
+        "CCG_CT_GD_ResistanceOfficer_010_UIName": "슬리비치",
+        "CCG_CT_GD_ResistanceOfficer_011_UIName": "시그리드",
+        "CCG_CT_GD_ResistanceOfficer_012_UIName": "라무스",
+        "CCG_CT_GD_Resistance_Male_0001_001_UIName": "첩보병",
+        "CCG_CT_GD_Traveler_MaleA_0003_001_Subtitle": "불의 오크가 되고 싶은",
+        "CCG_CT_GD_Traveler_MaleA_0004_001_UIName": "탐험가",
+        "CCG_CT_GD_Traveler_MaleB_0004_001_UIName": "프레드릭",
+        "CCG_CT_GD_Traveler_MaleB_0004_001_Subtitle": "소이리의 아버지",
+        "CCG_CT_L02_DesertPeople_FemaleA_0005_002_UIName": "캐슬러 마을 유령",
+        "CCG_CT_L02_DesertPeople_MaleB_0007_002_UIName": "캐슬러 마을 유령",
+        "CCG_CT_L02_DesertPeople_MaleB_0010_002_UIName": "캐슬러 마을 유령",
+        "CCG_CT_L02_DesertPeople_OldMaleB_0004_002_UIName": "캐슬러 마을 유령",
+        "CCG_CT_L02_Traveler_MaleD_0001_002_UIName": "트래버",
+        "CCG_CT_L02_Traveler_MaleD_0001_002_Subtitle": "방랑 요리사",
+        "CCG_CT_Named_AriellaA_001_UIName": "아리엘라",
+        "CCG_CT_Named_Clay_004_UIName": "클레이",
+        "CCG_CT_Named_Clay_005_UIName": "클레이",
+        "CCG_CT_Named_Davinci_001_Subtitle": "라슬란 저항군 연합 수장",
+        "CCG_CT_Named_GistilJohnny_001_UIName": "기스틸",
+        "CCG_CT_Named_Henry_002_UIName": "헨리",
+        "CCG_CT_Named_HensonPilartt_002_Subtitle": "외눈의 매",
+        "CCG_CT_Named_HensonPilartt_003_Subtitle": "외눈의 매",
+        "CCG_CT_Named_HensonPilartt_004_Subtitle": "외눈의 매",
+        "CCG_CT_Named_MartinayCasill_001_UIName": "마티네",
+        "CCG_CT_Named_MinaPye_001_UIName": "미나",
+        "CCG_CT_Named_NoanWeaverin_001_UIName": "노언",
+        "CCG_CT_Named_NoanWeaverin_001_Subtitle": "재봉사",
+        "CCG_CT_Named_RuffaloRice_001_Subtitle": "라슬란 감시대장",
+        "CCG_CT_Named_RuffaloRice_002_Subtitle": "라슬란 감시대장",
+        "CCG_CT_Named_ZizeroSimmons_001_UIName": "지제로",
+        "CCG_FN_GD_ContractManagerB_0001_UIName": "일리아스",
+        "CCG_FN_GD_ContractManagerB_0001_Subtitle": "의뢰 관리인",
+        "CCG_FN_GD_EinhasadPriestA_0003_UIName": "아델리나",
+        "CCG_FN_GD_GoodsMerchantA_0003_UIName": "에머슨",
+        "CCG_FN_GD_StorageManagerA_0004_UIName": "루치",
+        "CCG_FN_GD_StorageManagerA_0004_Subtitle": "창고 관리인",
+        "CCG_GD_CT_Named_AriellaMidgetA_002_UIName": "아리블린",
+        "CCG_GD_CT_Named_AriellaMidgetA_002_Subtitle": "어딘가 다른 고블린",
+        "CCG_L02_CT_FI_Resistance_FemaleB_S100A_0004_002_UIName": "포노스 분지 감시병",
+        "CCG_L02_CT_GD_ChainMailGuard_FootManA_0002_001_UIName": "라이언",
+        "CCG_L02_CT_Named_Elay_S100B_001_UIName": "빅터",
+        "CCG_L02_CT_Named_Elay_S100B_001_Subtitle": "감시대 주둔지 대장",
+        "CCG_L02_CT_Named_Henry_001_UIName": "헨리",
+        "CCG_L02_CT_Named_Henry_001_Subtitle": "기억 속의 영웅",
+        "CCG_L02_CT_Named_HensonPilartt_001_Subtitle": "불패의 노병",
+        "CCG_L02_CT_Named_Sophia_0001_001_Subtitle": "다빈치의 부관",
+        "CCG_L02_CT_Named_YanJunion_001_Subtitle": "위스프 섬의 장로",
+        "CCG_L02_CT_WD_Traveler_MaleB_0001_002_UIName": "보물 사냥꾼",
+        "CCG_L02_FN_WD_MasterSkillBookMakerA_0001_002_UIName": "포노스 오크 연구자",
+        "CCG_L02_M_Orc_Professor_0001_001_UIName": "오크 포로",
+        "CCG_L02_M_Orc_Professor_0001_001_Subtitle": "포노스 오크",
+        "CCG_MD_DesertFox_UIName": "샥쿤",
+        "CCG_MD_DesertFox_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_Elder_UIName": "잉키",
+        "CCG_MD_Elder_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_MutantPlant_UIName": "포핀",
+        "CCG_MD_MutantPlant_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_Penguin_UIName": "퐁구",
+        "CCG_MD_Penguin_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_SkullArcher_UIName": "쌔비",
+        "CCG_MD_SkullArcher_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_SkullArcher_disabled_002_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_SkullKnight_Red_UIName": "리치오",
+        "CCG_MD_SkullKnight_Red_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_SpiritTreeGuardian_UIName": "새로기",
+        "CCG_MD_SpiritTreeGuardian_disabled_UIName": "축 처진 작은 인형",
+        "CCG_MD_Succubee_UIName": "서큐비",
+        "CCG_MD_Succubee_disabled_UIName": "힘을 잃은 작은 인형",
+        "CCG_MD_Yeti_UIName": "슬로티",
+        "CCG_MD_Yeti_disabled_UIName": "힘을 잃은 작은 인형",
+        "DE_CO_CT_GD_Merchant_FemaleA_0001_001_UIName": "상단원",
+        "DE_CO_CT_GD_Merchant_FemaleA_0001_001_Subtitle": "왓슨 상단",
+        "DE_CO_CT_GD_Merchant_MaleB_0001_001_UIName": "상단원",
+        "DE_CO_CT_GD_Merchant_MaleB_0001_001_Subtitle": "왓슨 상단",
+        "DE_CO_CT_GD_MiddleClass_BoyD_0001_001_Subtitle": "왓슨 상단",
+        "DE_CO_CT_GD_MiddleClass_GirlB_0002_001_Subtitle": "왓슨 상단",
+        "DE_CO_CT_GD_Named_Watson_001_UIName": "샤일록",
+        "DE_CO_CT_GD_Named_Watson_001_Subtitle": "왓슨 상단 장남",
+        "DE_CO_CT_GD_Named_Watson_002_UIName": "제로이",
+        "DE_CO_CT_GD_Named_Watson_002_Subtitle": "왓슨 상단 차남",
+        "DE_CO_CT_GD_Named_Watson_003_UIName": "바니",
+        "DE_CO_CT_GD_Named_Watson_003_Subtitle": "왓슨 상단 막내",
+        "DE_CT_GD_Ariella_Midget_0001_UIName": "아리엘라",
+        "DE_CT_GD_LoyalGuard_CaptainA_0001_001_UIName": "감시대장",
+        "DE_CT_GD_LoyalGuard_CaptainA_0001_002_UIName": "감시대 부대장",
+        "DE_CT_GD_Magician_FemaleA_0001_001_UIName": "견습 마법사",
+        "DE_CT_GD_Magician_FemaleA_0004_001_UIName": "견습 마법사",
+        "DE_CT_GD_Magician_FemaleA_0005_001_UIName": "견습 마법사",
+        "DE_CT_GD_Magician_FemaleA_0005_002_UIName": "빙결 마법사",
+        "DE_CT_GD_Magician_FemaleA_0005_003_UIName": "빙결 마법사",
+        "DE_CT_GD_Magician_FemaleB_0001_001_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleA_0001_001_UIName": "전투 마법사",
+        "DE_CT_GD_Magician_MaleA_0001_002_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleA_0001_003_UIName": "감시대 마법사",
+        "DE_CT_GD_Magician_MaleA_0002_001_UIName": "전투 마법사",
+        "DE_CT_GD_Magician_MaleA_0002_002_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleA_0002_003_UIName": "감시대 마법사",
+        "DE_CT_GD_Magician_MaleA_0003_001_UIName": "전투 마법사",
+        "DE_CT_GD_Magician_MaleA_0003_002_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleA_0003_003_UIName": "감시대 마법사",
+        "DE_CT_GD_Magician_MaleA_0004_001_UIName": "전투 마법사",
+        "DE_CT_GD_Magician_MaleA_0004_002_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleA_0005_001_UIName": "전투 마법사",
+        "DE_CT_GD_Magician_MaleA_0005_002_UIName": "정예 마법사",
+        "DE_CT_GD_Magician_MaleC_0001_001_UIName": "레온",
+        "DE_CT_GD_Named_Watson_001_UIName": "샤일록",
+        "DE_CT_GD_Named_Watson_001_Subtitle": "왓슨 상단 장남",
+        "DE_CT_GD_Named_Watson_002_UIName": "제로이",
+        "DE_CT_GD_Named_Watson_002_Subtitle": "왓슨 상단 차남",
+        "DE_CT_GD_Named_Watson_003_UIName": "바니",
+        "DE_CT_GD_Named_Watson_003_Subtitle": "왓슨 상단 막내",
+        "DE_FN_GD_GoodsMerchantA_0001_UIName": "에드윈",
+        "DE_FN_GD_GoodsMerchantA_0002_UIName": "프레데릭",
+        "DE_FN_GD_GoodsMerchantA_0003_UIName": "제프리",
+        "DE_FN_GD_GoodsMerchantA_0004_UIName": "게리",
+        "DE_FN_GD_GoodsMerchantA_0005_UIName": "제드",
+        "DE_FN_GD_GoodsMerchantA_0006_UIName": "안프리드",
+        "DE_FN_GD_GoodsMerchantA_0007_UIName": "토르벤",
+        "DE_GD_CT_Named_AriellaMidgetA_001_UIName": "아리엘라",
+        "DE_GD_CT_Named_Elter_001_UIName": "엘테르",
+        "D_L04_CheckPoint_AdvancedMagician_001_UIName": "상급 마법사",
+        "D_L04_CheckPoint_Guard_001_UIName": "감시대장",
+        "EXP_CT_GD_ChainMailGuard_FootManE_001_UIName": "제이딘",
+        "EXP_CT_GD_ChainMailGuard_FootManE_001_Subtitle": "캐슬러 마을 경비병",
+        "EXP_CT_GD_ChainMailGuard_FootManE_002_UIName": "제이딘",
+        "EXP_CT_GD_ChainMailGuard_FootManE_002_Subtitle": "캐슬러 마을 경비병",
+        "EXP_CT_GD_Magician_MaleA_0004_001_UIName": "괴로워 보이는 캐슬러 마법사",
+        "FD_CT_GD_Bard_DwarfMaleA_001_UIName": "베어핀",
+        "FD_CT_GD_Bard_DwarfMaleA_001_Subtitle": "음유시인",
+        "FD_CT_GD_Bard_FemaleA_UIName": "트루베라",
+        "FD_CT_GD_Bard_FemaleA_Subtitle": "음유시인",
+        "FD_CT_GD_Dog_Shepard_001_UIName": "개",
+        "FD_CT_GD_Drunkard_MiddleMaleA_0001_001_UIName": "주정뱅이",
+        "FD_CT_GD_DwarfHunter_MaleA_0004_001_UIName": "드워프 사냥꾼",
+        "FD_CT_GD_DwarfHunter_MaleA_0005_001_UIName": "드워프 사냥꾼",
+        "FD_CT_GD_DwarfHunter_MaleA_0006_001_UIName": "드워프 사냥꾼",
+        "FD_CT_GD_Golem_Dockworker_001_UIName": "작업용 골렘",
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_002_UIName": "네비타",
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_002_Subtitle": "마린드호 관리인",
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_004_UIName": "솔라리스호 관리인",
+        "FD_CT_GD_InnPeople_MiddleFemaleA_0001_001_UIName": "여관 주인",
+        "FD_CT_GD_LoyalGuard_CaptainA_0001_001_UIName": "감시대장",
+        "FD_CT_GD_LoyalGuard_CaptainA_0001_003_UIName": "감시대장",
+        "FD_CT_GD_LoyalGuard_MedicA_0001_001_UIName": "의무병",
+        "FD_CT_GD_LoyalGuard_MedicA_0001_002_UIName": "오염체 연구원",
+        "FD_CT_GD_LoyalGuard_MedicB_0001_001_UIName": "의무병",
+        "FD_CT_GD_LoyalGuard_MedicB_0001_002_UIName": "바람언덕 해안 연구원",
+        "FD_CT_GD_LoyalGuard_MedicB_0001_003_UIName": "오염체 연구원",
+        "FD_CT_GD_Magician_FemaleA_0003_002_UIName": "견습 마법사",
+        "FD_CT_GD_Magician_MaleA_0004_002_UIName": "파견 마법사",
+        "FD_CT_GD_NoviceKnight_MaleB_0001_001_UIName": "수습 기사",
+        "FD_CT_GD_Prayer_MaleB_0001_001_UIName": "성직자",
+        "FD_CT_GD_Prayer_MaleB_0002_001_UIName": "성직자",
+        "FD_CT_GD_Repairman_MaleA_0001_001_UIName": "마차 수리공",
+        "FD_CT_GD_Repairman_MiddleMaleA_0001_001_UIName": "선박 수리공",
+        "FD_CT_GD_Repairman_MiddleMaleA_0001_002_UIName": "마차 수리공",
+        "FD_CT_GD_Seller_MaleA_0002_001_UIName": "니콜라이",
+        "FD_CT_GD_Seller_MaleA_0002_001_Subtitle": "투기장 잡화 상인",
+        "FD_CT_GD_Seller_MaleA_0002_002_UIName": "니콜라이",
+        "FD_CT_GD_Seller_MaleA_0002_002_Subtitle": "투기장 잡화 상인",
+        "FD_CT_GD_Sweeper_FemaleA_0002_001_UIName": "여관 직원",
+        "FD_CT_GD_TI_Bard_FemaleA_UIName": "음유시인",
+        "FD_CT_GD_Traveler_OldMaleA_0001_002_UIName": "유품 회수 전문가",
+        "FD_CT_Named_AriellaMidgetA_001_UIName": "고블린 채집꾼",
+        "FD_CT_Named_AriellaMidgetA_002_UIName": "고블린 약초꾼",
+        "FD_CT_Named_LunaTownCrier_001_UIName": "타운 크라이어",
+        "FD_CT_TI_MiddleClass_BoyE_0001_UIName": "목동",
+        "FD_CT_WD_IvoryTowerMagician_MiddleFemaleA_0001_004_UIName": "라이너",
+        "FD_CT_WD_IvoryTowerMagician_MiddleFemaleA_0001_004_Subtitle": "복구 마법사",
+        "FD_FN_GD_AccessoryMakerA_0001_UIName": "마리앤",
+        "FD_FN_GD_AccessoryMakerA_0001_Subtitle": "장신구 제작자",
+        "FD_FN_GD_ArmorMakerA_0001_UIName": "레이첼",
+        "FD_FN_GD_ArmorMakerA_0001_Subtitle": "방어구 제작자",
+        "FD_FN_GD_ChangeMakerA_001_UIName": "케일",
+        "FD_FN_GD_ChangeMakerA_001_Subtitle": "의뢰주화 상인",
+        "FD_FN_GD_Common_ArmorMakerA_0001_001_UIName": "방어구 제작자",
+        "FD_FN_GD_Common_GoodsMerchantA_0002_001_UIName": "그리어",
+        "FD_FN_GD_Common_GoodsMerchantA_0003_001_UIName": "베일리",
+        "FD_FN_GD_Common_GoodsMerchantA_0004_001_UIName": "데릭",
+        "FD_FN_GD_Common_GoodsMerchantA_0005_001_UIName": "에드윈",
+        "FD_FN_GD_Common_GoodsMerchantA_0006_001_UIName": "프레데릭",
+        "FD_FN_GD_Common_GoodsMerchantA_0007_001_UIName": "제프리",
+        "FD_FN_GD_Common_GoodsMerchantA_0009_001_UIName": "제드",
+        "FD_FN_GD_Common_GoodsMerchantA_0010_001_UIName": "워렌",
+        "FD_FN_GD_Common_GoodsMerchantA_0011_001_UIName": "라이퍼",
+        "FD_FN_GD_ContractManagerA_0001_UIName": "노스",
+        "FD_FN_GD_ContractManagerA_0001_Subtitle": "의뢰 관리인",
+        "FD_FN_GD_ContractManagerA_0002_UIName": "필릭스",
+        "FD_FN_GD_ContractManagerA_0002_Subtitle": "의뢰 관리인",
+        "FD_FN_GD_ContractManagerB_0001_UIName": "일리아스",
+        "FD_FN_GD_ContractManagerB_0001_Subtitle": "의뢰 관리인",
+        "FD_FN_GD_ContractManagerB_0002_UIName": "요안",
+        "FD_FN_GD_ContractManagerB_0002_Subtitle": "의뢰 관리인",
+        "FD_FN_GD_ContractManagerC_UIName": "에버그린",
+        "FD_FN_GD_ContractManagerC_Subtitle": "요리 의뢰 관리인",
+        "FD_FN_GD_EinhasadPriestA_0001_UIName": "그레이스",
+        "FD_FN_GD_EinhasadPriestA_0002_UIName": "블란딘",
+        "FD_FN_GD_EinhasadPriestA_0003_UIName": "아델리나",
+        "FD_FN_GD_EinhasadPriestA_0004_UIName": "제니카",
+        "FD_FN_GD_GoodsMakerA_0001_UIName": "로제트",
+        "FD_FN_GD_GoodsMakerA_0001_Subtitle": "잡화 제작자",
+        "FD_FN_GD_GoodsMerchantA_0001_UIName": "스코트",
+        "FD_FN_GD_GoodsMerchantA_0002_UIName": "그리어",
+        "FD_FN_GD_GoodsMerchantA_0003_UIName": "에머슨",
+        "FD_FN_GD_GoodsMerchantA_0004_UIName": "베일리",
+        "FD_FN_GD_GuildMerchantA_0001_UIName": "로베르트",
+        "FD_FN_GD_GuildMerchantA_0001_Subtitle": "길드 상인",
+        "FD_FN_GD_MagicBookMerchantA_0001_UIName": "아드리안",
+        "FD_FN_GD_MagicBookMerchantA_0001_Subtitle": "스킬 연구자",
+        "FD_FN_GD_StorageManagerA_0001_UIName": "멜키",
+        "FD_FN_GD_StorageManagerA_0001_Subtitle": "창고 관리인",
+        "FD_FN_GD_StorageManagerA_0002_UIName": "베르나르",
+        "FD_FN_GD_StorageManagerA_0002_Subtitle": "창고 관리인",
+        "FD_FN_GD_StorageManagerA_0003_UIName": "글룬",
+        "FD_FN_GD_StorageManagerA_0003_Subtitle": "창고 관리인",
+        "FD_FN_GD_StorageManagerA_0004_UIName": "루치",
+        "FD_FN_GD_StorageManagerA_0004_Subtitle": "창고 관리인",
+        "FD_FN_GD_UndeadGoodsMakerA_UIName": "알레스",
+        "FD_FN_GD_UndeadGoodsMakerA_0001_UIName": "알레스",
+        "FD_FN_GD_UndeadGoodsMakerA_0001_Subtitle": "특수 장비 제작자",
+        "FD_FN_GD_WeaponMakerA_0001_UIName": "라게르",
+        "FD_FN_GD_WeaponMakerA_0001_Subtitle": "무기 제작자",
+        "FD_FN_GD_WeaponMerchantA_0001_UIName": "짐머",
+        "FD_FN_GD_WeaponMerchantA_0001_Subtitle": "장비 상인",
+        "GD_FD_CT_Named_AriellaA_001_UIName": "아리엘라",
+        "GD_FD_CT_Named_Hobs_001_Subtitle": "라슬란 영주",
+        "GD_FD_CT_Resistance_DefecnseTraining_001_UIName": "거트루드",
+        "GD_FD_CT_Resistance_DefecnseTraining_001_Subtitle": "저항군 방어 훈련 교관",
+        "GD_FD_CT_Sheepman_BoyA_UIName": "목동",
+        "GD_FD_CT_Sheep_NormalA_UIName": "양",
+        "GD_FN_EinhasadChurch_PriestA_002_UIName": "제니카",
+        "FD_FN_GD_ResistanceMerchantA_0001_UIName": "바엘린",
+        "CT_GD_InnPeople_MaleC_0002_001_Subtitle": "라슬란 출신",
+        "CT_GD_Hunter_MaleB_0005_001_Subtitle": "라슬란 출신",
+        "CT_GD_MiddleClass_FemaleC_0004_001_Subtitle": "라슬란 출신",
+        "FD_CT_GD_MiddleClass_FemaleE_0004_001_Subtitle": "라슬란 출신",
+        "CT_MiddleClass_BoyA_0001_001_Subtitle": "라슬란 출신",
+        "CT_MiddleClass_GirlA_0001_001_Subtitle": "라슬란 출신",
+        "GD_FD_BD_Achv_Dog_Welsh_001_UIName": "바다",
+        "GD_FD_BD_Achv_Dog_Retriever_001_UIName": "마루",
+        "GD_FD_BD_Achv_Dog_Normal_001_UIName": "누리",
+        "GD_FD_BD_Achv_Cat_ScotishFold_001_UIName": "라온",
+        "GD_FD_CT_Sheep_NormalA_0001_UIName": "길 잃은 양",
+        "FN_GD_CookingMerchantA_UIName": "하그문트",
+        "FN_GD_CookingMerchantA_Subtitle": "요리 재료 상인"
+      },
+      "KeysToMetaData": {
+        "FN_GD_CookingMerchantA_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_GD_CookingMerchantA_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Sheep_NormalA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_BD_Achv_Cat_ScotishFold_001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_BD_Achv_Dog_Normal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_BD_Achv_Dog_Retriever_001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_BD_Achv_Dog_Welsh_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CT_MiddleClass_GirlA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CT_MiddleClass_BoyA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_MiddleClass_FemaleE_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CT_GD_MiddleClass_FemaleC_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CT_GD_Hunter_MaleB_0005_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CT_GD_InnPeople_MaleC_0002_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ResistanceMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FN_EinhasadChurch_PriestA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Sheep_NormalA_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Sheepman_BoyA_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Resistance_DefecnseTraining_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Resistance_DefecnseTraining_001_UIName": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Named_Hobs_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "GD_FD_CT_Named_AriellaA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_WeaponMerchantA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_WeaponMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_WeaponMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_WeaponMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_UndeadGoodsMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_UndeadGoodsMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_UndeadGoodsMakerA_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_StorageManagerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_MagicBookMerchantA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_MagicBookMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GuildMerchantA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GuildMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMerchantA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMerchantA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMerchantA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_GoodsMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_EinhasadPriestA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_EinhasadPriestA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_EinhasadPriestA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_EinhasadPriestA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerC_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerC_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerB_0002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerB_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerB_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerB_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerA_0002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ContractManagerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0011_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0010_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0009_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0007_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0006_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0005_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_GoodsMerchantA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_Common_ArmorMakerA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ChangeMakerA_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ChangeMakerA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ArmorMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ArmorMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_AccessoryMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_AccessoryMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_WD_IvoryTowerMagician_MiddleFemaleA_0001_004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_WD_IvoryTowerMagician_MiddleFemaleA_0001_004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_TI_MiddleClass_BoyE_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Named_LunaTownCrier_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Named_AriellaMidgetA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Named_AriellaMidgetA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Traveler_OldMaleA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_TI_Bard_FemaleA_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Sweeper_FemaleA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Repairman_MiddleMaleA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Repairman_MiddleMaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Repairman_MaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Prayer_MaleB_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Prayer_MaleB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_NoviceKnight_MaleB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Magician_MaleA_0004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Magician_FemaleA_0003_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_MedicB_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_MedicB_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_MedicB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_MedicA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_MedicA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_CaptainA_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_LoyalGuard_CaptainA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_InnPeople_MiddleFemaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_HarborWorker_MiddleFemaleA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Golem_Dockworker_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_DwarfHunter_MaleA_0006_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_DwarfHunter_MaleA_0005_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_DwarfHunter_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Drunkard_MiddleMaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Dog_Shepard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Bard_FemaleA_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Bard_FemaleA_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Bard_DwarfMaleA_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Bard_DwarfMaleA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "EXP_CT_GD_Magician_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "EXP_CT_GD_ChainMailGuard_FootManE_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "EXP_CT_GD_ChainMailGuard_FootManE_002_UIName": {
+          "MetaInfo": ""
+        },
+        "EXP_CT_GD_ChainMailGuard_FootManE_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "EXP_CT_GD_ChainMailGuard_FootManE_001_UIName": {
+          "MetaInfo": ""
+        },
+        "D_L04_CheckPoint_Guard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "D_L04_CheckPoint_AdvancedMagician_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_GD_CT_Named_Elter_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_GD_CT_Named_AriellaMidgetA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0007_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0006_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0005_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_FN_GD_GoodsMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Named_Watson_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleC_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0005_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0005_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0003_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0003_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0002_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_MaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleA_0005_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleA_0005_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleA_0005_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Magician_FemaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_LoyalGuard_CaptainA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_LoyalGuard_CaptainA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CT_GD_Ariella_Midget_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_003_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_002_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Named_Watson_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_MiddleClass_GirlB_0002_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_MiddleClass_BoyD_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Merchant_MaleB_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Merchant_MaleB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Merchant_FemaleA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "DE_CO_CT_GD_Merchant_FemaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Yeti_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Yeti_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Succubee_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Succubee_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SpiritTreeGuardian_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SpiritTreeGuardian_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SkullKnight_Red_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SkullKnight_Red_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SkullArcher_disabled_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SkullArcher_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_SkullArcher_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Penguin_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Penguin_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_MutantPlant_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_MutantPlant_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Elder_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_Elder_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_DesertFox_disabled_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_MD_DesertFox_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_M_Orc_Professor_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_M_Orc_Professor_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_FN_WD_MasterSkillBookMakerA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_WD_Traveler_MaleB_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_YanJunion_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_Sophia_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_HensonPilartt_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_Henry_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_Henry_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_Elay_S100B_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Named_Elay_S100B_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_GD_ChainMailGuard_FootManA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_FI_Resistance_FemaleB_S100A_0004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_GD_CT_Named_AriellaMidgetA_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_GD_CT_Named_AriellaMidgetA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_StorageManagerA_0004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_StorageManagerA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_GoodsMerchantA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_EinhasadPriestA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_ContractManagerB_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_FN_GD_ContractManagerB_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_ZizeroSimmons_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_RuffaloRice_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_RuffaloRice_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_NoanWeaverin_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_NoanWeaverin_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_MinaPye_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_MartinayCasill_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_HensonPilartt_004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_HensonPilartt_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_HensonPilartt_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_Henry_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_GistilJohnny_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_Davinci_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_Clay_005_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_Clay_004_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_Named_AriellaA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_Traveler_MaleD_0001_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_Traveler_MaleD_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_DesertPeople_OldMaleB_0004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_DesertPeople_MaleB_0010_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_DesertPeople_MaleB_0007_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_L02_DesertPeople_FemaleA_0005_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Traveler_MaleB_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Traveler_MaleB_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Traveler_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Traveler_MaleA_0003_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Resistance_Male_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_012_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_011_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_010_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_009_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_008_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_007_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_006_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_005_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_004_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_003_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ResistanceOfficer_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Prayer_FemaleA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Prayer_FemaleA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Watson_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Luna17_004_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Luna17_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Luna17_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Luna17_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Ashien_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_Ashien_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Named_AriellaA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Midget_NormalA_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Midget_NormalA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Midget_NormalA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_MaleC_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_MaleC_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_GirlB_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_GirlB_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_GirlA_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_BoyB_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_BoyB_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MiddleClass_BoyA_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Merchant_MaleA_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Merchant_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Merchant_MaleA_0003_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Merchant_MaleA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_GirlC_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_GirlC_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_GirlA_0003_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_GirlA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_BoyA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_MagicTrainee_BoyA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleC_0002_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleC_0002_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleC_0002_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleC_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleB_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleB_0001_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_MaleB_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_FemaleC_0004_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_FemaleC_0004_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_FemaleC_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Magician_FemaleC_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_LoyalGuard_CaptainA_0002_02_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_LoyalGuard_CaptainA_0002_01_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_MiddleMaleA_0001_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_GirlA_S70A_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_GirlA_S70A_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_GirlA_0001_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_GirlA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Hunter_GirlA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Herbalist_MiddleMaleA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Herbalist_MiddleMaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Herbalist_MaleA_001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Herbalist_MaleA_001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_OldMaleA_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_OldMaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_MaleC_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_MaleC_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_MaleA_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_MaleA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_Farmer_FemaleD_0001_01_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_EventManager_MiddleMaleA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_EventManager_MiddleMaleA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_DwarfRepairman_MaleA_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_DwarfRepairman_MaleA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_DwarfRepairman_MaleA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_DockWorker_MaleC_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_SpearManC_0002_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_SpearManC_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100C_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100B_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_S100A_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManE_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_ChainMailGuard_FootManB_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_006_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_005_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_004_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_003_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_CT_GD_A02_Ghost_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_BD_Seagull_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_BD_GD_Cat_MaineCoon_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_BD_GD_Cat_MaineCoon_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_BD_Crow_002_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_BD_Crow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "CCG_L02_CT_Penguin_HardBoiled_001_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

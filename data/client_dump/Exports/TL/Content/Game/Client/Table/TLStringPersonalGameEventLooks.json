@@ -1,0 +1,541 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringPersonalGameEventLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringPersonalGameEventLooks",
+    "StringTable": {
+      "TableNamespace": "TLPersonalGameEventLooks",
+      "KeysToEntries": {
+        "FE_L13_A04_Tumgir_SulfurSpring_O01_Title": "대화하기",
+        "FE_L13_A03_ZombieSpawn_Q01_Title": "심령 사진",
+        "FE_L13_A03_ZombieSpawn_S01_Title": "설원 좀비들을 처치하고 남겨진 영혼 사진 찍기",
+        "FE_L13_A03_ZombieSpawn_G01_Title": "남겨진 영혼",
+        "FE_L13_A03_WitchCauldron_Q01_Title": "마녀의 가마솥",
+        "FE_L13_A03_WitchCauldron_S01_Title": "스노블, 설원 투구벌레를 처치하고 피를 얻기",
+        "FE_L13_A03_WitchCauldron_G01_Title": "동물 , 곤충의 피",
+        "FE_L13_A03_WitchCauldron_S02_Title": "바바야가를 처치하여 특제 약병의 마지막 재료 얻기",
+        "FE_L13_A03_WitchCauldron_G02_Title": "바바야가 처치",
+        "FE_L13_A03_PirateErrand_Q01_Title": "해적 심부름",
+        "FE_L13_A03_PirateErrand_Cooking_Q01_Title": "해적 심부름 (요리)",
+        "FE_L13_A03_PirateErrand_Repairing_Q01_Title": "해적 심부름 (수리)",
+        "FE_L13_A03_PirateErrand_S01_Tilte": "검은 칼 해적단 선장이 심부름을 주려 합니다.",
+        "FE_L13_A03_PirateErrand_S02_Tilte": "식당 안으로 이동하여 요리 주문서 3개 중 하나를 고르세요.",
+        "FE_L13_A03_PirateErrand_S03_Title": "요리 도구를 이용하여 요리를 진행하세요.",
+        "FE_L13_A03_PirateErrand_S04_Title": "식당 외부에 있는 손님에게 배달하세요.",
+        "FE_L13_A03_PirateErrand_S05_Title": "수리 망치를 사용하세요.",
+        "FE_L13_A03_PirateErrand_S06_Title": "순서에 맞춰 목표를 진행하세요.",
+        "FE_L13_A03_PirateErrand_S07_Title": "짐 포대를 들어서 표시된 빛기둥 까지 옮겨야 합니다.",
+        "FE_L13_A03_PirateErrand_S08_Title": "부서진 돛을 수리하세요.",
+        "FE_L13_A03_PirateErrand_S09_Title": "심부름이 완료되었습니다.",
+        "FE_L13_A03_PirateErrand_G01_Tilte": "검은 칼 해적단 선장과 대화",
+        "FE_L13_A03_PirateErrand_G02_Tilte": "요리 주문서 선택하기",
+        "FE_L13_A03_PirateErrand_G03_Title": "요리하기",
+        "FE_L13_A03_PirateErrand_G04_Title": "손님에게 배달",
+        "FE_L13_A03_PirateErrand_G05_Title": "수리 망치 사용",
+        "FE_L13_A03_PirateErrand_G06_Title": "짐 들기",
+        "FE_L13_A03_PirateErrand_G07_Title": "빛기둥으로 이동하여 짐 내려놓기",
+        "FE_L13_A03_PirateErrand_G08_Title": "돛 수리하기",
+        "L13_A02_OXQuiz_Q01_Title": "대지의 기억",
+        "L13_A02_OXQuiz_Pre_Title": "^<c=@Hint_HighLight>5분^</c> 후, ^<c=@Map_Territory_Region>기억의 관문^</c>에서 말하는 벽이 문제를 냅니다.",
+        "L13_A02_OXQuiz_S01_Title": "말하는 벽의 문제를 풀어 보세요.",
+        "L13_A02_OXQuiz_G01_Title": "정답 확인",
+        "L13_A02_OXQuiz_Cpt_Title": "말하는 벽이 휴면 상태가 되었습니다.",
+        "FE_L13_A04_Tumgir_SulfurSpring_S02_Title": "유적 골렘 처치",
+        "FE_L13_A04_Tumgir_SulfurSpring_S03_Title": "유황천의 사냥꾼과 대화",
+        "FE_L13_A04_Tumgir_SulfurSpring_O02_Title": "물의 기운 수집",
+        "FE_L13_A01_HuntersBlaze_S01_Title": "설야에 피어오르는 저주의 기운",
+        "FE_L13_A01_HuntersBlaze_G01_Title": "검은 파편 획득 또는 마기에 휩싸인 거대 라이칸 대장 처치",
+        "FE_L13_A01_HuntersBlaze_S02_Title": "불타는 라이칸 잔당과 거대 도살자 처치",
+        "FE_L13_A01_HuntersBlaze_Q01_Title": "떠나간 이를 위하여",
+        "FE_L13_A04_Tumgir_SulfurSpring_O03_Title": "개별 3회 또는 10초 내 연속 획득 시 완료",
+        "FE_L13_A01_HeartofFrost_S01_Title": "깨어난 좀비 처치 후, 체액 수집",
+        "FE_L13_A01_HeartofFrost_G01_Title": "좀비 체액",
+        "FE_L13_A01_HuntersBlaze_G02_Title": "검은 파편 획득 또는 [마기에 휩싸인] [거대 라이칸 대장] 처치 (1/2)",
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_Title": "물과 바람의 정화 나무",
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_O01_Title": "물과 바람 순서로 시간 내 정화 나무에 정화하기",
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_O02_Title": "물의 정화 나무",
+        "FE_L13_A03_WitchCauldron_S03_Title": "가마솥에서 특제 약병 조제하기",
+        "FE_L13_A03_WitchCauldron_G03_Title": "특제 약병",
+        "FE_L13_A04_Tumgir_AkiumOperation_Q01_Title": "아키움 침투 작전",
+        "FE_L13_A04_Tumgir_AkiumOperation_S01_Title": "작전 중인 저항군과 대화",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_Title": "양동 작전 : 아키움 군단 유인",
+        "FE_L13_A04_Tumgir_AkiumOperation_S03_Title": "양동 작전 : 아키움 성채 침투",
+        "FE_L13_A04_Tumgir_AkiumOperation_S01_O01_Title": "대화하기",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_Title": "아키움 부대 처치",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_01_Title": "아키움 검사 마력구 획득",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_02_Title": "아키움 보병 마력구 획득",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_03_Title": "아키움 치유사 마력구 획득",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_04_Title": "아키움 마법사 처치",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O02_Title": "아키움으로 변신하기",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_01_Title": "아키움의 지령서 확인하기",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_02_Title": "아키움 요새 기록 확인하기",
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_03_Title": "아키움 군단의 화로 확인하기",
+        "FE_L13_A02_EinharFortress_G01_Title": "획득한 한기",
+        "TEST_FE_OBJ_6": "#큐브 조작 OBJ_6",
+        "TEST_FE_OBJ_5": "#고블린 돌팔매꾼 퇴치,  큐브 조작 OBJ_5",
+        "TEST_FE_OBJ_4": "#고블린 투사, 고블린 선동꾼, 고블린 주술사, 고블린 돌팔매꾼 퇴치 OBJ_4",
+        "TEST_FE_SUBSTEP_2": "#고블린 퇴치 SUBSTEP_2",
+        "TEST_FE_OBJ_3": "#큐브 조작, 바다 사진 찍기(개인) OBJ_3",
+        "TEST_FE_OBJ_2": "#고블린 돌팔매꾼 퇴치,  큐브 조작 OBJ_2",
+        "TEST_FE_OBJ_1": "#고블린 투사, 고블린 선동꾼, 고블린 주술사, 고블린 돌팔매꾼 퇴치 OBJ_1",
+        "TEST_FE_SUBSTEP_1": "#고블린 퇴치 SUBSTEP_1",
+        "TEST_FE_STEP": "#고블린 퇴치 STEP",
+        "TEST_FE_QUEST": "#고블린 퇴치 QUEST",
+        "FE_L13_A02_FurNest_G01_Title": "털뭉치",
+        "FE_L13_A02_FurNest_S02_Title": "둥지에 털 보충",
+        "FE_L13_A02_FurNest_S01_Title": "늑대 또는 사나운 설원 드레이크를 처치해 털뭉치 획득",
+        "FE_L13_A02_FurNest_Q01_Title": "둥지에 온기를",
+        "FE_L13_A02_EinharFortress_S02_Title": "냉기에 잠식된 눈의 마녀 처치",
+        "FE_L13_A02_EinharFortress_S01_Title": "망령의 한기를 획득하여 눈의 마녀 찾기",
+        "L13_A02_EinharFortress_Q01_Title": "눈의 마녀 토벌 작전",
+        "FE_L13_A01_HeartofFrost_S02_Title": "냉기의 마력석에 수집한 좀비 체액 주입",
+        "FE_L13_A01_HeartofFrost_G02_Title": "냉기의 마력석 파괴",
+        "FE_L13_A03_PirateErrand_G09_Title": "돛과 상호작용",
+        "FE_L13_A04_Tumgir_SulfurSpring_S02_01_Title": "활공으로 바람의 기운 수집",
+        "L13_Common_Meteor_Q01_Title": "별의 폭우",
+        "L13_Common_Meteor_Pre_Title": "밤 하늘에서 별이 떨어집니다.",
+        "L13_Common_Meteor_S01_Title": "별의 격노 공격을 방어",
+        "L13_Common_Meteor_Cpt_Title": "별의 폭우가 그쳤습니다. ",
+        "L13_Common_Meteor_Q01_GoalText": "수 많은 별들이 비처럼 쏟아집니다.",
+        "FE_L13_A02_MagicDollMoving_Q01_Title": "아미토이 대발생",
+        "FE_L13_A02_MagicDollMoving_S01_Title": "루나-21을 도와 아미토이 관측을 완료하세요.",
+        "FE_L13_A02_EinharFortress_Q01_GoalText": "한때 세상을 지키려 했던 이들이 냉기에 잠식되어 눈의 마녀가 되었습니다. \r\n성스러운 화롯불을 끄면 그들이 나타난다는 소문이 있습니다. 그들의 안식을 찾아주세요.",
+        "FE_L13_A02_FurNest_Q01_GoalText": "둥지를 잃은 작은 생명이 추위에 떨고 있습니다. \r\n사나운 늑대와 드레이크를 물리치고, 그 털로 따뜻한 보금자리를 만들어 주세요.",
+        "L13_A02_OXQuiz_Q01_GoalText": "수천 년의 지식을 품은 채 홀로 남겨진 땅의 정령이 말동무를 찾고 있습니다. \r\n말하는 벽의 질문에 답해 주세요. 무언가 좋은 일이 발생할지도 모릅니다.",
+        "FE_L13_A02_MagicDollMoving_Q01_GoalText": "설원 한복판에 웬 아미토이가 잔뜩 나타나, 루나-21의 현장 조사가 시작되었습니다. \r\n아미토이를 잘 관찰하고 질문에 답해보세요!",
+        "FE_L13_A02_MagicDollMoving_G01_Title": "올바른 조사 결과를 제출",
+        "TEXT_MSG_OXQuiz_L13_PreAlert_Msg": "^<c=@Hint_HighLight>10분^</c> 후, ^<c=@Map_Territory_Region>기억의 관문^</c>에서 말하는 벽이 문제를 냅니다.",
+        "FE_L13_A05_Predator_Q01_Title": "얼음 호수의 포식자",
+        "FE_L13_A05_Unicorn_Q01_Title": "전설의 유니콘 나스카",
+        "FE_L13_A05_Frost_Q01_Title": "냉기의 의식",
+        "FE_L13_A05_TimeStop_Q01_Title": "멈춰버린 찰나의 틈",
+        "FE_L13_A01_HeartofFrost_Q01_GoalText": "폭주한 정령의 힘으로 인해 망자의 벌판이 살을 에는 냉기에 잠식되고 있습니다.몰려드는 좀비 무리를 처치하고 냉기의 마력석을 파괴하여 서리의 심장을 정화하세요.",
+        "FE_L13_A01_HuntersBlaze_Q01_GoalText": "라이칸 무리가 마을 사람들을 몰살하고 점거한 채, 희생자를 제물 삼아 고대 라이칸 악령 소환 의식을 벌이고 있습니다. 잠시 마을을 떠나 있었던 탓에 홀로 살아남은 젊은 주술사 '이무'가 떠난 이들을 위한 위령제를 의뢰합니다.화로에서 타오르는 저주의 불꽃을 꺼트려 라이칸들의 의식을 방해하세요. 격분하여 달려드는 라이칸들을 처치하고, 라이칸들이 소지한 소환 의식의 재료인 '검은 파편'을 회수하세요.조심하세요, 의식이 방해받으면 집안에 숨어있던 거대한 라이칸이 당신을 덮쳐올 지도 모릅니다.저주의 불이 꺼진 화로가 많아질수록 라이칸 대장이 등장할 확률이 높아집니다.",
+        "FE_L13_A02_Predator_S01_Title": "요리 재료 모으기",
+        "FE_L13_A02_Predator_S02_Title": "치멜린을 만족시킬 요리 만들기",
+        "FE_L13_A02_Predator_G01_Title": "얼음 호수 달팽이를 처치해 전기를 머금은 붉은 살점 획득",
+        "FE_L13_A02_Predator_G02_Title": "얼음 호수 코토리를 처치해 달빛이 스며든 허브 획득",
+        "FE_L13_A02_Predator_G03_Title": "얼음 호수 큰부리새를 처치해 바람을 품은 황금유 획득",
+        "FE_L13_A02_Predator_G04_Title": "감전주의! 찌릿 에스카르고 요리하기",
+        "FE_L13_A02_Unicorn_S01_Title": "나스카 찾기",
+        "FE_L13_A02_Unicorn_G01_Title": "만족할 때까지 쓰다듬기",
+        "FE_L13_A02_Frost_S01_Title": "냉기의 비석이 3개 활성화되면 저주가 응축된 데몬고트 주술사가 소환됩니다.",
+        "FE_L13_A02_Frost_G01_Title": "저주가 응축된 데몬고트 주술사 처치",
+        "FE_L13_A02_TimeStop_S01_Title": "5번의 파상공세에서 한 명이라도 살아남기",
+        "FE_L13_A02_TimeStop_G01_Title": "생존 성공",
+        "FE_L13_A02_Predator_S03_Title": "치멜린에게 [감전주의! 찌릿 에스카르고] 전달하기",
+        "FE_L13_A02_Predator_G05_Title": "요리 전달",
+        "FE_L13_A03_ZombieSpawn_Q01_GoalText": "잊혀진 수도원에 유령들이 등장한다는 소문이 돌고 있습니다. 좀비를 처치한 후 남겨진 영혼의 사진을 찍어 진실을 파헤치세요. 가끔 출몰한다는 기이한 빛의 유령을 만날지도 모릅니다.",
+        "FE_L13_A03_WitchCauldron_Q01_GoalText": "마녀의 은거지에는 무엇이 담긴지 모르는 거대한 가마솥이 있습니다. 스노블, 투구벌레, 바바야가를 처치하여 재료를 수집한 후, 가마솥에 넣어 특제 비약을 제조해 보세요.",
+        "FE_L13_A03_PiratErrandCooking_Q01_GoalText": "검은칼 해적단 선장이 식당에서 요리를 도울 사람을 찾고 있습니다. 검은칼 해적으로 변신하여 요리한 뒤, 손님에게 알맞게 배달해야 합니다.",
+        "FE_L13_A03_PiratErrandReparing_Q01_GoalText": "검은칼 해적단 선장이 부서진 돛을 수리할 사람을 찾고 있습니다. 검은칼 해적으로 변신하여 자재를 옮기고 돛을 수리해야 합니다. ",
+        "FE_L13_A04_Tumgir_SulfurSpring_Q01_GoalText": "아키움이 골렘을 이용해 자연의 기운을 강탈하며 주변을 오염시키고 있습니다. \r\n자연의 기운을 읽어내는 사냥꾼의 인도를 따라 오염을 막기 위해 빠르게 움직여야 합니다.",
+        "FE_L13_A04_Tumgir_AkiumOperation_Q01_GoalText": "아키움이 툼기르 유적지에서 악행을 벌이고 있습니다. 사태 파악을 위해 다방면으로 접근하고 있지만, 일부 작전은 교착 상태에 빠지고 말았습니다. 동료 저항군을 도와 침투 작전을 완수해 주세요.",
+        "FE_L13_A05_Predator_Q01_GoalText": "치멜린은 편식이 매우 심한 어린 고릴라입니다. 얼음 호수에서 낚시로 재료를 구해, 치멜린을 만족시킬 궁극의 요리를 완성해 주세요.",
+        "FE_L13_A05_Unicorn_Q01_GoalText": "침묵의 동토 어딘가엔 전설의 신수가 등장한다는 소문이 있습니다. 부서지고 다시 얼어붙길 반복하는 얼음 발판들을 타고 올라가 소문의 진위를 확인해 주세요. ",
+        "FE_L13_A05_Frost_Q01_GoalText": "특정 지역에 냉기의 저주가 서려 모험가들을 위협하기 시작했습니다. 마물을 처치해 냉기의 저주를 흡수한 뒤 정화하고, 저주의 근원을 제거하세요.",
+        "FE_L13_A05_TimeStop_Q01_GoalText": "침묵의 동토 어딘가에 위대한 마법사 쉐르미르가 사용했다는 연구실이 숨겨져 있다고 합니다. 닉스가 동결되던 그 때, 주인의 고통에 공명하며 시간마저 함께 얼어붙었다는 전설이 서려 있습니다.전설 속 연구실을 찾아 조사해 주세요. 위대한 마법사의 보물이 숨겨져 있을지도 모릅니다. ",
+        "FE_L13_A01_HuntersBlaze_G03_Title": "주술사 이무와 대화",
+        "FE_L13_A04_Tumgir_SulfurSpring_S01_Title": "유황천의 사냥꾼과 대화",
+        "FE_L13_A04_Tumgir_SulfurSpring_Q01_Title": "오염을 정화하라"
+      },
+      "KeysToMetaData": {
+        "FE_L13_A02_Frost_G01_Title": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_SUBSTEP_2": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Frost_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Unicorn_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Unicorn_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_G04_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_G03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_G02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HeartofFrost_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_TimeStop_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_TimeStop_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_TimeStop_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_S03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_Predator_G05_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_ZombieSpawn_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PiratErrandCooking_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PiratErrandReparing_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Predator_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Unicorn_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Frost_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_S01_Title": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_4": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Frost_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Unicorn_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_Predator_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_OXQuiz_L13_PreAlert_Msg": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_MagicDollMoving_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_MagicDollMoving_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_FurNest_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_EinharFortress_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_MagicDollMoving_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_MagicDollMoving_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S02_01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G09_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HeartofFrost_G02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HeartofFrost_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_EinharFortress_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_EinharFortress_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_EinharFortress_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_FurNest_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_FurNest_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_FurNest_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_FurNest_G01_Title": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_QUEST": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_STEP": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_SUBSTEP_1": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_1": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_2": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_3": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_5": {
+          "MetaInfo": ""
+        },
+        "TEST_FE_OBJ_6": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A02_EinharFortress_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O03_01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_04_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_O01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S01_O01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_AkiumOperation_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_G03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_S03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_O02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_O01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S04_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_G02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HeartofFrost_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HeartofFrost_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_O03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_O02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OXQuiz_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G08_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G07_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G06_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G05_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G04_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G02_Tilte": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_G01_Tilte": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S09_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S08_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S07_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S06_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A05_TimeStop_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A01_HuntersBlaze_G03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S05_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S04_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S03_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S02_Tilte": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_S01_Tilte": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_Repairing_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_Cooking_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_PirateErrand_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_G02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_S02_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_WitchCauldron_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_ZombieSpawn_G01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_ZombieSpawn_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A03_ZombieSpawn_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_S01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "FE_L13_A04_Tumgir_SulfurSpring_O01_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

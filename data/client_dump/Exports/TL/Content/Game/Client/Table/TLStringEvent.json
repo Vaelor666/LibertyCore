@@ -1,0 +1,28 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringEvent",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringEvent",
+    "StringTable": {
+      "TableNamespace": "TLStringEvent",
+      "KeysToEntries": {
+        "TEXT_RES_EVENT_SAMPLE": "#예시",
+        "TEXT_RES_Attendance_UIName_2025_0305": "잉키의 접속하기 좋은날2",
+        "TEXT_RES_Attendance_UICalenderName_2025_0305": "잉키의 접속하기 좋은날2(출석부)"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_Attendance_UICalenderName_2025_0305": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_Attendance_UIName_2025_0305": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_EVENT_SAMPLE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

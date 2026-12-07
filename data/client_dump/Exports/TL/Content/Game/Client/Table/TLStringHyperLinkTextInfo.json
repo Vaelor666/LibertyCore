@@ -1,0 +1,3729 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringHyperLinkTextInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringHyperLinkTextInfo",
+    "StringTable": {
+      "TableNamespace": "TLHyperLinkTextInfo",
+      "KeysToEntries": {
+        "WM_Region_WD_F01_LinkText": "거인의 유적",
+        "WM_Region_WD_D01_LinkText": "스톤가드 성",
+        "WM_Region_WD_B04_LinkText": "송곳니 마을",
+        "WM_Region_WD_B03_LinkText": "성소 발굴지",
+        "WM_Region_WD_B01_LinkText": "비엔타 마을",
+        "WM_Region_WD_A09_LinkText": "버려진 석공 마을",
+        "WM_Region_WD_A08_LinkText": "여명 해안",
+        "WM_Region_WD_A07_LinkText": "마력의 황무지",
+        "WM_Region_WD_A06_LinkText": "아키두 협곡",
+        "WM_Region_WD_A05_LinkText": "회색발톱 숲",
+        "WM_Region_WD_A04_LinkText": "성난 나무 황야",
+        "WM_Region_WD_A03_LinkText": "달빛 사막",
+        "WM_Region_WD_A02_LinkText": "샌드웜 은신처",
+        "WM_Region_WD_A01_LinkText": "쐐기 사막",
+        "WM_Region_SD_001_C01_LinkText": "타이달의 탑",
+        "WM_Region_L04_B01_LinkText": "헤르바 마을",
+        "WM_Region_L04_A06_LinkText": "크림슨 장원",
+        "WM_Region_L04_A05_LinkText": "베르칸트 장원",
+        "WM_Region_L04_A04_LinkText": "검은 모루 주둔지",
+        "WM_Region_L04_A03_LinkText": "침묵의 습지",
+        "WM_Region_L04_A02_LinkText": "거목의 숲",
+        "WM_Region_L04_A01_LinkText": "퀴티스 정복지",
+        "WM_Region_GD_B05_LinkText": "감시대 주둔지",
+        "WM_Region_GD_B04_LinkText": "무너진 별빛 천문대",
+        "WM_Region_GD_B01_LinkText": "캐슬러 마을",
+        "WM_Region_GD_A11_LinkText": "둥지 초원",
+        "WM_Region_GD_A10_LinkText": "바람언덕 해안",
+        "WM_Region_GD_A08_LinkText": "정화의 언덕",
+        "WM_Region_GD_A07_LinkText": "흰곰자리 들판",
+        "WM_Region_GD_A06_LinkText": "금빛호밀 농장",
+        "WM_Region_GD_A05_LinkText": "포노스 분지",
+        "WM_Region_GD_A04_LinkText": "검은 울음 평원",
+        "WM_Region_GD_A03_LinkText": "검붉은 숲",
+        "WM_Region_GD_A02_LinkText": "파괴된 신전",
+        "WM_Region_GD_A01_LinkText": "투라네 폐허",
+        "WM_Region_FI_B03_LinkText": "시작의 첨탑",
+        "WM_Region_FI_B02_LinkText": "위스페리온",
+        "WM_Region_FI_B01_001_LinkText": "군수 관리소",
+        "WM_Region_FI_B01_LinkText": "다빈치 요새",
+        "WM_Region_FI_A03_LinkText": "그믐달 마을",
+        "WM_Region_FI_A01_LinkText": "속삭임의 평원",
+        "WM_Dungeon_WD_C04_LinkText": "리자드 섬",
+        "WM_Dungeon_WD_C03_LinkText": "실라베스 사원",
+        "WM_Dungeon_WD_C02_LinkText": "욕망의 성소",
+        "WM_Dungeon_WD_C01_LinkText": "개미굴",
+        "WM_Dungeon_L04_C03_LinkText": "크림슨 대저택",
+        "WM_Dungeon_L04_C02_LinkText": "베르칸트 대저택",
+        "WM_Dungeon_L04_C01_LinkText": "진리의 신전",
+        "WM_Dungeon_GD_C09_LinkText": "암흑 납골당",
+        "WM_Dungeon_GD_C01_LinkText": "실레우스의 심연",
+        "WM_Dungeon_Entrance_WD_C03_LinkText": "실라베스 사원 입구",
+        "WM_Dungeon_Entrance_WD_C02_LinkText": "욕망의 성소 입구",
+        "WM_Dungeon_Entrance_WD_C01_LinkText": "개미굴 입구",
+        "WM_Dungeon_Entrance_L04_C03_LinkText": "크림슨 저택 입구",
+        "WM_Dungeon_Entrance_L04_C02_LinkText": "베르칸트 대저택 입구",
+        "WM_Dungeon_Entrance_L04_C01_LinkText": "진리의 신전 입구",
+        "WM_Dungeon_Entrance_GD_C09_001_LinkText": "암흑 납골당 입구",
+        "WM_Dungeon_Entrance_GD_C00_LinkText": "라슬란의 심연 입구",
+        "MEMORIAL_CHAPTER_09_RECORD_04_LinkText": "폭주한 얼음의 힘",
+        "MEMORIAL_CHAPTER_09_RECORD_03_LinkText": "무자비한 만티쿠스",
+        "MEMORIAL_CHAPTER_09_RECORD_02_LinkText": "공포의 크림슨 장원",
+        "MEMORIAL_CHAPTER_09_RECORD_01_LinkText": "크림슨 가의 비밀 실험",
+        "MEMORIAL_CHAPTER_08_RECORD_04_LinkText": "대저택의 비밀",
+        "MEMORIAL_CHAPTER_08_RECORD_03_LinkText": "베르칸트 장원의 비극",
+        "MEMORIAL_CHAPTER_08_RECORD_02_LinkText": "검은 모루 침투 작전",
+        "MEMORIAL_CHAPTER_08_RECORD_01_LinkText": "검은 모루의 위협",
+        "MEMORIAL_CHAPTER_07_RECORD_06_LinkText": "오염된 습지의 위험",
+        "MEMORIAL_CHAPTER_07_RECORD_05_LinkText": "변이된 상어들",
+        "MEMORIAL_CHAPTER_07_RECORD_04_LinkText": "호수의 식인 괴물",
+        "MEMORIAL_CHAPTER_07_RECORD_03_LinkText": "위협에 맞서는 저항군",
+        "MEMORIAL_CHAPTER_07_RECORD_02_LinkText": "진정한 숲의 주인",
+        "MEMORIAL_CHAPTER_07_RECORD_01_LinkText": "퀴티스 정복지의 안전 확보",
+        "MEMORIAL_CHAPTER_06_RECORD_04_LinkText": "최고의 길드",
+        "MEMORIAL_CHAPTER_06_RECORD_03_LinkText": "빛나는 과업",
+        "MEMORIAL_CHAPTER_06_RECORD_02_LinkText": "스톤가드 성의 주인",
+        "MEMORIAL_CHAPTER_06_RECORD_01_LinkText": "명예로운 가호",
+        "MEMORIAL_CHAPTER_05_RECORD_09_LinkText": "눈부신 성장",
+        "MEMORIAL_CHAPTER_05_RECORD_08_LinkText": "폭주하는 숲",
+        "MEMORIAL_CHAPTER_05_RECORD_07_LinkText": "광기에 찬 숲의 주인",
+        "MEMORIAL_CHAPTER_05_RECORD_06_LinkText": "정화를 위한 노력",
+        "MEMORIAL_CHAPTER_05_RECORD_05_LinkText": "포노스 분지의 감시자",
+        "MEMORIAL_CHAPTER_05_RECORD_04_LinkText": "악마가 된 연구자",
+        "MEMORIAL_CHAPTER_05_RECORD_03_LinkText": "어둠을 주시하는 사람들",
+        "MEMORIAL_CHAPTER_05_RECORD_01_LinkText": "죽은 자가 가야 할 곳",
+        "MEMORIAL_CHAPTER_04_RECORD_08_LinkText": "어둠을 이겨낸 영웅들",
+        "MEMORIAL_CHAPTER_04_RECORD_07_LinkText": "랩틸리언의 낙원",
+        "MEMORIAL_CHAPTER_04_RECORD_06_LinkText": "라이칸의 지배자",
+        "MEMORIAL_CHAPTER_04_RECORD_05_LinkText": "사라지지 않는 증오",
+        "MEMORIAL_CHAPTER_04_RECORD_04_LinkText": "미완의 불멸자 처치",
+        "MEMORIAL_CHAPTER_04_RECORD_03_LinkText": "잠들지 못하는 이들을 위해",
+        "MEMORIAL_CHAPTER_04_RECORD_02_LinkText": "죽음을 지배하는 자",
+        "MEMORIAL_CHAPTER_04_RECORD_01_LinkText": "파괴된 신전을 잠식한 어둠",
+        "MEMORIAL_CHAPTER_03_RECORD_07_LinkText": "희망의 불씨",
+        "MEMORIAL_CHAPTER_03_RECORD_06_LinkText": "아키두 협곡의 첩보",
+        "MEMORIAL_CHAPTER_03_RECORD_05_LinkText": "황무지의 감시자",
+        "MEMORIAL_CHAPTER_03_RECORD_04_LinkText": "피할 수 없는 눈",
+        "MEMORIAL_CHAPTER_03_RECORD_03_LinkText": "남겨진 거대 골렘",
+        "MEMORIAL_CHAPTER_03_RECORD_02_LinkText": "황야의 골렘들",
+        "MEMORIAL_CHAPTER_03_RECORD_01_LinkText": "여명 해안의 위협",
+        "MEMORIAL_CHAPTER_02_RECORD_08_LinkText": "함께 비상하는 저항군",
+        "MEMORIAL_CHAPTER_02_RECORD_07_LinkText": "개미굴의 위협",
+        "MEMORIAL_CHAPTER_02_RECORD_06_LinkText": "알을 보호하는 거미",
+        "MEMORIAL_CHAPTER_02_RECORD_05_LinkText": "위험한 사막의 코브라",
+        "MEMORIAL_CHAPTER_02_RECORD_04_LinkText": "원한을 품은 괴수",
+        "MEMORIAL_CHAPTER_02_RECORD_03_LinkText": "바실리스크 무리 섬멸",
+        "MEMORIAL_CHAPTER_02_RECORD_02_LinkText": "사막의 살상 병기",
+        "MEMORIAL_CHAPTER_02_RECORD_01_LinkText": "쐐기 사막의 해결사",
+        "MEMORIAL_CHAPTER_01_RECORD_08_LinkText": "진정한 영웅의 길",
+        "MEMORIAL_CHAPTER_01_RECORD_07_LinkText": "기간트리테의 상처 치유",
+        "MEMORIAL_CHAPTER_01_RECORD_06_LinkText": "둥지 초원의 파괴자",
+        "MEMORIAL_CHAPTER_01_RECORD_05_LinkText": "검붉은 숲의 지배자",
+        "MEMORIAL_CHAPTER_01_RECORD_04_LinkText": "광대 거미 박멸 작전",
+        "MEMORIAL_CHAPTER_01_RECORD_03_LinkText": "흰곰자리 들판의 감시자",
+        "MEMORIAL_CHAPTER_01_RECORD_02_LinkText": "늑대왕의 잔당 처치",
+        "MEMORIAL_CHAPTER_01_RECORD_01_LinkText": "역사의 시작",
+        "CC_Adventure_GD_002_S06_LinkText": "부록 ▶ 서로를 위한 모임",
+        "CC_Adventure_L01_001_000_LinkText": "프롤로그 서막. 별을 품은 아이 - 다가오는 어둠",
+        "CC_Adventure_L02_001_007_LinkText": "1부 1막. 커슬가의 비극 - 약재상의 속사정",
+        "CC_Adventure_L02_003_S04_LinkText": "1부 3막. 노병은 죽지 않는다 - 부록 ▶ 운이 좋은 날",
+        "CC_Adventure_L02_003_S06_LinkText": "1부 3막. 노병은 죽지 않는다 - 부록 ▶ 애시핸의 기묘한 그림",
+        "CCG_Adventure_GD_002_LinkText": "1부 2막. 회색 송곳니의 최후",
+        "CCG_Adventure_WD_002_LinkText": "1부 5막. 신성한 피의 서약",
+        "CCG_Adventure_GD_001_LinkText": "1부 1막. 커슬가의 비극",
+        "CCG_Adventure_GD_003_LinkText": "1부 3막. 노병은 죽지 않는다",
+        "CCG_Adventure_GD_004_LinkText": "1부 4막. 검붉은 숲의 삼총사",
+        "CCG_Adventure_WD_001_LinkText": "1부 6막. 비엔타 드워프의 노래",
+        "CCG_Adventure_WD_003_LinkText": "1부 7막. 모래 폭풍의 지배자",
+        "CCG_Adventure_WD_004_LinkText": "1부 8막. 악마의 미소",
+        "CCG_Adventure_WD_005_LinkText": "1부 9막. 불과 어둠의 계약",
+        "CCG_Adventure_WD_006_LinkText": "1부 10막. 악몽의 데자뷰",
+        "CCG_Adventure_WD_011_LinkText": "2부 1막. 마법사들의 발자취",
+        "CCG_Adventure_WD_012_LinkText": "2부 2막. 세계수와 붉은 안개",
+        "CCG_Adventure_WD_013_LinkText": "2부 3막. 상처투성이 재회",
+        "CCG_Adventure_WD_014_LinkText": "2부 4막. 회한의 노을",
+        "GD_A01_DE_01_001_LinkText": "어둠의 폭주자",
+        "GD_A02_DE_01_001_LinkText": "빛의 진혼제",
+        "GD_A04_DE_01_001_LinkText": "늑대 사냥대회",
+        "GD_A05_DE_01_001_LinkText": "불의 축제",
+        "GD_A07_DE_01_001_LinkText": "별빛 비석 제전",
+        "GD_A11_DE_01_001_LinkText": "초롱씨앗 대축제",
+        "L04_A01_DE_01_001_LinkText": "서리 폭풍 봉인",
+        "L04_A02_DE_01_001_LinkText": "거목의 천도제",
+        "L04_A03_DE_01_001_LinkText": "신수를 치유하는 손길",
+        "L04_A04_DE_01_001_LinkText": "흑요석 확보 작전",
+        "L04_A05_DE_01_001_LinkText": "페이포르 수확 축제",
+        "L04_A06_DE_01_001_LinkText": "최악을 막는 최선",
+        "Race_AntiKingArmyDarkKnightS120A_LinkText": "침투 부대장",
+        "Race_BasiliskDarkness_LinkText": "케르노보그",
+        "Race_BlackDwarfCommander_LinkText": "드워프 지휘관",
+        "Race_BlackDwarfPakiloNaru_LinkText": "파킬로 나루",
+        "Race_CentipedeCorruption_LinkText": "우두머리 샌드웜",
+        "Race_CrawfishTreasureChest_LinkText": "해적왕의 상자 게",
+        "Race_DesertThiefFireMagician_LinkText": "불꽃 사막 마법사",
+        "Race_EvilEyeGuard_LinkText": "괴물눈 파수꾼",
+        "Race_EvilEyeSurveilant_LinkText": "말라카",
+        "Race_FishManDagon_LinkText": "데이곤",
+        "Race_FlowerHumanLeaderHuman_LinkText": "우두머리 거목 전사",
+        "Race_ForestSpiderQueen_LinkText": "여왕 광대 거미",
+        "Race_FrozenGolem_RageKnight_LinkText": "얼어붙은 물의 골렘 지휘관",
+        "Race_GolemStoneCore_LinkText": "우두머리 돌골렘",
+        "Race_GolemTalus_LinkText": "탈루스",
+        "Race_GolemTalus_S100A_LinkText": "초강력 파쇄 석공골렘",
+        "Race_KingMineBoom_LinkText": "킹 마인붐-09",
+        "Race_L1MidgetBerserker_LinkText": "거대 고블린 도살자",
+        "Race_L1MidgetBerserker_S100A_LinkText": "거대 고블린 학살자",
+        "Race_LesserDemonJunoboat_LinkText": "쥬노보트",
+        "Race_ManticusArcman_LinkText": "아크만",
+        "Race_ManticusDecman_LinkText": "데크만",
+        "Race_MudSharkLeviathan_LinkText": "레비아탄",
+        "Race_MudSharkMega_LinkText": "망치 진흙상어",
+        "Race_MutantChef_LinkText": "변종 요리사",
+        "Race_MutantChefS100A_LinkText": "괴식 요리사",
+        "Race_MutantMurderer_LinkText": "변종 살인광",
+        "Race_OgreShaman_LinkText": "흰수염 오우거 주술사",
+        "Race_OrcPyromancer_LinkText": "오크 어둠술 장로",
+        "Race_ScorpionCrescent_LinkText": "거대 수정전갈",
+        "Race_SmugglerLeader_LinkText": "코완주키",
+        "Race_SpiritTreeGuardian_LinkText": "그랜드엘론",
+        "Race_StoneGolemBattleMage_LinkText": "초강력 감시 석공골렘",
+        "Race_TerrorBirdLeader_LinkText": "대장 공포새",
+        "Race_ThornFlowerArmyCommander_LinkText": "직속 지휘관",
+        "Race_ThornFlowerArmyDestroyer_LinkText": "경비대장",
+        "Race_TimitranCorruptionS120A_LinkText": "우두머리 티미트란",
+        "Race_WaterGolem_Knight_LinkText": "물의 골렘 지휘관",
+        "Race_WraithDemon_LinkText": "망령 수문장",
+        "Race_WraithDemonS100B_LinkText": "괴수 망령",
+        "WD_A02_DE_01_001_LinkText": "핏빛 버섯 채취",
+        "WD_A03_DE_01_001_LinkText": "사막의 카라반",
+        "WD_A05_DE_01_001_LinkText": "달빛 주술 해제",
+        "WD_A06_DE_01_001_LinkText": "탈리스만 전송 작전",
+        "WD_A07_DE_01_001_LinkText": "마력 폭주 저지",
+        "WD_A09_DE_01_001_LinkText": "숨겨진 금운모",
+        "WM_Dungeon_GD_C01C02_LinkText": "실레우스의 심연 1~2층",
+        "WM_Dungeon_GD_C03C04_LinkText": "실레우스의 심연 3~4층",
+        "WM_Region_L06_NI_A09_LinkText": "네뷸라 섬",
+        "Animal_Link_LinkText": "야생류",
+        "Creation_Link_LinkText": "피조류",
+        "Demon_Link_LinkText": "악마류",
+        "Undead_Link_LinkText": "불사류",
+        "Grankus_Link_LinkText": "아인류",
+        "CC_Adventure_L02_001_003_LinkText": "우울한 약재상 제자",
+        "CC_Adventure_L02_001_008_LinkText": "마력 폭주 진정제",
+        "CC_Adventure_L02_001_009_LinkText": "미나에게 들은 소식",
+        "CC_Adventure_L02_002_001_LinkText": "영주 보좌관의 위기",
+        "CC_Adventure_L02_002_004_LinkText": "대회 협회장 크리스",
+        "CC_Adventure_L02_002_010_LinkText": "한없이 따뜻한 포옹",
+        "CC_Adventure_L02_003_013_LinkText": "10년 전 어느 밤",
+        "CC_Adventure_L02_004_010_LinkText": "삼총사의 다짐",
+        "CC_Adventure_L03_000_008_LinkText": "에스켈과 레너드",
+        "CC_Adventure_L03_001_S02_LinkText": "부록 ▶ 차원진 연구자 파올라",
+        "CC_Adventure_L03_001_012_LinkText": "스톤가드의 영웅들",
+        "CC_Adventure_L03_005_017_LinkText": "클레이의 흔적",
+        "CC_Adventure_L04_001_005_LinkText": "불의 원소를 모아라",
+        "CC_Adventure_L04_001_010_LinkText": "거목의 숲에 간 제니스",
+        "CC_Adventure_L04_002_12_LinkText": "심연의 운석",
+        "CC_Adventure_L04_003_009_LinkText": "회복의 시간",
+        "CC_Adventure_L04_003_008_LinkText": "부록 ▶ 구출 그 이후",
+        "CC_Adventure_L04_004_013_LinkText": "다급한 교신",
+        "CC_Explore_L04_005_A05_07_LinkText": "베르칸트 장원 조사",
+        "CC_Explore_L02_003_A04_001_LinkText": "캐슬러 여관의 괴담",
+        "CC_Explore_L02_003_A04_001_2_LinkText": "모험가의 작은 친구",
+        "CC_Explore_L02_004_A07_001_LinkText": "들판에서 만난 작은 친구",
+        "CC_Explore_L04_001_A01_001_LinkText": "행복한 앞날을 위해",
+        "CC_Explore_L04_001_A01_003_LinkText": "빛구슬 제거 작전",
+        "CC_Explore_L04_001_A01_005_LinkText": "사당의 마법사들",
+        "CC_Explore_L04_003_A03_002_LinkText": "습지의 상어 연구자들",
+        "CC_Explore_L04_004_A04_001_LinkText": "도둑맞은 도구들",
+        "CC_Explore_L04_004_A04_002_LinkText": "전통 숙취 해소법",
+        "CC_Explore_L04_004_A04_007_LinkText": "구원의 봉화",
+        "CC_Explore_L04_004_A04_009_LinkText": "검은 모루의 변절자",
+        "Race_KoikoiNormal_LinkText": "코이코이",
+        "Race_TerrorBirdHorned_LinkText": "박치기 공포새",
+        "WM_Location_GD_B01_L001_LinkText": "해방의 광장",
+        "Race_WolfFemale_LinkText": "맹렬한 늑대",
+        "CCG_Adventure_GD_000_LinkText": "프롤로그 서막. 별을 품은 아이",
+        "CCG_Adventure_WD_007_LinkText": "마법사의 발자취",
+        "CCG_Codex_GD_002_S03_LinkText": "신출내기 모험가",
+        "CCG_Explore_L02_001_A06_LinkText": "금빛 호밀 농장",
+        "CCG_Explore_L02_002_A10_LinkText": "바람언덕 해안",
+        "CCG_Explore_L02_003_A04_LinkText": "검은 울음 평원",
+        "CCG_Explore_L02_004_A07_LinkText": "흰곰자리 들판",
+        "CCG_Explore_L02_005_A03_LinkText": "검붉은 숲",
+        "CCG_Explore_L02_006_A11_LinkText": "둥지 초원",
+        "CCG_Explore_L02_007_A05_LinkText": "포노스 분지",
+        "CCG_Explore_L02_008_A01_LinkText": "투라네 폐허",
+        "CCG_Explore_L02_009_A08_LinkText": "정화의 언덕",
+        "CCG_Explore_L02_010_A02_LinkText": "파괴된 신전",
+        "CCG_Explore_L02_011_C01C02_LinkText": "실레우스의 심연 1-2층",
+        "CCG_Explore_L02_012_C03C04_LinkText": "실레우스의 심연 3-4층",
+        "CCG_Explore_L02_013_C05C06_LinkText": "실레우스의 심연 5-6층",
+        "CCG_Explore_L02_014_C09_LinkText": "암흑 납골당",
+        "CCG_Explore_L03_001_A01_LinkText": "쐐기 사막",
+        "CCG_Explore_L03_002_A09_LinkText": "버려진 석공 마을",
+        "CCG_Explore_L03_003_A03_LinkText": "달빛 사막",
+        "CCG_Explore_L03_004_A02_LinkText": "샌드웜 은신처",
+        "CCG_Explore_L03_005_A08_LinkText": "여명 해안",
+        "CCG_Explore_L03_006_A04_LinkText": "성난 나무 황야",
+        "CCG_Explore_L03_007_A07_LinkText": "마력의 황무지",
+        "CCG_Explore_L03_008_A06_LinkText": "아키두 협곡",
+        "CCG_Explore_L03_009_A05_LinkText": "회색발톱 숲",
+        "CCG_Explore_L03_010_C03_LinkText": "실라베스 사원",
+        "CCG_Explore_L03_011_C01_LinkText": "개미굴",
+        "CCG_Explore_L03_012_C02_LinkText": "욕망의 성소",
+        "CCG_Explore_L03_013_C04_LinkText": "리자드 섬",
+        "CCG_Explore_L04_001_A01_LinkText": "퀴티스 정복지",
+        "CCG_Explore_L04_002_A02_LinkText": "거목의 숲",
+        "CCG_Explore_L04_003_A03_LinkText": "침묵의 습지",
+        "CCG_Explore_L04_004_A04_LinkText": "검은 모루 주둔지",
+        "CCG_Explore_L04_005_A05_LinkText": "베르칸트 장원",
+        "CCG_Explore_L04_006_A06_LinkText": "크림슨 장원",
+        "CCG_Explore_L04_007_C07_LinkText": "진리의 신전",
+        "CCG_Explore_L04_008_C02_LinkText": "베르칸트 대저택",
+        "CCG_Explore_L04_009_C03_LinkText": "크림슨 대저택",
+        "CC_Adventure_L01_001_002_LinkText": "서막. 별을 품은 아이 - 다빈치 요새",
+        "CC_Adventure_L02_003_S05_LinkText": "부록 ▶ 강화와 탁본집",
+        "Contract_GD_A04_LinkText": "모든 늑대",
+        "Contract_WD_A01_LinkText": "모래불꽃 도적단",
+        "Contract_WD_A02_LinkText": "모든 마물",
+        "Contract_WD_A03_LinkText": "모든 마물",
+        "Contract_WD_A04_LinkText": "모든 마물",
+        "Contract_WD_A05_LinkText": "모든 마물",
+        "Contract_WD_A06_LinkText": "모든 마물",
+        "Contract_WD_A07_LinkText": "모든 마물",
+        "Contract_WD_A08_LinkText": "모든 마물",
+        "Contract_WD_A09_LinkText": "모든 마물",
+        "Contract_WD_C01_LinkText": "모든 마물",
+        "Contract_WD_C02_LinkText": "모든 마물",
+        "Contract_WD_C03_LinkText": "모든 마물",
+        "Contract_WD_C04_LinkText": "모든 마물",
+        "Dragon_Link_LinkText": "용각류",
+        "Einarden_Link_LinkText": "아신류",
+        "FI_A03_DE_01_002_LinkText": "위스페리온 격전",
+        "GD_A01_WB_01_001_LinkText": "굶주림의 망령",
+        "Insect_Link_LinkText": "곤충류",
+        "MagicBelt_Collection_LinkText": "모든 힘의 근원은 허리에!",
+        "MagicBracelet_Collection_LinkText": "투박한 멋의 대자연 팔찌들",
+        "MagicNecklace_Collection_LinkText": "투박한 멋의 대자연 목걸이들",
+        "MagicRing_Collection_LinkText": "투박한 멋의 대자연 반지들",
+        "PartyDungeon_001_LinkText": "악령의 심연",
+        "PartyDungeon_002_LinkText": "포효의 사원",
+        "PartyDungeon_003_LinkText": "절망의 지하 동굴",
+        "PartyDungeon_004_LinkText": "사신의 심연",
+        "PartyDungeon_005_LinkText": "저주받은 황무지",
+        "PartyDungeon_006_LinkText": "살육의 사원",
+        "PartyDungeon_007_LinkText": "도살자의 협곡",
+        "PartyDungeon_008_LinkText": "폭군의 섬",
+        "PartyDungeon_009_LinkText": "파멸의 지하 동굴",
+        "Plant_Link_LinkText": "식물류",
+        "Race_AntiKingArmy_LowFootMan_S100B_003_LinkText": "아키움 병사",
+        "Race_ArmadilloNormal_LinkText": "아르마딜로",
+        "Race_BasiliskDesert_LinkText": "바실리스크",
+        "Race_BasiliskSand_LinkText": "모래 바실리스크",
+        "Race_BlackDwarf_LinkText": "검은 모루 군단 드워프",
+        "Race_BlackDwarfArcher_LinkText": "드워프 사수",
+        "Race_BlackDwarfChampion_LinkText": "드워프 투사",
+        "Race_BlackDwarfGolem_LinkText": "검은 모루 군단 골렘",
+        "Race_BlackDwarfMagician_LinkText": "드워프 마법사",
+        "Race_BoarElder_LinkText": "흑멧돼지",
+        "Race_BoarNormal_LinkText": "송곳니 멧돼지",
+        "Race_CentipedeAncientSandworm_LinkText": "퀸 블렌디",
+        "Race_CentipedeAncientSandwormSon_LinkText": "샌드웜",
+        "Race_ChimeraKimerKing_LinkText": "키마 킹",
+        "Race_ChimeraPoison_LinkText": "맹독 합성수",
+        "Race_ChimeraSteelClaw_LinkText": "강철발톱 합성수",
+        "Race_CobraNormal_LinkText": "모래 코브라",
+        "Race_CobraPoisonTeeth_LinkText": "맹독 코브라",
+        "Race_CrabNormal_LinkText": "큰 돌게",
+        "Race_CrabNormalS050A_LinkText": "돌게",
+        "Race_CrabNormalS100A_LinkText": "바다 게",
+        "Race_CrabShell_LinkText": "소라 게",
+        "Race_CrawfishGiantChest_LinkText": "상자 가재",
+        "Race_CrawfishIronChest_LinkText": "철 상자 가재",
+        "Race_CrawfishOriginal_LinkText": "큰 가재",
+        "Race_CrawfishShell_LinkText": "소라 가재",
+        "Race_DarkOrcAssassin_LinkText": "어둠 오크 도살자",
+        "Race_DemonGoatBerserker_LinkText": "데몬고트 광전사",
+        "Race_DemonGoatButcher_LinkText": "데몬고트 도살자",
+        "Race_DemonGoatChaser_LinkText": "데몬고트 추적자",
+        "Race_DemonGoatShaman_LinkText": "데몬고트 대주술사",
+        "Race_DesertFlowerFixed_LinkText": "난폭해진 촉수 사막꽃",
+        "Race_DesertFlowerFixedNight_LinkText": "촉수 사막꽃",
+        "Race_DesertFlowerMove_LinkText": "이빨 사막꽃",
+        "Race_DesertSpiderNightGlow_LinkText": "맹독 일꾼 거미",
+        "Race_DesertSpiderNormal_LinkText": "일꾼 거미",
+        "Race_DesertThiefAssassin_LinkText": "불꽃 칼잡이",
+        "Race_DesertThiefBlunt_LinkText": "불꽃 싸움꾼",
+        "Race_DesertThiefSling_LinkText": "불꽃 파수꾼",
+        "Race_ElderKaspar_LinkText": "데스퍼",
+        "Race_ElderWoodPurify_LinkText": "미트란",
+        "Race_ElderWoodPurifyDark_LinkText": "오염된 미트란",
+        "Race_ElderWoodPurifyDarkS100B_LinkText": "변종 미트란",
+        "Race_ElderWoodSprout_LinkText": "코토리",
+        "Race_ElderWoodSproutS100B_LinkText": "변종 코토리",
+        "Race_EvilEyeNormal_LinkText": "괴물눈",
+        "Race_EvilSpiritDark_LinkText": "어둠의 악령",
+        "Race_EvilSpiritDark_S100A_LinkText": "심연의 악령",
+        "Race_FlowerHumanFruitHuman_LinkText": "가시덩굴 암살자",
+        "Race_FlowerHumanPestHuman_LinkText": "마른 가지 병사",
+        "Race_FlowerHumanRootHuman_LinkText": "억센 뿌리 원예사",
+        "Race_FlowerHumanSkinHuman_LinkText": "굳은 껍질 궁사",
+        "Race_FlowerHumanVineHuman_LinkText": "질긴 덩굴 사냥꾼",
+        "Race_ForestSpiderGiant_LinkText": "광대 거미",
+        "Race_ForestSpiderNormal_LinkText": "숲 거미",
+        "Race_ForestSpiderPoison_LinkText": "맹독 거미",
+        "Race_FrogBog_LinkText": "늪지 개구리",
+        "Race_FrogPoison_LinkText": "맹독 개구리",
+        "Race_FronzenGolem_LinkText": "얼어붙은 물의 골렘",
+        "Race_FronzenGolem_RageArcher_LinkText": "얼어붙은 물의 골렘 궁병",
+        "Race_FrozenGolem_RageAssassin_LinkText": "얼어붙은 물의 골렘 척후병",
+        "Race_FrozenGolem_RageFootman_LinkText": "얼어붙은 물의 골렘 보병",
+        "Race_FrozenGolem_RageMagician_LinkText": "얼어붙은 물의 골렘 마법병",
+        "Race_GiantAntCharger_LinkText": "돌격 개미",
+        "Race_GiantAntErzabe_LinkText": "라퀴네",
+        "Race_GiantAntExplosion_LinkText": "꿀단지 개미",
+        "Race_GiantAntGem_LinkText": "보석 개미",
+        "Race_GiantAntGuard_LinkText": "병정 개미",
+        "Race_GiantAntLarva_LinkText": "개미 유충",
+        "Race_GiantAntPoison_LinkText": "산성 개미",
+        "Race_GiantAntPoisonGuard_LinkText": "거대 산성 개미",
+        "Race_GiantAntWorker_LinkText": "일꾼 개미",
+        "Race_GiantAntWorkerS100B_LinkText": "굶주린 개미",
+        "Race_GiantAntWorkerS100C_LinkText": "굶주린 핏빛 개미",
+        "Race_GiantRatNormal_LinkText": "코이코이",
+        "Race_GolemBattle_LinkText": "전투 골렘",
+        "Race_GolemDrill_LinkText": "굴착 골렘",
+        "Race_GolemStone_LinkText": "돌골렘",
+        "Race_GolemStoneS150A_LinkText": "큰 돌골렘",
+        "Race_GoralMutant_LinkText": "변종 산양",
+        "Race_GoralNormal_LinkText": "고원 산양",
+        "Race_GrankainPriestAssassin_LinkText": "암흑 암살자",
+        "Race_GrankainPriestAssassinS100A_LinkText": "어둠 암살자",
+        "Race_GrankainPriestDarkMagician_LinkText": "암흑 주술사",
+        "Race_GrankainPriestDarkPriest_LinkText": "어둠 마법사",
+        "Race_GrankainPriestDarkPriestS100A_LinkText": "암흑 마법사",
+        "Race_GrankainPriestFriar_LinkText": "어둠 수도사",
+        "Race_GrankainPriestHighDarkPriest_LinkText": "광기의 어둠 마법사",
+        "Race_GrankainPriestLowMagician_LinkText": "어둠 주술사",
+        "Race_GrankainPriestReaper_LinkText": "암흑 집행자",
+        "Race_GrankainPriestReaperMad_LinkText": "광기의 암흑 집행자",
+        "Race_GrankainPriestReaperS100A_LinkText": "어둠 집행자",
+        "Race_ImpSpearman_LinkText": "임프 창병",
+        "Race_InsectBeetle_LinkText": "사막 장수벌레",
+        "Race_InsectFlyer_LinkText": "말벌",
+        "Race_InsectHorn_LinkText": "풍뎅이",
+        "Race_InsectLightFlyer_LinkText": "별빛 반딧불이",
+        "Race_L1MidgetAgitator_LinkText": "고블린 선동꾼",
+        "Race_L1MidgetFootman_LinkText": "고블린 투사",
+        "Race_L1MidgetLeader_LinkText": "고블린 도살자",
+        "Race_L1MidgetShaman_LinkText": "고블린 주술사",
+        "Race_L1MidgetSling_LinkText": "고블린 돌팔매꾼",
+        "Race_L1MidgetTreasure_LinkText": "봇짐 고블린",
+        "Race_L1MidgetWarrior_LinkText": "고블린 역사",
+        "Race_L1Midget_S100A_LinkText": "거친바위 부족 고블린",
+        "Race_LivingArmorArcher_LinkText": "리빙아머 궁수",
+        "Race_LivingArmorMage_LinkText": "리빙아머 대마법사",
+        "Race_LivingArmorSoldier_LinkText": "리빙아머 보병",
+        "Race_LivingArmorSpearman_LinkText": "리빙아머 창병",
+        "Race_LizardHorn_LinkText": "쐐기뿔 도마뱀",
+        "Race_LizardManDualSwordman_LinkText": "랩틸리언 도살자",
+        "Race_LizardmanHammerman_LinkText": "랩틸리언 싸움꾼",
+        "Race_LizardManStonebowman_LinkText": "랩틸리언 파수꾼",
+        "Race_LizardmanSwordman_LinkText": "랩틸리언 병사",
+        "Race_LizardmanTridentman_LinkText": "랩틸리언 창병",
+        "Race_LycanthropeAssassin_LinkText": "회색 라이칸 칼잡이",
+        "Race_LycanthropeBlunt_LinkText": "회색 라이칸 싸움꾼",
+        "Race_LycanthropeClaw_LinkText": "회색 라이칸 파수꾼",
+        "Race_LycanthropeDagger_LinkText": "회색 거대 라이칸 도살자",
+        "Race_LycanthropeHunterS120A_LinkText": "회색 라이칸 수색꾼",
+        "Race_LycanthropeLeader_LinkText": "라이칸 코완주키",
+        "Race_MandragoraNormal_LinkText": "만드라고라",
+        "Race_MandragoraPoison_LinkText": "맹독 만드라고라",
+        "Race_MandragoraSensitive_LinkText": "사나운 만드라고라",
+        "Race_MazeDesertThiefFireMagician_LinkText": "작렬하는 불꽃 사막 마법사",
+        "Race_MazeEvilEyeSurveilant_LinkText": "늙은 마법사의 눈",
+        "Race_MazeFallenArchMageSealedBereth_LinkText": "악몽의 지휘자",
+        "Race_MazeGolemJumpAttacker_LinkText": "전격의 점프어태커",
+        "Race_MazeImmortalGuardianBerserker_LinkText": "불멸의 수호자",
+        "Race_MazeLivingArmorMage_LinkText": "혼돈의 대마법사",
+        "Race_MazeScorpionCrescent_LinkText": "스콜포스",
+        "Race_MazeSiberDarkMagician_LinkText": "포효하는 아볼로스 암흑술사",
+        "Race_MazeUndeadArmyKnight_LinkText": "망각의 해골 지휘관",
+        "Race_MazeUndeadArmyKnightS100A_LinkText": "복수의 해골 지휘관",
+        "Race_MazeVampireLeonard_LinkText": "드렌",
+        "Race_MidgetGraveRobber_LinkText": "유물 도둑 고블린",
+        "Race_MudSharkBasket_LinkText": "큰입 진흙상어",
+        "Race_MudSharkBlade_LinkText": "칼날 진흙상어",
+        "Race_MudSharkExplosion_LinkText": "폭발 진흙상어",
+        "Race_MudSharkHeadbutt_LinkText": "박치기 진흙상어",
+        "Race_MudSharkKarchars_LinkText": "카르카스",
+        "Race_MudSharkSawBlade_LinkText": "톱날 진흙상어",
+        "Race_MutantArcher_LinkText": "변종 저격수",
+        "Race_MutantArcherS100A_LinkText": "활잡이 괴인",
+        "Race_MutantAssasin_LinkText": "변종 척살자",
+        "Race_MutantAssasinS100A_LinkText": "살수 괴인",
+        "Race_MutantDog_LinkText": "변종 경비견",
+        "Race_MutantGiantFist_LinkText": "변종 경비병",
+        "Race_MutantGiantPincer_LinkText": "변종 정원사",
+        "Race_MutantJavelin_LinkText": "변종 투창병",
+        "Race_MutantKaiser_LinkText": "살인귀 카이저",
+        "Race_MutantKnight_LinkText": "변종 학살자",
+        "Race_MutantKnightS100A_LinkText": "칼잡이 괴인",
+        "Race_MutantUndertaker_LinkText": "변종 맹독술사",
+        "Race_MutantUndertakerS100A_LinkText": "사령술 괴인",
+        "Race_OgreButcher_LinkText": "거친 오우거 방패꾼",
+        "Race_OgreChampion_LinkText": "외눈 오우거 곤봉꾼",
+        "Race_OgreFighter_LinkText": "긴팔 오우거 싸움꾼",
+        "Race_OgrePredator_LinkText": "양손 오우거 곤봉꾼",
+        "Race_OgreSkirmisher_LinkText": "날쌘 오우거 염탐꾼",
+        "Race_OrcArcher_LinkText": "오크 사냥꾼",
+        "Race_OrcChieftain_LinkText": "오크 도살자",
+        "Race_OrcFootman_LinkText": "오크 싸움꾼",
+        "Race_OrcLowArcher_LinkText": "오크 궁수",
+        "Race_OrcLowArcher_DE_LinkText": "불의 오크 궁수",
+        "Race_OrcLowDarkCommander_DE_LinkText": "강화된 불의 오크 지휘관",
+        "Race_OrcLowFootman_LinkText": "오크 병사",
+        "Race_OrcLowFootman_DE_LinkText": "불의 오크 병사",
+        "Race_OrcLowShaman_LinkText": "오크 주술사",
+        "Race_OrcLowShamanS120C_LinkText": "불의 오크 제사장",
+        "Race_OrcLowShaman_DE_001_LinkText": "불의 오크 주술사",
+        "Race_OrcLowShaman_DE_002_LinkText": "강화된 불의 오크 주술사",
+        "Race_OrcLowWarlord_LinkText": "우두머리 오크 투사",
+        "Race_OrcLowWarrior_LinkText": "오크 투사",
+        "Race_OrcLowWarrior_DE_001_LinkText": "불의 오크 투사",
+        "Race_OrcLowWarrior_DE_002_LinkText": "강화된 불의 오크 투사",
+        "Race_OrcShaman_LinkText": "오크 어둠술사",
+        "Race_OrcSpearman_LinkText": "오크 창잡이",
+        "Race_OrcWarrior_LinkText": "오크 처형인",
+        "Race_PeacockMutant_LinkText": "변종 공작새",
+        "Race_PeacockNormal_LinkText": "고원 공작새",
+        "Race_ScarecrowNormal_LinkText": "난폭한 케어크로",
+        "Race_ScorpionNormal_LinkText": "모래 전갈",
+        "Race_SiberDarkMagician_LinkText": "아볼로스 암흑술사",
+        "Race_SiberEarthMagician_LinkText": "아볼로스 지진술사",
+        "Race_SiberFireMagician_LinkText": "아볼로스 화염술사",
+        "Race_SiberShieldSoldier_LinkText": "아볼로스 수호자",
+        "Race_SiberSpearman_LinkText": "아볼로스 추적자",
+        "Race_SiberWaterMagician_LinkText": "아볼로스 해일술사",
+        "Race_SiberWindMagician_LinkText": "아볼로스 태풍술사",
+        "Race_SkeletonArcher_LinkText": "갈루 궁수",
+        "Race_SkeletonDarkArcher_LinkText": "암흑 해골 궁수",
+        "Race_SkeletonDarkFootman_LinkText": "암흑 해골 병사",
+        "Race_SkeletonDarkWarrior_LinkText": "암흑 해골 기사",
+        "Race_SkeletonFootman_LinkText": "갈루 병사",
+        "Race_SkeletonWarrior_LinkText": "갈루 기사",
+        "Race_SmugglerAssassin_LinkText": "회색발톱 칼잡이",
+        "Race_SmugglerBlunt_LinkText": "회색발톱 싸움꾼",
+        "Race_SmugglerDagger_LinkText": "회색발톱 거대 도살자",
+        "Race_SmugglerSling_LinkText": "회색발톱 파수꾼",
+        "Race_SmugglerSlingS100A_LinkText": "전문 도굴꾼",
+        "Race_SoulSpiritKnight_S110A_LinkText": "방황하는 영혼 검사",
+        "Race_SoulSpiritKnight_S120A_LinkText": "방황하는 영혼 기사",
+        "Race_SpatoiArcher_LinkText": "해골 궁수",
+        "Race_SpatoiJavelin_LinkText": "해골 창병",
+        "Race_SpatoiMurderer_LinkText": "해골 기사",
+        "Race_SpatoiWarrior_LinkText": "해골 병사",
+        "Race_SpecterFallenMage_LinkText": "타락한 악령 마법사",
+        "Race_SpecterMage_LinkText": "악령 마법사",
+        "Race_SpecterMage_S110A_LinkText": "악령 술사",
+        "Race_SpecterMage_S120A_LinkText": "악령 어둠술사",
+        "Race_SpiderSpecter_LinkText": "초롱 거미",
+        "Race_SpiritTreeCorruption_LinkText": "잿빛 미트란",
+        "Race_SpiritTreeGiantDarkLeader_LinkText": "오염된 우두머리 미트란",
+        "Race_SpiritTreeGiantLeader_LinkText": "우두머리 미트란",
+        "Race_SpiritTreeNaturalGiant_LinkText": "우두머리 미트란",
+        "Race_StoneGolemCarrier_LinkText": "운반 석공골렘",
+        "Race_StoneGolemFootman_LinkText": "채굴 석공골렘",
+        "Race_StoneGolemLancer_LinkText": "경비 석공골렘",
+        "Race_StoneGolemWarrior_LinkText": "각인 석공골렘",
+        "Race_StoneGolemWorker_LinkText": "광부 석공골렘",
+        "Race_TerrorBirdFeather_LinkText": "깃털 공포새",
+        "Race_TerrorBirdHornedS120A_LinkText": "분노한 박치기 공포새",
+        "Race_TerrorBirdToucan_LinkText": "큰부리 공포새",
+        "Race_ThiefGoblin_LinkText": "고블린 도둑",
+        "Race_ThornFlowerArmyHighArcher_LinkText": "정예 궁병",
+        "Race_ThornFlowerArmyHighAssassin_LinkText": "정예 척후병",
+        "Race_ThornFlowerArmyHighKnight_LinkText": "정예 경비병",
+        "Race_ThornFlowerArmyLimuny_LinkText": "리무니 베르칸트",
+        "Race_ThornFlowerArmyLowArcher_LinkText": "궁병",
+        "Race_ThornFlowerArmyLowAssassin_LinkText": "척후병",
+        "Race_TimitranCorruption_LinkText": "난폭해진 티미트란",
+        "Race_TimitranNormal_LinkText": "티미트란",
+        "Race_TuarenOrcFootman_LinkText": "투아렌 오크 병사",
+        "Race_TuarenOrcShaman_LinkText": "투아렌 오크 주술사",
+        "Race_TuarenOrcWarrior_LinkText": "투아렌 오크 전사",
+        "Race_UndeadArmyKnight_LinkText": "불사의 해골 지휘관",
+        "Race_UndeadArmyShieldSoldier_LinkText": "불사의 해골 기사",
+        "Race_WaterGolem_LinkText": "물의 골렘",
+        "Race_WaterGolem_Archer_LinkText": "물의 골렘 궁병",
+        "Race_WaterGolem_Assassin_LinkText": "물의 골렘 척후병",
+        "Race_WaterGolem_Footman_LinkText": "물의 골렘 보병",
+        "Race_WaterGolem_Magician_LinkText": "물의 골렘 마법병",
+        "Race_WaterSpiritMagician_LinkText": "물의 골렘 마법사",
+        "Race_WiseWizard_LinkText": "분노한 지식의 수호령",
+        "Race_WolfLeader_LinkText": "흉포한 늑대",
+        "Race_WolfLongcoat_LinkText": "검은 울음 늑대",
+        "Race_WolfNormal_LinkText": "회색 늑대",
+        "Race_WolfScout_LinkText": "기민한 늑대",
+        "Race_WraithDoll_LinkText": "망령 저주술사",
+        "Race_WraithDollS100A_LinkText": "살인마 망령",
+        "Race_WraithGuarddog_LinkText": "망령 파수견",
+        "Race_WraithGuarddogS100A_LinkText": "맹견 망령",
+        "Race_WraithKnight_LinkText": "망령 기사",
+        "Race_WraithKnightS100A_LinkText": "마검사 망령",
+        "Race_WraithTrainer_LinkText": "망령 조련사",
+        "Race_WraithTrainerS100A_LinkText": "망령 조종자",
+        "Race_ZombieDog_LinkText": "맹견 좀비",
+        "Race_ZombieFemale_LinkText": "절망 좀비",
+        "Race_ZombieGlitter_LinkText": "역병 좀비",
+        "Race_ZombieMale_LinkText": "나태 좀비",
+        "Race_ZombiePoison_LinkText": "거대 탐욕 좀비",
+        "Race_ZombieSlaughter_LinkText": "탐욕 좀비",
+        "Race_ZombieWarrior_LinkText": "강화 실험체",
+        "SD_TaedalLabyrinth_010_LinkText": "망각의 해골 지휘관",
+        "SD_TaedalLabyrinth_011_LinkText": "포효하는 아볼로스 암흑술사",
+        "SD_TaedalLabyrinth_012_LinkText": "스콜포스",
+        "SD_TaedalLabyrinth_013_LinkText": "전격의 점프어태커",
+        "SD_TaedalLabyrinth_014_LinkText": "늙은 마법사의 눈",
+        "SD_TaedalLabyrinth_015_LinkText": "드렌",
+        "SD_TaedalLabyrinth_016_LinkText": "불멸의 수호자",
+        "SD_TaedalLabyrinth_017_LinkText": "혼돈의 대마법사",
+        "SD_TaedalLabyrinth_018_LinkText": "작렬하는 불꽃 사막 마법사",
+        "SD_TaedalLabyrinth_019_LinkText": "악몽의 지휘자",
+        "SD_TaedalLabyrinth_020_LinkText": "복수의 해골 지휘관",
+        "Spirit_Link_LinkText": "영혼류",
+        "TestTable_LinkText": "하이퍼링크텍스트",
+        "TEST_Collection_LinkText": "수비병들의 회피 수련 장비 I",
+        "Test_ContentLink_ArchBoss_LinkText": "아크보스_테벤트",
+        "Test_ContentLink_Castle_LinkText": "스톤가드 성",
+        "Test_ContentLink_Collection_LinkText": "풋내기 주먹은 피할 수 있는 갑옷",
+        "Test_ContentLink_Contract_LinkText": "의뢰_맹독추출",
+        "Test_ContentLink_DynamicEvent_LinkText": "늑대 사냥 대회",
+        "Test_ContentLink_FieldBoss_LinkText": "필드보스_모르쿠스",
+        "Test_ContentLink_GuildContract_LinkText": "길드의뢰_별빛비석제전",
+        "Test_ContentLink_Location_LinkText": "호수섬",
+        "Test_ContentLink_Memory_LinkText": "연대기_늑대처치",
+        "Test_ContentLink_NpcType_LinkText": "흑멧돼지",
+        "Test_ContentLink_Race_LinkText": "숲거미",
+        "Test_ContentLink_Region_LinkText": "금빛호밀 농장",
+        "Test_ContentLink_TaxDelivery_LinkText": "세금수송이벤트",
+        "TEST_DE_LinkText": "늑대사냥대회",
+        "TEST_FO_LinkText": "상자 테스트",
+        "TEST_FO_CODEX_LinkText": "헨리의 무덤",
+        "TEST_FO_HIVE_LinkText": "굳이 테스트는 없어도 될 것",
+        "TEST_ItemDrop_LinkText": "던전 지하 1층",
+        "TEST_MAP_LinkText": "던전 지하 2층",
+        "TEST_NPC_LinkText": "고양이 테스트",
+        "TEST_NPC_CODEX_LinkText": "루비",
+        "Test_UI_Link_Option_LinkText": "환경 설정",
+        "WD_A02_WB_01_001_LinkText": "사막의 지배자",
+        "WD_A08_DE_01_001_LinkText": "망자의 바다",
+        "WD_B01_DE_01_001_LinkText": "비엔타 마을 세금 수송",
+        "WM_Dungeon_Entrance_GD_C09_002_LinkText": "암흑 납골당 입구",
+        "WM_Dungeon_Entrance_GD_C09_003_LinkText": "암흑 납골당 입구",
+        "WM_Dungeon_GD_C05C06_LinkText": "실레우스의 심연 5~6층",
+        "WM_Indoor_Downstairs_GD_C01_B1_001_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Downstairs_GD_C01_B1_002_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Downstairs_GD_C01_B1_003_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Downstairs_GD_C01_B1_004_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Downstairs_GD_C01_B1_005_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Downstairs_GD_C02_B2_001_LinkText": "라슬란의 심연 3층",
+        "WM_Indoor_Downstairs_GD_C02_B2_002_LinkText": "라슬란의 심연 3층",
+        "WM_Indoor_Downstairs_GD_C02_B2_003_LinkText": "라슬란의 심연 3층",
+        "WM_Indoor_Downstairs_GD_C02_B2_004_LinkText": "라슬란의 심연 3층",
+        "WM_Indoor_Downstairs_GD_C03_B3_001_LinkText": "라슬란의 심연 4층",
+        "WM_Indoor_Downstairs_GD_C09_1F_001_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_1F_002_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_1F_003_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_1F_004_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_1F_005_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_1F_006_LinkText": "암흑 납골당 지하",
+        "WM_Indoor_Downstairs_GD_C09_2F_001_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Entrance_WD_A02_001_LinkText": "동쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_002_LinkText": "동쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_003_LinkText": "북쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_004_LinkText": "북쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_005_LinkText": "남쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_006_LinkText": "남쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_007_LinkText": "서쪽 부화장 입구",
+        "WM_Indoor_Entrance_WD_A02_B1_001_LinkText": "동쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_002_LinkText": "동쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_003_LinkText": "북쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_004_LinkText": "북쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_005_LinkText": "남쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_006_LinkText": "남쪽 부화장 출구",
+        "WM_Indoor_Entrance_WD_A02_B1_007_LinkText": "서쪽 부화장 출구",
+        "WM_Indoor_Location_L04_C01_1F_002_LinkText": "자료 분류실",
+        "WM_Indoor_Location_WD_A02_001_LinkText": "북쪽 부화장",
+        "WM_Indoor_Location_WD_A02_002_LinkText": "서쪽 부화장",
+        "WM_Indoor_Location_WD_A02_003_LinkText": "동쪽 부화장",
+        "WM_Indoor_Location_WD_A02_004_LinkText": "남쪽 부화장",
+        "WM_Indoor_Location_WD_C01_001_LinkText": "먹이 창고",
+        "WM_Indoor_Location_WD_C01_002_LinkText": "쓰레기장",
+        "WM_Indoor_Location_WD_C01_003_LinkText": "중앙 광장",
+        "WM_Indoor_Location_WD_C01_004_LinkText": "산란장",
+        "WM_Indoor_Location_WD_C02_001_LinkText": "발록의 성소",
+        "WM_Indoor_Location_WD_C02_002_LinkText": "지진의 제단",
+        "WM_Indoor_Location_WD_C02_003_LinkText": "파도의 제단",
+        "WM_Indoor_Location_WD_C02_004_LinkText": "화염의 제단",
+        "WM_Indoor_Location_WD_C02_005_LinkText": "폭풍의 제단",
+        "WM_Indoor_Upstairs_FI_B01_B1_001_LinkText": "군수 관리소 출구",
+        "WM_Indoor_Upstairs_GD_C02_B2_001_LinkText": "라슬란의 심연 1층",
+        "WM_Indoor_Upstairs_GD_C02_B2_002_LinkText": "라슬란의 심연 1층",
+        "WM_Indoor_Upstairs_GD_C02_B2_003_LinkText": "라슬란의 심연 1층",
+        "WM_Indoor_Upstairs_GD_C02_B2_004_LinkText": "라슬란의 심연 1층",
+        "WM_Indoor_Upstairs_GD_C03_B3_001_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Upstairs_GD_C03_B3_002_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Upstairs_GD_C03_B3_003_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Upstairs_GD_C03_B3_004_LinkText": "라슬란의 심연 2층",
+        "WM_Indoor_Upstairs_GD_C04_B4_001_LinkText": "라슬란의 심연 3층",
+        "WM_Indoor_Upstairs_GD_C09_1F_001_LinkText": "암흑 납골당 2층",
+        "WM_Indoor_Upstairs_GD_C09_B1_001_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_GD_C09_B1_002_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_GD_C09_B1_003_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_GD_C09_B1_004_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_GD_C09_B1_005_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_GD_C09_B1_006_LinkText": "암흑 납골당 1층",
+        "WM_Indoor_Upstairs_WD_C03_B1_001_LinkText": "실라베스 사원 B2",
+        "WM_Indoor_Upstairs_WD_C03_B2_001_LinkText": "실라베스 사원 B1",
+        "WM_Location_AD_06_001_LinkText": "샌드웜 토벌대 야영지",
+        "WM_Location_FI_A02_LinkText": "바람의 협곡",
+        "WM_Location_GD_A01_L002_LinkText": "엘테르 초소",
+        "WM_Location_GD_A01_L003_LinkText": "테벤트 신전",
+        "WM_Location_GD_A02_L001_LinkText": "무너진 빛의 성소",
+        "WM_Location_GD_A03_L001_LinkText": "붉은 달 호수",
+        "WM_Location_GD_A03_L002_LinkText": "옛 고블린 마을",
+        "WM_Location_GD_A03_L005_LinkText": "숲의 눈물",
+        "WM_Location_GD_A04_L002_LinkText": "서쪽 야영지",
+        "WM_Location_GD_A04_L003_LinkText": "버려진 감시탑",
+        "WM_Location_GD_A04_L007_LinkText": "남쪽 야영지",
+        "WM_Location_GD_A04_L008_LinkText": "이스케일의 언덕",
+        "WM_Location_GD_A04_L009_LinkText": "북쪽 야영지",
+        "WM_Location_GD_A04_L010_LinkText": "하멜의 무덤",
+        "WM_Location_GD_A04_L011_LinkText": "사냥꾼의 쉼터",
+        "WM_Location_GD_A05_L001_LinkText": "불의 동굴",
+        "WM_Location_GD_A06_L001_LinkText": "금빛 약재방",
+        "WM_Location_GD_A06_L004_LinkText": "만드라고라 재배지",
+        "WM_Location_GD_A06_L005_LinkText": "초승달 호수",
+        "WM_Location_GD_A07_L001_LinkText": "별무리 언덕",
+        "WM_Location_GD_A07_L002_LinkText": "흰곰 둔치",
+        "WM_Location_GD_A10_L001_LinkText": "나선 절벽",
+        "WM_Location_GD_A10_L002_LinkText": "저주의 상흔",
+        "WM_Location_GD_A11_L001_LinkText": "대장 공포새 둥지산",
+        "WM_Location_GD_A11_L002_LinkText": "공포새 둥지",
+        "WM_Location_GD_A11_L003_LinkText": "풍요의 강",
+        "WM_Location_GD_A11_L004_LinkText": "순례자의 갈림길",
+        "WM_Location_GD_A11_L005_LinkText": "안식의 다리",
+        "WM_Location_GD_A11_L006_LinkText": "공포새 언덕",
+        "WM_Location_GD_B01_L002_LinkText": "장인의 거리",
+        "WM_Location_GD_B01_L003_LinkText": "해안 절벽",
+        "WM_Location_GD_B01_L004_LinkText": "영주관",
+        "WM_Location_GD_B01_L005_LinkText": "캐슬러 시장",
+        "WM_Location_GD_B01_L006_LinkText": "캐슬러 추모소",
+        "WM_Location_GD_B01_L007_LinkText": "캐슬러 의료원",
+        "WM_Location_GD_B01_L008_LinkText": "캐슬러 수도원",
+        "WM_Location_GD_B01_L009_LinkText": "캐슬러 여관",
+        "WM_Location_GD_B04_L001_LinkText": "별마루 광장",
+        "WM_Location_GD_B05_L001_LinkText": "감시대 망루",
+        "WM_Location_GD_B05_L002_LinkText": "감시대 초소",
+        "WM_Location_L04_A01_L001_LinkText": "델루즈 노아 신전",
+        "WM_Location_L04_A01_L002_LinkText": "수호자의 사당",
+        "WM_Location_L04_A01_L003_LinkText": "퀴티스의 절규",
+        "WM_Location_L04_A01_L004_LinkText": "수정 호수",
+        "WM_Location_L04_A01_L009_LinkText": "검은병풍 구릉",
+        "WM_Location_L04_A01_L010_LinkText": "수호자의 무덤",
+        "WM_Location_L04_A01_L011_LinkText": "골렘들의 정원",
+        "WM_Location_L04_A01_L012_LinkText": "퀴티스의 머리",
+        "WM_Location_L04_A01_L013_LinkText": "퀴티스의 무기",
+        "WM_Location_L04_A01_L014_LinkText": "순례자의 호수",
+        "WM_Location_L04_A01_L015_LinkText": "퀴티스의 눈물",
+        "WM_Location_L04_A02_L001_LinkText": "현자의 거목",
+        "WM_Location_L04_A02_L002_LinkText": "오우거의 숲",
+        "WM_Location_L04_A02_L003_LinkText": "오우거 부락지",
+        "WM_Location_L04_A02_L007_LinkText": "킹칸자이진의 거처",
+        "WM_Location_L04_A02_L008_LinkText": "칠흑바위 산맥",
+        "WM_Location_L04_A02_L010_LinkText": "버려진 감옥",
+        "WM_Location_L04_A02_L011_LinkText": "오우거의 협곡",
+        "WM_Location_L04_A03_L001_LinkText": "경계의 언덕",
+        "WM_Location_L04_A03_L002_LinkText": "고요의 습지",
+        "WM_Location_L04_A03_L003_LinkText": "포식자의 습지",
+        "WM_Location_L04_A03_L004_LinkText": "레비아탄의 둥지",
+        "WM_Location_L04_A03_L007_LinkText": "배의 늪",
+        "WM_Location_L04_A03_L008_LinkText": "달맞이 절벽",
+        "WM_Location_L04_A03_L009_LinkText": "습지 동굴",
+        "WM_Location_L04_A03_L010_LinkText": "검은 모루 언덕",
+        "WM_Location_L04_A03_L011_LinkText": "시련의 강",
+        "WM_Location_L04_A03_L015_LinkText": "관찰의 언덕",
+        "WM_Location_L04_A04_L001_LinkText": "검은 모루 광장",
+        "WM_Location_L04_A04_L002_LinkText": "동쪽 흑요석 채굴장",
+        "WM_Location_L04_A04_L004_LinkText": "검은 모루 교역소",
+        "WM_Location_L04_A04_L007_LinkText": "제련소",
+        "WM_Location_L04_A04_L008_LinkText": "서쪽 흑요석 채굴장",
+        "WM_Location_L04_A04_L009_LinkText": "지하 채굴장 입구",
+        "WM_Location_L04_A04_L010_LinkText": "큰 망치 주점",
+        "WM_Location_L04_A04_L011_LinkText": "지하 채굴장",
+        "WM_Location_L04_A05_L001_LinkText": "가시덤불 마을",
+        "WM_Location_L04_A05_L002_LinkText": "가시 정원",
+        "WM_Location_L04_A05_L003_LinkText": "염색 작업장",
+        "WM_Location_L04_A05_L005_LinkText": "염료 창고",
+        "WM_Location_L04_A05_L008_LinkText": "가시나무 산맥",
+        "WM_Location_L04_A05_L009_LinkText": "가시나무 정거장",
+        "WM_Location_L04_A06_L003_LinkText": "종탑 마을",
+        "WM_Location_L04_A06_L005_LinkText": "바람소리 산장",
+        "WM_Location_L04_A06_L011_LinkText": "전초 기지",
+        "WM_Location_L04_B01_L001_LinkText": "톨랜드 검문소",
+        "WM_Location_L04_B01_L002_LinkText": "아일마르 폭포",
+        "WM_Location_L04_B01_L003_LinkText": "높새바람 광장",
+        "WM_Location_L04_B01_L004_LinkText": "바람차 정거장",
+        "WM_Location_L04_B01_L005_LinkText": "라마 방목장",
+        "WM_Location_L04_B01_L006_LinkText": "망치소리 거리",
+        "WM_Location_L04_B01_L007_LinkText": "특산품 거리",
+        "WM_Location_L04_B01_L008_LinkText": "아일마르 강",
+        "WM_Location_L04_B01_L009_LinkText": "바미르 강",
+        "WM_Location_L04_B01_L010_LinkText": "풍요의 거리",
+        "WM_Location_L04_B01_L011_LinkText": "스날론 거대공방",
+        "WM_Location_L04_B01_L012_LinkText": "마법사들의 숙소",
+        "WM_Location_L04_B01_L014_LinkText": "헤르바 지휘소",
+        "WM_Location_L04_B01_L017_LinkText": "납골당",
+        "WM_Location_L04_B01_L018_LinkText": "혼례식장",
+        "WM_Location_L04_B01_L019_LinkText": "골렘 공방",
+        "WM_Location_L04_B01_L020_LinkText": "도굴꾼 은신처",
+        "WM_Location_TI_B01_001_LinkText": "클레이의 막사",
+        "WM_Location_TI_B02_001_LinkText": "선착장",
+        "WM_Location_TI_B03_001_LinkText": "저항군 훈련소",
+        "WM_Location_TI_B04_001_LinkText": "저항군 추모소",
+        "WM_Location_WD_A01_L001_LinkText": "낙타 거래소",
+        "WM_Location_WD_A01_L002_LinkText": "그린웰 마을",
+        "WM_Location_WD_A01_L003_LinkText": "모래불꽃 도적단 본거지",
+        "WM_Location_WD_A01_L004_LinkText": "타라스 기념관",
+        "WM_Location_WD_A01_L005_LinkText": "화장터",
+        "WM_Location_WD_A02_01_LinkText": "서쪽 채집꾼 야영지",
+        "WM_Location_WD_A02_02_LinkText": "동쪽 채집꾼 야영지",
+        "WM_Location_WD_A02_L003_LinkText": "여왕의 덫",
+        "WM_Location_WD_A03_L002_LinkText": "달빛 오아시스",
+        "WM_Location_WD_A03_L003_LinkText": "재봉 조합장 카라반",
+        "WM_Location_WD_A04_L001_LinkText": "파괴된 마법진",
+        "WM_Location_WD_A04_L002_LinkText": "골렘 조종 탑",
+        "WM_Location_WD_A04_L003_LinkText": "메마른 뿌리",
+        "WM_Location_WD_A05_L002_LinkText": "늑대왕의 언덕",
+        "WM_Location_WD_A05_L004_LinkText": "동쪽 감시초소",
+        "WM_Location_WD_A05_L005_LinkText": "서쪽 감시초소",
+        "WM_Location_WD_A08_L001_LinkText": "여명 해안 초소",
+        "WM_Location_WD_A08_L004_LinkText": "버려진 탑",
+        "WM_Location_WD_A09_L001_LinkText": "폐허가 된 광산",
+        "WM_Location_WD_A09_L002_LinkText": "부서진 회전차",
+        "WM_Location_WD_A09_L003_LinkText": "채석장 막사",
+        "WM_Location_WD_A09_L004_LinkText": "오래된 예배당",
+        "WM_Location_WD_A09_L005_LinkText": "부서진 오두막",
+        "WM_Location_WD_A10_LinkText": "거인의 유적",
+        "WM_Location_WD_B01_L001_LinkText": "비엔타 항구",
+        "WM_Location_WD_B01_L002_LinkText": "비엔타 포도밭",
+        "WM_Location_WD_B01_L003_LinkText": "장인의 광장",
+        "WM_Location_WD_B01_L004_LinkText": "징검다리 광장",
+        "WM_Location_WD_B01_L005_LinkText": "여행자 광장",
+        "WM_Location_WD_B01_L006_LinkText": "비엔타 성소",
+        "WM_Location_WD_D01_L001_LinkText": "장인의 공방",
+        "WM_Location_WD_D01_L002_LinkText": "고급 주택가",
+        "WM_Location_WD_D01_L003_LinkText": "스톤가드 시장",
+        "WM_Location_WD_D01_L004_LinkText": "일반 주거지",
+        "WM_Location_WD_D01_L005_LinkText": "스톤가드 아성",
+        "WM_Region_GD_001_A06_LinkText": "순간 이동석",
+        "WM_Region_GD_002_A10_LinkText": "순간 이동석",
+        "WM_Region_GD_003_A04_LinkText": "순간 이동석",
+        "WM_Region_GD_004_A07_LinkText": "순간 이동석",
+        "WM_Region_GD_005_A03_LinkText": "순간 이동석",
+        "WM_Region_GD_006_A11_LinkText": "순간 이동석",
+        "WM_Region_GD_007_A05_LinkText": "순간 이동석",
+        "WM_Region_GD_008_A01_LinkText": "순간 이동석",
+        "WM_Region_GD_009_A08_LinkText": "순간 이동석",
+        "WM_Region_GD_010_A02_LinkText": "순간 이동석",
+        "WM_Region_GD_011_C01_LinkText": "순간 이동석",
+        "WM_Region_GD_012_C09_LinkText": "순간 이동석",
+        "WM_Region_GD_A09_LinkText": "암흑 납골당",
+        "WM_Region_GD_B01_Contract_NPC_LinkText": "노스",
+        "WM_Region_GD_B02_LinkText": "캐슬러 항구",
+        "WM_Region_GD_B03_Contract_NPC_LinkText": "요안",
+        "WM_Region_GD_B04_Contract_NPC_LinkText": "일리아스",
+        "WM_Region_GD_B05_Contract_NPC_LinkText": "필릭스",
+        "WM_Region_L04_001_A01_LinkText": "순간 이동석",
+        "WM_Region_L04_002_A02_LinkText": "순간 이동석",
+        "WM_Region_L04_003_A03_LinkText": "순간 이동석",
+        "WM_Region_L04_004_A04_LinkText": "순간 이동석",
+        "WM_Region_L04_005_A05_LinkText": "순간 이동석",
+        "WM_Region_L04_006_A06_LinkText": "순간 이동석",
+        "WM_Region_L04_007_C01_LinkText": "순간 이동석",
+        "WM_Region_L04_008_C02_LinkText": "순간 이동석",
+        "WM_Region_L04_009_C03_LinkText": "순간 이동석",
+        "WM_Region_L04_A06_L010_LinkText": "비명의 절벽",
+        "WM_Region_L06_001_A09_LinkText": "순간 이동석",
+        "WM_Region_L06_NI_A01_LinkText": "아키움 주둔지",
+        "WM_Region_L06_NI_A02_LinkText": "안개 숲",
+        "WM_Region_L06_NI_A03_LinkText": "오크 부락",
+        "WM_Region_L06_NI_A04_LinkText": "봉인의 성소",
+        "WM_Region_L06_NI_A05_LinkText": "헌신의 사원",
+        "WM_Region_L06_NI_A06_LinkText": "헌신의 사원 지하",
+        "WM_Region_L06_NI_A07_LinkText": "무지의 제단",
+        "WM_Region_L06_NI_A08_LinkText": "저항군 탐사기지",
+        "WM_Region_L06_NI_A10_LinkText": "봉인의 성소 진입로",
+        "WM_Region_TI_A01_L001_LinkText": "속삭임의 언덕",
+        "WM_Region_TI_A01_L002_LinkText": "북섬",
+        "WM_Region_TI_A02_001_LinkText": "오염된 물의 숲",
+        "WM_Region_TI_A03_001_LinkText": "투아렌 침탈지",
+        "WM_Region_TI_B01_001_LinkText": "전초 기지",
+        "WM_Region_WD_001_A01_LinkText": "순간 이동석",
+        "WM_Region_WD_002_A09_LinkText": "순간 이동석",
+        "WM_Region_WD_003_A03_LinkText": "순간 이동석",
+        "WM_Region_WD_004_A02_LinkText": "순간 이동석",
+        "WM_Region_WD_005_A08_LinkText": "순간 이동석",
+        "WM_Region_WD_006_A04_LinkText": "순간 이동석",
+        "WM_Region_WD_007_A07_LinkText": "순간 이동석",
+        "WM_Region_WD_008_A06_LinkText": "순간 이동석",
+        "WM_Region_WD_009_A05_LinkText": "순간 이동석",
+        "WM_Region_WD_010_C03_LinkText": "순간 이동석",
+        "WM_Region_WD_011_C01_LinkText": "순간 이동석",
+        "WM_Region_WD_012_C02_LinkText": "순간 이동석",
+        "WM_Region_WD_013_C04_LinkText": "순간 이동석",
+        "WM_Region_WD_B01_Contract_NPC_LinkText": "그리모",
+        "WM_Region_WD_B03_Contract_NPC_LinkText": "데일펀",
+        "WM_Region_WD_B04_Contract_NPC_LinkText": "올린",
+        "CCG_Adventure_GD_003_000_02_LinkText": "1부 3막. 노병은 죽지 않는다 - 날아온 문서 추적",
+        "CCG_Adventure_L04_001_011_LinkText": "2부 1막. 마법사들의 발자취 - 폭포에 숨겨진 보물",
+        "CCG_Adventure_L04_003_010_LinkText": "2부 3막. 상처투성이 재회 - 앞으로의 대비",
+        "CCG_Adventure_GD_002_S00_LinkText": "1부 2막. 회색 송곳니의 최후 - 부록 ▶ 장비 성장",
+        "CCG_Adventure_GD_002_S08_1_LinkText": "1부 2막. 회색 송곳니의 최후 - 부록 ▶ 방어구 제작자 레이첼",
+        "CCG_Adventure_L03_000_S02_LinkText": "1부 5막. 신성한 피의 서약 - 부록 ▶ 장비 전승",
+        "CCG_Adventure_GD_004_S04_LinkText": "1부 4막. 검붉은 숲의 삼총사 - 부록 ▶ 차원진 연구자 파올라",
+        "CCG_Adventure_GD_003_S07_LinkText": "1부 5막. 신성한 피의 서약 - 부록 ▶ 작지만 강한 동료",
+        "CCG_Adventure_GD_003_S08_LinkText": "1부 5막. 신성한 피의 서약 - 부록 ▶ 낚시의 낭만",
+        "CCG_Adventure_L03_000_S06_LinkText": "1부 5막. 신성한 피의 서약 - 부록 ▶ 요리의 세계",
+        "CCG_SideEpisode_L10_012_005_LinkText": "외전. 즐거운 나의 집",
+        "CCG_SideEpisode_L10_013_001_LinkText": "외전. 환상 회랑으로의 초대",
+        "CCG_SideEpisode_L10_014_001_LinkText": "외전. 무법지대 네뷸라섬",
+        "CC_Adventure_L02_003_001_LinkText": "1부 3막. 노병은 죽지 않는다 - 의뢰서 전달",
+        "CCG_Adventure_L04_001_011_2_LinkText": "1부 11막. 마법사들의 발자취 - 신비로운 고대의 석판",
+        "CCG_Adventure_L04_003_010_2_LinkText": "2부 3막. 상처투성이 재회 - 회복의 시간",
+        "CCG_Adventure_GD_002_000_LinkText": "1부 2막. 회색 송곳니의 최후 - 은혜 입은 소녀",
+        "CCG_Adventure_GD_002_S08_2_LinkText": "1부 2막. 회색 송곳니의 최후 - 부록 ▶ 방어구를 제작하는 법",
+        "WM_Region_L13_B01_LinkText": "에테리온",
+        "WM_Region_L13_B02_LinkText": "경계 지구",
+        "WM_Region_L13_A01_LinkText": "설야의 땅",
+        "WM_Region_L13_A02_LinkText": "희생의 상흔",
+        "WM_Region_L13_A03_LinkText": "혼돈의 설원",
+        "WM_Region_L13_A04_LinkText": "툼기르 유적지",
+        "WM_Region_L13_A05_LinkText": "침묵의 동토",
+        "CCG_SideEpisode_L10_014_001_0_LinkText": "외전: 즐거운 나의 집 - 나의 집은 어디인가",
+        "CCG_SideEpisode_L10_TowerOfGreed_LinkText": "외전. 탐욕의 탑",
+        "Race_DrakeIce_LinkText": "설원 드레이크",
+        "Race_MandragoraIce_LinkText": "설원 만드라고라",
+        "Race_LycanthropeIceHunter_LinkText": "설원 늑대인간 사냥꾼",
+        "Race_LycanthropeIceClaw_LinkText": "설원 늑대인간 손톱",
+        "Race_LycanthropeIceBlunt_LinkText": "설원 늑대인간 둔기",
+        "Race_LycanthropeIceAssassin_LinkText": "설원 늑대인간 암살자",
+        "Race_TaurkButcher_LinkText": "타우르크 도살자",
+        "Race_TaurkChaser_LinkText": "타우르크 추적자",
+        "Race_TaurkFighter_LinkText": "타우르크 투사",
+        "Race_TaurkBerserker_LinkText": "타우르크 광전사",
+        "CCG_SideEpisode_S2_001_LinkText": "외전. 닉스의 잔영",
+        "WM_Manor_L13_LinkText": "닉스",
+        "CCG_Adventure_S2_001_LinkText": "3부 2막. 또 한 명의 커슬",
+        "CCG_Adventure_S2_002_LinkText": "3부 3막. 퍼지는 붉은 안개",
+        "CCG_Adventure_S2_003_LinkText": "3부 4막. 차원 너머의 날개",
+        "CCG_Adventure_S2_004_LinkText": "3부 5막. 개와 늑대의 설원",
+        "CCG_Adventure_S2_005_LinkText": "3부 6막. 붉게 물든 동토",
+        "CCG_Adventure_Raid_Intermission_001_LinkText": "간막 1장. 백조의 기사단",
+        "CCG_Adventure_Raid_Intermission_002_LinkText": "간막 2장. 맹약의 의식",
+        "Race_Nix_BlackPirateAssassin_LinkText": "망루 칼잡이",
+        "MEMORIAL_NEW_CHAPTER_08_RECORD_01_LinkText": "최후의 용족",
+        "MEMORIAL_NEW_CHAPTER_08_RECORD_02_LinkText": "태고의 방랑자",
+        "Adventure_L03_003_S04_LinkText": "1부 8막. 악마의 미소 - 부록 ▶ 장비 특성을 강화하는 법",
+        "Adventure_L03_003_S02_LinkText": "1부 8막. 악마의 미소 - 부록 ▶ 장비를 갈고 닦는 방법"
+      },
+      "KeysToMetaData": {
+        "WM_Dungeon_Entrance_GD_C09_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_GD_C00_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_09_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_09_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_09_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_09_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_08_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_08_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_08_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_08_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_07_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_06_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_06_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_06_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_06_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_09_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_08_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_05_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_08_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_04_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_03_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_08_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_02_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_08_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_06_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_05_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_04_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_03_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_CHAPTER_01_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_GD_002_S06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L01_001_000_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_001_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_003_S04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_003_S06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_D01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_011_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_012_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_013_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_014_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A01_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A04_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A11_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_AntiKingArmyDarkKnightS120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BasiliskDarkness_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfCommander_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfPakiloNaru_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CentipedeCorruption_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrawfishTreasureChest_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertThiefFireMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_EvilEyeGuard_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_EvilEyeSurveilant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FishManDagon_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanLeaderHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ForestSpiderQueen_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrozenGolem_RageKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemStoneCore_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemTalus_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemTalus_S100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_KingMineBoom_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetBerserker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetBerserker_S100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LesserDemonJunoboat_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ManticusArcman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ManticusDecman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkLeviathan_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkMega_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantChef_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantChefS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantMurderer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgreShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcPyromancer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ScorpionCrescent_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiritTreeGuardian_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemBattleMage_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TerrorBirdLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyCommander_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyDestroyer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TimitranCorruptionS120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_Knight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithDemon_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithDemonS100B_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_GD_C01C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_GD_C03C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "Animal_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Creation_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Demon_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Undead_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Grankus_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_001_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_001_008_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_001_009_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_002_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_002_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_002_010_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_003_013_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_004_010_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L03_000_008_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L03_001_S02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L03_001_012_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L03_005_017_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_001_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_001_010_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_002_12_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_003_009_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_003_008_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L04_004_013_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_005_A05_07_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L02_003_A04_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L02_003_A04_001_2_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L02_004_A07_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_001_A01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_001_A01_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_001_A01_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_003_A03_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_004_A04_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_004_A04_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_004_A04_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Explore_L04_004_A04_009_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_KoikoiNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TerrorBirdHorned_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WolfFemale_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_000_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_WD_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Codex_GD_002_S03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_001_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_002_A10_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_003_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_004_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_005_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_006_A11_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_007_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_008_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_009_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_010_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_011_C01C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_012_C03C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_013_C05C06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L02_014_C09_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_001_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_002_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_003_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_004_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_005_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_006_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_007_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_008_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_009_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_010_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_011_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_012_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L03_013_C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_001_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_002_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_003_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_004_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_005_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_006_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_007_C07_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_008_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Explore_L04_009_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L01_001_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_003_S05_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_GD_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "Contract_WD_C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "Dragon_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Einarden_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_01_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "GD_A01_WB_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "Insect_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "MagicBelt_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "MagicBracelet_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "MagicNecklace_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "MagicRing_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_008_LinkText": {
+          "MetaInfo": ""
+        },
+        "PartyDungeon_009_LinkText": {
+          "MetaInfo": ""
+        },
+        "Plant_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_AntiKingArmy_LowFootMan_S100B_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ArmadilloNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BasiliskDesert_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BasiliskSand_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarf_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfChampion_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfGolem_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BlackDwarfMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BoarElder_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_BoarNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CentipedeAncientSandworm_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CentipedeAncientSandwormSon_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ChimeraKimerKing_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ChimeraPoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ChimeraSteelClaw_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CobraNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CobraPoisonTeeth_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrabNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrabNormalS050A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrabNormalS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrabShell_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrawfishGiantChest_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrawfishIronChest_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrawfishOriginal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_CrawfishShell_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DarkOrcAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DemonGoatBerserker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DemonGoatButcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DemonGoatChaser_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DemonGoatShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertFlowerFixed_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertFlowerFixedNight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertFlowerMove_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertSpiderNightGlow_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertSpiderNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertThiefAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertThiefBlunt_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DesertThiefSling_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderKaspar_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderWoodPurify_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderWoodPurifyDark_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderWoodPurifyDarkS100B_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderWoodSprout_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ElderWoodSproutS100B_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_EvilEyeNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_EvilSpiritDark_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_EvilSpiritDark_S100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanFruitHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanPestHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanRootHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanSkinHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FlowerHumanVineHuman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ForestSpiderGiant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ForestSpiderNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ForestSpiderPoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrogBog_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrogPoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FronzenGolem_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FronzenGolem_RageArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrozenGolem_RageAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrozenGolem_RageFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_FrozenGolem_RageMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntCharger_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntErzabe_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntExplosion_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntGem_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntGuard_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntLarva_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntPoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntPoisonGuard_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntWorker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntWorkerS100B_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantAntWorkerS100C_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GiantRatNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemBattle_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemDrill_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemStone_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GolemStoneS150A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GoralMutant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GoralNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestAssassinS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestDarkMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestDarkPriest_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestDarkPriestS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestFriar_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestHighDarkPriest_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestLowMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestReaper_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestReaperMad_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_GrankainPriestReaperS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ImpSpearman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_InsectBeetle_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_InsectFlyer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_InsectHorn_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_InsectLightFlyer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetAgitator_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetSling_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetTreasure_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1MidgetWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_L1Midget_S100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LivingArmorArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LivingArmorMage_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LivingArmorSoldier_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LivingArmorSpearman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardHorn_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardManDualSwordman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardmanHammerman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardManStonebowman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardmanSwordman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LizardmanTridentman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeBlunt_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeClaw_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeDagger_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeHunterS120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MandragoraNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MandragoraPoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MandragoraSensitive_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeDesertThiefFireMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeEvilEyeSurveilant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeFallenArchMageSealedBereth_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeGolemJumpAttacker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeImmortalGuardianBerserker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeLivingArmorMage_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeScorpionCrescent_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeSiberDarkMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeUndeadArmyKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeUndeadArmyKnightS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MazeVampireLeonard_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MidgetGraveRobber_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkBasket_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkBlade_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkExplosion_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkHeadbutt_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkKarchars_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MudSharkSawBlade_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantArcherS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantAssasin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantAssasinS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantDog_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantGiantFist_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantGiantPincer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantJavelin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantKaiser_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantKnightS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantUndertaker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MutantUndertakerS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgreButcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgreChampion_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgreFighter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgrePredator_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OgreSkirmisher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcChieftain_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowArcher_DE_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowDarkCommander_DE_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowFootman_DE_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowShamanS120C_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowShaman_DE_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowShaman_DE_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowWarlord_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowWarrior_DE_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcLowWarrior_DE_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcSpearman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_OrcWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_PeacockMutant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_PeacockNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ScarecrowNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ScorpionNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberDarkMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberEarthMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberFireMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberShieldSoldier_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberSpearman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberWaterMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SiberWindMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonDarkArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonDarkFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonDarkWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SkeletonWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerBlunt_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerDagger_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerSling_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SmugglerSlingS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SoulSpiritKnight_S110A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SoulSpiritKnight_S120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpatoiArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpatoiJavelin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpatoiMurderer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpatoiWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpecterFallenMage_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpecterMage_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpecterMage_S110A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpecterMage_S120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiderSpecter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiritTreeCorruption_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiritTreeGiantDarkLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiritTreeGiantLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_SpiritTreeNaturalGiant_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemCarrier_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemLancer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_StoneGolemWorker_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TerrorBirdFeather_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TerrorBirdHornedS120A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TerrorBirdToucan_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThiefGoblin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyHighArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyHighAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyHighKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyLimuny_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyLowArcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ThornFlowerArmyLowAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TimitranCorruption_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TimitranNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TuarenOrcFootman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TuarenOrcShaman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TuarenOrcWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_UndeadArmyKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_UndeadArmyShieldSoldier_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_Archer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_Assassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_Footman_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterGolem_Magician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WaterSpiritMagician_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WiseWizard_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WolfLeader_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WolfLongcoat_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WolfNormal_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WolfScout_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithDoll_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithDollS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithGuarddog_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithGuarddogS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithKnight_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithKnightS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithTrainer_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_WraithTrainerS100A_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieDog_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieFemale_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieGlitter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieMale_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombiePoison_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieSlaughter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_ZombieWarrior_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_010_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_011_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_012_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_013_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_014_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_015_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_016_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_017_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_018_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_019_LinkText": {
+          "MetaInfo": ""
+        },
+        "SD_TaedalLabyrinth_020_LinkText": {
+          "MetaInfo": ""
+        },
+        "Spirit_Link_LinkText": {
+          "MetaInfo": ""
+        },
+        "TestTable_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_ArchBoss_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Castle_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Collection_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Contract_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_DynamicEvent_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_FieldBoss_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_GuildContract_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Location_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Memory_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_NpcType_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Race_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_Region_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_ContentLink_TaxDelivery_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_DE_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_FO_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_FO_CODEX_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_FO_HIVE_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_ItemDrop_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_MAP_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "TEST_NPC_CODEX_LinkText": {
+          "MetaInfo": ""
+        },
+        "Test_UI_Link_Option_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A02_WB_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_A08_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_GD_C09_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_GD_C09_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_GD_C05C06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C01_B1_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C01_B1_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C01_B1_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C01_B1_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C01_B1_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C02_B2_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C02_B2_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C02_B2_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C02_B2_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C03_B3_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_1F_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Downstairs_GD_C09_2F_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Entrance_WD_A02_B1_007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_L04_C01_1F_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_A02_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_A02_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_A02_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_A02_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C01_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C01_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C01_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C02_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C02_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C02_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C02_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Location_WD_C02_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_FI_B01_B1_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C02_B2_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C02_B2_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C02_B2_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C02_B2_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C03_B3_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C03_B3_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C03_B3_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C03_B3_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C04_B4_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_1F_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_GD_C09_B1_006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_WD_C03_B1_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Indoor_Upstairs_WD_C03_B2_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_AD_06_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_FI_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A02_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A03_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A03_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A03_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A04_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A05_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A06_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A06_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A06_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A07_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A07_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A10_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A10_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_A11_L006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B01_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B04_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B05_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_GD_B05_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L012_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L013_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L014_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A01_L015_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A02_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A03_L015_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A04_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A05_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A06_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A06_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_A06_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L007_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L008_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L009_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L011_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L012_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L014_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L017_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L018_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L019_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_L04_B01_L020_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_TI_B01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_TI_B02_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_TI_B03_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_TI_B04_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A01_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A02_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A02_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A02_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A03_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A03_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A04_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A04_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A04_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A05_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A05_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A05_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A08_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A08_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A09_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A09_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A09_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A09_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A09_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_A10_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_B01_L006_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_D01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_D01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_D01_L003_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_D01_L004_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Location_WD_D01_L005_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_001_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_002_A10_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_003_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_004_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_005_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_006_A11_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_007_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_008_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_009_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_010_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_011_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_012_C09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B01_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B03_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B04_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B05_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_001_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_002_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_003_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_004_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_005_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_006_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_007_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_008_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_009_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A06_L010_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_001_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L06_NI_A10_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_TI_A01_L001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_TI_A01_L002_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_TI_A02_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_TI_A03_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_TI_B01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_001_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_002_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_003_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_004_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_005_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_006_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_007_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_008_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_009_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_010_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_011_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_012_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_013_C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B01_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B03_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_B04_Contract_NPC_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_003_000_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L04_001_011_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L04_003_010_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_002_S00_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_002_S08_1_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L03_000_S02_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_004_S04_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_003_S07_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_003_S08_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L03_000_S06_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_L10_012_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_L10_013_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_L10_014_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CC_Adventure_L02_003_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L04_001_011_2_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_L04_003_010_2_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_002_000_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_GD_002_S08_2_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_B01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_B02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L13_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_L10_014_001_0_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_L10_TowerOfGreed_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_DrakeIce_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_MandragoraIce_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeIceHunter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeIceClaw_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeIceBlunt_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_LycanthropeIceAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TaurkButcher_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TaurkChaser_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TaurkFighter_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_TaurkBerserker_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_SideEpisode_S2_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Manor_L13_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_S2_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_L04_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_L04_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_L04_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_WD_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_WD_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_Entrance_WD_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_GD_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_GD_C09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_L04_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_L04_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_L04_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_WD_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_WD_C02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_WD_C03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Dungeon_WD_C04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_B01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_B01_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_B02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_FI_B03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A10_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_A11_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_GD_B05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_S2_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_S2_003_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_S2_004_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_S2_005_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_Raid_Intermission_001_LinkText": {
+          "MetaInfo": ""
+        },
+        "CCG_Adventure_Raid_Intermission_002_LinkText": {
+          "MetaInfo": ""
+        },
+        "Race_Nix_BlackPirateAssassin_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_NEW_CHAPTER_08_RECORD_01_LinkText": {
+          "MetaInfo": ""
+        },
+        "MEMORIAL_NEW_CHAPTER_08_RECORD_02_LinkText": {
+          "MetaInfo": ""
+        },
+        "Adventure_L03_003_S04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_L04_B01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_SD_001_C01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A01_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A02_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A03_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A04_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A05_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A06_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A07_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A08_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_A09_LinkText": {
+          "MetaInfo": ""
+        },
+        "WM_Region_WD_F01_LinkText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

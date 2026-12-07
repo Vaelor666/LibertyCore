@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="953361312" id="CP_SW2_ORC_003" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="브로니 배틀러 베헤모그" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="953164761" id="SkillSet_CP_SW2_ORC_003_Passive_Polymorph" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="true" description="변신 패시브 스킬1" unlock_condition="kPolymorphLevel" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="1레벨">
+        <presets>
+          <preset guid="953230396">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_ORC_003_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_ORC_003_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

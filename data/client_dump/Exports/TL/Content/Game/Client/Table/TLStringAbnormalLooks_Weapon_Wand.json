@@ -1,0 +1,52 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_Weapon_Wand",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_Weapon_Wand",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_Weapon_Wand",
+      "KeysToEntries": {
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_Boss_T2_WA_04_UIName": "킹 칸자이진의 진혼",
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_Boss_T2_WA_04_RankDescription_ValueIndex0": "받는 피해 $[WP_Item_Boss_T2_WA_04.tooltip1]%\r\n받는 스킬 회복량 $[WP_Item_Boss_T2_WA_04_SkillHealTaken.tooltip1]% 증가",
+        "abn_WP_Item_Boss_T2_WA_01_Buff_Heal_RankDescription_ValueIndex0": "생명력 회복",
+        "abn_WP_WA_GR_Decay_trait1_Mastery_RankDescription_ValueIndex0": "스킬 피해 증폭 +$[WA_Decay_SkillPower_trait1.tooltip1]\r\n대상을 관통하여 지나갈 수 있습니다.",
+        "abn_WP_WA_GR_Decay_trait1_Mastery_Shield_RankDescription_ValueIndex0": "생명력 보호막",
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_ArcBoss_T2_WA_01_UIName": "자이언트 브룩의 가호",
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_ArcBoss_T2_WA_01_Immune_RankDescription_ValueIndex0": "기절/석화/속박/침묵/수면 면역",
+        "abn_WP_WA_LinkLaser_RankDescription_ValueIndex0": "지속 피해",
+        "abn_WP_WA_Sleep_Slow_Aura_debuff_RankDescription_ValueIndex0": "이동 속도 및 공격 속도 -$[WA_Sleep_Slow_BothSpeedDown.tooltip1]%"
+      },
+      "KeysToMetaData": {
+        "abn_WP_WA_Sleep_Slow_Aura_debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_LinkLaser_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_ArcBoss_T2_WA_01_Immune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_ArcBoss_T2_WA_01_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_Decay_trait1_Mastery_Shield_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_Decay_trait1_Mastery_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Boss_T2_WA_01_Buff_Heal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_Boss_T2_WA_04_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_WA_GR_S_MagicShield_WP_Item_Boss_T2_WA_04_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

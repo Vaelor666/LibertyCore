@@ -1,0 +1,345 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringContents_Party",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringContents_Party",
+    "StringTable": {
+      "TableNamespace": "TLStringContents",
+      "KeysToEntries": {
+        "TEXT_RES_PARTY_DUNGEON_001_DESC": "실레우스는 고대 지하 무덤을 자신만의 실험실인 ‘실레우스의 심연'으로 만들었다. 불사의 존재와 마물이 득실대는 이곳은 미로처럼 복잡해서 실레우스 자신도 길을 잃지 않기 위해 하수인 헬리버를 만들어 길잡이 역할을 하도록 했다. 그는 실레우스에게 충성하며 길을 안내하지만 침입자들은 죽음과 파멸로 인도한다.",
+        "TEXT_RES_PARTY_DUNGEON_001_TITLE": "^<imgf=Tex_MarkUp_Party_2>악령의 심연",
+        "TEXT_RES_PARTY_DUNGEON_002_DESC": "고서에 따르면 벨루아탄은 들판을 떠도는 사자 한 마리에게서 자신의 모습을 보게 되었고, 그 사자에게 실라베스의 별 조각을 주입하여 키마 킹으로 만들었다고 한다. 키마 킹은 마치 실라베스 교단처럼 뒤틀린 욕망과 혼란을 지닌 고독한 존재였으며, 그것이 외형에도 드러나 지금과 같은 기괴한 키메라의 형태가 되었다.",
+        "TEXT_RES_PARTY_DUNGEON_002_TITLE": "^<imgf=Tex_MarkUp_Party_2>포효의 사원",
+        "TEXT_RES_PARTY_DUNGEON_003_DESC": "실라베스 교단의 마법사 스컬투스는 별 조각의 힘을 여왕개미에게 주입했다. 여왕개미가 점점 거대한 금빛의 마수로 변해가자 그는 조용히 속삭였다. \"너는 땅속의 지배자가 될 것이다.\" 이후 지하 세계의 군주가 된 라퀴네는 마력으로 자신만의 숨겨진 공간을 만들어 냈다.",
+        "TEXT_RES_PARTY_DUNGEON_003_TITLE": "^<imgf=Tex_MarkUp_Party_2>절망의 지하 동굴",
+        "TEXT_RES_PARTY_DUNGEON_004_DESC": "아키움 군단은 실레우스의 심연에 가득한 어둠의 힘을 사용하기 위해 부대들을 파견했지만 번번이 실패했다. 바로 심연 가득한 마물과 복잡한 미로 때문이었다. 헬리버의 존재를 알게 된 아키움 군단은 그를 제압해 심연을 장악하려는 계획을 세웠고 결국 헬리버를 석관에 가두는 데 성공했다. 하지만 수년 뒤 석관을 파괴하고 나온 것은 오히려 한층 강해진 악령의 모습이었다. 유일하게 생존한 아키움 어둠술사는 그 악령을 카르닉스라고 불렀다.",
+        "TEXT_RES_PARTY_DUNGEON_004_TITLE": "사신의 심연",
+        "TEXT_RES_PARTY_DUNGEON_005_DESC": "강력한 괴수를 만들려던 실라베스 교단의 장로 아즈라엘은 진척 없는 연구를 중단하고 사원 지하 감옥을 봉인했다. 버려진 감옥에서는 남은 괴수들끼리 살육하고 잡아먹는 아수라장이 벌어졌지만, 키마 킹이 홀로 모든 혼란을 단숨에 정리했다. 어느 어둠술사의 기록에 따르면 키마 킹이 아주 많은 마력을 흡수하게 되면 키마 렉스라는 더 강력한 존재로 성장할 수 있다고 한다. ",
+        "TEXT_RES_PARTY_DUNGEON_005_TITLE": "살육의 사원",
+        "TEXT_RES_PARTY_DUNGEON_006_DESC": "별 조각의 힘과 어둠의 마법으로 만들어진 여왕개미는 자신의 왕국을 지키려는 강한 본능으로 침입자들을 절대 살려두지 않았다. 금단의 영역에 들어온 자들을 무자비하게 잡아먹고, 더 강한 마력을 갖게 된 라퀴네는 레퀴루스라는 상급 개체로 진화하게 되었다.",
+        "TEXT_RES_PARTY_DUNGEON_006_TITLE": "파멸의 지하 동굴",
+        "TEXT_RES_PARTY_DUNGEON_007_DESC": "아즈라엘과 추종자들은 빛의 정령을 납치해서 어둠의 의식을 강행했고 결국 어둠의 정령으로 부활시켰다. 어둠의 정령은 그곳에 속박된 채로 자신에게 다가오는 모든 것들을 파괴하며 살기를 내뿜었다. 사람들은 고대 전설 속에 등장하는 어둠의 정령 이름을 따서, 그를 '샤이칼'이라고 불렀다.",
+        "TEXT_RES_PARTY_DUNGEON_007_TITLE": "저주받은 황무지",
+        "TEXT_RES_PARTY_DUNGEON_008_DESC": "흑마법으로 만들어진 거대 오크 킹 베르테는 제대로 통제가 되지 않아 병기로서 결점이 있었다. 이에 아키움은 제대로 통제하여 사용할 수 있는 병기를 만들어 내길 요구했다. 투아렌은 킹 베르테를 만들어 냈던 실험 결과를 토대로 다시 실험을 거듭한 끝에 더 발전된 형태의 병기를 만들어 내는 데 성공했다. 그렇게 만들어진 마그나두크는 킹 베르테보다 광폭함이 줄었지만 더욱 응축된 어둠의 힘을 사용하는 훨씬 위험하고 강력한 존재가 되었다.",
+        "TEXT_RES_PARTY_DUNGEON_008_TITLE": "도살자의 협곡",
+        "TEXT_RES_PARTY_DUNGEON_009_DESC": "리자드 섬의 부족장 더블키는 랩틸리언의 재생 능력과 주술의 힘까지 갖고 있어 웬만한 치명상에도 죽지 않는다. 엘프 마법사였던 그는 마법 실험 중 사고에 의해 랩틸리언이 되었고, 리자드 섬에 들어온 후 원래의 모습으로 돌아가기 위해 사람들을 잡아 실험 재료로 사용하고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_009_TITLE": "폭군의 섬",
+        "TEXT_RES_PARTY_DUNGEON_010_DESC": "아키움 군단은 저항군을 무너뜨릴 핵심 정보를 얻기 위해 실라베스 교단과 협력해 암흑 납골당 안에 포로 고문실을 만들었다. 이곳에 파견된 아키움 군단의 최고 고문 기술자, 칼리그라스는 늘 어두운 가면 뒤에 얼굴을 숨기고 있다. 그 섬뜩한 가면 너머에는 잔혹한 살인과 끔찍한 비명에 쾌락을 느끼는 뒤틀린 욕망이 숨겨져 있다.",
+        "TEXT_RES_PARTY_DUNGEON_010_TITLE": "비명의 고문실",
+        "TEXT_RES_PARTY_DUNGEON_011_DESC": "가이탄은 고블린을 천대하는 인간들에게 복수하기 위해 다크엘프 슬레이의 도움을 받아 한계를 뛰어넘는 힘을 얻었다. 강력해진 가이탄은 인간들과 큰 전쟁을 벌였는데, 이때 죽은 인간들의 피가 바다에 흘러 들어 섬 주변에는 한동안 붉은 파도가 넘실거렸다. 가이탄은 이날을 기려 자신들을 핏빛 파도 부족이라 칭하고, 남은 인간들을 섬멸하며 세력을 거듭 확장했다. 이제 붉은 고블린의 왕은 고블린 부족의 통합을 이룩하고 나아가 세계를 손에 넣겠다는 커다란 야망에 불타고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_011_TITLE": "핏빛 분노의 섬",
+        "TEXT_RES_PARTY_DUNGEON_012_DESC": "엘프 마법사였던 더블키는 본래 모습으로 돌아가기 위해 악랄한 마법 실험을 자행했고, 드디어 강력한 마법 술식을 몸에 새겨 원했던 힘을 갖게 되었다. 그러나 잔혹한 살육으로 얻은 힘은 결국 더블키의 이성을 갉아먹고 말았다. 그리하여 엘프로 돌아가려는 본래 목적을 잊은 그는 광기에 사로잡혀 오로지 강한 힘에만 집착하는 무자비한 폭군 케르타키가 되었다.",
+        "TEXT_RES_PARTY_DUNGEON_012_TITLE": "공포의 섬",
+        "TEXT_RES_PARTY_DUNGEON_013_DESC": "어둠의 정령은 마계의 존재를 끌어들였고, 마계에서 온 마물들은 샤이칼의 의지에 따라 인간들을 무참히 살육했다. 샤이칼을 이용해 전쟁을 벌이려던 아즈라엘은 그의 정신을 지배하기 위해 다시 한번 강력한 흑마법을 시전했다. 하지만 샤이칼은 아즈라엘의 공격을 온전히 흡수하며 더 짙은 어둠의 힘으로 만들어 버렸다. 결국 샤이칼은 범접할 수 없는 강력한 존재, 샤카룩스로 진화했고 아즈라엘은 그를 포기할 수밖에 없었다.",
+        "TEXT_RES_PARTY_DUNGEON_013_TITLE": "공허의 황무지",
+        "TEXT_RES_PARTY_DUNGEON_014_DESC": "마그나두크를 확인한 아키움은 매우 흡족해했다. 하지만 정작 투아렌은 자신이 만든 병기가 어디까지 강해질 수 있는지 더 시험해 보고 싶었다. 이에 그는 마그나두크가 파괴될 가능성을 감수하고서 다시 한번 실험을 진행했다. 그는 모든 예비용 실험체들의 힘을 추출한 후 마그나두크에게 주입했다. 육체의 한계를 넘어서는 강력한 힘을 주입받은 마그나두크는 고통에 몸부림치다 쓰러졌고, 잠시 후 더 강력한 존재인 투르카로 부활했다.",
+        "TEXT_RES_PARTY_DUNGEON_014_TITLE": "학살자의 협곡",
+        "TEXT_RES_PARTY_DUNGEON_015_DESC": "인간에게 모든 것을 잃은 오우거는 깊은 숲에 자신의 왕국을 만들었다. 그는 과거 한 엘프에 의해 강화된 지능과 신체로 동족들을 끌어모아 인간들과의 전쟁을 선포했다. 숲에 발을 들인 사람들이 죽어나가자, 오우거를 처치하기 위한 토벌대가 꾸려졌으나 그들 역시 참혹한 시신으로 발견되었다. 사람들은 그 오우거의 왕을 가리켜 킹 칸자이진이라 불렀다.",
+        "TEXT_RES_PARTY_DUNGEON_015_TITLE": "원한의 숲",
+        "TEXT_RES_PARTY_DUNGEON_016_DESC": "베르칸트 대저택에는 특별한 비밀 공간이 숨겨져 있다. 이 공간은 대저택을 건축한 설계자가 마법을 이용해 만든 공간인데 이후 각 영주들의 필요에 따라 감옥, 실내 정원, 알현실이 그 곳에 증축되었다. 베르칸트 대저택의 주인이자 가시꽃 기사단의 총사령관 리무니는 목화술 저주로 괴물이 된 노온을 풀어주었고 그 대가로 목화술의 강력한 힘을 얻게 되었다. 하지만 리무니와 가시꽃 전사들은 그 힘에 담긴 저주에 의해 인간성을 상실한 괴인이 되어버렸다.",
+        "TEXT_RES_PARTY_DUNGEON_016_TITLE": "비극의 대저택",
+        "TEXT_RES_PARTY_DUNGEON_017_DESC": "실라베스 교단의 대장로 스컬투스는 충성심 높은 신도들에게 최면을 건 후 예배의식으로 위장한 끔찍한 악마 소환식을 비밀리에 진행했다. 스컬투스는 그들을 제물로 바치고 공포의 악마 그라이아이를 소환했지만 그의 힘을 통제하지 못해 지하 공간에 봉인하고 말았다. 그라이아이는 인간들의 공포로부터 흡수한 힘으로 봉인을 파괴하기 위해 하수인들로 하여금 계속 인간 제물을 바치도록 조종하고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_017_TITLE": "광기의 예배당",
+        "TEXT_RES_PARTY_DUNGEON_018_DESC": "크림슨의 하수인들에게 납치되어 목화술의 실험체가 된 노온 베르칸트는 간수들이 방심한 틈을 타 가까스로 크림슨 저택의 실험실에서 탈출했지만, 결국 목화술의 저주에 완전히 잠식되어 살기 가득한 변종 괴물이 되고 말았다. 그녀는 깊은 원한 만큼 강력한 마력을 갖게 되었고 외부와 차단된 자신만의 정원을 만들어 은둔하고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_018_TITLE": "잔혹한 마녀의 정원",
+        "TEXT_RES_PARTY_DUNGEON_019_DESC": "대대로 암살을 가업으로 이어 온 크림슨 가문의 가주, 카이저 크림슨은 철저하고 무자비한 암살자였다. 그는 살상 임무에 사용할 강력한 생물 병기를 개발하기 위해 수없이 많은 민간인들을 납치하여 실험체로 사용하였다. 하지만 누군가 실험실을 개방해 갇혀 있던 생물 병기들이 쏟아져 나왔고 저택에 있던 사람들은 대부분 죽었다. 하지만 카이저는 그 속에서 생물 병기들에 감염된 채 살아남아 괴력을 가진 마물이 되었다고 전해진다.",
+        "TEXT_RES_PARTY_DUNGEON_019_TITLE": "암살자의 실험실",
+        "TEXT_RES_PARTY_DUNGEON_020_DESC": "호박 대왕 잭 펌킨은 솔리시움 최고의 호박밭을 빼앗아 독차지하기 위해, 수많은 함정을 파고 무서운 파수꾼들을 세워 지키고 있다. 호박 축제를 맞이한 모험가들은 최고의 호박을 되찾으려 악몽처럼 스산한 호박밭으로 모여들고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_020_TITLE": "악몽의 호박밭",
+        "TEXT_RES_PARTY_DUNGEON_021_DESC": "베네룩스의 교수였던 벨렌트라는 칼란시아의 압도적인 마력에 매료되어 그녀를 선망하게 되었다. 벨렌트라의 광기 어린 집착은 스스로를 끔찍한 모습으로 개조시켰고, 잘려나간 자신의 팔 대신 칼란시아의 왼팔을 이식하여 별 조각의 강력한 힘을 손에 넣기에 이르렀다. 벨렌트라는 칼란시아의 염원을 이루어주기 위해, 지금도 자신만의 밀실에서 레빌을 부활시킬 금단의 주술을 시험하고 있다.",
+        "TEXT_RES_PARTY_DUNGEON_021_TITLE": "뒤틀린 집착의 밀실",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_001_TITLE": "20 | 악령의 심연",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_002_TITLE": "30 | 포효의 사원",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_003_TITLE": "40 | 절망의 지하 동굴",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_004_TITLE": "50 | 사신의 심연",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_005_TITLE": "50 | 살육의 사원",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_006_TITLE": "50 | 파멸의 지하 동굴",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_007_TITLE": "50 | 저주받은 황무지",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_008_TITLE": "50 | 도살자의 협곡",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_009_TITLE": "50 | 폭군의 섬",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_010_TITLE": "50 | 비명의 고문실",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_011_TITLE": "50 | 핏빛 분노의 섬",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_012_TITLE": "50 | 공포의 섬",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_013_TITLE": "50 | 공허의 황무지",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_014_TITLE": "50 | 학살자의 협곡",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_015_TITLE": "55 | 원한의 숲",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_016_TITLE": "55 | 비극의 대저택",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_017_TITLE": "55 | 광기의 예배당",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_018_TITLE": "55 | 잔혹한 마녀의 정원",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_019_TITLE": "55 | 암살자의 실험실",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_020_TITLE": "55 | 악몽의 호박밭",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_021_TITLE": "55 | 뒤틀린 집착의 밀실",
+        "TEXT_RES_MSG_PARTY_KICK_FAIL_DUNGEON": "보스와 전투가 진행 중일 때에는 추방할 수 없습니다.",
+        "TEXT_MSG_PARTY_RECTUITMENT_DELETE_CARNIVAL_END": "이벤트가 종료되어 파티 게시판에 게시한 {0} 모집글이 삭제되었습니다.",
+        "TEXT_MSG_PARTY_MATCH_CANCLE_CARNIVAL_END": "이벤트가 종료되어 진행 중인 {0} 파티 매칭이 취소되었습니다.",
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_01": "도전 차원진 S1",
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_02": "도전 차원진 S2",
+        "PDG_MATCH_RANDOM_TIER_3_TITLE": "무작위 영웅",
+        "PDG_MATCH_RANDOM_TIER_2_TITLE": "무작위 정예",
+        "PDG_MATCH_RANDOM_TIER_1_TITLE": "무작위 실전",
+        "TEXT_MSG_CPD_GAUGE_MAX_MSG": "처치 진행도가 최대가 되어, 보스로 가는 길이 열렸습니다.",
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_03": "도전 차원진 S3",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_022_TITLE": "55 | 타락의 심연",
+        "PDG_MATCH_RANDOM_TIER_4_TITLE": "무작위 초월",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_023_TITLE": "55 | 거상의 궁전",
+        "TEXT_RES_PARTY_DUNGEON_023_TITLE": "거상의 궁전",
+        "TEXT_RES_PARTY_DUNGEON_023_DESC": "실라베스 교단의 사령술로 되살아난 고대의 코끼리 마수 네르자툼은 자신을 부활시킨 주술사들의 사령술을 역이용해 그들을 몰살시킨 무자비한 존재이다. 실라베스의 주술사 나마르크는 네르자툼의 압도적인 힘과 지력에 굴복하여 교단을 배신하고, 이 고대 마수에게 복종하게 되었다. 끝없는 살상과 파괴를 일삼는 포악한 네르자툼과 마주하는 순간, 산 자와 죽은 자의 경계는 무의미해진다.",
+        "TEXT_RES_PARTY_DUNGEON_022_TITLE": "타락의 심연",
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_04": "도전 차원진 S4",
+        "TEXT_RES_PARTY_DUNGEON_022_DESC": "루시엔은 광기의 마법사 실레우스가 '빛의 구원자'라는 숭고한 이상을 철저히 왜곡하여 창조한 존재다. 그는 모든 인간을 구원받아야 할 죄인으로 규정하며, 살육을 통한 정화만이 자신의 신성한 의무라고 믿는다. 실레우스는 이미 어둠의 사신 핼리버를 창조한 이후였다. 루시엔의 탄생은 선한 마법조차 얼마나 쉽게 타락할 수 있는지를 증명하려는 실레우스의 냉소적인 실험이었다. 빛과 어둠, 구원과 파멸이라는 상반된 본질 때문에 두 존재는 서로 충돌할 수밖에 없었다. 이에 루시엔은 핼리버와 분리된 별도의 심연 차원에 봉인되었고, 그곳에서 속죄와 정화를 외치며 끝없는 학살을 이어가고 있다.",
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_05": "도전 차원진 S5",
+        "TEXT_RES_PARTY_DUNGEON_BOARD_025_TITLE": "55 | 영속의 지하 동굴"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_PARTY_DUNGEON_009_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_010_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_010_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_011_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_011_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_012_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_012_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_013_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_013_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_014_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_014_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_015_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_015_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_016_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_016_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_017_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_017_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_018_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_018_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_019_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_019_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_020_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_020_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_021_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_021_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_001_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_002_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_003_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_004_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_005_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_006_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_007_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_008_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_009_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_010_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_011_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_012_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_013_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_014_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_015_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_016_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_017_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_018_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_019_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_020_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_021_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_FAIL_DUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PARTY_RECTUITMENT_DELETE_CARNIVAL_END": {
+          "MetaInfo": "0:던전 이름"
+        },
+        "TEXT_MSG_PARTY_MATCH_CANCLE_CARNIVAL_END": {
+          "MetaInfo": "0: 던전 이름"
+        },
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_02": {
+          "MetaInfo": ""
+        },
+        "PDG_MATCH_RANDOM_TIER_3_TITLE": {
+          "MetaInfo": ""
+        },
+        "PDG_MATCH_RANDOM_TIER_2_TITLE": {
+          "MetaInfo": ""
+        },
+        "PDG_MATCH_RANDOM_TIER_1_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CPD_GAUGE_MAX_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_022_TITLE": {
+          "MetaInfo": ""
+        },
+        "PDG_MATCH_RANDOM_TIER_4_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_BOARD_023_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_023_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_023_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_022_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_022_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHALLENGEPARTYDUNGEONSEASON_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_009_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_008_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_008_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_007_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_007_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_006_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_006_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_005_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_005_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_004_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_004_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_003_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_003_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_002_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_002_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_001_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_PARTY_DUNGEON_001_DESC": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

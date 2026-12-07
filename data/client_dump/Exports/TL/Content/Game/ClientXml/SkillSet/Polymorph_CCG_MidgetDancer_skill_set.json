@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="963735608" id="Polymorph_CCG_MidgetDancer_skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="963801295" id="SkillSet_Polymorph_MidgetDancer_DanceA" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="Dance A">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="963866915">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_MidgetDancer_DanceA" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="963747924" id="SkillSet_Polymorph_MidgetDancer_DanceB" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="Dance B">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="963813460">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_MidgetDancer_DanceB" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="963878998" id="SkillSet_Polymorph_MidgetDancer_DanceC" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="Dance C">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="963944534">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_MidgetDancer_DanceC" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="964010071" id="SkillSet_Polymorph_MidgetDancer_DanceD" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="Dance D">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="964075607">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_MidgetDancer_DanceD" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

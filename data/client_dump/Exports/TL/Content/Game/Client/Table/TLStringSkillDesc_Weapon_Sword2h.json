@@ -1,0 +1,1773 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Sword2h",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Sword2h",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_04": "$[SW2_LongBuff_04_Duration.tooltip1]분 동안 근거리 회피가 $[SW2_LongBuff_02_MeleeEvasionUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_03": "$[SW2_LongBuff_03_Duration.tooltip1]분 동안 대형 대상 기본 피해가 $[SW2_LongBuff_03_AttackUp_Large_minMax.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_01": "$[SW2_LongBuff_01_Duration.tooltip1]분 동안 스킬 피해 증폭이 $[SW2_LongBuff_04_SkillAmplificationUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_02": "$[SW2_LongBuff_02_Duration.tooltip1]분 동안 최대 생명력이 $[SW2_LongBuff_02_HpMaxUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_CurrentHpBuff": "현재 생명력 ^<c=@SkillTooltipChange>100^</c> 당 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_01_StatUp_by_Hp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunTargetCritical": "^<c=@SkillTooltipAbnormal>기절^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 상태인 대상에게 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_02_CriticalChanceUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana": "대상에게 스킬로 피해를 입힐 때마다 마나를 ^<c=@SkillTooltipChange>$[SW2_Passive_03_GainMana.tooltip1]^</c> 만큼 회복합니다. 지속 피해는 효과가 적용되지 않습니다.",
+        "TEXT_SKILL_DESC_SW2_S_CrashSucceedBuff": "적을 충돌시킬 때 마다 현재 적용된 모든 재사용 시간이 $[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]% 감소합니다. 최대 5번의 충돌까지 적용 됩니다.",
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_04": "근거리 회피가 $[SW2_LongBuff_02_MeleeEvasionUp.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_03": "대형 대상 기본 피해가 $[SW2_LongBuff_03_AttackUp_Large_minMax.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_01": "스킬 피해 증폭이 $[SW2_LongBuff_04_SkillAmplificationUp.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_02": "최대 생명력이 $[SW2_LongBuff_02_HpMaxUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MainAttack": "$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_MainAttack": "$[SW2_MainAttack_DD_Last.tooltip1]% + $[SW2_MainAttack_DD_Last.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_AttackSpeedUpBuff": "$[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_AttackSpeedUpBuff_Special": "$[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunAttack": "$[SW2_StunAttack_Stun_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunAttack_Special": "$[SW2_StunAttack_Stun_Rate_PvP.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_DashAttack": "$[SW2_DashAttack_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SpinAttack": "$[SW2_SpinAttack_DD.tooltip1]% + $[SW2_SpinAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SpinAttack_Special": "$[SW2_SpinAttack_DD.tooltip1]% + $[SW2_SpinAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_PushAttack": "$[SW2_PushAttack_DD.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff": "$[SW2_ShieldBuff_Absorption_MaxHPUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff_Special": "$[SW2_ShieldBuff_Absorption_ChangeRate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_04": "$[SW2_LongBuff_02_MeleeEvasionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_03": "$[SW2_LongBuff_03_AttackUp_Large_minMax.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_01": "$[SW2_LongBuff_04_SkillAmplificationUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_02": "$[SW2_LongBuff_02_HpMaxUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_CurrentHpBuff": "$[SW2_Passive_01_StatUp_by_Hp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunTargetCritical": "$[SW2_Passive_02_CriticalChanceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SkillSucceedRewardMana": "$[SW2_Passive_03_GainMana.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_CrashSucceedBuff": "$[SW2_Passive_04_GainMana_by_AttackStunned.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW2_S_AttackSpeedUpBuff": "공격 속도가 $[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunMaster": "기절 대상을 공격 시 마나를 $[SW2_Passive_04_GainMana_by_AttackStunned.tooltip1] 만큼 회복합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SkillMaster": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 $[SW2_Passive_03_Duration.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_03_MoveSpeedUp_by_MoveSkill.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[SW2_CounterAttack_DD.tooltip1]% + $[SW2_CounterAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipAbnormal>기절, 속박, 수면^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 대상에게는 피해량이 $[SW2_CounterAttack_DD_to_Stun_Tooltip.tooltip1]% 증폭합니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_CounterAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_CounterAttack": "$[SW2_CounterAttack_DD.tooltip1]% + $[SW2_CounterAttack_DD.tooltip2]",
+        "TEXT_ABNORMAL_DEC_SW2_S_SkillMaster": "이동 속도 +$[SW2_Passive_03_MoveSpeedUp_by_MoveSkill.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff_2": "$[SW2_ShieldBuff_Absorption_HPRegen.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW2_CounterAttack": "$[SW2_CounterAttack_DD_Boss.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW2_S_MainAttack": "공격 속도 -$[SW2_MainAttack_Special_AttackSpeedDown.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW2_StunAttack": "행동 불가",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_MainAttack": "양손검을 최대 3번 휘둘러 대상에게 각각 기본 피해의 $[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2] 만큼 피해를 줍니다. 주위에 대상이 다수일 경우 각각 1회씩 휘둘러 피해를 줍니다. $[SW2_MainAttack_Special_Rate.tooltip1]% 확률로 $[SW2_MainAttack_Special_AttackSpeedDown_Duration.tooltip1]초간 대상의 공격 속도를 $[SW2_MainAttack_Special_AttackSpeedDown.tooltip1]% 감소시킵니다. (임시. 1인 대상에게 3회 타격합니다)",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_AttackSpeedUpBuff": "$[SW2_AttackSpeedUpBuff_Duration.tooltip1]초 동안 공격 속도가 $[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]% 증가합니다. 기본 공격 시 추가 피해량이 $[SW2_AttackSpeedUpBuff_Special_AttackPenetrationUp.tooltip1] 증가합니다. (최대 5중첩)",
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_AttackSpeedUpBuff": "$[SW2_AttackSpeedUpBuff_Duration.tooltip1]초 동안 공격 속도가 $[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]% 증가합니다. 기본 공격 시 추가 피해량이 $[SW2_AttackSpeedUpBuff_Special_AttackPenetrationUp.tooltip1] 증가합니다. (최대 5중첩) 기본 공격 성공 시 지속 시간이 $[SW2_AttackSpeedUpBuff_Duration_Speacial_Add.tooltip1]초 증가합니다. (최대 30번 적용)",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_DashAttack": "대상을 향해 빠르게 돌진한 뒤 그 탄력으로 양손검을 찔러 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다. 충전 스킬로 변경되어 최대 2회까지 충전됩니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_CurrentHpBuff": "현재 생명력 ^<c=@SkillTooltipChange>100^</c> 당 근거리 명중이 ^<c=@SkillTooltipChange>$[SW2_Passive_01_StatUp_by_Hp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_StunTargetCritical": "^<c=@SkillTooltipAbnormal>기절^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 상태인 대상에게 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_02_CriticalChanceUp.tooltip1]^</c> 증가하며, 근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_02_Special_DoubleAttackUp.tooltip1]^</c> 증가합니다. 후방에서 양손검으로 공격 적중 시 대상이 $[SW2_Passive_02_Shock_Chance.tooltip1]% 확률로 $[SW2_Passive_02_Shock_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다.",
+        "TEXT_SKILL_DESC_WP_SW2_S_SkillMaster": "위치를 이동하는 스킬 사용 시 발걸음이 보다 과감해져 이동 속도가 $[SW2_Passive_03_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_03_MoveSpeedUp_by_MoveSkill.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION1_WP_SW2_S_SkillMaster": "내 위치를 이동하는 스킬 사용 후 $[SW2_Passive_03_Duration.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_03_MoveSpeedUp_by_MoveSkill.tooltip1]%^</c> 증가합니다. 위치를 이동하는 스킬로 피해를 입히면 대상의 이동 속도를 ^<c=@SkillTooltipChange>$[SW2_Passive_03_MoveSpeedDown_Rate.tooltip1]%^</c> 확률로 $[SW2_Passive_03_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>$[SW2_Passive_03_MoveSpeedDown_by_MoveSkill.tooltip1]%^</c> 감소 시키는 쇠약 효과를 적용합니다.",
+        "TEXT_SKILL_DESC_WP_SW2_S_StunMaster": "기절 대상을 공격 시 마나를 $[SW2_Passive_04_GainMana_by_AttackStunned.tooltip1] 만큼 회복합니다.",
+        "TEXT_SKILL_DESC_OPTION1_WP_SW2_S_StunMaster": "기절 대상을 공격 시 마나를 $[SW2_Passive_04_GainMana_by_AttackStunned.tooltip1] 만큼 회복합니다. 기절 대상 공격 시 생명력을 $[SW2_Passive_04_Special_GainLife_by_AttackStunned.tooltip1] 회복합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_MainAttack": "연속 공격 횟수가 4회로 증가",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_MainAttack": "피해 30% 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_AttackSpeedUpBuff": "기본 공격 시 추가 피해량이 $[SW2_AttackSpeedUpBuff_Special_AttackPenetrationUp.tooltip1] 증가합니다. (최대 5중첩)",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_AttackSpeedUpBuff": "기본 공격 성공 시 지속 시간이 $[SW2_AttackSpeedUpBuff_Duration_Speacial_Add.tooltip1]초 증가합니다. (최대 30번 적용)",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunAttack": "기절 시간이 $[SW2_StunAttack_Stun_Duration_tooltip.tooltip1]초로 증가",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_StunAttack": "충격 시간이 $[SW2_StunAttack_Stun_Duration_tooltip.tooltip2]초 추가 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_DashAttack": "거리에 비례해 피해 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_CounterAttack": "피해가 기본 피해의 $[SW2_CounterAttack_DD_Tooltip.tooltip1]% 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_ShieldBuff": "나와 파티원의 공격 속도 $[SW2_ShieldBuff_Absorption_AttackSpeed.tooltip1]% 증가 효과 추가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_CurrentHpBuff": "현재 생명력 100 당 기절 적중이 $[SW2_Passive_01_Special_StatUp_by_Hp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunTargetCritical": "기절 또는 충격 대상에게 근거리, 원거리, 마법 치명타 $[SW2_Passive_02_Special_DoubleAttackUp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_StunTargetCritical": "기절 대상에게 근거리, 원거리, 마법 강타 적중이 $[SW2_Passive_02_Special_DoubleAttackUp.tooltip2]으로 증가",
+        "TEXT_SKILL_AWAKEN_1_WP_SW2_S_SkillMaster": "공격 속도가 $[SW2_Passive_03_Special_AttackSpeedUp_by_MoveSkill.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_SW2_S_StunMaster": "기절 대상 공격 시 생명력을 $[SW2_Passive_04_Special_GainLife_by_AttackStunned.tooltip1] 회복합니다.",
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_StunTargetCritical": "^<c=@SkillTooltipAbnormal>기절^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 상태인 대상에게 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_02_CriticalChanceUp.tooltip1]^</c> 증가하며, 근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_02_Special_DoubleAttackUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_TauntBuff_Attack": "$[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ArmorUp": "$[SW_ArmorUp_ArmorClassUp.tooltip1]% 당 1",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_BlockSuccecsToleranceUp": "$[SW_BlockSuccecsToleranceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_RegenUpFromLowHp": "$[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]%",
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp": "최대 생명력이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_MaxHP.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_MaxHPUp": "생명력 재생이 $[SW2_MaxHPUp_HPRegen.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MaxHPUp": "$[SW2_MaxHPUp_MaxHP.tooltip1]",
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl": "죽음에 달하는 피해를 받으면 궁극의 생존기가 발동해 생명력을 ^<c=@SkillTooltipChange>$[SW2_HPLimitControl_HPUp.tooltip1]%^</c> 만큼 회복하고 $[SW2_HPLimitControl_DamageImmune_Duration.tooltip1]초 동안 무적 상태가 되고 발동 확률이 0% 로 초기화 됩니다. 10분 마다 $[SW2_HPLimitControl_Add_Rate.tooltip1]% 만큼 발동 확률이 최대 100% 까지 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_HPLimitControl": "$[SW2_HPLimitControl_HPUp.tooltip1]%",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_SkillMaster": "대상의 이동 속도가 $[SW2_Passive_03_MoveSpeedDown_by_MoveSkill.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_SkillMaster": "위치를 이동하는 스킬로 대상을 공격 성공 시 위치를 이동하는 스킬의 재사용 시간이 $[SW2_Passive_03_Special_CoolDown_To_MoveSkill.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SkillMaster": "$[SW2_Passive_03_MoveSpeedUp_by_MoveSkill.tooltip1]%",
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost": "반경 5m 내에 ^<c=@SkillTooltipChange>3명^</c> 이상의 적이 있으면 스킬의 피해 증폭이 ^<c=@SkillTooltipChange>$[SW2_Passive_StunSuccecsDamageBoost.tooltip1]^</c> 만큼 증가합니다.\r\n대상에게 양손검으로 충격 적용 시에도 3초 동안 동일한 효과를 받습니다. ",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_StunSuccecsDamageBoost": "중첩 당 모든 방어가 1 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack": "대상에게 뛰어 오른 후 양손검을 내려치며 ^<c=@SkillTooltipChange>3m^</c> 이내의 대상 모두에게 ^<c=@SkillTooltipChange>$[SW2_LeapAttack_DD.tooltip1]% + $[SW2_LeapAttack_DD.tooltip2]^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%^</c> 확률로 $[SW2_LeapAttack_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_LeapAttack": "피해를 주는 범위가 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_GlobalCoolDownBuff": "$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ManaRengeUp": "$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_ManaRengeUp": "$[WP_ST_S_ManaRengeUp_CostRegenUp_Wet.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MaxManaUp": "$[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_KillByResistanceSkill": "$[WP_ST_S_BurnDamageUp_DD.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_KillByResistanceSkill": "$[WP_ST_S_KillByResistanceSkill_CostRegenUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SilenceToleranceBuff": "$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_RangeBuff": "$[WP_ST_S_RangeBuff_RangeUp.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_MaxHPUp": "생명력 재생 $[SW2_MaxHPUp_HPRegen.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SkillMaster": "내 위치를 이동하는 스킬로 피해를 입히면 대상의 이동 속도를 ^<c=@SkillTooltipChange>$[SW2_Passive_03_MoveSpeedDown_Rate.tooltip1]%^</c> 확률로 $[SW2_Passive_03_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>$[SW2_Passive_03_MoveSpeedDown_by_MoveSkill.tooltip1]%^</c> 감소 시키는 쇠약 효과를 적용",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_SkillMaster": "위치를 이동하는 스킬로 대상을 공격 성공 시 위치를 이동하는 스킬의 재사용 시간이 $[SW2_Passive_03_Special_CoolDown_To_MoveSkill.tooltip1]% 감소합니다. (M12. 드래드 대시에만 재사용 시간 감소가 적용)",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunSuccecsDamageBoost": "스킬 피해 증폭에 필요한 적의 수가 2명으로 감소",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_LeapAttack": "공격 범위 2m 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SpinAttack": "이동 속도가 $[SW2_SpinAttack_MoveSpeed.tooltip2]% 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SkillSucceedRewardMana": "스킬로 피해를 입힐 때마다 생명력 $[SW2_Passive_03_GainMana_GainHP_Tooltip.tooltip1] 회복",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_HPLimitControl": "효과 발동 시 보호 스킬 재사용 시간 초기화",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ThunderBall": "$[WP_ST_S_ThunderBall_DD.tooltip1]% + $[WP_ST_S_ThunderBall_DD.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack": "용맹한 난타",
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Item": "연속으로 3회 공격합니다. 각각의 공격은 기본 피해의 비례한 피해를 줍니다. 공격 거리 내에 다른 적이 있으면 공격을 분산하고 마지막 공격을 대상에게 사용합니다. 공격을 분산했을 때 마지막 공격은 더 강력한 피해를 줍니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack": "충격타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff": "다빈치의 기백",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1": "섬멸 회오리",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack": "일격필살",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack": "초전박살",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff": "활력의 기세",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp": "완강한 체력",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical": "냉혹한 전사",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana": "승자의 사기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster": "야만의 질주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl": "불사의 투지",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost": "분노 폭주",
+        "TEXT_SKILL_DESC_RARE_SW2_S_MainAttack": "연속으로 ^<c=@SkillTooltipChange>4회^</c> 공격합니다. 각각의 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 스킬의 공격 거리 내에 다른 적이 있으면 공격을 분산하고 마지막 공격을 대상에게 사용합니다. 공격을 분산했을 때 마지막 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Last.tooltip1]% + $[SW2_MainAttack_DD_Last.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. ",
+        "TEXT_SKILL_DESC_HERO_SW2_S_MainAttack": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 공격합니다. 1, 2번째 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주고 3번째 공격은 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD2.tooltip1]% + $[SW2_MainAttack_DD2.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_MainAttack": "연속으로 ^<c=@SkillTooltipChange>4회^</c> 공격합니다. 각각의 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 스킬의 공격 거리 내에 다른 적이 있으면 공격을 분산하고 마지막 공격을 대상에게 사용합니다. 공격을 분산했을 때 마지막 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Last.tooltip1]% + $[SW2_MainAttack_DD_Last.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. ",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Rare": "용맹한 난타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Hero": "용맹한 난타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Legend": "용맹한 난타",
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Rare": "연속 공격 횟수가 4회로 증가",
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Hero": "여러 대상을 공격했을 때 마지막 공격의 피해가 기본 피해의 $[SW2_MainAttack_DD_Last_Tooltip.tooltip1]% 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Legend": "시전하는 속도가 $[SW2_MainAttack_Special_AttackSpeedUp.tooltip1]% 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_High": "용맹한 난타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_BD": "용맹한 난타",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Item": "대상에게 돌진해 기본 피해에 비례한 피해를 줍니다.",
+        "TEXT_SKILL_DESC_RARE_SW2_S_DashAttack": "대상에게 돌진해 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다. 돌진을 시작할 때 대상과 거리가 멀수록 피해가 1m 당 $[SW2_DashAttack_DD.tooltip2]% 만큼 증가합니다. ",
+        "TEXT_SKILL_DESC_HERO_SW2_S_DashAttack": "대상에게 돌진해 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다. 돌진을 시작할 때 대상과 거리가 멀수록 피해가 1m 당 $[SW2_DashAttack_DD.tooltip2]% 만큼 증가합니다. ",
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_DashAttack": "대상에게 돌진해 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다. 돌진을 시작할 때 대상과 거리가 멀수록 피해가 1m 당 $[SW2_DashAttack_DD.tooltip2]% 만큼 증하고, 적중 시 $[SW2_DashAttack_Double_Duration.tooltip1]초 동안 근거리, 원거리, 마법 강타 적중이 $[SW2_DashAttack_Double.tooltip1] 증가합니다. 충전 스킬로 변경되어 최대 ^<c=@SkillTooltipChange>2회^</c>까지 사용할 수 있습니다.",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_DashAttack": "적중 시 $[SW2_DashAttack_Double_Duration.tooltip1]초 동안 내 근거리, 원거리, 마법 강타 적중 $[SW2_DashAttack_Double.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_3_SW2_S_DashAttack": "최대 충전 횟수가 2회로 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Hero": "충격타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Legend": "충격타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Hero": "다빈치의 기백",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_ShieldBuff": "피해 축적 중 모든 상태이상 내성 $[SW2_ShieldBuff_Resist.tooltip1] 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Legend": "다빈치의 기백",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Rare": "완강한 체력",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Hero": "완강한 체력",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Legend": "완강한 체력",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_MaxHPUp": "최대 생명력이 $[SW2_MaxHPUp_MaxHP.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_3_SW2_S_MaxHPUp": "회복의 영석 회복량 $[SW2_MaxHPUp_PotionEfficiencyUp.tooltip1]% 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Rare": "활력의 기세",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Hero": "활력의 기세",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Legend": "활력의 기세",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_CurrentHpBuff": "현재 생명력 100 당 스킬 피해 증폭이 $[SW2_Passive_01_Special_StatUp2_by_Hp.tooltip1] 만큼 증가",
+        "TEXT_SKILL_AWAKEN_3_SW2_S_CurrentHpBuff": "현재 생명력 100 당 최대 피해가 $[SW2_Passive_01_Special_StatUp2_by_Hp.tooltip1] 증가",
+        "TEXT_SKILL_DESC_RARE_SW2_S_CurrentHpBuff": "현재 생명력 ^<c=@SkillTooltipChange>100^</c> 당 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_01_StatUp_by_Hp.tooltip1]^</c> 증가하며 기절 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_01_Special_StatUp_by_Hp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_SW2_S_CurrentHpBuff": "최대 생명력 30000까지 ^<c=@SkillTooltipChange>100^</c> 당 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_01_StatUp_by_Hp.tooltip1]^</c>, 기절 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_01_Special_StatUp_by_Hp.tooltip1]^</c> 증가하고, 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[SW2_Passive_01_Special_StatUp2_by_Hp.tooltip1,0.001]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_CurrentHpBuff": "현재 생명력 ^<c=@SkillTooltipChange>100^</c> 당 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_01_StatUp_by_Hp.tooltip1]^</c> 증가하며 기절 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_01_Special_StatUp_by_Hp.tooltip1]^</c> 증가하고, 기본 피해의 최대 피해가 ^<c=@SkillTooltipChange>$[SW2_Passive_01_Special_StatUp2_by_Hp.tooltip1]^</c> 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Hero": "승자의 사기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Legend": "승자의 사기",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_SkillSucceedRewardMana": "스킬로 피해를 입힐 때마다 회복되는 생명력이 $[SW2_Passive_03_GainMana_GainHP_Tooltip.tooltip2]으로 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Hero": "냉혹한 전사",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Legend": "냉혹한 전사",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_Legend": "야만의 질주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_Legend": "불사의 투지",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_Legend": "분노 폭주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1_Legend": "섬멸 회오리",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_Legend": "일격필살",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_Legend": "초전박살",
+        "TEXT_SKILL_DESC_SW2_S_CounterMove": "짧은 시간 동안 대상의 공격을 막아 피해를 무력화시킵니다. 특별한 공격을 무력화 시켰을 경우 ^<c=@SkillTooltipChange>5 초^</c> 간 첫 스킬에 한하여 기본 피해가 ^<c=@SkillTooltipChange>10%^</c> 증가하고 아래와 같은 효과를 얻습니다, \n- 근거리 공격 방어 성공 시: 충격파를 발생시켜 공격 대상에게 ^<c=@SkillTooltipChange>200%^</c>만큼 피해를 주고 ^<c=@SkillTooltipChange>70%^</c> 확률로 적을 ^<c=@SkillTooltipChange>1 ~ 4초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.\n- 원거리/마법 공격 방어 성공 시: 스킬을 다시 한 번 사용 시 대상에게 빠르게 접근하여 공격합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Legend": "공격 거리 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD.tooltip1]% + $[SW2_SpinAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 최대 12회까지 연속으로 공격할 수 있으며, 적중할 때마다 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD_Stack.tooltip1]%^</c> 만큼 피해량이 증폭됩니다. ^<c=@SkillTooltipChange>$[SW2_SpinAttack_MoveSpeed.tooltip1]%^</c> 증가한 속도로 이동하며, 대상을 관통하여 지나갈 수 있습니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_BD": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_High": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Rare": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Hero": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Legend": "쐐기 돌진",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Rare": "충격타",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_BD": "충격타",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Item": "대상에게 기본 피해에 비례한 만큼 피해를 주고 일정 확률로 잠시 동안 기절시킵니다. 기절 면역인 대상에게는 충격 상태로 만듭니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Rare": "다빈치의 기백",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_BD": "다빈치의 기백",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Item": "스킬 사용 후 일정 시간 동안 내가 받은 피해의 일부를 축적합니다. 축적이 끝나면 축적량만큼 생명력을 즉시 회복하고, 이후 잠시 동안 매초마다 축적량에 비례하여 생명력을 회복합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack": "섬멸 회오리",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_BD": "섬멸 회오리",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Item": "공격 거리 내의 모든 적에게 기본 피해에 비례한 만큼 피해를 줍니다. 최대 12회까지 연속으로 공격할 수 있으며, 적중할 때 마다 피해량이 증폭합니다. 보다 빠른 속도로 이동하며, 대상을 관통하여 지나갈 수 있습니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_BD": "일격필살",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_Hero": "일격필살",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Item": "기본 피해에 비례한 피해를 줍니다. 기절, 속박, 수면 또는 충격 대상에게는 피해가 증폭합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_BD": "초전박살",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_Hero": "초전박살",
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Item": "대상에게 뛰어 오른 후 양손검을 내려치며 주변 대상 모두에게 기본 피해에 비례한 만큼 피해를 주고, 일정 시간 동안 기절시킵니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_High": "완강한 체력",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_BD": "완강한 체력",
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Item": "최대 생명력이 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_High": "활력의 기세",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_BD": "활력의 기세",
+        "TEXT_SKILL_DESC_SW2_S_CurrentHpBuff_Item": "현재 생명력에 비례해 근거리, 원거리, 마법 명중이 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_Hero": "야만의 질주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_BD": "승자의 사기",
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Item": "대상에게 스킬로 피해를 입힐 때마다 마나를 회복합니다. 지속 피해는 효과가 적용되지 않습니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Rare": "냉혹한 전사",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_BD": "냉혹한 전사",
+        "TEXT_SKILL_DESC_SW2_S_StunTargetCritical_Item": "기절 또는 충격 상태인 대상에게 근거리, 원거리, 마법 치명타 적중이 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Rare": "승자의 사기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_BD": "야만의 질주",
+        "TEXT_SKILL_DESC_SW2_S_SkillMaster_Item": "기동 스킬 또는 내 위치를 이동하는 스킬 사용 후 일정 시간 동안 이동 속도가 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_Hero": "불사의 투지",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_BD": "불사의 투지",
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl_Item": "죽음에 달하는 피해를 받으면 궁극의 생존기가 발동해 생명력을 일정 량 회복하고 일정 시간 무적 상태가 됩니다. 효과 발동 후 일정 시간 마다 발동 확률이 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_Hero": "분노 폭주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_BD": "분노 폭주",
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost_Item": "반경 5m 내에 3명 이상의 적이 있으면 스킬 피해 증폭이 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Legend": "대상에게 뛰어 오른 후 양손검을 내려치며 ^<c=@SkillTooltipChange>5m^</c> 이내의 대상 모두에게 ^<c=@SkillTooltipChange>$[SW2_LeapAttack_DD.tooltip1]% + $[SW2_LeapAttack_DD.tooltip2]^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%^</c> 확률로 $[SW2_LeapAttack_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Item": "주변 4m 범위 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW2_Context_DD.tooltip1]% + $[CM_SW2_Context_DD.tooltip2]^</c> 만큼의 피해를 줍니다. ",
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill": "주변 4m 범위 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW2_Context_DD.tooltip1]% + $[CM_SW2_Context_DD.tooltip2]^</c> 만큼의 피해를 줍니다. ",
+        "TEXT_SKILL_NAME_CM_SW2_CounterMove_ActionSkill": "무쇠날 반격",
+        "TEXT_SKILL_NAME_CM_SW2_CounterMove_ContextSkill": "리밴지 대시",
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ContextSkill": "대상에게 빠르게 접근하며 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Dash_DD.tooltip1]%^</c> 만큼의 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Rare": "최대 생명력이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_MaxHP.tooltip1]^</c> 증가하며 생명력 재생이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_HPRegen.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Hero": "최대 생명력이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_MaxHP.tooltip1]^</c> 증가하며 생명력 재생이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_HPRegen.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Legend": "최대 생명력이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_MaxHP.tooltip1]^</c> 증가하며 생명력 재생이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_HPRegen.tooltip1]^</c> 증가하고, 회복의 영석 회복량이 ^<c=@SkillTooltipAbnormal>$[SW2_MaxHPUp_PotionEfficiencyUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Hero": "대상에게 스킬로 피해를 입힐 때마다 마나를 ^<c=@SkillTooltipChange>$[SW2_Passive_03_GainMana.tooltip1]^</c> 만큼 회복하며 생명력을 ^<c=@SkillTooltipChange>$[SW2_Passive_03_GainMana_GainHP.tooltip1]^</c> 회복합니다. 지속 피해는 효과가 적용되지 않습니다.",
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Legend": "대상에게 스킬로 피해를 입힐 때마다 마나를 ^<c=@SkillTooltipChange>$[SW2_Passive_03_GainMana.tooltip1]^</c> 만큼 회복하며 생명력을 ^<c=@SkillTooltipChange>$[SW2_Passive_03_GainMana_GainHP.tooltip1]^</c> 회복합니다. 지속 피해는 효과가 적용되지 않습니다.",
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_StunTargetCritical_Legend": "^<c=@SkillTooltipAbnormal>기절^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 상태인 대상에게 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW2_Passive_02_CriticalChanceUp.tooltip1]^</c> 증가하며, 근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipAbnormal>$[SW2_Passive_02_Special_DoubleAttackUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost_Legend": "반경 5m 내에 ^<c=@SkillTooltipChange>2명^</c> 이상의 적이 있으면 스킬의 피해 증폭이 ^<c=@SkillTooltipChange>$[SW2_Passive_StunSuccecsDamageBoost.tooltip1]^</c> 만큼 증가합니다.\r\n대상에게 양손검으로 충격 적용 시에도 3초 동안 동일한 효과를 받습니다. ",
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl_Legend": "죽음에 달하는 피해를 받으면 궁극의 생존기가 발동해 생명력을 ^<c=@SkillTooltipChange>$[SW2_HPLimitControl_HPUp.tooltip1]%^</c> 만큼 회복하고 $[SW2_HPLimitControl_DamageImmune_Duration.tooltip1]초 동안 무적 상태가 되고 발동 확률이 0% 로 초기화 됩니다. 10분 마다 $[SW2_HPLimitControl_Add_Rate.tooltip1]% 만큼 발동 확률이 최대 100% 까지 증가합니다. 효과가 발동될 때 보호 스킬의 재사용 시간이 초기화 됩니다.",
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Hero": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 5초 이내에 사용하는 스킬의 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_ContextBuff.tooltip1]%^</c> 증가합니다. 공격 거리 이내의 대상의 경우 기본 피해에 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_DD.tooltip1]% + $[CM_SW2_CounterMove_Stun_DD.tooltip2]^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>무쇠날 반격^</c>이 ^<c=@SkillTooltipChange>학살 발도술^</c> 스킬로 변경됩니다. 0.5초 이내에 격노 공격을 방어하면 피해와 함께 $[CM_SW2_CounterMove_Stun_Rate_PvE.tooltip1]% 확률로 $[CM_SW2_CounterMove_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_Duration_Boss.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 ^<c=@SkillTooltipChange>돌격 발도술^</c>이 활성화 됩니다.\n\n^<c=@SkillTooltipChange>노련한 대처^</c>\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\n재사용 대기 시간 30초",
+        "TEXT_SKILL_LEVEL_SW2_CM_levelup": "$[CM_SW2_CounterMove_Stun_DD.tooltip1]% + $[CM_SW2_CounterMove_Stun_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken1": "0.5초 이내에 격노 공격을 방어 시 반격 피해량 50% 추가 증가, 회피 시 돌격 발도술 적중 후 3초 동안 근거리, 원거리, 마법 강타 150 증가",
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken2": "격노 공격을 방어하면 5초 이내에 사용하는 스킬의 스킬 피해 증폭이 $[CM_SW2_CounterMove_ContextBuff.tooltip1]% 증가",
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken3": "격노 공격을 방어하면 다음에 사용하는 스킬의 피해가 $[CM_SW2_CounterMove_ContextBuff.tooltip1]%로 증가",
+        "TEXT_ABNORMAL_DEC_SW2_S_MainAttack_Legend": "공격 속도 -$[SW2_MainAttack_Special_AttackSpeedDown.tooltip1]%\n이동 속도 -$[SW2_MainAttack_Special_MoveSpeedDown.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SW2_StunSuccecsDamageBoost": "기절 공격 시 분노 축적",
+        "TEXT_ABNORMAL_DESC_WP_SW2_StunSuccecsDamageBoost_Legend": "기절 공격 시 분노 축적\n축적된 모든 방어 +$[SW2_Passive_StunSuccecsDamageBoost_ArmorClass.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW2_S_SkillMaster_ForTarget": "이동 속도 -$[SW2_Passive_03_MoveSpeedDown_by_MoveSkill.tooltip1]%",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Legend": "$[SW2_ShieldBuff_Shield_Duration.tooltip1]초 동안 15m 이내 파티원의 최대 생명력을 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_MaxHPUp.tooltip1]^</c>, 생명력 재생을 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_HPRegen.tooltip1]^</c>, 공격 속도를 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_AttackSpeed.tooltip1]%^</c> 만큼 증가시킵니다.",
+        "TEXT_SKILL_AWAKEN_2_SW2_S_CounterAttack": "피해가 기본 피해의 $[SW2_CounterAttack_DD_Tooltip.tooltip2]% 만큼 추가 증가",
+        "TEXT_RES_SKILL_NAME_SW2_CM": "무쇠날 반격",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Rare": "무쇠날 반격",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Hero": "무쇠날 반격",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Legend": "무쇠날 반격",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_BasicAttack": "양손 베기",
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash": "지정한 방향으로 길이 12m, 폭 3m의 영역을 생성해 범위 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_DD.tooltip1]% + $[SW2_GaiaCrash_DD.tooltip2]^</c> 만큼 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_GaiaCrash": "대지 가르기",
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Item": "지정한 방향으로 길이 12m, 폭 3m의 영역을 생성해 범위 내의 모든 적에게 기본 피해에 비례한 피해를 줍니다.",
+        "TEXT_SKILL_NAME_WP_SW2_S_GaiaCrash_BD": "대지 가르기",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_GaiaCrash": "$[SW2_GaiaCrash_DD.tooltip1]% + $[SW2_GaiaCrash_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_3_SW2_S_StunAttack": "기절이 지속되는 동안 대상의 근거리, 원거리, 마법 방어가 $[SW2_StunAttack_DD_ArmorClassDown.tooltip2]% 감소",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Legend": "대상에게 기본 피해의 $[SW2_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Rate_PvP.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 강타 적중 시 기절 시간이 0.5초 늘어납니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration_Boss.tooltip2]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. 기절한 대상은 근거리, 원거리, 마법 방어가 ^<c=@SkillTooltipChange>$[SW2_StunAttack_DD_ArmorClassDown.tooltip2]%^</c> 감소합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW2_S_GaiaCrash": "피해가 기본 피해의 $[SW2_GaiaCrash_DD_Tooptip.tooltip1]% 만큼 추가 증가",
+        "TEXT_ABNORMAL_DEC_SW2_StunAttack_Legend": "행동 불가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff": "불굴의 갑주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff_Legend": "불굴의 갑주",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff_BD": "불굴의 갑주",
+        "TEXT_SKILL_DESC_SW2_S_HittedBuff": "피해를 받으면 $[SW2_HittedBuff_Rate.tooltip1]% 확률로 $[SW2_HittedBuff_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어가 ^<c=@SkillTooltipChange>$[SW2_HittedBuff_DamageReduction.tooltip1]^</c> 증가합니다. 최대 3회까지 중첩됩니다. 전방에서 피격 시 발동 확률이 10% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_HittedBuff_Legend": "피해를 받으면 $[SW2_HittedBuff_Rate.tooltip1]% 확률로 $[SW2_HittedBuff_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어가 ^<c=@SkillTooltipChange>$[SW2_HittedBuff_DamageReduction.tooltip1]^</c> 증가합니다. 최대 3회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_SW2_HittedBuff_Item": "피해를 받으면 일정 확률로 잠시 동안 피해량 경감이 증가합니다.",
+        "TEXT_DESC_SKILL_LEVELUP_StunSuccecsDamageBoost": "$[SW2_Passive_StunSuccecsDamageBoost.tooltip1]",
+        "TEXT_SKILL_AWAKEN_SW2_S_HittedBuff_Legend": "피해량 경감이 $[SW2_HittedBuff_DamageReduction.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_LEVEL_OPTION_SW2_S_HittedBuff": "$[SW2_HittedBuff_DamageReduction.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAttack": "전의 분쇄",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_UpperAttack": "승천 베기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack": "단두대 칼날",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack": "전방 공격 거리의 100% 반원형 영역 내의 모든 적에게 기본 피해의 $[SW2_DefenseDebuffAttack_DD.tooltip1]% 만큼 피해를 주고 $[SW2_DefenseDebuffAttack_Debuff_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어를 ^<c=@SkillTooltipChange>$[SW2_DefenseDebuffAttack_Debuff.tooltip1]^</c> 감소시키는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용합니다.",
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack": "^<c=@SkillTooltipChange>진노 공격^</c>\n\n기본 피해의 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_DD.tooltip1]% + $[SW2_UpperAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>기절, 속박, 수면^</c> 상태 또는 ^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상에게는 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_KonckDown_Rate_PvE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_KonckDown_Duration.tooltip1]^</c>초 동안 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c>을 유발합니다. 강타로 적중하거나, 후방 적중 시 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c> 지속 시간이 1초 증가합니다. ^<c=@SkillTooltipChange>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD.tooltip1]% + $[SW2_PowerAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 대상에게는 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_to_Stun.tooltip1]% + $[SW2_PowerAttack_DD_to_Stun.tooltip2]^</c> 만큼 피해를 줍니다. 적중 시 $[SW2_PowerAttack_TakenHealDown_Cooldown.tooltip1]초 동안 받는 회복 효과를 $[SW2_PowerAttack_TakenHealDown.tooltip1]% 감소시킵니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_UpperAttack": "$[SW2_UpperAttack_DD.tooltip1]% + $[SW2_UpperAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_PowerAttack": "$[SW2_PowerAttack_DD.tooltip1]% + $[SW2_PowerAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW2_PowerAttack": "$[SW2_PowerAttack_DD_to_Stun.tooltip1]% + $[SW2_PowerAttack_DD_to_Stun.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_DefenseDebuffAttack": "$[SW2_DefenseDebuffAttack_Debuff.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack": "근거리, 원거리, 마법 방어 -$[SW2_DefenseDebuffAttack_Debuff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context": "학살 발도술",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Rare": "학살 발도술",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Hero": "학살 발도술",
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Legend": "학살 발도술",
+        "TEXT_RES_SKILL_NAME_SW2_KillPassvie": "악력 충전",
+        "TEXT_SKILL_DESC_SW2_S_KillPassive": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n대상을 처치하면 ^<c=@SkillTooltipChange>제어^</c> 스킬의 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[SW2_KillPassive_CooldownReduction_Rate.tooltip1]%^</c> 감소합니다.",
+        "TEXT_DESC_SKILL_LEVELUP_KillPassive": "$[SW2_KillPassive_CooldownReduction_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_SW2_Context_levelup": "$[CM_SW2_Context_DD.tooltip1]% + $[CM_SW2_Context_DD.tooltip2]",
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack_Item": "기본 피해에 비례한 피해를 줍니다. 충돌: 넘어짐 또는 충격 대상에게는 피해량이 증폭합니다.",
+        "TEXT_SKILL_DESC_SW2_S_KillPassive_Item": "대상을 처치하면 제어 스킬의 남은 재사용 시간이 감소합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_Shock": "충격",
+        "TEXT_ABNORMAL_DEC_SW2_Shock": "양손검, 창으로 공격할 때 기절 또는 넘어짐으로 연계되는 효과를 적용받을 수 있습니다.",
+        "TEXT_SKILL_DESC_HERO_SW2_S_DashAttack_Hero": "지정한 방향으로 돌진하며 경로상의 최대 5명의 적에게 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 주고 적중 시 $[SW2_DashAttack_Double_Duration.tooltip1]초 동안 내 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW2_DashAttack_Double.tooltip1]^</c> 증가합니다. 돌진을 시작할 때 대상과 거리가 멀수록 피해가 1m 당 $[SW2_DashAttack_DD.tooltip2]% 만큼 증가합니다. \n3초 이내에 한번 더 사용 시 지정한 대상에게 돌진하여 동일한 효과를 한번 더 적용합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_StunAttack": "$[SW2_StunAttack_Stun_Duration_boss.tooltip1]초",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ContextDash": "돌격 발도술",
+        "TEXT_SKILL_DESC_CM_SW2_ContextDashattack": "대상에게 돌진해 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive": "헌신의 혈계",
+        "TEXT_SKILL_DESC_SW2_DamageReceive": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n$[SW2_DamageReceiveAttack_Duration.tooltip1]초 동안 지정한 파티원의 전방 피해량 경감을 $[SW2_DamageReceiveAttack_FrontDamageReduction.tooltip1] 만큼 증가시키고, 받는 피해의 20%를 대신 받습니다. 피해가 적용될 때 받는 피해의 ^<c=@SkillTooltipChange>$[SW2_DamageReceiveAttack_Share_Rate.tooltip1]%^</c> 만 적용됩니다. 효과를 받은 대상은 45초 동안 다른 시전자의 ^<c=@SkillTooltipChange>헌신의 혈계^</c> 효과를 받을 수 없습니다.",
+        "TEXT_ABNORMAL_DESC_WP_SW2_DamageReceive": "받은 피해의 20%를 시전자에게 전달",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_DamageReceive": "$[SW2_DamageReceiveAttack_Share_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_SW2_Context_levelup2": "$[CM_SW2_ContextDash_DD.tooltip1]% + $[CM_SW2_ContextDash_DD.tooltip2]",
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Rare": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 5초 이내에 사용하는 스킬의 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_ContextBuff.tooltip1]%^</c> 증가합니다. 공격 거리 이내의 대상의 경우 기본 피해에 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_DD.tooltip1]% + $[CM_SW2_CounterMove_Stun_DD.tooltip2]^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>무쇠날 반격^</c>이 ^<c=@SkillTooltipChange>학살 발도술^</c> 스킬로 변경됩니다. 0.5초 이내에 격노 공격을 방어하면 피해와 함께 $[CM_SW2_CounterMove_Stun_Rate_PvE.tooltip1]% 확률로 $[CM_SW2_CounterMove_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_Duration_Boss.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 ^<c=@SkillTooltipChange>돌격 발도술^</c>이 활성화 됩니다.\n\n^<c=@SkillTooltipChange>학살 발도술^</c>\n주변 4m 범위 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW2_Context_DD.tooltip1]% + $[CM_SW2_Context_DD.tooltip2]^</c> 만큼의 피해를 줍니다. \n\n^<c=@SkillTooltipChange>돌격 발도술^</c>\n대상에게 돌진해 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW2_ContextDash_DD.tooltip1]% + $[CM_SW2_ContextDash_DD.tooltip2]^</c> 만큼 피해를 주고 적중 시 $[CM_SW2_ContextDash_Buff_Duration.tooltip1]초 동안 내 근거리, 원거리, 마법 강타 적중이 $[CM_SW2_ContextDash_Buff.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_CM_SW2_ContextDashattack_Rare": "대상에게 돌진해 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW2_ContextDash_DD.tooltip1]% + $[CM_SW2_ContextDash_DD.tooltip2]^</c> 만큼 피해를 주고 적중 시 $[CM_SW2_ContextDash_Buff_Duration.tooltip1]초 동안 내 근거리, 원거리, 마법 강타 적중이 $[CM_SW2_ContextDash_Buff.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_SP": "기본 피해의 ^<c=@SkillTooltipChange>$[SW2_CounterAttack_DD.tooltip1]% + $[SW2_CounterAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipAbnormal>기절, 속박, 수면^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 대상에게는 피해량이 $[SW2_CounterAttack_DD_to_Stun_Tooltip.tooltip1]% 증폭합니다. 모으기 시간에 비례하여 피해량이 최대 100%까지 추가 증폭합니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_CounterAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_SP": "$[SW2_ShieldBuff_Shield_Duration.tooltip1]초 동안 최대 생명력이 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_MaxHPUp.tooltip1]^</c>, 생명력 재생이 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_HPRegen.tooltip1]^</c> 만큼 증가합니다. 지속 시간동안 5m 이내의 대상에게 이동 속도를 $[SW2_ShieldBuff_Trait_1_Debuff_MoveSpeed.tooltip1]% 만큼 감소시키는 ^<c=@SkillTooltipChange>쇠약: 서리^</c> 효과를 적용합니다. 10중첩이 되면 $[SW2_ShieldBuff_Trait_1_Bind_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>속박: 빙결^</c> 상태가 됩니다. 빙결된 대상에게 서리 효과 적용 시 속박 시간이 0.2초 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_SP": "4m 영역 이내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_Trait_1_DD.tooltip1]% + $[SW2_GaiaCrash_Trait_1_DD.tooltip2]^</c> 만큼 피해를 주고, 1초 뒤에 같은 영역에 동일한 후속 피해를 줍니다. 후속 피해 대상이 ^<c=@SkillTooltipChange>속박: 빙결^</c> 상태일 경우 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_Trait_1_DD2.tooltip1]% + $[SW2_GaiaCrash_Trait_1_DD2.tooltip2]^</c> 만큼의 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_SP": "스킬의 공격 속도가 100% 빨라지며, 공격 거리 내의 모든 적에게 최대 12회까지 연속으로 공격하여 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD.tooltip1]% + $[SW2_SpinAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 적중할 때마다 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD_Stack.tooltip1]%^</c> 만큼 피해량이 증폭되고, 대상에게 이동 속도를 $[SW2_ShieldBuff_Trait_1_Debuff_MoveSpeed.tooltip1]% 만큼 감소시키는 ^<c=@SkillTooltipChange>쇠약: 서리^</c> 효과를 적용합니다. 10중첩이 되면 $[SW2_ShieldBuff_Trait_1_Bind_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>속박: 빙결^</c> 상태가 됩니다. 빙결된 대상에게 서리 효과 적용 시 빙결 속박 시간이 0.2초 증가합니다. ^<c=@SkillTooltipChange>$[SW2_SpinAttack_MoveSpeed.tooltip1]%^</c> 증가한 속도로 이동하며, 대상을 관통하여 지나갈 수 있습니다.",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_SP": "주위 공격 거리의 100% 영역 내의 모든 적에게 기본 피해의 $[SW2_DefenseDebuffAttack_DD.tooltip1]% 만큼 피해를 주고 $[SW2_DefenseDebuffAttack_Debuff_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어를 ^<c=@SkillTooltipChange>$[SW2_DefenseDebuffAttack_Debuff.tooltip1]^</c> 감소시키는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용합니다.",
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_SP": "^<c=@SkillTooltipChange>진노 공격^</c>\n\n지정한 대상에게 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_DD.tooltip1]% + $[SW2_UpperAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다.^<c=@SkillTooltipChange>기절, 속박, 수면^</c> 상태 또는 ^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상에게는 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_KonckDown_Rate_PvE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_KonckDown_Duration.tooltip1]^</c>초 동안 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c>을 유발합니다. 강타로 적중하거나, 후방 적중 시 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c> 지속 시간이 1초 증가합니다. 측방, 후방에서 공격 시 스킬의 명중이 ^<c=@SkillTooltipChange>$[SW2_UpperAttack_Trait_1_AccuracyBonus.tooltip1]^</c> 만큼 증가하고, ^<c=@SkillTooltipChange>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack_SP": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD.tooltip1]% + $[SW2_PowerAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 대상에게는 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_to_Stun.tooltip1]% + $[SW2_PowerAttack_DD_to_Stun.tooltip2]^</c> 만큼 피해를 줍니다. 적중 시 $[SW2_PowerAttack_TakenHealDown_Cooldown.tooltip1]초 동안 받는 회복 효과를 $[SW2_PowerAttack_TakenHealDown.tooltip1]% 감소시킵니다. 모으기 시간에 비례하여 피해량이 최대 100%까지 추가 증폭합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_DamageReceive_SP": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n$[SW2_DamageReceiveAttack_Duration.tooltip1]초 동안 15m 이내의 모든 파티원의 전방 피해량 경감을 $[SW2_DamageReceiveAttack_FrontDamageReduction.tooltip1] 만큼 증가시키고, 받는 피해의 20%를 대신 받습니다. 피해가 적용될 때 받는 피해의 ^<c=@SkillTooltipChange>$[SW2_DamageReceiveAttack_Share_Rate.tooltip1]%^</c> 만 적용됩니다. 효과를 받은 대상은 45초 동안 다른 시전자의 ^<c=@SkillTooltipChange>헌신의 혈계^</c> 효과를 받을 수 없습니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_SP": "다빈치의 한기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_SP": "포악한 난타",
+        "TEXT_SKILL_DESC_SP_SW2_S_MainAttack": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 공격합니다. 1, 2번째 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주고 3번째 공격은 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD2.tooltip1]% + $[SW2_MainAttack_DD2.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. 공격이 치명타나 강타로 적중 시 주위 3m 이내의 대상에게 $[SW2_MainAttack_DD_Trait_1_Area.tooltip1]% + $[SW2_MainAttack_DD_Trait_1_Area.tooltip2] 만큼 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_TRAIT_NAME_ADDITIONAL_DD": "피해 증폭 추가",
+        "TEXT_TRAIT_NAME_ADD_AGGRO": "적개심 증가",
+        "TEXT_TRAIT_NAME_EFFECT_RATE": "효과 확률 증가",
+        "TEXT_TRAIT_NAME_BIND": "속박",
+        "TEXT_TRAIT_NAME_GUARD_RATE_DEBUFF": "방어 감쇄",
+        "TEXT_TRAIT_NAME_DAMAGE_REDUCTION": "피해량 경감",
+        "TEXT_TRAIT_NAME_INSTANT_HEAL": "즉시 회복",
+        "TEXT_TRAIT_NAME_CHARGING": "피해량 모으기",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1_SP": "빙결 회오리",
+        "TEXT_TRAIT_NAME_ADD_RESIST": "내성 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_GaiaCrash_SP": "서리 가르기",
+        "TEXT_TRAIT_NAME_ADD_CRITICAL": "치명타 증가",
+        "TEXT_TRAIT_NAME_AREA_CHANGE": "피해 영역 변경",
+        "TEXT_TRAIT_NAME_REDUCE_EVASION": "회피 감소",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_UpperAttack_SP": "돌진 베기",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_SP": "헌신의 성역",
+        "TEXT_TRAIT_NAME_DD_RATE_CHANGE": "피해 전이 증가",
+        "TEXT_TRAIT_NAME_DD_AREA_BUFF": "범위 증가",
+        "TEXT_TRAIT_NAME_DD_ACCURACY": "타격 명중 증가",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MainAttack_SP": "$[SW2_MainAttack_DD_Trait_1_Area.tooltip1]% + $[SW2_MainAttack_DD_Trait_1_Area.tooltip2]",
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_2": "스킬 사용 후 $[SW2_MainAttack_Trait2_Buff_Duration.tooltip1]초 동안 피해량이 $[SW2_MainAttack_Trait2_Buff.tooltip1]% 증폭합니다.",
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_3": "적중 시 적개심이 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_DashAttack": "$[SW2_DashAttack_Double.tooltip1] ",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_1": "적중한 대상을 $[SW2_DashAttack_Trait_1_Bind_Rate.tooltip1]% 확률로 $[SW2_DashAttack_Trait_1_Bind_Duration.tooltip1]초 동안 대상 속박시킵니다.",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_2": "공격 거리가 $[SW2_DashAttack_Trait_2_Range_DynamicStat.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_3": "대상 적중 시 $[SW2_DashAttack_Trait_3_ShieldDefense_Rate.tooltip1]% 확률로 $[SW2_DashAttack_Trait_3_ShieldDefense_Duration.tooltip1]초 동안 막기 확률을 $[SW2_DashAttack_Trait_3_ShieldDefense_Debuff.tooltip1]% 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_4": "강타 증가 효과의 지속 시간이 $[SW2_DashAttack_Trait_4_Duration_DynamicStat.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_1": "스킬 재사용 시간이 $[SW2_StunAttack_Trait_1_CooldownReduction_DynamicStat.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_2": "사용 시 $[SW2_StunAttack_Trait_2_Skillpower_Duration.tooltip1]초 이내에 사용하는 다음 스킬의 스킬 피해 증폭이 $[SW2_StunAttack_Trait_2_Skillpower_Buff.tooltip1]만큼 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_3": "적중 시 적개심 유발이 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_4": "스킬의 명중이 $[SW2_StunAttack_Trait_4_accuracy_boost.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_5": "기절 시간이 $[SW2_StunAttack_Trait_5_StunDuration_DynamicStat.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_2": "스킬 재사용 시간이 $[SW2_CounterAttack_Trait_2_CooldownReduction_DynamicStat.tooltip1]% 감소하고, 충격 상태의 대상에게 적중 시 단두대 칼날의 남은 재사용 시간이 $[SW2_CounterAttack_Cooldown_Reduction.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_3": "넘어짐 대상에게도 피해량이 $[SW2_CounterAttack_DD_to_Stun_Tooltip.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_1": "모으기 시간에 비례하여 피해량이 최대 100% 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_2": "효과 지속 시간이 $[SW2_ShieldBuff_Trait_2_DynamicStat_BuffDuration.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_3": "효과 적용 시 피해량 경감이 $[SW2_ShieldBuff_Trait_3_DamageReduction.tooltip1], 전방 피해량 경감이 $[SW2_ShieldBuff_Trait_3_FrontDamageReduction.tooltip1] 추가 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_4": "효과 적용 시 기본 피해의 $[SW2_ShieldBuff_Trait_4_Heal.tooltip1]% + $[SW2_ShieldBuff_Trait_4_Heal.tooltip2] 만큼 생명력이 회복됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Trait_2": "스킬 사용 후 3초 동안 공격 속도가 $[SW2_GaiaCrash_Trait_2_AttackSpeed.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Trait_3": "스킬의 치명타가 $[SW2_GaiaCrash_Trait_3_Critical.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_2": "스킬 사용 중 모든 상태이상 내성이 $[SW2_SpinAttack_trait_2_AllStateUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_3": "스킬 재사용 시간이 $[SW2_SpinAttack_Trait_3.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_4": "속박 대상에게 기본 피해의 $[SW2_SpinAttack_trait_4_DD.tooltip1]% + $[SW2_SpinAttack_trait_4_DD.tooltip2] 만큼의 추가 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_2": "대상 적중 시 근거리, 원거리, 마법 회피를 $[SW2_DefenseDebuffAttack_Trait_2_Debuff.tooltip1] 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_3": "적중 시 적개심 수치가 최대로 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_2": "$[SW2_UpperAttack_Trait_2_Nextskill_buff_Duration.tooltip1]초 이내에 사용하는 다음 스킬 피해 증폭이 $[SW2_UpperAttack_Trait_2_Nextskill_buff.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_3": "스킬 재사용 시간이 $[SW2_UpperAttack_Trait_3.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_4": "^<c=@SkillTooltipChange>넘어짐^</c> 지속 시간이 $[SW2_UpperAttack_Trait_4.tooltip1]초 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_2": "스킬 재사용 시간이 $[SW2_PowerAttack_Trait_2.tooltip1]% 감소합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_3": "치명타 또는 강타 적중 시 대상 주위 3m 영역 이내에 기본 피해의 $[SW2_PowerAttack_Trait_3_DD.tooltip1]% + $[SW2_PowerAttack_Trait_3_DD.tooltip2] 만큼의 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_to_Boss_Tooltip.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_2": "효과 지속 시간이 $[SW2_DamageReceive_Trait_2.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_3": "전이로 받는 피해가 20% 증가합니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_4": "연결된 대상의 기본 피해가 $[SW2_DamageReceive_Trait_4.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Trait_2": "기절 지속 시간이 $[SW2_LeapAttack_Trait_2.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_CurrentHpBuff": "$[SW2_Passive_01_Special_StatUp2_by_Hp.tooltip1,0.001]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_ShieldBuff": "$[SW2_MaxHPUp_HPRegen.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_SP": "근거리, 원거리, 마법 방어 -$[SW2_DefenseDebuffAttack_Debuff.tooltip1]\r\n근거리, 원거리, 마법 회피 -$[SW2_DefenseDebuffAttack_Trait_2_Debuff.tooltip1]",
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Trait_1": "기절 적중 확률이 $[SW2_LeapAttack_Trait_1.tooltip1]% 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_1": "기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD.tooltip1]% + $[SW2_PowerAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 또는 ^<c=@SkillTooltipAbnormal>충격^</c> 대상에게는 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_PowerAttack_DD_to_Stun.tooltip1]% + $[SW2_PowerAttack_DD_to_Stun.tooltip2]^</c> 만큼 피해를 줍니다. 몬스터에게는 피해량이 $[SW2_PowerAttack_DD_to_Boss_Tooltip.tooltip1]% 증폭됩니다. 적중 시 $[SW2_PowerAttack_TakenHealDown_Cooldown.tooltip1]초 동안 받는 회복 효과를 $[SW2_PowerAttack_TakenHealDown.tooltip1]% 감소시킵니다. 모으기 시간에 비례하여 피해량이 최대 100%까지 추가 증폭합니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_1": "$[SW2_DamageReceiveAttack_Duration.tooltip1]초 동안 15m 이내의 모든 파티원이 받는 피해의 20%를 대신 받습니다. 피해가 적용될 때 받는 피해의 ^<c=@SkillTooltipChange>$[SW2_DamageReceiveAttack_Share_Rate.tooltip1]%^</c> 만 적용됩니다. 효과를 받은 대상은 45초 동안 다른 시전자의 ^<c=@SkillTooltipChange>헌신의 혈계^</c> 효과를 받을 수 없습니다.",
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_5": "스킬의 재사용 시간이 $[SW2_DamageReceive_Trait_5.tooltip1]초 감소합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_ArchBoss_T2": "일격 필살 스킬 적중 시, 대상 주변에 $[WP_Item_ArchBoss_T2_SW2_01_AOE_Duration.tooltip2]초 간 반경 3m의 막기 확률을 무시하는 독구름 영역이 생성되어 따라다님. 영역 내 적에게는 0.5초당 기본 피해의 $[WP_Item_ArchBoss_T2_SW2_01_AOE_Damage.tooltip1]% 만큼의 지속 피해를 입히고, 근거리, 원거리, 마법 회피를 300만큼 감소. 몬스터에게는 피해량이 100% 증폭",
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_ATTACK": "막강한 완력",
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_ASSIST": "활력의 패기",
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_DEFENCE": "철벽의 갑주",
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_TACTICS": "무적의 질주",
+        "TEXT_SKILL_SW2_MASTERY_HIGH_ATTACK": "격노 폭주",
+        "TEXT_SKILL_SW2_MASTERY_HIGH_ASSIST": "필승의 혈기",
+        "TEXT_SKILL_SW2_MASTERY_HIGH_DEFENCE": "활력의 방벽",
+        "TEXT_SKILL_SW2_MASTERY_HIGH_TACTICS": "가혹한 투사",
+        "TEXT_SKILL_SW2_MASTERY_RARE_ATTACK": "광폭의 검날",
+        "TEXT_SKILL_SW2_MASTERY_RARE_ASSIST": "무결한 도약",
+        "TEXT_SKILL_SW2_MASTERY_RARE_DEFENCE": "불퇴의 전의",
+        "TEXT_SKILL_SW2_MASTERY_RARE_TACTICS": "필살의 의지",
+        "TEXT_SKILL_SW2_MASTERY_HERO_ATTACK": "혈투사",
+        "TEXT_SKILL_SW2_MASTERY_HERO_ASSIST": "광분노",
+        "TEXT_SKILL_SW2_MASTERY_HERO_DEFENCE": "열정",
+        "TEXT_SKILL_SW2_MASTERY_HERO_TACTICS": "육탄전",
+        "TEXT_DES_SW2_MASTERY_NORMAL_ATTACK": "완강한 체력을 활성화한 경우 생명력 증가량이 50% 감소하지만, 완강한 체력 성장 단계에 비례하여 기본 피해가 최대 $[SW2_Mastery_Normal_Attack_AttckUp_Tooltip.tooltip1] 까지 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_NORMAL_ASSIST": "활력의 기세 최대 발동 생명력 제한이 36000으로 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_NORMAL_DEFENCE": "불굴의 갑주 발동 시 근거리 강타가 $[SW2_Mastery_Normal_Defence_DoubleAttack.tooltip1] 감소하지만 불굴의 갑주 방어력 증가량이 $[SW2_Mastery_Normal_Defence_DynamicStat.tooltip1]% 증폭합니다.",
+        "TEXT_DES_SW2_MASTERY_NORMAL_TACTICS": "야만의 질주를 활성화한 경우 효과 발동 중 모든 상태이상 내성이 $[SW2_Mastery_Normal_Tactics_Res.tooltip1] 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_HIGH_ATTACK": "분노 폭주를 활성화한 경우 방어력이 $[SW2_Mastery_High_Attack_Debuff.tooltip1] 감소하지만 스킬 피해 증폭 효율이 $[SW2_Mastery_High_Attack_DynamicStat.tooltip1]% 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_HIGH_ASSIST": "승자의 사기를 활성화한 경우 피해량의 $[SW2_Mastery_High_Assist.tooltip1]% 만큼 생명력이 회복됩니다.",
+        "TEXT_DES_SW2_MASTERY_HIGH_DEFENCE": "활력의 기세 효과가 회피, 기절내성, 스킬 피해 저항으로 변경됩니다. 회피 증가 효과는 활력의 기세의 명중 증가 효과의 $[SW2_Passive_01_StatUp_by_Hp_Mastery_HighDefence.tooltip2]% 만 적용됩니다.",
+        "TEXT_DES_SW2_MASTERY_HIGH_TACTICS": "냉혹한 전사의 효과가 속박 대상에게도 적용됩니다.",
+        "TEXT_DES_SW2_MASTERY_RARE_ATTACK": "초전박살, 서리 가르기, 빙결 회오리의 범위가 2m 증가합니다",
+        "TEXT_DES_SW2_MASTERY_RARE_ASSIST": "쐐기 돌진, 돌진 베기, 초전박살의 공격 거리가 $[SW2_Mastery_Rare_Assist.tooltip1]% 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_RARE_DEFENCE": "다빈치의 기백, 다빈치의 한기, 헌신의 혈계, 헌신의 성역 대상의 모든 방어력이 $[SW2_Mastery_Rare_Defence_Buff.tooltip1] 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_RARE_TACTICS": "일격필살, 전의 분쇄가 이동하면서 사용 가능하도록 변경됩니다.",
+        "TEXT_DES_SW2_MASTERY_HERO_ATTACK": "생명력이 50% 이상인 경우 치명타 피해가 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Attack_CriticalDamageDefence.tooltip1]%^</c> 증가합니다.\n생명력이 50% 미만인 경우 치명타 피해 저항이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Attack_CriticalDamageBoost.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_HERO_ASSIST": "양손검 모으기 스킬 사용 중 기절, 충돌 내성이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Assist.tooltip1]^</c> 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_HERO_DEFENCE": "양손검으로 위치를 이동 시키는 스킬 사용 후 3초 동안 준 피해량의 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Defence.tooltip1]%^</c> 만큼 회복합니다. 10초의 재사용 대기 시간을 가집니다.",
+        "TEXT_DES_SW2_MASTERY_HERO_TACTICS": "통찰이 70 이상일 경우 기절, 충돌 상태이상 적중이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Tactics_Acc.tooltip1]^</c> 증가합니다.\n통찰이 70 미만일 경우 기절, 충돌 상태이상 내성이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Tactics_Res.tooltip1]^</c> 증가합니다.",
+        "TEXT_DES_SW2_MASTERY_HIGH_TACTICS_STAT": "^<c=@SkillTooltipAbnormal>기절^</c> 시간 $[WM_SW2_Mastery_High_Tactics_DynamicStat.tooltip1]초 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_ArchBoss_T2_02": "일격 필살 스킬 적중 시, 대상 주변에 $[WP_Item_ArchBoss_T2_SW2_01_AOE_Duration.tooltip2]초 간 반경 3m의 막기 확률을 무시하는 독구름 영역이 생성되어 따라다님. 영역 내 적에게는 0.5초당 기본 피해의 $[WP_Item_ArchBoss_T2_SW2_02_AOE_Damage.tooltip1]% 만큼의 지속 피해를 입히고, 근거리, 원거리, 마법 회피를 300만큼 감소. 몬스터에게는 피해량이 100% 증폭되며, 대인 대상으로는 초당 대상 최대 체력의 $[WP_Item_ArchBoss_T2_SW2_02_AOE_CD.tooltip1]%만큼 방어 무시 지속 피해",
+        "TEXT_ABNORMAL_DESC_WP_SW2_DamageReceive_Trait3": "받은 피해의 40%를 시전자에게 전달",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SW2_PowerAttack": "$[SW2_PowerAttack_DD_Boss.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_SW2_S_MainAttack": "$[SW2_MainAttack_DD_Boss.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_GaiaCrash": "$[SW2_GaiaCrash_DD_PVE.tooltip1]%",
+        "TEXT_TRAIT_NAME_ShieldTakenModifier": "보호막 약화",
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_4": "$[SW2_MainAttack_Trait4_ShieldTakenModifier_Rate.tooltip1]% 확률로 $[SW2_MainAttack_Trait4_ShieldTakenModifier_Cooldown.tooltip1]초 동안 받는 보호막 생명력이 $[SW2_MainAttack_Trait4_ShieldTakenModifier.tooltip1]% 감소합니다.",
+        "CM_SW2_CounterMove_ActionSkill_Slot_Hero_RankDescription_ValueIndex0": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 5초 이내에 사용하는 스킬의 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_ContextBuff.tooltip1]%^</c> 증가합니다. 공격 거리 이내의 대상의 경우 기본 피해에 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_DD.tooltip1]% + $[CM_SW2_CounterMove_Stun_DD.tooltip2]^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>무쇠날 반격^</c>이 ^<c=@SkillTooltipChange>학살 발도술^</c> 스킬로 변경됩니다. 0.5초 이내에 격노 공격을 방어하면 피해와 함께 $[CM_SW2_CounterMove_Stun_Rate_PvE.tooltip1]% 확률로 $[CM_SW2_CounterMove_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[CM_SW2_CounterMove_Stun_Duration_Boss.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 ^<c=@SkillTooltipChange>돌격 발도술^</c>이 활성화 됩니다.\r\n\r\n^<c=@SkillTooltipChange>노련한 대처^</c>\r\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\r\n재사용 대기 시간 30초",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunBuff_Hero": "제압의 일격",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunBuff_Hero": "$[SW2_Passive_StunBuff_DamageUp.tooltip1]%",
+        "TEXT_SKILL_DESC_SW2_S_StunBuff_Hero": "양손검으로 대상에게 ^<c=@SkillTooltipChange>기절^</c>, ^<c=@SkillTooltipChange>충격^</c>, ^<c=@SkillTooltipChange>속박^</c>, ^<c=@SkillTooltipChange>충돌^</c> 효과 적중 시 ^<c=@SkillTooltipChange>$[SW2_Passive_StunBuff_Duration.tooltip1]초^</c> 동안 강타 피해가 ^<c=@SkillTooltipChange>$[SW2_Passive_StunBuff_DamageUp.tooltip1]%^</c> 증가합니다.",
+        "WP_SW2_Mastery_Hero_Attack_RankDescription_ValueIndex0": "생명력이 50% 이상인 경우 치명타 피해가 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Attack_CriticalDamageBoost.tooltip1]%^</c> 증가합니다.\r\n생명력이 50% 미만인 경우 치명타 피해 저항이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Attack_CriticalDamageDefence.tooltip1]%^</c> 증가합니다.",
+        "WP_SW2_Mastery_Hero_Tactics_RankDescription_ValueIndex0": "통찰이 70 이상일 경우 기절, 충돌 적중이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Tactics_Acc.tooltip1]^</c> 증가합니다.\r\n통찰이 70 미만일 경우 기절, 충돌 내성이 ^<c=@SkillTooltipChange>$[SW2_Mastery_Hero_Tactics_Res.tooltip1]^</c> 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SlashWave": "참격파",
+        "TEXT_RES_SKILL_NAME_WP_Item_Gear_SW2_01_2": "파동",
+        "TEXT_RES_SKILL_NAME_WP_Item_Gear_SW2_01_3": "균열",
+        "TEXT_SKILL_DESC_Gear_SW2_01_1": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 검기를 날려 공격합니다. 각각의 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SP_Gear_SW2_01_1": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 검기를 날려 공격합니다. 각각의 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. 공격이 치명타나 강타로 적중 시 주위 3m 이내의 대상에게 $[SW2_MainAttack_DD_Trait_1_Area.tooltip1]% + $[SW2_MainAttack_DD_Trait_1_Area.tooltip2] 만큼 피해를 줍니다. 대상의 방패 방어 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack": "대상에게 기본 피해의 $[SW2_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Rate_PvP.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration_Boss.tooltip2]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. 강타로 적중 또는 후방에서 적중 시 ^<c=@SkillTooltipAbnormal>기절^</c> 지속 시간이 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration_Double.tooltip1]초^</c>, ^<c=@SkillTooltipAbnormal>충격^</c> 지속 시간이 ^<c=@SkillTooltipChange>$[SW2_StunAttack_Stun_Duration_Boss_Double.tooltip2]초^</c>로 적용됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_AttackSpeedUpBuff_Special": "$[SW2_AttackSpeedUpBuff_Duration.tooltip1]초 동안 공격 속도가 $[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]% 증가합니다. 공격 성공 시 마다 지속 시간이 $[SW2_AttackSpeedUpBuff_Duration_Speacial_Add.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_AttackSpeedUpBuff": "$[SW2_AttackSpeedUpBuff_Duration.tooltip1]초 동안 공격 속도가 $[SW2_AttackSpeedUpBuff_AttackSpeedUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW2_S_MainAttack": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 공격합니다. 각각의 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 스킬의 공격 거리 내에 다른 적이 있으면 공격을 분산하고 마지막 공격을 대상에게 사용합니다. 공격을 분산했을 때 마지막 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Last.tooltip1]% + $[SW2_MainAttack_DD_Last.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. ",
+        "TEXT_SKILL_DESC_SW2_S_GaiaBreak": "지정한 방향으로 길이 12m, 폭 5m의 영역을 생성해 범위 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_DD.tooltip1]% + $[SW2_GaiaCrash_DD.tooltip2]^</c> 만큼 피해를 줍니다. 대상의 방패 방어 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_GaiaCrash_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_Gear_01_1": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 검기를 날려 공격합니다.  1, 2번째 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주고 3번째 공격은 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD2.tooltip1]% + $[SW2_MainAttack_DD2.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SP_SW2_S_Gear_01_1": "연속으로 ^<c=@SkillTooltipChange>3회^</c> 검기를 날려 공격합니다.  1, 2번째 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD.tooltip1]% + $[SW2_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주고 3번째 공격은 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD2.tooltip1]% + $[SW2_MainAttack_DD2.tooltip2]^</c> 만큼 피해를 줍니다. 각 타격이 강타로 적중 시 남은 재사용 시간이 $[SW2_MainAttack_CoolDown_Reduction.tooltip1]% 감소합니다. 공격이 치명타나 강타로 적중 시 주위 3m 이내의 대상에게 $[SW2_MainAttack_DD_Trait_1_Area.tooltip1]% + $[SW2_MainAttack_DD_Trait_1_Area.tooltip2] 만큼 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SW2_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Special": "라슬란 저항군의 수장 캡틴 다빈치의 강력한 방어 스킬로 $[SW2_ShieldBuff_Absorption_Duration.tooltip1]초 동안 받은 피해의 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_ChangeRate.tooltip1]%^</c>를 축적하여 회복합니다. 이후 $[SW2_ShieldBuff_Shield_Duration.tooltip1]초 동안 축적량의 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_ChangeRate_HoT.tooltip1]%^</c> 만큼 지속 회복합니다.",
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff": "$[SW2_ShieldBuff_Shield_Duration.tooltip1]초 동안 15m 이내 파티원의 최대 생명력을 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_MaxHPUp.tooltip1]^</c>, 생명력 재생을 ^<c=@SkillTooltipChange>$[SW2_ShieldBuff_Absorption_HPRegen.tooltip1]^</c> 만큼 증가시킵니다.",
+        "TEXT_SKILL_DESC_SW2_S_PushAttack": "기본 피해의 $[SW2_CounterAttack_DD.tooltip1]% + $[SW2_CounterAttack_DD.tooltip2]만큼 피해를 줍니다. 기절 대상에게는 기본 피해의 $[SW2_CounterAttack_DD_to_Stun.tooltip1]% + $[SW2_CounterAttack_DD_to_Stun.tooltip2]만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Special": "원심력을 이용해 양손검을 최대 12회 회전시켜 대상을 뚫고 전진하며 주변 대상 모두에게 기본 피해의 $[SW2_SpinAttack_DD.tooltip1]% 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack": "공격 거리 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD.tooltip1]% + $[SW2_SpinAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 최대 12회까지 연속으로 공격할 수 있으며, 적중할 때마다 ^<c=@SkillTooltipChange>$[SW2_SpinAttack_DD_Stack.tooltip1]%^</c> 만큼 피해량이 증폭됩니다.^<c=@SkillTooltipChange>$[SW2_SpinAttack_MoveSpeed.tooltip1]%^</c> 증가한 속도로 이동하며, 대상을 관통하여 지나갈 수 있습니다.",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack": "대상에게 돌진해 기본 피해의 $[SW2_DashAttack_DD.tooltip1]% 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Special": "원거리 대상을 기본 피해의 $[SW2_StunAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW2_StunAttack_Stun_Rate.tooltip1]% 확률로 $[SW2_StunAttack_Stun_Duration.tooltip1] ~ $[SW2_StunAttack_Stun_Duration.tooltip2]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Nix_Field": "전장의 기세",
+        "TEXT_SKILL_NAME_WP_Item_Nix_Field_SW2_02_Shield": "헌신의 방벽",
+        "TEXT_ABNORMAL_DESC_WP_Item_Nix_Field_SW2_02_Shield": "최대 생명력 $[WP_Item_Nix_Field_SW2_02_Shield.tooltip1]% 보호막",
+        "TEXT_SKILL_NAME_abn_WP_Item_Nix_FieldBoss_SW2_01": "혹한의 침식",
+        "TEXT_ABNORMAL_DESC_WP_Item_Nix_FieldBoss_SW2_01_Buff": "서리 적용 시 1중첩 추가 적용",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_StunTargetCritical": "$[SW2_Passive_02_Special_DoubleAttackUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_SkillSucceedRewardMana": "$[SW2_Passive_03_GainMana_GainHP.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_Buff": "강타 피해 +$[SW2_DefenseDebuffAttack_Buff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAtack_Buff": "강타 피해 증가",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_4": "몬스터 적중 시 $[SW2_DefenseDebuffAttack_Buff_Duration.tooltip1]초 동안 강타 피해가 $[SW2_DefenseDebuffAttack_Buff.tooltip1]% 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Buff": "모으기 피해량 증가",
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_trait_5": "몬스터 적중 시 $[SW2_DashAttack_Trait_5_Dynamic_Stat_Duration.tooltip1]초 이내에 사용하는 일격필살, 단두대 칼날의 피해량이 $[SW2_DashAttack_Trait_5_Dynamic_Stat.tooltip1]% 증폭합니다. ",
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_RE": "시전자, 시전자 파티원이 공격할 때 스킬 피해 증폭 +$[SW2_S_DefenseDebufAttack_Mark_SkillPowerAmplification.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAtack_trait5": "스킬 피해 증폭 증가",
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_5": "몬스터 적중 시 $[SW2_DefenseDebuffAttack_Buff_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용합니다. ^<c=@SkillTooltipChange>쇠약^</c> 대상에 대한 나와 파티원의 스킬 피해 증폭이 $[SW2_S_DefenseDebufAttack_Mark_SkillPowerAmplification.tooltip1] 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW2_MainAttack_AdjustStat_Gear_SW2_01_3": "균열"
+      },
+      "KeysToMetaData": {
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_SW2_S_MainAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_3_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_3_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_3_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterMove": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CurrentHpBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunTargetCritical_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillSucceedRewardMana_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillMaster_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_CM_SW2_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_CM_SW2_CounterMove_ContextSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ContextSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_StunTargetCritical_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_CM_levelup": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_CM_Awaken3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_MainAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW2_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW2_StunSuccecsDamageBoost_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_SkillMaster_ForTarget": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_GaiaCrash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_S_GaiaCrash_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_GaiaCrash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_3_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_GaiaCrash": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_StunAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HittedBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_HittedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_HittedBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW2_HittedBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SKILL_LEVELUP_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_SW2_S_HittedBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_SW2_S_HittedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_UpperAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_UpperAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW2_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_DefenseDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_CM_Context_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_SW2_KillPassvie": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_KillPassive": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SKILL_LEVELUP_KillPassive": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_Context_levelup": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_KillPassive_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_Shock": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_Shock": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_SW2_S_DashAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ContextDash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_ContextDashattack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_DamageReceive": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW2_DamageReceive": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_DamageReceive": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_SW2_Context_levelup2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_CounterMove_ActionSkill_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW2_ContextDashattack_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_PowerAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_DamageReceive_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_ShieldBuff_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SP_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADDITIONAL_DD": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_AGGRO": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_EFFECT_RATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_BIND": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_GUARD_RATE_DEBUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_DAMAGE_REDUCTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_INSTANT_HEAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_CHARGING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_RESIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_GaiaCrash_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_CRITICAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_AREA_CHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_REDUCE_EVASION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_UpperAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_DD_RATE_CHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_DD_AREA_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_DD_ACCURACY": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MainAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW2_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaCrash_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_UpperAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_PowerAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW2_DamageReceive_Trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_ArchBoss_T2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SpinAttack_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_NORMAL_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HIGH_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HIGH_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HIGH_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HIGH_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_RARE_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_RARE_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_RARE_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_RARE_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HERO_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HERO_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HERO_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_SW2_MASTERY_HERO_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_NORMAL_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_NORMAL_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_NORMAL_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_NORMAL_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HIGH_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HIGH_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HIGH_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HIGH_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_RARE_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_RARE_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_RARE_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_RARE_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HERO_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HERO_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HERO_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HERO_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_SW2_MASTERY_HIGH_TACTICS_STAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack_ArchBoss_T2_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_HPLimitControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW2_DamageReceive_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SW2_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_GaiaCrash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ShieldTakenModifier": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "CM_SW2_CounterMove_ActionSkill_Slot_Hero_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_Mastery_Hero_Attack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_Mastery_Hero_Tactics_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_SlashWave": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_Item_Gear_SW2_01_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_Item_Gear_SW2_01_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_Gear_SW2_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SP_Gear_SW2_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_AttackSpeedUpBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_GaiaBreak": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_Gear_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SP_SW2_S_Gear_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Nix_Field": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Nix_Field_SW2_02_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_Nix_Field_SW2_02_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_abn_WP_Item_Nix_FieldBoss_SW2_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_Nix_FieldBoss_SW2_01_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAtack_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DefenseDebuffAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DashAttack_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_DashAttack_trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_LeapAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MainAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ThunderBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_HPLimitControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_LeapAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_LeapAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LeapAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunSuccecsDamageBoost": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_HPLimitControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_HPLimitControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_MaxHPUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_SW2_S_StunMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_WP_SW2_S_StunMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW2_S_StunMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_WP_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_DefenseDebuffAttack_RE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_S_DefenseDebuffAtack_trait5": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW2_MainAttack_AdjustStat_Gear_SW2_01_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW2_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_StunMaster": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_CurrentHpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_LongBuff_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SpinAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_AttackSpeedUpBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_AttackSpeedUpBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW2_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW2_S_LongBuff_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_SkillSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW2_S_LongBuff_04": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

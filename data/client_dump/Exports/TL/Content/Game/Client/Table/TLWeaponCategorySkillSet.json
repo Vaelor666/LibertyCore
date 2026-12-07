@@ -1,0 +1,171 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLWeaponCategorySkillSet",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLWeaponCategorySkillSet",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeWeaponCategorySkillSet'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Sword2h": {
+        "WeaponCategory": "EWeaponCategory::kSword2h",
+        "SkillSetId": "Weapon_Sword2h",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 350
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Bow": {
+        "WeaponCategory": "EWeaponCategory::kBow",
+        "SkillSetId": "Weapon_Bow",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 1600
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Staff": {
+        "WeaponCategory": "EWeaponCategory::kStaff",
+        "SkillSetId": "Weapon_Staff",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 1600
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Sword": {
+        "WeaponCategory": "EWeaponCategory::kSword",
+        "SkillSetId": "Weapon_Sword",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 350
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Dagger": {
+        "WeaponCategory": "EWeaponCategory::kDagger",
+        "SkillSetId": "Weapon_Dagger",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 350
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Crossbow": {
+        "WeaponCategory": "EWeaponCategory::kCrossbow",
+        "SkillSetId": "Weapon_Crossbow",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 1200
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Wand": {
+        "WeaponCategory": "EWeaponCategory::kWand",
+        "SkillSetId": "Weapon_Wand",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 1400
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "BareHand": {
+        "WeaponCategory": "EWeaponCategory::kNone",
+        "SkillSetId": "Weapon_Hand",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 100
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Spear": {
+        "WeaponCategory": "EWeaponCategory::kSpear",
+        "SkillSetId": "Weapon_Spear",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 500
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Orb": {
+        "WeaponCategory": "EWeaponCategory::kOrb",
+        "SkillSetId": "Weapon_Orb",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 1200
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Gauntlet": {
+        "WeaponCategory": "EWeaponCategory::kGauntlet",
+        "SkillSetId": "Weapon_Gauntlet",
+        "DefaultPcStats": [
+          {
+            "Key": "EPcStatsType::kAttackRangeMainHand",
+            "Value": 350
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::UP_B032"
+        }
+      }
+    }
+  }
+]

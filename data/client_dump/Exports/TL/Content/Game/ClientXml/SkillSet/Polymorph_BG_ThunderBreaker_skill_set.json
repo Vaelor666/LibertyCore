@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="980572149" id="Polymorph_BG_ThunderBreaker_skill_set" revision="0" description="전장 썬더 브레이커 스킬 셋" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="980506613" unlock_level="1" description="더블 어택" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BG_SW_ThunderBreaker_DoubleAttack" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton01">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="980441077" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_BG_SW_ThunderBreaker_DoubleAttack" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980899829" unlock_level="1" description="이베이드 매직" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BG_SW_ThunderBreaker_EvadeMagic" skill_enchant_category="kBuff" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton03">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="980834293" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_BG_SW_ThunderBreaker_EvadeMagic" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980768757" description="리프 어택" unlock_level="1" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BG_SW_ThunderBreaker_ThunderErruption" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton02">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="980703221" description="한손검 메인핸드">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_BG_SW_ThunderBreaker_ThunderErruption" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

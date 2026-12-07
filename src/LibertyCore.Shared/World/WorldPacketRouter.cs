@@ -25,10 +25,13 @@ public sealed class WorldPacketRouter(
     ICharacterRepository characterRepository,
     WorldCommandChannel worldCommandChannel,
     IGameDataRepository? gameDataRepository = null,
-    EquipmentAndWeaponHandler? equipmentHandler = null)
+    EquipmentAndWeaponHandler? equipmentHandler = null,
+    TutorialDirector? tutorialDirector = null)
 {
     private readonly EquipmentAndWeaponHandler _equipmentHandler =
         equipmentHandler ?? new EquipmentAndWeaponHandler(NullLogger<EquipmentAndWeaponHandler>.Instance, gameDataRepository);
+    private readonly TutorialDirector _tutorialDirector =
+        tutorialDirector ?? new TutorialDirector(NullLogger<TutorialDirector>.Instance, gameDataRepository);
     private readonly FloorElevationGrid _floorGrid = FloorElevationGrid.LoadFromDisk();
     public const uint TutorialZoneId = 20202;
     public const uint OpenWorldZoneId = 20212;
@@ -928,18 +931,28 @@ public sealed class WorldPacketRouter(
                 NpcTemplateEntity? tmpl = await gameDataRepository
                     .GetNpcTemplateAsync(spawn.NpcId, cancellationToken)
                     .ConfigureAwait(false);
-                ulong npcEntityId = 26420000UL + (ulong)(Math.Abs(spawn.Id) % 100_000L);
-                int npcMaxHp = tmpl?.MaxHp > 0 ? tmpl.MaxHp : 2600;
-                uint npcHeading = unchecked((uint)Math.Max(0, spawn.Yaw));
-                bool isHostile = (tmpl?.IsHostile == true) || IsVerifiedHostileTutorialNpc(spawn.NpcId);
+                NpcSpawnDefinition? def = null;
+                gameDataRepository.CachedCatalog?.NpcSpawnsByEntity?.TryGetValue((ulong)spawn.Id, out def);
+                ulong npcEntityId = def is not null
+                    ? def.EntityId
+                    : 26420000UL + (ulong)(Math.Abs(spawn.Id) % 100_000L);
+                int npcMaxHp = def is { MaxHp: > 0 } ? def.MaxHp : (tmpl?.MaxHp > 0 ? tmpl.MaxHp : 2600);
+                uint npcHeading = def is not null ? def.Yaw : unchecked((uint)Math.Max(0, spawn.Yaw));
+                bool isHostile = def?.IsHostile ?? ((tmpl?.IsHostile == true) || IsVerifiedHostileTutorialNpc(spawn.NpcId));
+                float runSpeed = def is { RunSpeed: > 0f } ? def.RunSpeed : (tmpl?.MoveSpeed > 0 ? tmpl.MoveSpeed : 400.0f);
+                float walkSpeed = def is { WalkSpeed: > 0f } ? def.WalkSpeed : 220.0f;
 
                 var npcState = new NpcRuntimeState
                 {
                     EntityId = npcEntityId,
                     NpcTemplateId = spawn.NpcId,
                     MaxHp = npcMaxHp,
-                    Level = tmpl?.Level > 0 ? tmpl.Level : 18,
-                    MoveSpeed = tmpl?.MoveSpeed > 0 ? tmpl.MoveSpeed : 400.0f,
+                    Level = def is { Level: > 0 } ? def.Level : (tmpl?.Level > 0 ? tmpl.Level : 18),
+                    MoveSpeed = runSpeed,
+                    WalkSpeed = walkSpeed,
+                    RunSpeed = runSpeed,
+                    PatrolWaypoints = def?.PatrolWaypoints ?? [],
+                    PatrolWaypointIndex = def is { PatrolWaypoints.Count: >= 2 } ? 1 : 0,
                     AggroRangeCm = ResolveNpcAggroRangeCm(tmpl),
                     IsHostile = isHostile,
                     HomeX = spawn.PosX,
@@ -1146,7 +1159,9 @@ public sealed class WorldPacketRouter(
             new RawPacketFrame(WorldOpcodes.ZoneInputControlNotifyS2C, new ZoneInputControlNotify { UnknownField2 = 1 }.ToByteArray()),
             new RawPacketFrame(WorldOpcodes.ZoneActiveSkillBarNotifyS2C, BuildActiveSkillBar(session, unlockAll: true).ToByteArray()),
             new RawPacketFrame(WorldOpcodes.ZoneFeatureUnlockNotifyS2C, BuildFeatureUnlocks([148, 152, 142, 140, 120, 124, 128, 118]).ToByteArray()),
-            new RawPacketFrame(WorldOpcodes.ZoneTutorialStepNotifyS2C, new ZoneTutorialStepNotify { StepName = "1_Tutorial_FI_Combat_00" }.ToByteArray()),
+            new RawPacketFrame(WorldOpcodes.ZoneTutorialStepNotifyS2C, _tutorialDirector.BuildTutorialStepNotify("1_Tutorial_FI_Combat_00").ToByteArray()),
+            // Unlock WASD locomotion immediately on tutorial start (1_Tutorial_FI_Combat_00 alone restricts WASD client-side until 2_Tutorial_FI_Move_00).
+            new RawPacketFrame(WorldOpcodes.ZoneTutorialStepNotifyS2C, _tutorialDirector.BuildTutorialStepNotify("2_Tutorial_FI_Move_00").ToByteArray()),
             new RawPacketFrame(WorldOpcodes.ZoneFeatureUnlockNotifyS2C, BuildFeatureUnlocks([122]).ToByteArray()),
             new RawPacketFrame(WorldOpcodes.ZonePlayerStatsUpdateS2C, BuildStatsDeltaVitalsC(session).ToByteArray()),
             new RawPacketFrame(
@@ -1891,9 +1906,9 @@ public sealed class WorldPacketRouter(
         ReadOnlyMemory<byte> payload,
         ChannelWriter<RawPacketFrame> outboundWriter)
     {
-        // Verified 231357.pcapng ([309], [613], [1001], [1226], [2130]):
+        // Verified 231357.pcapng ([309], [613], [1001], [1226], [2130]) & live 235152.log:
         // C2S 0x12344457 (6B) pairs as a cast-phase/queue ack when a cast is already active (< 450ms),
-        // or triggers the active weapon's RMB signature skill when pressed standalone while idle.
+        // or triggers the active weapon's 0-MP basic attack combo when pressed standalone while idle.
         if (session.CutsceneCompleted &&
             (DateTimeOffset.UtcNow - session.LastSkillCastUtc) >= TimeSpan.FromMilliseconds(450))
         {
@@ -1901,8 +1916,8 @@ public sealed class WorldPacketRouter(
                 session,
                 payload,
                 outboundWriter,
-                forceRmbSkill: true,
-                forceBasicAttack: false,
+                forceRmbSkill: false,
+                forceBasicAttack: true,
                 sourceOpcode: WorldOpcodes.ZoneSkillTriggerC2S);
         }
 
@@ -2060,12 +2075,14 @@ public sealed class WorldPacketRouter(
             }
 
             activeWeaponSlot = session.ActiveWeaponSlot;
-            bool isLmbLength = !forceRmbSkill && payload.Length == 54;
+            // Verified 231357.pcapng ([707]..[831]) & world.log: Greatsword/Secondary LMB basic attacks arrive as 54B, 56B, or 57B C2S 0x12344473,
+            // while 53B C2S 0x12344473 ([642]), standalone 6B 0x12344457 ([2130]/[2224]), and 15B 0x12344434 trigger the RMB / signature active skill.
+            bool isLmbLength = !forceRmbSkill && (payload.Length == 54 || payload.Length == 56 || payload.Length == 57);
             bool isRmbCast = !forceBasicAttack && (forceRmbSkill || payload.Length == 53);
 
-            // Treat rapid follow-up 55B-57B packets within 150ms of a non-LMB/non-RMB cast start as target-vector / phase confirmations
+            // Treat rapid follow-up 55B packets within 150ms of a non-LMB/non-RMB cast start as target-vector / phase confirmations
             // so duplicate sub-packets never clip the running skill animation.
-            if (!forceBasicAttack && !isLmbLength && !isRmbCast && payload.Length is >= 55 and <= 57 &&
+            if (!forceBasicAttack && !isLmbLength && !isRmbCast && payload.Length == 55 &&
                 (now - session.LastSkillCastUtc) < TimeSpan.FromMilliseconds(150))
             {
                 logger.LogDebug(
@@ -2100,32 +2117,8 @@ public sealed class WorldPacketRouter(
             else if (isRmbCast)
             {
                 // Verified 53B C2S 0x12344473 ([642]), standalone 6B 0x12344457 ([2130]/[2224]), and 15B 0x12344434
-                // trigger RMB / active weapon signature skill.
-                SkillCastProfile signature = activeWeaponSlot == 1 ? SecondaryRmbSkillProfile : PrimaryRmbSkillProfile;
-                if (!session.SkillCooldownsUtc.TryGetValue(signature.SkillHash, out DateTimeOffset cdUntil) || now >= cdUntil)
-                {
-                    profile = signature;
-                }
-                else
-                {
-                    // Fall back to the next off-cooldown active skill for the equipped weapon, then LMB combo.
-                    SkillCastProfile? alt = StarterHotbarProfiles
-                        .Where(p => p.WeaponSlot == activeWeaponSlot &&
-                                    (!session.SkillCooldownsUtc.TryGetValue(p.SkillHash, out DateTimeOffset altCd) || now >= altCd))
-                        .Cast<SkillCastProfile?>()
-                        .FirstOrDefault();
-                    if (alt is { } altProfile)
-                    {
-                        profile = altProfile;
-                    }
-                    else
-                    {
-                        isLmbAutoAttack = true;
-                        SkillCastProfile[] lmbChain = activeWeaponSlot == 1 ? DaggerLmbProfiles : GreatswordLmbProfiles;
-                        int currentStep = session.AutoAttackComboStep % lmbChain.Length;
-                        profile = lmbChain[currentStep];
-                    }
-                }
+                // strictly execute the active weapon's RMB signature skill (never falling back to LMB basic attack).
+                profile = activeWeaponSlot == 1 ? SecondaryRmbSkillProfile : PrimaryRmbSkillProfile;
             }
             else
             {
@@ -2325,7 +2318,7 @@ public sealed class WorldPacketRouter(
                 session.SkillCooldownsUtc[profile.SkillHash] = now.AddMilliseconds(effectiveCooldownMs);
                 if (!profile.IsDefenseBlock && !isLmbAutoAttack)
                 {
-                    session.GlobalCooldownUntilUtc = now.AddMilliseconds(400);
+                    session.GlobalCooldownUntilUtc = now.AddMilliseconds(Math.Max(250, resolvedSpec.GlobalCooldownMs));
                 }
 
                 if (profile.CooldownFeatureId > 0 && effectiveCooldownMs > 0)
@@ -2376,8 +2369,13 @@ public sealed class WorldPacketRouter(
                     {
                         targetNpc.IsAggroed = true;
 
-                        // Schedule staggered hits matching retail PCAP animation wind-up in the 20Hz simulation loop.
-                        int impactDelayMs = Math.Max(120, profile.ImpactDelayMs);
+                        // Schedule staggered hits matching TLSkill.json hit_delay (or retail PCAP fallback) in the 20Hz simulation loop.
+                        int impactDelayMs = resolvedSpec.HitFrameMs > 0
+                            ? resolvedSpec.HitFrameMs
+                            : Math.Max(120, profile.ImpactDelayMs);
+                        int effectiveHitTimeMs = resolvedSpec.HitTimeMs > 0
+                            ? resolvedSpec.HitTimeMs
+                            : profile.HitTimeMs;
                         for (int hitIndex = 0; hitIndex < profile.HitCount; hitIndex++)
                         {
                             session.PendingPlayerHits.Add(new PendingPlayerSkillImpact
@@ -2390,7 +2388,7 @@ public sealed class WorldPacketRouter(
                                 SkillHash = profile.SkillHash,
                                 EffectId = profile.EffectId,
                                 RawDamage = profile.PerHitDamage + (hitIndex * 4),
-                                HitTimeMs = profile.HitTimeMs,
+                                HitTimeMs = effectiveHitTimeMs,
                                 ReactionFlags = profile.ReactionFlags,
                                 CooldownFeatureId = profile.CooldownFeatureId,
                                 IsFinalHitOfCast = hitIndex == profile.HitCount - 1
@@ -2552,7 +2550,7 @@ public sealed class WorldPacketRouter(
             Sequence = castSeq,
             ActionSlot3 = actionSlot3,
             StateHash = profile.SkillHash,
-            TimerA = profile.TimerA,
+            TimerA = (!profile.IsDefenseBlock && resolvedSpec.TimerAMs > 0) ? resolvedSpec.TimerAMs : profile.TimerA,
             TimerB = profile.TimerB,
             Transform = new WorldTransform
             {
@@ -2572,6 +2570,24 @@ public sealed class WorldPacketRouter(
         {
             skillStart.AliveFlag = 1;
         }
+
+        int resolvedCastMs = resolvedSpec.CastTimeMs > 0 ? resolvedSpec.CastTimeMs : skillStart.TimerA;
+        int resolvedHitFrameMs = resolvedSpec.HitFrameMs > 0 ? resolvedSpec.HitFrameMs : Math.Max(120, profile.ImpactDelayMs);
+        uint castOpcode = forceRmbSkill ? WorldOpcodes.ZoneSkillTriggerC2S : WorldOpcodes.ZoneActionOrSkillCastC2S;
+        int loggedComboIndex = isLmbAutoAttack
+            ? (session.AutoAttackComboStep == 0 ? (activeWeaponSlot == 1 ? 2 : 3) : session.AutoAttackComboStep - 1)
+            : -1;
+        logger.LogInformation(
+            "[SkillTiming] Opcode=0x{Opcode:X8} Skill=0x{SkillHash:X8} Status={Status} Source={Source} ComboIndex={ComboIndex} CastMs={CastMs} HitFrameMs={HitFrameMs} TimerA={TimerA} TimerB={TimerB}",
+            castOpcode,
+            profile.SkillHash,
+            resolvedSpec.CatalogHit ? "CatalogHit" : "FallbackMiss",
+            resolvedSpec.TimingSource,
+            loggedComboIndex,
+            resolvedCastMs,
+            resolvedHitFrameMs,
+            skillStart.TimerA,
+            skillStart.TimerB);
 
         var mpDelta = new ZonePlayerStatsUpdate
         {
@@ -2617,9 +2633,29 @@ public sealed class WorldPacketRouter(
 
         if (!profile.IsDefenseBlock && !isLmbAutoAttack)
         {
+            int prevMontageSeq;
+            uint prevMontageSlot;
             lock (session.SyncRoot)
             {
+                prevMontageSeq = session.ActiveCastMontageSeq;
+                prevMontageSlot = session.ActiveCastMontageSlotType;
                 session.ActiveCastMontageSeq = actorStateSeq;
+                session.ActiveCastMontageSlotType = (uint)castSeq;
+            }
+
+            if (prevMontageSeq > 0)
+            {
+                outboundWriter.TryWrite(new RawPacketFrame(
+                    WorldOpcodes.ZoneActorStateRemoveNotifyS2C,
+                    new ZoneActorStateRemoveNotify
+                    {
+                        StateHash = 1881241310u,
+                        EntityId = session.EntityId,
+                        SlotType = prevMontageSlot > 0 ? prevMontageSlot : 44u,
+                        TargetEntityId = session.EntityId,
+                        Sequence = prevMontageSeq,
+                        Flag6 = 1
+                    }.ToByteArray()));
             }
 
             // Verified active-skill actor combat montage state ([649], [977], [2076] in 231357.pcapng).
@@ -3161,7 +3197,7 @@ public sealed class WorldPacketRouter(
 
         if (gameDataRepository is not null && session.SkillTemplates.Count == 0)
         {
-            if (gameDataRepository.CachedCatalog is { LoadedFromPostgres: true } catalog && catalog.Skills.Count > 0)
+            if (gameDataRepository.CachedCatalog is { Skills.Count: > 0 } catalog)
             {
                 session.SkillTemplates = catalog.Skills;
             }
@@ -3609,7 +3645,7 @@ public sealed class WorldPacketRouter(
 
     private (float X, float Y, float Z) ResolveSafeSpawn(uint zoneId)
     {
-        if (gameDataRepository?.CachedCatalog is { LoadedFromPostgres: true, SafePoints.Count: > 0 } catalog)
+        if (gameDataRepository?.CachedCatalog is { SafePoints.Count: > 0 } catalog)
         {
             ZoneSafePointEntity? match = catalog.SafePoints
                 .Where(sp => sp.ZoneId == (int)zoneId)

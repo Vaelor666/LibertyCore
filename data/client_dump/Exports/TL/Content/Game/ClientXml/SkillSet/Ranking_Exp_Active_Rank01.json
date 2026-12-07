@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="941764374" id="Ranking_Exp_Active_Rank01" revision="0" description="랭킹 스킬 - Exp - 1위 액티브 스킬" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="942224393" id="Ranking_Exp_Active_Rank01_01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" is_for_polymorphed_only="false" unlock_level="1" skill_grade="kS" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="942158857">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="PC_RK_WindMaking" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="PC_RK_WindMaking" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

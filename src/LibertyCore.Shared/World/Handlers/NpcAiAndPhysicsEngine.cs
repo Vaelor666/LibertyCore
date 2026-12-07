@@ -39,8 +39,18 @@ public sealed class NpcAiAndPhysicsEngine(IGameDataRepository? gameDataRepositor
 
         foreach (NpcRuntimeState npc in session.SpawnedNpcs.Values)
         {
-            if (!npc.IsHostile || npc.CurrentHp <= 0)
+            if (npc.CurrentHp <= 0)
             {
+                continue;
+            }
+
+            if (!npc.IsHostile)
+            {
+                if (npc.PatrolWaypoints.Count >= 2)
+                {
+                    StepNpcPatrol(session, npc, floorGrid, outboundWriter, now);
+                }
+
                 continue;
             }
 
@@ -177,7 +187,15 @@ public sealed class NpcAiAndPhysicsEngine(IGameDataRepository? gameDataRepositor
                 bool allowEngagedAggro = isEngagedTarget && (withinAggroRadius || isDamaged);
                 if (!allowProximityAggro && !allowEngagedAggro)
                 {
-                    StepNpcReturnHome(session, npc, floorGrid, outboundWriter, now);
+                    if (npc.PatrolWaypoints.Count >= 2)
+                    {
+                        StepNpcPatrol(session, npc, floorGrid, outboundWriter, now);
+                    }
+                    else
+                    {
+                        StepNpcReturnHome(session, npc, floorGrid, outboundWriter, now);
+                    }
+
                     continue;
                 }
 
@@ -231,7 +249,9 @@ public sealed class NpcAiAndPhysicsEngine(IGameDataRepository? gameDataRepositor
                 if (now >= npc.NextMoveUtc)
                 {
                     npc.NextMoveUtc = now.AddMilliseconds(250);
-                    float moveSpeed = npc.MoveSpeed > 0.0f ? npc.MoveSpeed : 400.0f;
+                    float moveSpeed = npc.RunSpeed > 0.0f
+                        ? npc.RunSpeed
+                        : (npc.MoveSpeed > 0.0f ? npc.MoveSpeed : 400.0f);
                     float step = MathF.Min(MathF.Max(0.0f, dist2D - (meleeReachCm - 30.0f)), MathF.Max(60.0f, moveSpeed * 0.25f));
                     int stepVelX = 0;
                     int stepVelY = 0;
@@ -365,6 +385,61 @@ public sealed class NpcAiAndPhysicsEngine(IGameDataRepository? gameDataRepositor
         }
 
         return 2500;
+    }
+
+    private static void StepNpcPatrol(
+        WorldSessionState session,
+        NpcRuntimeState npc,
+        FloorElevationGrid floorGrid,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now)
+    {
+        if (npc.PatrolWaypoints.Count < 2 || now < npc.NextMoveUtc || now < npc.PatrolPauseUntilUtc)
+        {
+            return;
+        }
+
+        int targetIdx = npc.PatrolWaypointIndex % npc.PatrolWaypoints.Count;
+        NpcPatrolWaypoint wp = npc.PatrolWaypoints[targetIdx];
+        float dx = wp.X - npc.X;
+        float dy = wp.Y - npc.Y;
+        float dist2D = MathF.Sqrt((dx * dx) + (dy * dy));
+
+        if (dist2D <= 50.0f)
+        {
+            npc.PatrolWaypointIndex = (targetIdx + 1) % npc.PatrolWaypoints.Count;
+            npc.PatrolPauseUntilUtc = now.AddMilliseconds(600);
+            return;
+        }
+
+        npc.NextMoveUtc = now.AddMilliseconds(250);
+        float walkSpeed = npc.WalkSpeed > 0.0f ? npc.WalkSpeed : 220.0f;
+        float step = MathF.Min(dist2D, MathF.Max(40.0f, walkSpeed * 0.25f));
+        float dirX = dx / dist2D;
+        float dirY = dy / dist2D;
+        float nextX = npc.X + (dirX * step);
+        float nextY = npc.Y + (dirY * step);
+        float nextZ = floorGrid.TryResolveFloorZ(session.ZoneId, nextX, nextY, out float gridFloorZ)
+            ? gridFloorZ
+            : wp.Z;
+        uint heading = WorldPacketRouter.ComputeWireHeading(dx, dy);
+
+        npc.X = nextX;
+        npc.Y = nextY;
+        npc.Z = nextZ;
+        npc.Heading = heading;
+
+        outboundWriter.TryWrite(new RawPacketFrame(
+            WorldOpcodes.ZoneNpcMoveToNotifyS2C,
+            new ZoneNpcMoveToNotify
+            {
+                EntityId = npc.EntityId,
+                Transform = new WorldTransform
+                {
+                    Position = new WorldVector3 { X = npc.X, Y = npc.Y, Z = npc.Z },
+                    Heading = heading
+                }
+            }.ToByteArray()));
     }
 
     private void StepNpcReturnHome(

@@ -1,0 +1,1440 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringGuildContractInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringGuildContractInfo",
+    "StringTable": {
+      "TableNamespace": "TLGuildContractInfo",
+      "KeysToEntries": {
+        "GuildContract_Normal_ANIMALIA_01_Title": "생태계의 균형",
+        "GuildContract_Normal_ANIMALIA_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_ANIMALIA_01_ProgressDesc": "최근 야생류 개체수가 급격히 늘어 특정 지역의 자연 환경 파괴가 심각해지고 있습니다. 개체수 조절을 위해 야생류 처치를 의뢰 합니다. 생명의 나무 학회에서 사례하겠습니다.",
+        "GuildContract_Normal_CREATIO_01_Title": "창조주를 향한 칼날",
+        "GuildContract_Normal_CREATIO_01_SubTitle": "[피조류 처치]",
+        "GuildContract_Normal_CREATIO_01_ProgressDesc": "골렘, 하쉬크로 등 인간이 만든 피조류들에 의한 피해가 심각해지고 있습니다. 더 이상의 피해를 막기 위해 피조류들을 파괴해 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_DAEMONIUM_01_Title": "악마들의 창궐",
+        "GuildContract_Normal_DAEMONIUM_01_SubTitle": "[악마류 처치]",
+        "GuildContract_Normal_DAEMONIUM_01_ProgressDesc": "최근 악마들의 출현이 부쩍 늘어나면서 순례자나 모험가들의 피해가 속출하고 있습니다. 더 이상의 인명 피해를 막기 위해 악마류들을 처치해 주십시오. 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Normal_DEVOTUS_01_Title": "돌아온 자들의 습격",
+        "GuildContract_Normal_DEVOTUS_01_SubTitle": "[불사류 처치]",
+        "GuildContract_Normal_DEVOTUS_01_ProgressDesc": "불사류들에 의한 피해 사건이 폭증하고 있습니다. 전투가 가능한 분들은 소탕에 협력을 부탁드립니다. 불사류들을 처치해주시는 분들께 저항군 연합에서 꼭 사례하겠습니다.",
+        "GuildContract_Normal_DRACONUS_01_Title": "넘치는 야생의 힘",
+        "GuildContract_Normal_DRACONUS_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_DRACONUS_01_ProgressDesc": "야생류 개체수가 갑자기 늘어나 주민들과 가축 피해가 증가하고 있습니다. 야생류 사냥이 가능한 분들은 소탕에 협력을 부탁드립니다. 야생류들을 처치해주시는 분들께는 솔리시움 수렵인 연합에서 반드시 사례하겠습니다.",
+        "GuildContract_Normal_EINARDEN_01_Title": "이 땅의 침략자들",
+        "GuildContract_Normal_EINARDEN_01_SubTitle": "[아인류 처치]",
+        "GuildContract_Normal_EINARDEN_01_ProgressDesc": "아인류 종족들이 인간을 살상하는 사건들이 증가하고 있습니다. 무고한 인간들을 공격하는 아인류 세력들을 처치해주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_GRANKUS_01_Title": "악의 세력 저지",
+        "GuildContract_Normal_GRANKUS_01_SubTitle": "[아인류 처치]",
+        "GuildContract_Normal_GRANKUS_01_ProgressDesc": "아키움 군단, 도적단 등 무고한 민간인을 무자비하게 살상하는 무리들을 저지하기 위해 용기 있는 여러분들에게 협력을 요청합니다. 부디 잔악한 무리들을 처치해주십시오. 저항군 연합에서 사례하겠습니다. ",
+        "GuildContract_Normal_INSECTUM_01_Title": "야생류의 과잉 증식",
+        "GuildContract_Normal_INSECTUM_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_INSECTUM_01_ProgressDesc": "일부 야생류 개체수의 비정상적인 증가로 생태계 파괴가 심각해지고 있습니다. 개체수 조절을 위해 야생류 처치를 의뢰 합니다. 생명의 나무 학회에서 사례하겠습니다.",
+        "GuildContract_Normal_PLANTARIA_01_Title": "이상 증식을 막아라",
+        "GuildContract_Normal_PLANTARIA_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_PLANTARIA_01_ProgressDesc": "야생류들의 비정상적인 증가로 생태계 균형이 무너지고 있습니다. 동식물 개체수 조절을 위해 야생류들의 처치를 의뢰 합니다. 생명의 나무 학회에서 사례하겠습니다.",
+        "GuildContract_Normal_SPIRITUS_01_Title": "마나 고갈 해결",
+        "GuildContract_Normal_SPIRITUS_01_SubTitle": "[불사류 처치]",
+        "GuildContract_Normal_SPIRITUS_01_ProgressDesc": "최근 불사류들의 마나 소모가 폭증하여 모든 마법 장치들이 멈추거나 오작동 중입니다. 마나의 정상화를 위해 불사류들의 처치를 요청합니다. 창조의 빛 소속 마법 공학회에서 사례하겠습니다.",
+        "GuildContract_Normal_ALL_01_Title": "솔리시움의 수호자",
+        "GuildContract_Normal_ALL_01_SubTitle": "[모든 종족 처치]",
+        "GuildContract_Normal_ALL_01_ProgressDesc": "선량한 사람들을 위협하는 존재들을 종족과 관계 없이 모두 처치해주십시오.",
+        "GuildContract_Normal_ALL_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "모든 종족 처치",
+        "GuildContract_Normal_ANI_DAE_01_Title": "악마의 음모",
+        "GuildContract_Normal_ANI_DAE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_ANI_DAE_01_ProgressDesc": "첩보에 의하면 악마들이 야생의 동식물들에 어둠의 힘을 주입해 인간 마을을 습격하려 한다고 합니다. 악마류들과 야생류들을 처치하여 마을의 피해를 막아주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_ANI_DEV_01_Title": "마물화된 야생류",
+        "GuildContract_Normal_ANI_DEV_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_ANI_DEV_01_ProgressDesc": "최근 무슨 이유에서인지 불사류가 주변 동식물을 오염시켜 마물화 된 야생류가 빠르게 늘어나고 있습니다. 야생류와 불사류를 처치해 사태 악화를 막아주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_ANI_EIN_01_Title": "위협적인 종족들",
+        "GuildContract_Normal_ANI_EIN_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_ANI_EIN_01_ProgressDesc": "최근 사막, 숲 등지에서 계속 실종자들이 늘어나고 있습니다. 보고에 의하면 야생 동식물을 이용한 아인류의 소행인 것으로 밝혀졌습니다. 아인류 세력들과 야생류들을 처치하여 커지고 있는 위협을 저지해 주십시오. 솔리시움 모험가 협회에서 사례하겠습니다.",
+        "GuildContract_Normal_ANI_GRA_01_Title": "어둠의 결탁",
+        "GuildContract_Normal_ANI_GRA_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_ANI_GRA_01_ProgressDesc": "야생의 동식물이 급격히 마물화 되어 저항군 요새까지 공격하고 있는 기이한 현상이 벌어지고 있습니다. 추적해보니 이는 아키움과 결탁한 아인류들이 벌인 음모였습니다. 각지를 습격하는 야생류들과 아인류들을 처치해 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_ANI_PLA_01_Title": "무자비한 야생",
+        "GuildContract_Normal_ANI_PLA_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_ANI_PLA_01_ProgressDesc": "티미트란과 코완주키 부족을 중심으로 한 야생류들이 사막과 숲을 연결해주는 보부상들과 여행자들에게 심각한 피해를 입히고 있습니다. 이들 야생류를 처치해 이들의 만행을 멈춰주십시오. 스톤가드 상인 조합에서 사례하겠습니다.",
+        "GuildContract_Normal_DAE_EIN_01_Title": "악마와 신의 후손",
+        "GuildContract_Normal_DAE_EIN_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_DAE_EIN_01_ProgressDesc": "악마류와 아인류의 분쟁이 부쩍 늘었다브. 이로 인해 주변의 애꿎은 신용조합 고블린들의 피해도 날로 커지고 있어 큰일이라브. 누군가 나서서 악마류들과 아인류 세력들을 혼내 주고 이들의 분쟁을 멈춰준다면. 강철 신용 조합에서 꼭 사례하겠다브.",
+        "GuildContract_Normal_DAE_CRE_01_Title": "악마와 피조물",
+        "GuildContract_Normal_DAE_CRE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_DAE_CRE_01_ProgressDesc": "악마류와 피조류가 자꾸만 강철신용조합 고블린들을 괴롭힌다브. 누군가 나서서 악마류들과 피조류 세력들을 혼내 준다면. 강철 신용 조합에서 꼭 사례하겠다브.",
+        "GuildContract_Normal_DEV_CRE_01_Title": "영혼 없는 존재들",
+        "GuildContract_Normal_DEV_CRE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_DEV_CRE_01_ProgressDesc": "며칠 전 보랏빛 안개가 짙게 드리운 후 영혼이 없는 존재들인 언데드와 골렘들이 날뛰기 시작했습니다. 이 힘이 더 커지기 전에 불사류들과 피조류들을 처치해 주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_DEV_DAE_01_Title": "공공의 적",
+        "GuildContract_Normal_DEV_DAE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_DEV_DAE_01_ProgressDesc": "언데드와 악마들이 곳곳에서 날뛰고 있습니다. 더 큰 피해를 입기 전에 불사류들과 악마류들을 처치해 주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_EIN_DEV_01_Title": "축복과 저주의 윤무",
+        "GuildContract_Normal_EIN_DEV_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_EIN_DEV_01_ProgressDesc": "오크를 비롯한 아인류 종족들과 언데드들이 동시에 인간들을 공격하기 시작했습니다. 우연의 일치인지 계획인지 모르겠으나 많은 피해 사례가 속출하고 있습니다. 부디 아인류 세력들과 불사류들을 처치하여 사태를 진정시켜 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_EIN_GRA_01_Title": "적대 세력 소탕",
+        "GuildContract_Normal_EIN_GRA_01_SubTitle": "[아인류 처치]",
+        "GuildContract_Normal_EIN_GRA_01_ProgressDesc": "오크를 비롯한 아인류 종족들과 아키움 군단 및 그들과 손을 잡은 세력들이 동시에 저항군들을 공격하기 시작했습니다. 현재 많은 피해 사례가 속출하고 있으니, 부디 아인류와 이들 세력들을 처치하여 사태를 진정시켜 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_GRA_DEV_01_Title": "도적과 언데드 퇴치",
+        "GuildContract_Normal_GRA_DEV_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_GRA_DEV_01_ProgressDesc": "고블린과 도적들을 소탕하러 갔던 저항군 부대가 곳곳에서 언데드들을 만나 어려움을 겪고 있다고 합니다. 난폭한 아인류 세력들과 불사류들을 처치해 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_GRA_PLA_01_Title": "분노를 품은 존재들",
+        "GuildContract_Normal_GRA_PLA_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_GRA_PLA_01_ProgressDesc": "악은 분노에 민감한 존재들입니다. 분노에 물들어 평화를 깨뜨리고 세상을 어지럽히는 아인류들과 야생류들이 솔리시움을 혼란에 빠뜨리고 있으니 길드원 여러분이 힘을 합쳐 처치해 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_GRA_DAE_01_Title": "악의를 품은 존재들",
+        "GuildContract_Normal_GRA_DAE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_GRA_DAE_01_ProgressDesc": "솔리시움을 황폐화 시키려는 자들이 너무나도 많습니다. 악마 뿐 아니라 악마와 다를 바 없는 자들이 많지요. 솔리시움을 혼란에 빠뜨리는 아인류 세력들과 악마류들을 처치해 주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_ANI_01_Title": "변종의 대역습",
+        "GuildContract_Normal_INS_ANI_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_INS_ANI_01_ProgressDesc": "마력이 불안정한 시기가 지속 되면서 돌연변이들이 증가하고 있습니다. 베네룩스의 조사단은 이를 알아보기 위해 노력하고 있지만, 아직 자료가 부족합니다. 진화와 변종으로 인해서 공포의 대상이 된 야생류들을 처치해 주십시오. 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_DAE_01_Title": "마계의 문지기들",
+        "GuildContract_Normal_INS_DAE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_INS_DAE_01_ProgressDesc": "이 세상은 우리가 살고 있는 곳이 다가 아닙니다. 보이지 않는 위협들이 존재하는 가운데, 어떤 세력들은 마계의 힘을 빌리려고 하고 있죠. 마계의 문을 열려고 하는 악마류와 그 힘에 영향 받고 있는 야생류를 처치해 주십시오. 도움을 주시면 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_DEV_01_Title": "생사의 순환",
+        "GuildContract_Normal_INS_DEV_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_INS_DEV_01_ProgressDesc": "최근 마력 이상 현상이 퍼져나가 생명의 힘을 상징하는 야생 동식물이 미쳐 날뛰고 죽음을 상징하는 언데드들이 이 땅을 어지럽히며 배회하고 있습니다. 야생류들과 불사류들을 처치해 주십시오. 도움을 주시면 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_EIN_01_Title": "자연의 순리 역행",
+        "GuildContract_Normal_INS_EIN_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_INS_EIN_01_ProgressDesc": "고귀한 생명의 순환을 방해하는 힘들이 자라나고 있습니다. 자연의 순리를 따르지 않는 힘이 빚어낸 야생류들과 아인류 세력들을 처치해 주십시오. 모두의 단결이 필요합니다. 도움을 주시면 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_GRA_01_Title": "도둑맞은 평화",
+        "GuildContract_Normal_INS_GRA_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_INS_GRA_01_ProgressDesc": "최근 도적 등의 아인류 세력들과 야생류들의 습격으로 인해 솔리시움의 보부상들이 두려움을 느끼고 있습니다. 저들을 처치하면 상행에 많은 도움이 될 겁니다. 안전한 상업 활동을 위해 도움을 주시면 솔리시움 상인 조합에서 사례하겠습니다.",
+        "GuildContract_Normal_INS_PLA_01_Title": "야생의 흉포성",
+        "GuildContract_Normal_INS_PLA_01_SubTitle": "[야생류 처치]",
+        "GuildContract_Normal_INS_PLA_01_ProgressDesc": "본래 우리는 거대한 자연 앞에 한낱 미물이나, 때로는 그 위협에 대응할 필요도 있습니다. 과도한 흉포함으로 공포의 대상이 된 야생류들을 처치해 주십시오. 창조의 빛 학회에서 준비한 보상을 드리겠습니다.",
+        "GuildContract_Normal_PLA_DAE_01_Title": "뿌리 깊은 악",
+        "GuildContract_Normal_PLA_DAE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_PLA_DAE_01_ProgressDesc": "베네룩스에서 조사를 위해 파견한 마법사들이 야생류들과 악마류들의 습격으로 인해 연구에 난항을 겪고 있습니다. 길드에서 이들을 처치하는 데 도움을 주시면 베네룩스에서 사례하겠습니다.",
+        "GuildContract_Normal_PLA_DEV_01_Title": "길 위의 위협",
+        "GuildContract_Normal_PLA_DEV_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_PLA_DEV_01_ProgressDesc": "기껏 구한 희귀 물자들을 수송하는 도중, 불사류들과 야생류들이 자꾸 습격해와서 희귀 물자 조달에 어려움을 겪고 있습니다. 야생류들과 불사류들을 처치해 주시면 솔리시움 상인 조합에서 사례하겠습니다.",
+        "GuildContract_Normal_PLA_EIN_01_Title": "오늘도 무사히",
+        "GuildContract_Normal_PLA_EIN_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_PLA_EIN_01_ProgressDesc": "최근 솔리시움의 여행자들이 야생류들과 아인류 세력에게 습격 당하는 사건이 빈번하게 보고되고 있습니다. 저항군 연합은 솔리시움의 치안을 유지하기 위해 저항군의 적극적인 활동을 촉구합니다.",
+        "GuildContract_Normal_PLA_CRE_01_Title": "생명과 비생명",
+        "GuildContract_Normal_PLA_CRE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_PLA_CRE_01_ProgressDesc": "갈 길을 잃은 피조물들과 성난 야생류들에 의한 피해가 심각해지고 있습니다. 더 큰 피해가 생기기 전에 조속하게 처리하는 것이 중요한 상황이죠. 각 길드에서 도움을 주신다면 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_GRA_CRE_01_Title": "악한 자들과 피조물",
+        "GuildContract_Normal_GRA_CRE_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_GRA_CRE_01_ProgressDesc": "악한 자들이 솔리시움에 악영향을 끼치고 있지만, 그에 못지 않게 그들의 피조물 또한 여러 위협을 주고 있습니다. 길드원 여러분 모두의 단결이 필요한 시점입니다. 아인류와 피조류를 처치해 주시면 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_CRE_ANI_01_Title": "잠들지 않는 악의",
+        "GuildContract_Normal_CRE_ANI_01_SubTitle": "[다수 종족 처치]",
+        "GuildContract_Normal_CRE_ANI_01_ProgressDesc": "사나워진 야생류들과 피조물들은 솔리시움의 많은 이들에게 큰 피해를 주고 있습니다. 길드원 여러분 모두의 단결이 필요한 시점입니다. 야생류와 피조류를 처치해 주시면 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Normal_Gather_ManaSteel_Title": "철들 시간",
+        "GuildContract_Normal_Gather_ManaSteel_SubTitle": "[자원 수집: 마나철]",
+        "GuildContract_Normal_Gather_ManaSteel_ProgressDesc": "마나철은 길드의 성장에 필수적인 자원 중 하나죠. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_ManaSteel_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "마나철 수집",
+        "GuildContract_Normal_Gather_ReinforcedSteel_Title": "철이 철철!",
+        "GuildContract_Normal_Gather_ReinforcedSteel_SubTitle": "[자원 수집: 고강철]",
+        "GuildContract_Normal_Gather_ReinforcedSteel_ProgressDesc": "고강철은 길드의 성장에 필수적인 자원 중 하나죠. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_ReinforcedSteel_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "고강철 수집",
+        "GuildContract_Normal_Gather_Wood_Title": "나무가 필요해",
+        "GuildContract_Normal_Gather_Wood_SubTitle": "[자원 수집: 신비목]",
+        "GuildContract_Normal_Gather_Wood_ProgressDesc": "길드의 성장에는 신비목을 빼놓을 수 없습니다. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_Wood_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "신비목 수집",
+        "GuildContract_Normal_Gather_Leather_Title": "짐승은 죽어서",
+        "GuildContract_Normal_Gather_Leather_SubTitle": "[자원 수집: 비술가죽]",
+        "GuildContract_Normal_Gather_Leather_ProgressDesc": "비술 가죽은 길드 성장에 필수적인 자원 중 하나입니다. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_Leather_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "비술가죽 수집",
+        "GuildContract_Normal_Gather_Fabric_Title": "물레는 돌고도네",
+        "GuildContract_Normal_Gather_Fabric_SubTitle": "[자원 수집: 마력실]",
+        "GuildContract_Normal_Gather_Fabric_ProgressDesc": "길드의 성장에는 마력실을 빼놓을 수 없습니다. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_Fabric_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "마력실 수집",
+        "GuildContract_Normal_Gather_Gold_Title": "반짝반짝 빛나는",
+        "GuildContract_Normal_Gather_Gold_SubTitle": "[자원 수집: 순금]",
+        "GuildContract_Normal_Gather_Gold_ProgressDesc": "길드의 성장에는 순금을 빼놓을 수 없습니다. 길드의 빠른 성장을 지원하기 위해 저항군 연합에서 자원 수집을 의뢰하니, 이 기회를 잘 활용해 보시기 바랍니다.",
+        "GuildContract_Normal_Gather_Gold_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "순금 수집",
+        "GuildContract_Event_GA01_01_Title": "마력석은 충전 중",
+        "GuildContract_Event_GA01_01_SubTitle": "[어둠의 폭주자]",
+        "GuildContract_Event_GA01_01_ProgressDesc": "정화의 탑 마력석이 점차 힘을 잃고 있습니다. 어둠의 폭주자에 참여하여 언데드를 처치해주십시오. 정화의 힘이 다시 강해질 것입니다. 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Event_GA01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 중 {1} 토벌",
+        "GuildContract_Event_GA02_01_Title": "어둠의 균열 봉인",
+        "GuildContract_Event_GA02_01_SubTitle": "[빛의 진혼제]",
+        "GuildContract_Event_GA02_01_ProgressDesc": "아키움 군단이 파괴된 신전에 어둠의 균열을 생성해 그곳의 해골들을 더욱 강력하고 난폭하게 만들고 있습니다. 빛의 진혼제에 참여하여 빛의 파편으로 어둠의 힘을 봉인하십시오. 창조의 빛 학회에서 사례하겠습니다. ",
+        "GuildContract_Event_GA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_GA04_01_Title": "평원의 수호자",
+        "GuildContract_Event_GA04_01_SubTitle": "[늑대 사냥 대회]",
+        "GuildContract_Event_GA04_01_ProgressDesc": "이스케일이 이끄는 대규모 늑대 무리가 나타난 후 사람들은 더 이상 검은 울음 평원의 꽃과 들풀을 즐길 수 없었습니다. 늑대 사냥 대회에 참여하여 늑대 무리를 처치하십시오. 라슬란 영주 홉스가 사례하겠습니다.",
+        "GuildContract_Event_GA04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_GA05_01_Title": "불의 오크는 위험해",
+        "GuildContract_Event_GA05_01_SubTitle": "[불의 축제]",
+        "GuildContract_Event_GA05_01_ProgressDesc": "포노스 오크들이 불의 축제를 시작했습니다. 포노스 오크들은 불의 축제가 시작되면 환각 상태에 빠져 사람들을 살육합니다. 늦기 전에 불의 축제에서 불의 의식이 성공하지 못하도록 저지하십시오. 라슬란 영주 홉스가 사례하겠습니다.",
+        "GuildContract_Event_GA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_GA07_01_Title": "보석을 만드는 비석",
+        "GuildContract_Event_GA07_01_SubTitle": "[별빛 비석 제전]",
+        "GuildContract_Event_GA07_01_ProgressDesc": "영롱하게 반짝이는 흰곰의 별을 고블린들이 독점하고 있습니다. 우리도 흰곰의 별을 만들고 가질 자격이 있습니다. 별빛 비석 제전에 참여하여 별의 가루를 획득하고 흰곰의 별을 만드는 비석을 확보하십시오. 캐슬러 마을에서 사례하겠습니다.",
+        "GuildContract_Event_GA07_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_GA11_01_Title": "달초롱 꽃의 씨앗",
+        "GuildContract_Event_GA11_01_SubTitle": "[초롱씨앗 대축제]",
+        "GuildContract_Event_GA11_01_ProgressDesc": "라슬란의 왓슨 상단은 다양한 제품 개발과 판매를 위해, 둥지 초원에서만 얻을 수 있는 달초롱 꽃의 씨앗을 최대한 많이 수확하려 합니다. 초롱 씨앗 대축제에 참여하여 달초롱 꽃의 씨앗을 다량으로 모아와 주십시오. 왓슨 상단에서 크게 사례하겠습니다.",
+        "GuildContract_Event_GA11_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_WA02_01_Title": "위험한 포자 제거",
+        "GuildContract_Event_WA02_01_SubTitle": "[핏빛 버섯 채취]",
+        "GuildContract_Event_WA02_01_ProgressDesc": "샌드웜 은신처에 핏빛 버섯이 걷잡을 수 없이 피어나고 있습니다. 개미들이 몰려와 핏빛 버섯을 뜯어 먹는 과정에서 마수를 흥분시키는 포자를 날려 보내고 있습니다. 핏빛 버섯 채취에 참여하여 하루 빨리 핏빛 버섯을 제거하십시오. 오아시스 상단에서 사례하겠습니다.",
+        "GuildContract_Event_WA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_WA03_01_Title": "수요와 공급",
+        "GuildContract_Event_WA03_01_SubTitle": "[사막의 카라반]",
+        "GuildContract_Event_WA03_01_ProgressDesc": "달빛 비늘이 고급 의복 재료로 주목받고 있습니다. 재료를 구하기 어려워지자 재봉 조합이 직접 달빛 사막에 나가 달빛 비늘을 구입하려 합니다. 사막의 카라반에 참여하여 달빛 비늘을 납품처에 공급하십시오. 스톤가드 재봉 조합에서 사례하겠습니다.",
+        "GuildContract_Event_WA03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_WA05_01_Title": "만월이 되기 전에",
+        "GuildContract_Event_WA05_01_SubTitle": "[달빛 주술 해제]",
+        "GuildContract_Event_WA05_01_ProgressDesc": "코완주키 부족은 달의 비석이 있는 곳에서 더욱 강해집니다. 코완주키 부족이 강해질수록 인간의 영역은 줄어듭니다. 달빛 주술 해제에 참여하여 달빛이 가장 많이 스며든 비석을 찾아 힘을 억제해야합니다. 송곳니 마을에서 사례하겠습니다.",
+        "GuildContract_Event_WA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_WA06_01_Title": "재주는 오크가 부리고",
+        "GuildContract_Event_WA06_01_SubTitle": "[탈리스만 전송 작전]",
+        "GuildContract_Event_WA06_01_ProgressDesc": "아키두 오크들이 강력한 어둠의 오크를 만들기 위해 마력을 모으고 있습니다. 하지만 저들이 모은 마력을 빼앗으면 우리가 역으로 이용할 수 있겠죠. 탈리스만 전송 작전을 진행하는 동안 작전 영역 내 오크들을 최대한 많이 처치해 주십시오. 송곳니 마을에서 사례하겠습니다.",
+        "GuildContract_Event_WA06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 중 {1} 토벌",
+        "GuildContract_Event_WA07_01_Title": "마력 폭주 봉쇄",
+        "GuildContract_Event_WA07_01_SubTitle": "[마력 폭주 저지]",
+        "GuildContract_Event_WA07_01_ProgressDesc": "결계가 파괴되어 폭주하는 마물들이 주기적으로 발생하고 있습니다. 폭주한 마족을 처치하고 생기는 마정석을 마법진에 채워 넣으면 더 이상의 폭주를 막을 수 있습니다. 마력 폭주 저지에 참여하여 폭주를 막도록 도와주시면 베네룩스 조사단에서 사례하겠습니다.",
+        "GuildContract_Event_WA07_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_WA09_01_Title": "금모래알 모으기",
+        "GuildContract_Event_WA09_01_SubTitle": "[숨겨진 금운모]",
+        "GuildContract_Event_WA09_01_ProgressDesc": "모래알처럼 작은 금운모가 버려진 석공 마을에 이곳저곳에 흩어져있습니다. 토벌에 참여하여 스톤가드 석공 조합의 금운모 수집을 도와주시면 그에 맞게 사례하겠습니다.",
+        "GuildContract_Event_WA09_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 중 {1} 토벌",
+        "GuildContract_Event_TA01_01_Title": "서리 폭풍 잠재우기",
+        "GuildContract_Event_TA01_01_SubTitle": "[서리 폭풍 봉인]",
+        "GuildContract_Event_TA01_01_ProgressDesc": "사당의 마법사 발리나 입니다. 창조의 빛 학회에서는 ^<c=@MK_UI_Place>퀴티스 정복지^</c>에서 서리 폭풍을 잠재우는데 공헌을 해주실 길드원들을 모시고 있습니다. 봉인을 도와주시면 창조의 빛 학회에서 크게 사례하겠습니다.",
+        "GuildContract_Event_TA01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_TA02_01_Title": "영혼 해방 운동",
+        "GuildContract_Event_TA02_01_SubTitle": "[거목의 천도제]",
+        "GuildContract_Event_TA02_01_ProgressDesc": "키큰팅거들에게 도움을 요청한다팅! ^<c=@MK_UI_Place>거목의 숲^</c>에는 아직 해방되지 못한 엘프들의 영혼이 많이 있다팅! 길드원들과 함께 천도제를 도와주면 충분히 사례하겠다팅! 많이 도와주라팅!",
+        "GuildContract_Event_TA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_TA03_01_Title": "미뉴트리테를 위한 협력",
+        "GuildContract_Event_TA03_01_SubTitle": "[신수를 치유하는 손길]",
+        "GuildContract_Event_TA03_01_ProgressDesc": "창조의 빛 학회에서 알립니다. 신수 미뉴트리테의 상처 치유를 위해, ^<c=@MK_UI_Place>침묵의 습지^</c>에서 아키움 녀석들을 몰아내고 맑은 체액을 모아 주실 길드원들을 찾고 있습니다. 함께 힘을 모아서 미뉴트리테의 상처를 치유해 봅시다. 충분한 사례를 하겠습니다.",
+        "GuildContract_Event_TA03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_TA04_01_Title": "코이 가문과 흑요석 모으기",
+        "GuildContract_Event_TA04_01_SubTitle": "[흑요석 확보 작전]",
+        "GuildContract_Event_TA04_01_ProgressDesc": "코이 가문의 장녀 드릴라 코이입니다. 저희 코이 가문과 함께 ^<c=@MK_UI_Place>검은 모루 주둔지^</c>에서 흑요석을 모아주실 길드원들을 찾고 있습니다. 흑요석을 납품하고 주화를 최대한 많이 확보하십시오. 가문의 이름으로 충분히 사례하겠습니다.",
+        "GuildContract_Event_TA04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_TA05_01_Title": "더 많은 꽃잎 확보를 위해",
+        "GuildContract_Event_TA05_01_SubTitle": "[페이포르 수확 축제]",
+        "GuildContract_Event_TA05_01_ProgressDesc": "상인 연합에서 알립니다. 최근 염료의 수요가 폭증하여 ^<c=@MK_UI_Place>베르칸트 장원^</c>에 피는 페이포르 꽃잎이 더 많이 필요하게 되었습니다. 길드원 여러분의 활약이 필요합니다. 페이포르 꽃잎 수확을 도와주십시오. 정성껏 사례하겠습니다.",
+        "GuildContract_Event_TA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Event_TA06_01_Title": "변종을 막기 위한 노력",
+        "GuildContract_Event_TA06_01_SubTitle": "[최악을 막는 최선]",
+        "GuildContract_Event_TA06_01_ProgressDesc": "아이나르 신관 모시로입니다. 최근 ^<c=@MK_UI_Place>크림슨 장원^</c> 변종들의 힘이 더욱 강해지고 있습니다. 이들을 처치하고 변종핵을 많이 모아주실 길드원들을 찾고 있습니다. 수집을 도와주시면 깊은 감사의 마음을 담아 사례하겠습니다. 아이나르님의 가호가 함께 하기를.",
+        "GuildContract_Event_TA06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}에서 점수 획득",
+        "GuildContract_Party_GC01C02_01_Title": "심연의 시작",
+        "GuildContract_Party_GC01C02_01_SubTitle": "[실레우스의 심연 1, 2층]",
+        "GuildContract_Party_GC01C02_01_ProgressDesc": "라슬란 상인 연합에선 모험가들에게 필요한 물품을 실레우스의 심연 1, 2층으로 운송하고 있습니다. 하지만 해골들 때문에 어려움이 많습니다. 라슬란 상인 연합의 통행을 위해서 실레우스의 심연 1, 2층을 토벌해 주시면 사례하겠습니다.",
+        "GuildContract_Party_GC01C02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 1층, 2층 토벌",
+        "GuildContract_Party_GC03C04_01_Title": "심연의 중간",
+        "GuildContract_Party_GC03C04_01_SubTitle": "[실레우스의 심연 3, 4층]",
+        "GuildContract_Party_GC03C04_01_ProgressDesc": "실레우스의 심연 3, 4층에 갇힌 저항군들을 위해서 함께 떠날 이들을 찾고 있습니다. 저항군 연합과 함께 3, 4층을 토벌하면 사례하겠습니다.",
+        "GuildContract_Party_GC03C04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 3층, 4층 토벌",
+        "GuildContract_Party_GC05C06_01_Title": "심연의 끝",
+        "GuildContract_Party_GC05C06_01_SubTitle": "[실레우스의 심연 5, 6층]",
+        "GuildContract_Party_GC05C06_01_ProgressDesc": "고대 왕의 지하 무덤인 실레우스의 심연 5, 6층에 숨겨진 보물을 찾다 헤매고 있는 모험가들을 도와줄 이들을 모시고 있습니다. 실레우스의 심연 5, 6층을 토벌해주시면 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Party_GC05C06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 5층, 6층 토벌",
+        "GuildContract_Party_GC09_01_Title": "무덤 탐험대",
+        "GuildContract_Party_GC09_01_SubTitle": "[암흑 납골당]",
+        "GuildContract_Party_GC09_01_ProgressDesc": "어둠술사들의 무덤인 암흑 납골당을 토벌해야 합니다. 암흑 납골당을 토벌하면 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Party_GC09_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_WC01_01_Title": "개미굴 소탕 작전",
+        "GuildContract_Party_WC01_01_SubTitle": "[개미굴]",
+        "GuildContract_Party_WC01_01_ProgressDesc": "여왕개미 라퀴네를 중심으로 개체 수가 늘어난 개미들이 스톤가드 전역을 공포로 몰아넣고 있습니다. 개미굴을 토벌하면 스톤가드 상인 연합에서 사례하겠습니다. ",
+        "GuildContract_Party_WC01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_WC02_01_Title": "성소 토벌기",
+        "GuildContract_Party_WC02_01_SubTitle": "[욕망의 성소]",
+        "GuildContract_Party_WC02_01_ProgressDesc": "어둠술사들이 성소를 방문하기 위해서 이동하면서 그 수가 점점 늘어나고 있습니다. 욕망의 성소를 토벌하기 위해서 창조의 빛 학회에서 세력을 모으고 있습니다. 토벌에 참여하면 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Party_WC02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_WC03_01_Title": "사원 대청소 선발대",
+        "GuildContract_Party_WC03_01_SubTitle": "[실라베스 사원]",
+        "GuildContract_Party_WC03_01_ProgressDesc": "요즘 실종 사건이 급증하여 진상 조사에 착수한 결과 실라베스 사원에서 괴수와 어둠 정령이 출몰하기 때문으로 밝혀졌습니다. 이를 해결하기 위해서 저항군 연합에서 선발대를 찾고 있습니다. 실라베스 사원을 토벌하면 사례하겠습니다.",
+        "GuildContract_Party_WC03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_WC04_01_Title": "도마뱀 꼬리 수집",
+        "GuildContract_Party_WC04_01_SubTitle": "[리자드 섬]",
+        "GuildContract_Party_WC04_01_ProgressDesc": "리자드 섬을 지나가는 배들을 억류하고 약탈하는 이들의 횡포가 점점 심해지자 주민들의 원성이 높아지고 있습니다. 주민들을 위해 리자드 섬 토벌을 함께 출동할 동료를 찾고 있습니다. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Party_WC04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_TC01_01_Title": "강도 높은 정화 작업",
+        "GuildContract_Party_TC01_01_SubTitle": "[진리의 신전]",
+        "GuildContract_Party_TC01_01_ProgressDesc": "창조의 빛 학회에서 알립니다. 흑마법에 오염된 ^<c=@MK_UI_Place>진리의 신전^</c> 정화 작업 중, 일손이 부족해 도움을 요청드립니다. 길드원 여러분께서는 신전 내부의 적들을 토벌하여 주십시오. 창조의 빛 학회에서 사례하겠습니다.",
+        "GuildContract_Party_TC01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_TC02_01_Title": "대저택 토벌 작전",
+        "GuildContract_Party_TC02_01_SubTitle": "[베르칸트 대저택]",
+        "GuildContract_Party_TC02_01_ProgressDesc": "저항군 연합에서는 ^<c=@MK_UI_Place>베르칸트 대저택^</c>의 목화술 괴인 소탕을 실시할 예정입니다. 길드원 여러분께서도 저항군과 함께 장원의 괴인들을 처치해 주십시오. 저항군 연합에서 사례하겠습니다.",
+        "GuildContract_Party_TC02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_Party_TC03_01_Title": "망령과 변종 토벌 작전",
+        "GuildContract_Party_TC03_01_SubTitle": "[크림슨 대저택]",
+        "GuildContract_Party_TC03_01_ProgressDesc": "저항군 연합에서 알립니다. 최근 ^<c=@MK_UI_Place>크림슨 대저택^</c>을 배회하는 변종 마물과 망령들이 급속히 늘고 있습니다. 피해를 막기 위해 길드 여러분이 토벌을 해주시기를 바랍니다. 저항군 연합에서 충분히 사례하겠습니다.",
+        "GuildContract_Party_TC03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 토벌",
+        "GuildContract_kEvent_FB_ALL_Title": "포고문 : 솔리시움의 공적 제거",
+        "GuildContract_kEvent_FB_ALL_SubTitle": "[모든 필드 보스]",
+        "GuildContract_kEvent_FB_ALL_ProgressDesc": "각 길드에 고한다.지금부터, 솔리시움 전 지역에서 솔리시움의 공적들을 제거하여 각 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "모든 지역 필드 보스 토벌",
+        "GuildContract_kEvent_FB_L02_Title": "포고문 : 라슬란의 공적 제거",
+        "GuildContract_kEvent_FB_L02_SubTitle": "[라슬란 필드 보스]",
+        "GuildContract_kEvent_FB_L02_ProgressDesc": "각 길드에 고한다.지금부터, 라슬란 전 지역에서 라슬란의 공적들을 제거하여 라슬란 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 필드 보스 토벌",
+        "GuildContract_kEvent_FB_L03_Title": "포고문 : 스톤가드의 공적 제거",
+        "GuildContract_kEvent_FB_L03_SubTitle": "[스톤가드 필드 보스]",
+        "GuildContract_kEvent_FB_L03_ProgressDesc": "각 길드에 고한다.지금부터, 스톤가드 전 지역에서 스톤가드의 공적들을 제거하여 스톤가드 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 필드 보스 토벌",
+        "GuildContract_kEvent_FB_L04_Title": "포고문 : 톨랜드의 공적 제거",
+        "GuildContract_kEvent_FB_L04_SubTitle": "[톨랜드 필드 보스]",
+        "GuildContract_kEvent_FB_L04_ProgressDesc": "각 길드에 고한다.지금부터, 톨랜드 전 지역에서 톨랜드의 공적들을 제거하여 톨랜드 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 필드 보스 토벌",
+        "GuildContract_kEvent_FB_OR_L02L03_Title": "포고문 : 라슬란, 스톤가드의 공적 제거",
+        "GuildContract_kEvent_FB_OR_L02L03_SubTitle": "[라슬란,스톤가드 필드 보스]",
+        "GuildContract_kEvent_FB_OR_L02L03_ProgressDesc": "각 길드에 고한다.지금부터, 라슬란과 스톤가드 전 지역에서 공적들을 제거하여 라슬란과 스톤가드 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 필드 보스 토벌",
+        "GuildContract_kEvent_FB_OR_L02L04_Title": "포고문 : 라슬란, 톨랜드의 공적 제거　",
+        "GuildContract_kEvent_FB_OR_L02L04_SubTitle": "[라슬란,톨랜드 필드 보스]",
+        "GuildContract_kEvent_FB_OR_L02L04_ProgressDesc": "각 길드에 고한다.지금부터, 라슬란과 톨랜드 전 지역에서 공적들을 제거하여 라슬란과 톨랜드 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다. 그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 필드 보스 토벌",
+        "GuildContract_kEvent_FB_OR_L03L04_Title": "포고문 : 스톤가드, 톨랜드의 공적 제거",
+        "GuildContract_kEvent_FB_OR_L03L04_SubTitle": "[스톤가드,톨랜드 필드 보스]",
+        "GuildContract_kEvent_FB_OR_L03L04_ProgressDesc": "각 길드에 고한다.지금부터, 스톤가드와 톨랜드 전 지역에서 공적들을 제거하여 스톤가드와 톨랜드 지역의 위협을 제거하고 안녕과 평화를 다시 찾아올 것을 명령한다.그에 맞는 보상은 톡톡히 지급하겠다.",
+        "GuildContract_kEvent_FB_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 필드 보스 토벌",
+        "GuildContract_kNormal_ZC_ALL_LIFE_Title": "저항군 의뢰 : 생활, 요리",
+        "GuildContract_kNormal_ZC_ALL_LIFE_SubTitle": "[요리, 생활 의뢰]",
+        "GuildContract_kNormal_ZC_ALL_LIFE_ProgressDesc": "저항군에서는 전투와 보급을 위해 각종 생활 재료와 요리를 필요로 하고있다. 저항군들은 채집과 제작을 통한 생활 재료와 요리를 각 의뢰 관리인에게 납품하여 저항군 전체의 전투와 보급을 위해 힘써주기 바란다.",
+        "GuildContract_kNormal_ZC_ALL_LIFE_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "요리, 생활 의뢰 수행",
+        "GuildContract_kNormal_ZC_ALL_Title": "저항군 의뢰 : 전지역",
+        "GuildContract_kNormal_ZC_ALL_SubTitle": "[모든 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_ALL_ProgressDesc": "솔리시움 도처에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 솔리시움 모든 지역에서 의뢰를 계약하고 수행하여, 솔리시움 대륙 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "모든 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_L02_Title": "저항군 의뢰 : 라슬란",
+        "GuildContract_kNormal_ZC_L02_SubTitle": "[라슬란 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_L02_ProgressDesc": "라슬란 각 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 라슬란의 모든 지역에서 의뢰를 계약하고 수행하여, 라슬란 지역 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_L03_Title": "저항군 의뢰 : 스톤가드",
+        "GuildContract_kNormal_ZC_L03_SubTitle": "[스톤가드 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_L03_ProgressDesc": "스톤가드 각 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 스톤가드의 모든 지역에서 의뢰를 계약하고 수행하여, 스톤가드 지역 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_L04_Title": "저항군 의뢰 : 톨랜드",
+        "GuildContract_kNormal_ZC_L04_SubTitle": "[톨랜드 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_L04_ProgressDesc": "톨랜드 각 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 톨랜드의 모든 지역에서 의뢰를 계약하고 수행하여, 톨랜드 지역 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_OR_L02L03_Title": "저항군 의뢰 : 라슬란, 스톤가드",
+        "GuildContract_kNormal_ZC_OR_L02L03_SubTitle": "[라슬란,스톤가드 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_OR_L02L03_ProgressDesc": "라슬란과 스톤가드 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 라슬란과 스톤가드 지역에서 의뢰를 계약하고 수행하여, 라슬란과 스톤가드 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_OR_L02L04_Title": "저항군 의뢰 : 라슬란, 톨랜드",
+        "GuildContract_kNormal_ZC_OR_L02L04_SubTitle": "[라슬란,톨랜드 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_OR_L02L04_ProgressDesc": "라슬란과 톨랜드 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 라슬란과 톨랜드 지역에서 의뢰를 계약하고 수행하여, 라슬란과 톨랜드 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 저항군 의뢰 수행",
+        "GuildContract_kNormal_ZC_OR_L03L04_Title": "저항군 의뢰 : 스톤가드, 톨랜드",
+        "GuildContract_kNormal_ZC_OR_L03L04_SubTitle": "[스톤가드,톨랜드 저항군 의뢰]",
+        "GuildContract_kNormal_ZC_OR_L03L04_ProgressDesc": "스톤가드와 톨랜드 지역에 도움을 필요로 하는 이들이 많이 있다. 저항군들은 스톤가드와 톨랜드 지역에서 의뢰를 계약하고 수행하여, 스톤가드와 톨랜드 곳곳에 도움의 손길이 닿도록 하라.",
+        "GuildContract_kNormal_ZC_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 저항군 의뢰 수행",
+        "GuildContract_kParty_AD_ALL_Title": "심연의 존재 : 전지역",
+        "GuildContract_kParty_AD_ALL_SubTitle": "[모든 던전 의뢰]",
+        "GuildContract_kParty_AD_ALL_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 지역을 가리지 말고 심연의 의뢰를 계약하고 수행하여, 솔리시움 대륙의 위협을 제거하라.  ",
+        "GuildContract_kParty_AD_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "모든 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_L02_Title": "심연의 존재 : 라슬란",
+        "GuildContract_kParty_AD_L02_SubTitle": "[라슬란 던전 의뢰]",
+        "GuildContract_kParty_AD_L02_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 라슬란 지역 심연의 의뢰를 계약하고 수행하여, 라슬란 지역의 위협을 제거하라.  ",
+        "GuildContract_kParty_AD_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_L03_Title": "심연의 존재 : 스톤가드",
+        "GuildContract_kParty_AD_L03_SubTitle": "[스톤가드 던전 의뢰]",
+        "GuildContract_kParty_AD_L03_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 스톤가드 지역 심연의 의뢰를 계약하고 수행하여, 스톤가드 지역의 위협을 제거하라.  ",
+        "GuildContract_kParty_AD_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_L04_Title": "심연의 존재 : 톨랜드",
+        "GuildContract_kParty_AD_L04_SubTitle": "[톨랜드 심연 던전 의뢰]",
+        "GuildContract_kParty_AD_L04_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 톨랜드 지역 심연의 의뢰를 계약하고 수행하여, 톨랜드 지역의 위협을 제거하라.  ",
+        "GuildContract_kParty_AD_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_OR_L02L03_Title": "심연의 존재 : 랴슬란, 스톤가드",
+        "GuildContract_kParty_AD_OR_L02L03_SubTitle": "[라슬란,스톤가드 던전 의뢰]",
+        "GuildContract_kParty_AD_OR_L02L03_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 라슬란과 스톤가드 지역 심연의 의뢰를 계약하고 수행하여, 라슬란과 스톤가드 지역의 위협을 제거하라",
+        "GuildContract_kParty_AD_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_OR_L02L04_Title": "심연의 존재 : 라슬란, 톨랜드",
+        "GuildContract_kParty_AD_OR_L02L04_SubTitle": "[라슬란,톨랜드 던전 의뢰]",
+        "GuildContract_kParty_AD_OR_L02L04_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 라슬란과 톨랜드 지역 심연의 의뢰를 계약하고 수행하여, 라슬란과 톨랜드 지역의 위협을 제거하라",
+        "GuildContract_kParty_AD_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_AD_OR_L03L04_Title": "심연의 존재 : 스톤가드, 톨랜드",
+        "GuildContract_kParty_AD_OR_L03L04_SubTitle": "[스톤가드,톨랜드 던전 의뢰]",
+        "GuildContract_kParty_AD_OR_L03L04_ProgressDesc": "심연의 존재들은 계속해서 위협이 되어왔다. 저항군들은 스톤가드와 톨랜드 지역 심연의 의뢰를 계약하고 수행하여, 스톤가드와 톨랜드 지역의 위협을 제거하라",
+        "GuildContract_kParty_AD_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0}, {1} 심연 던전 의뢰 수행",
+        "GuildContract_kParty_PD_ALL_Title": "차원진 토벌 : 기록, 정예, 영웅",
+        "GuildContract_kParty_PD_ALL_SubTitle": "[기록, 정예, 영웅 협력 던전]",
+        "GuildContract_kParty_PD_ALL_ProgressDesc": "각 길드들에 기록, 정예, 영웅 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 기록, 정예 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_2>기록,^<imgf=IMG_PartyDungeon_Tier_3>정예,^<imgf=IMG_PartyDungeon_Tier_4>영웅 보스 토벌",
+        "GuildContract_kParty_PD_OR_T02T03_Title": "차원진 토벌 : 기록, 정예",
+        "GuildContract_kParty_PD_OR_T02T03_SubTitle": "[기록,정예 협력 던전]",
+        "GuildContract_kParty_PD_OR_T02T03_ProgressDesc": "각 길드들에 기록, 정예 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 기록, 정예 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_OR_T02T03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_2>기록,^<imgf=IMG_PartyDungeon_Tier_3>정예 보스 토벌",
+        "GuildContract_kParty_PD_OR_T02T04_Title": "차원진 토벌 : 기록, 영웅",
+        "GuildContract_kParty_PD_OR_T02T04_SubTitle": "[기록,영웅 협력 던전]",
+        "GuildContract_kParty_PD_OR_T02T04_ProgressDesc": "차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 기록, 영웅 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_OR_T02T04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_2>기록,^<imgf=IMG_PartyDungeon_Tier_4>영웅 보스 토벌",
+        "GuildContract_kParty_PD_OR_T03T04_Title": "차원진 토벌 : 정예, 영웅",
+        "GuildContract_kParty_PD_OR_T03T04_SubTitle": "[정예,영웅 협력 던전]",
+        "GuildContract_kParty_PD_OR_T03T04_ProgressDesc": "각 길드들에 정예, 영웅 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 정예, 영웅 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_OR_T03T04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_3>정예,^<imgf=IMG_PartyDungeon_Tier_4>영웅 보스 토벌",
+        "GuildContract_kParty_PD_T02_Title": "차원진 토벌 : 기록",
+        "GuildContract_kParty_PD_T02_SubTitle": "[기록 협력 던전]",
+        "GuildContract_kParty_PD_T02_ProgressDesc": "각 길드들에 기록 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 기록 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_T02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_2>기록 보스 토벌",
+        "GuildContract_kParty_PD_T03_Title": "차원진 토벌 : 정예",
+        "GuildContract_kParty_PD_T03_SubTitle": "[정예 협력 던전]",
+        "GuildContract_kParty_PD_T03_ProgressDesc": "각 길드들에 정예 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 정예 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_T03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_3>정예 보스 토벌",
+        "GuildContract_kParty_PD_T04_Title": "차원진 토벌 : 영웅",
+        "GuildContract_kParty_PD_T04_SubTitle": "[영웅 협력 던전]",
+        "GuildContract_kParty_PD_T04_ProgressDesc": "각 길드들에 영웅 차원진 토벌을 즉시 명한다.차원진을 그대로 둔다면, 내부에 있는 위험한 존재들 뿐만 아니라 그것을 이용하려하는 아키움 군단에 의해 어떤 상황이 생길지 안심할 수 없다.지체없이 영웅 등급의 차원진 토벌을 진행하기를 명한다.저항군에서는 그에 걸맞는 보상을 충분히 지급할 것 이다.",
+        "GuildContract_kParty_PD_T04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": "{0} ^<imgf=IMG_PartyDungeon_Tier_4>영웅 보스 토벌"
+      },
+      "KeysToMetaData": {
+        "GuildContract_Normal_CREATIO_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_CREATIO_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_CREATIO_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAEMONIUM_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAEMONIUM_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAEMONIUM_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEVOTUS_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEVOTUS_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEVOTUS_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DRACONUS_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DRACONUS_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DRACONUS_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EINARDEN_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EINARDEN_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EINARDEN_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRANKUS_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRANKUS_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRANKUS_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INSECTUM_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INSECTUM_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INSECTUM_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLANTARIA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLANTARIA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLANTARIA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_SPIRITUS_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_SPIRITUS_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_SPIRITUS_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ALL_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ALL_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ALL_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ALL_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DAE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DAE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DAE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DEV_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DEV_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_DEV_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_EIN_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_EIN_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_EIN_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_GRA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_GRA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_GRA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_PLA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_PLA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANI_PLA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_EIN_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_EIN_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_EIN_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_CRE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_CRE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DAE_CRE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_CRE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_CRE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_CRE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_DAE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_DAE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_DEV_DAE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_DEV_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_DEV_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_DEV_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_GRA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_GRA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_EIN_GRA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DEV_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DEV_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DEV_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_PLA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_PLA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_PLA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DAE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DAE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_DAE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_ANI_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_ANI_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_ANI_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DAE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DAE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DAE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DEV_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DEV_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_DEV_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_EIN_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_EIN_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_EIN_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_GRA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_GRA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_GRA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_PLA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_PLA_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_INS_PLA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DAE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DAE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DAE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DEV_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DEV_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_DEV_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_EIN_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_EIN_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_EIN_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_CRE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_CRE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_PLA_CRE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_CRE_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_CRE_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_GRA_CRE_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_CRE_ANI_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_CRE_ANI_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_CRE_ANI_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ManaSteel_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ManaSteel_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ManaSteel_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ManaSteel_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ReinforcedSteel_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ReinforcedSteel_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ReinforcedSteel_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_ReinforcedSteel_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Wood_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Wood_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Wood_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Wood_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Leather_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Leather_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Leather_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Leather_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Fabric_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Fabric_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Fabric_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Fabric_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Gold_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Gold_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Gold_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_Gather_Gold_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA01_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA01_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA01_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA04_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA04_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA04_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA05_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA05_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA05_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA07_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA07_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA07_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA07_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA11_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA11_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA11_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_GA11_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA03_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA03_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA03_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA05_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA05_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA05_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA06_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA06_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA06_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA07_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA07_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA07_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA07_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA09_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA09_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA09_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_WA09_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA01_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA01_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA01_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA03_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA03_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA03_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA04_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA04_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA04_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA05_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA05_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA05_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA05_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA06_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA06_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA06_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Event_TA06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC01C02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC01C02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC01C02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC01C02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC03C04_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC03C04_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC03C04_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC03C04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC05C06_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC05C06_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC05C06_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC05C06_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC09_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC09_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC09_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_GC09_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC01_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC01_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC01_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC03_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC03_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC03_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC04_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC04_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC04_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_WC04_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC01_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC01_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC01_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC01_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC02_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC02_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC02_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC02_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC03_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC03_01_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC03_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Party_TC03_01_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_ALL_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_ALL_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_ALL_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L02_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L02_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L02_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANIMALIA_01_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L03L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L03L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L03L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kEvent_FB_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_LIFE_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_LIFE_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_LIFE_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_LIFE_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L02_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L02_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L02_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L03L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L03L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L03L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kNormal_ZC_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_ALL_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_ALL_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_ALL_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_ALL_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L02_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L02_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L02_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L02_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L02L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L03L04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L03L04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L03L04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_AD_OR_L03L04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_OR_T03T04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_OR_T03T04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_OR_T03T04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_OR_T03T04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T03_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T03_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T03_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T03_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T04_Title": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T04_SubTitle": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T04_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_kParty_PD_T04_ObjectiveDescriptionList_Index0_ObjectiveDescriptionText": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANIMALIA_01_ProgressDesc": {
+          "MetaInfo": ""
+        },
+        "GuildContract_Normal_ANIMALIA_01_SubTitle": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

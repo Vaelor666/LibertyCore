@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="969187059" id="Polymorph_SE_RelicLift_Normal_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="탐욕의 탑. 구슬 옮기기. 일반" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="969383667" id="SkillSet_Polymorph_RelicLift_Normal_Putdown" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="아랫쪽 방향키" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969318131" description="down">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="down">
+                <complex default_skill_id="Skill_PC_RelicLift_Normal_Putdown" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969174338" id="SkillSet_Polymorph_RelicLift_Normal_MoveSpeedUp" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="잰걸음" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969371027" description="movespeedup">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="MoveSpeedUp">
+                <complex default_skill_id="Skill_PC_RelicLift_Normal_MoveSpeedUp" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

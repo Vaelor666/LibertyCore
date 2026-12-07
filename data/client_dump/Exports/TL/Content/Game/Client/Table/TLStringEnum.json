@@ -1,0 +1,654 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringEnum",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringEnum",
+    "StringTable": {
+      "TableNamespace": "TLStringEnum",
+      "KeysToEntries": {
+        "ETLContentsListSortType::Default": "기본",
+        "ETLContentsListSortType::Acquired": "획득",
+        "ETLContentsListSortType::Name": "이름",
+        "ETLUITargetPriority::All": "제한 없음",
+        "ETLUITargetPriority::PcOnly": "플레이어만",
+        "ETLUITargetPriority::NpcOnly": "몬스터만",
+        "ETLUITargetPriority::Custom": "사용자 설정",
+        "EShopRenewCause::kShopRevision": "상점이 갱신되었습니다. 다시 시도해주세요.",
+        "EShopRenewCause::kTaxRevision": "성 세율이 변경되었습니다. 다시 시도해주세요.",
+        "EShopRenewCause::kDisabledItemRevision": "영지 특산품 목록이 변경되었습니다. 다시 시도해주세요.",
+        "EShopRenewCause::kChangeManorGuild": "영지 특산품 목록이 변경되었습니다. 다시 시도해주세요.",
+        "EChatMessageFilterGroup::FilterGroupNone": "",
+        "EChatMessageFilterGroup::FilterGroupChat": "채팅 전체",
+        "EChatMessageFilterGroup::FilterGroupSystem": "시스템 전체",
+        "EChatMessageFilterGroup::FilterGroupTake": "획득 전체",
+        "EChatMessageFilterGroup::FilterGroupNpc": "콘텐츠 전체",
+        "ETLPostUserCategoryType::Player": "받는 사람",
+        "ETLPostUserCategoryType::Guild": "받는 길드",
+        "ETLPostUserCategoryType::Union": "",
+        "EMaterialCategory::kNone": "",
+        "EMaterialCategory::kMaterialFabric": "우수한 마나철",
+        "EMaterialCategory::kMaterialIron": "희귀한 마나철",
+        "EMaterialCategory::kMaterialWood": "우수한 비술가죽",
+        "EMaterialCategory::kMaterialLeather": "희귀한 비술가죽",
+        "EMaterialCategory::kMaterialSilver": "우수한 마력실",
+        "EMaterialCategory::kMaterialBone": "희귀한 마력실",
+        "EMaterialCategory::kMaterialBeast": "우수한 신비목",
+        "EMaterialCategory::kMaterialAnimal": "희귀한 신비목",
+        "EMaterialCategory::kMaterialInsect": "우수한 순금",
+        "EMaterialCategory::kMaterialPlant": "희귀한 순금",
+        "EMaterialCategory::kMaterialGold": "우수한 루빅스",
+        "EMaterialCategory::kMaterialFragment": "희귀한 루빅스",
+        "EMaterialCategory::kMaterialElement": "우수한 엠머렛",
+        "EMaterialCategory::kMaterialPlatinum": "희귀한 엠머렛",
+        "EMaterialCategory::kMaterialMithril": "우수한 스타론",
+        "EMaterialCategory::kMaterialSeed": "희귀한 스타론",
+        "EMaterialCategory::kMaterialLeaf": "우수한 마린드",
+        "EMaterialCategory::kMaterialFruit": "희귀한 마린드",
+        "EMaterialCategory::kMaterialCactus": "담백한 선인장 새순",
+        "EMaterialCategory::kMaterialMushroom": "버섯",
+        "EMaterialCategory::kMaterialFlyMushroom": "광대버섯",
+        "EMaterialCategory::kMaterialMeat": "고강철",
+        "ESpeciesGroup::kNone": "",
+        "ESpeciesGroup::kGrankus": "아인류 ^<imgf=IMG_Species_Grankus>",
+        "ESpeciesGroup::kDemon": "악마류 ^<imgf=IMG_Species_Demon>",
+        "ESpeciesGroup::kUndead": "불사류 ^<imgf=IMG_Species_Undead>",
+        "ESpeciesGroup::kCreation": "피조류 ^<imgf=IMG_Species_Creation>",
+        "ESpeciesGroup::kAnimal": "야생류 ^<imgf=IMG_Species_Animal>",
+        "ETLItemGroupFilter::kAll": "",
+        "ETLItemGroupFilter::kEquip": "장비",
+        "ETLItemGroupFilter::kUsable": "소모품",
+        "ETLItemGroupFilter::kMaterials": "제작 재료",
+        "ETLItemGroupFilter::kMiscs": "잡화",
+        "ETLItemGroupFilter::kWeapon": "무기",
+        "ETLItemGroupFilter::kArmor": "방어구",
+        "ETLItemGroupFilter::kAccessory": "장신구",
+        "ETLItemGroupFilter::kAutoUse": "자동 사용",
+        "ETLItemGroupFilter::kReinforcer": "강화제",
+        "ETLItemGroupFilter::kFishing": "낚시",
+        "ETLItemGroupFilter::kRune": "",
+        "ETLItemGroupFilter::kArtifact": "",
+        "ETLItemGroupFilter::kToken": "",
+        "EWeaponCategory::kNone": "맨손",
+        "EWeaponCategory::kDagger": "단검",
+        "EWeaponCategory::kSword": "장검",
+        "EWeaponCategory::kSword2h": "양손검",
+        "EWeaponCategory::kStaff": "지팡이",
+        "EWeaponCategory::kBow": "장궁",
+        "EWeaponCategory::kCrossbow": "석궁",
+        "EWeaponCategory::kWand": "마법봉",
+        "EWeaponCategory::kSpear": "창",
+        "EWeaponCategory::kOrb": "마력구",
+        "EWeaponCategory::kGauntlet": "권갑",
+        "ETLBodyType::kNone": "",
+        "ETLBodyType::kSmall": "소형",
+        "ETLBodyType::kLarge": "대형",
+        "ESkillGrade::kC": "일반",
+        "ESkillGrade::kB": "고급",
+        "ESkillGrade::kA": "희귀",
+        "ESkillGrade::kAA": "영웅",
+        "ESkillGrade::kAAA": "유니크",
+        "EItemMaterial::None": "",
+        "EItemMaterial::Silver": "은",
+        "EItemMaterial::Mithril": "미스릴",
+        "EItemMaterial::BlackMithril": "블랙미스릴",
+        "EItemMaterial::Orichalcon": "오리하루콘",
+        "EItemMaterial::Magic": "마법 물질",
+        "EItemMaterial::Jewel": "보석",
+        "EItemMaterial::Iron": "철",
+        "EItemMaterial::Bone": "뼈",
+        "EItemMaterial::Wood": "나무",
+        "EItemMaterial::Leather": "가죽",
+        "EItemMaterial::Fabric": "천",
+        "EItemMaterial::Plate": "판금",
+        "ETLItemCollectionType::kC": "일반",
+        "ETLItemCollectionType::kB": "고급",
+        "ETLItemCollectionType::kA": "희귀",
+        "ETLItemCollectionType::kA2": "희귀 2단",
+        "ETLItemCollectionType::kAA": "영웅",
+        "ETLItemCollectionType::kAA2": "영웅 2단",
+        "ETLItemCollectionType::kAAA": "유니크",
+        "ETLItemCollectionType::kEndOfItemCollectionType": "",
+        "ETLWindDirection::DIR_NONE": "^<imgf=IMG_Wind> 무풍",
+        "ETLWindDirection::DIR_NORTH": "북풍",
+        "ETLWindDirection::DIR_NORTH_WEST": "북서풍",
+        "ETLWindDirection::DIR_WEST": "서풍",
+        "ETLWindDirection::DIR_SOUTH_WEST": "남서풍",
+        "ETLWindDirection::DIR_SOUTH": "남풍",
+        "ETLWindDirection::DIR_SOUTH_EAST": "남동풍",
+        "ETLWindDirection::DIR_EAST": "동풍",
+        "ETLWindDirection::DIR_NORTH_EAST": "북동풍",
+        "ETLWindDirection::END_OF_ENUM": "",
+        "ETLSeasonPassTaskGroupType::Daily": "일일",
+        "ETLSeasonPassTaskGroupType::Weekly": "주차",
+        "ETLSeasonPassTaskGroupType::Season": "상시",
+        "ETLSeasonPassTaskGroupType::Premium": "프리미엄",
+        "EContentsAlarmType::AdventureCodex": "모험",
+        "EContentsAlarmType::AchievementCodex": "탐사",
+        "EContentsAlarmType::Contract": "의뢰",
+        "EContentsAlarmType::GuildContract": "길드 의뢰",
+        "EContentsAlarmType::GrowthPass": "성장 일지",
+        "EContentsAlarmType::Memorial": "연대기",
+        "EContentsAlarmType::SpinoffCodex": "외전",
+        "EGuildMainTabType::TAB_GUILD_LIST": "길드 가입",
+        "EGuildMainTabType::TAB_GUILD_CREATE": "길드 창설",
+        "EGuildMainTabType::TAB_GUILD_INFO": "정보",
+        "EGuildMainTabType::TAB_GUILD_MEMBER_LIST": "인원",
+        "EGuildMainTabType::TAB_GUILD_REWARD": "",
+        "EGuildMainTabType::TAB_GUILD_SKILL": "",
+        "EGuildMainTabType::TAB_GUILD_CONTRACT": "",
+        "EGuildMainTabType::TAB_GUILD_OCCUPATION": "",
+        "EGuildMainTabType::TAB_GUILD_RELATIONSHIP": "관계",
+        "EGuildMainTabType::TAB_GUILD_DISTRIBUTION": "",
+        "EGuildMainTabType::TAB_GUILD_MANAGEMENT": "관리",
+        "EGuildMainTabType::TAB_GUILD_HISTORY": "",
+        "EGuildMainTabType::TAB_GUILD_BENEFIT": "",
+        "EMagicDollGuideType::None": "더블 클릭을 하여 소환할 수 있습니다.",
+        "EMagicDollGuideType::NoRequiredItem": "{0}|hpp(이,가) 부족합니다. ",
+        "EMagicDollGuideType::AlreadySummoned": "이미 소환한 아미토이입니다.",
+        "EMagicDollGuideType::NotAcquired": "보유하지 않은 아미토이입니다.",
+        "ETLPartyItemRewardType::kRandom": "무작위 획득",
+        "ETLPartyItemRewardType::kFree": "자유 획득",
+        "ETLPartyItemRewardType::kRandomGet": "무작위 분배",
+        "EChatMessageFilterGroup::FilterGroupContents": "진행도 전체",
+        "EProcessingType::kProcessingWood": "목공",
+        "EProcessingType::kProcessingOre": "재련",
+        "EProcessingType::kProcessingPelt": "직조",
+        "EProcessingType::kProcessingHandi": "수공예",
+        "ETLItemGroupFilter::kEndOfEnum": "기타",
+        "EContentsAlarmType::StepMission": "각성의 여정",
+        "EContentsAlarmType::Achievement": "업적",
+        "ETLHousingInvenPlacedFilterType::All": "모두 보기",
+        "ETLHousingInvenPlacedFilterType::Placed": "배치 보기",
+        "ETLHousingInvenPlacedFilterType::Unplaced": "미배치 보기",
+        "ETLHousingInvenFilterType::All": "모두 보기",
+        "ETLHousingInvenFilterType::Placed": "배치 보기",
+        "ETLHousingInvenFilterType::Unplaced": "미배치 보기",
+        "ETLHousingInvenFilterType::Locked": "회수 잠금 보기",
+        "ETLItemCollectionType::kAA3": "영웅 3단",
+        "ESkillGrade::kS": "전설",
+        "ESkillGrade::kSS": "신화"
+      },
+      "KeysToMetaData": {
+        "ETLHousingInvenFilterType::All": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenPlacedFilterType::Unplaced": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenPlacedFilterType::Placed": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenPlacedFilterType::All": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::Achievement": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::StepMission": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kEndOfEnum": {
+          "MetaInfo": ""
+        },
+        "EProcessingType::kProcessingHandi": {
+          "MetaInfo": ""
+        },
+        "EProcessingType::kProcessingPelt": {
+          "MetaInfo": ""
+        },
+        "EProcessingType::kProcessingOre": {
+          "MetaInfo": ""
+        },
+        "EProcessingType::kProcessingWood": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupContents": {
+          "MetaInfo": ""
+        },
+        "ETLPartyItemRewardType::kRandomGet": {
+          "MetaInfo": ""
+        },
+        "ETLPartyItemRewardType::kFree": {
+          "MetaInfo": ""
+        },
+        "ETLPartyItemRewardType::kRandom": {
+          "MetaInfo": ""
+        },
+        "EMagicDollGuideType::NotAcquired": {
+          "MetaInfo": ""
+        },
+        "EMagicDollGuideType::AlreadySummoned": {
+          "MetaInfo": ""
+        },
+        "EMagicDollGuideType::NoRequiredItem": {
+          "MetaInfo": ""
+        },
+        "EMagicDollGuideType::None": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_BENEFIT": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_HISTORY": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_MANAGEMENT": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_DISTRIBUTION": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_RELATIONSHIP": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_OCCUPATION": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_SKILL": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_REWARD": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_MEMBER_LIST": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_INFO": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_CREATE": {
+          "MetaInfo": ""
+        },
+        "EGuildMainTabType::TAB_GUILD_LIST": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::SpinoffCodex": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::Memorial": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::GrowthPass": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::GuildContract": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::Contract": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::AchievementCodex": {
+          "MetaInfo": ""
+        },
+        "EContentsAlarmType::AdventureCodex": {
+          "MetaInfo": ""
+        },
+        "ETLSeasonPassTaskGroupType::Premium": {
+          "MetaInfo": ""
+        },
+        "ETLSeasonPassTaskGroupType::Season": {
+          "MetaInfo": ""
+        },
+        "ETLSeasonPassTaskGroupType::Weekly": {
+          "MetaInfo": ""
+        },
+        "ETLSeasonPassTaskGroupType::Daily": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::END_OF_ENUM": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_NORTH_EAST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_EAST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_SOUTH_EAST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_SOUTH": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_SOUTH_WEST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_WEST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_NORTH_WEST": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_NORTH": {
+          "MetaInfo": ""
+        },
+        "ETLWindDirection::DIR_NONE": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kEndOfItemCollectionType": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kAAA": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kAA2": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kAA": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kA2": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kA": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kB": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kC": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Plate": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Fabric": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Leather": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Wood": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Bone": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Iron": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Jewel": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Magic": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Orichalcon": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::BlackMithril": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Mithril": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::Silver": {
+          "MetaInfo": ""
+        },
+        "EItemMaterial::None": {
+          "MetaInfo": ""
+        },
+        "ESkillGrade::kAAA": {
+          "MetaInfo": ""
+        },
+        "ESkillGrade::kAA": {
+          "MetaInfo": ""
+        },
+        "ESkillGrade::kA": {
+          "MetaInfo": ""
+        },
+        "ESkillGrade::kB": {
+          "MetaInfo": ""
+        },
+        "ESkillGrade::kC": {
+          "MetaInfo": ""
+        },
+        "ETLBodyType::kLarge": {
+          "MetaInfo": ""
+        },
+        "ETLBodyType::kSmall": {
+          "MetaInfo": ""
+        },
+        "ETLBodyType::kNone": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kGauntlet": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kOrb": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kSpear": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kWand": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kCrossbow": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kBow": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kStaff": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kSword2h": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kSword": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kDagger": {
+          "MetaInfo": ""
+        },
+        "EWeaponCategory::kNone": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kToken": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kArtifact": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kRune": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kFishing": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kReinforcer": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kAutoUse": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kAccessory": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kArmor": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kWeapon": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kMiscs": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kMaterials": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kUsable": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kEquip": {
+          "MetaInfo": ""
+        },
+        "ETLItemGroupFilter::kAll": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kAnimal": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kCreation": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kUndead": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kDemon": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kGrankus": {
+          "MetaInfo": ""
+        },
+        "ESpeciesGroup::kNone": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialMeat": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialFlyMushroom": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialMushroom": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialCactus": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialFruit": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialLeaf": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialSeed": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialMithril": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialPlatinum": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialElement": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialFragment": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialGold": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialPlant": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialInsect": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialAnimal": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialBeast": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialBone": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialSilver": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialLeather": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialWood": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialIron": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kMaterialFabric": {
+          "MetaInfo": ""
+        },
+        "EMaterialCategory::kNone": {
+          "MetaInfo": ""
+        },
+        "ETLPostUserCategoryType::Union": {
+          "MetaInfo": ""
+        },
+        "ETLPostUserCategoryType::Guild": {
+          "MetaInfo": ""
+        },
+        "ETLPostUserCategoryType::Player": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupNpc": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupTake": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupSystem": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupChat": {
+          "MetaInfo": ""
+        },
+        "EChatMessageFilterGroup::FilterGroupNone": {
+          "MetaInfo": ""
+        },
+        "EShopRenewCause::kChangeManorGuild": {
+          "MetaInfo": ""
+        },
+        "EShopRenewCause::kDisabledItemRevision": {
+          "MetaInfo": ""
+        },
+        "EShopRenewCause::kTaxRevision": {
+          "MetaInfo": ""
+        },
+        "EShopRenewCause::kShopRevision": {
+          "MetaInfo": ""
+        },
+        "ETLUITargetPriority::Custom": {
+          "MetaInfo": ""
+        },
+        "ETLUITargetPriority::NpcOnly": {
+          "MetaInfo": ""
+        },
+        "ETLUITargetPriority::PcOnly": {
+          "MetaInfo": ""
+        },
+        "ETLUITargetPriority::All": {
+          "MetaInfo": ""
+        },
+        "ETLContentsListSortType::Name": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenFilterType::Placed": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenFilterType::Unplaced": {
+          "MetaInfo": ""
+        },
+        "ETLHousingInvenFilterType::Locked": {
+          "MetaInfo": ""
+        },
+        "ETLItemCollectionType::kAA3": {
+          "MetaInfo": ""
+        },
+        "ETLContentsListSortType::Acquired": {
+          "MetaInfo": ""
+        },
+        "ETLContentsListSortType::Default": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

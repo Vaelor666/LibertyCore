@@ -1,0 +1,3089 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTableWeaponSpecializationLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTableWeaponSpecializationLooks",
+    "StringTable": {
+      "TableNamespace": "TLTableWeaponSpecializationLooks",
+      "KeysToEntries": {
+        "Dagger_Normal_Attack_01_UIName": "공격 속도 증가",
+        "Dagger_Normal_Attack_01_Description": "공격 속도가 증가합니다.",
+        "Dagger_Normal_Attack_02_UIName": "공격 속도 집중",
+        "Dagger_Normal_Attack_02_Description": "공격 속도가 증가하고, 치명타 피해 저항이 감소합니다.",
+        "Dagger_Normal_AttackUtil_03_UIName": "이동 속도 숙련",
+        "Dagger_Normal_AttackUtil_03_Description": "기본 피해와 이동 속도가 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Dagger_Normal_Util_04_UIName": "강화 지속 증가",
+        "Dagger_Normal_Util_04_Description": "강화 지속 시간이 증가합니다.",
+        "Dagger_Normal_Util_05_UIName": "스태미나 재생 집중",
+        "Dagger_Normal_Util_05_Description": "스태미나 재생이 증가하고, 충돌 내성이 감소합니다.",
+        "Dagger_Normal_UtilDefense_06_UIName": "받는 회복 증가",
+        "Dagger_Normal_UtilDefense_06_Description": "받는 스킬 회복량과 원거리 방어가 증가합니다.",
+        "Dagger_Normal_Defense_07_UIName": "마법 강타 회피 증가",
+        "Dagger_Normal_Defense_07_Description": "마법 강타 회피가 증가합니다.",
+        "Dagger_Normal_Defense_08_UIName": "피해 경감 집중",
+        "Dagger_Normal_Defense_08_Description": "피해량 경감이 증가하고, 공격 거리가 감소합니다.",
+        "Dagger_Normal_DefenseTactic_09_UIName": "스킬 피해 대응",
+        "Dagger_Normal_DefenseTactic_09_Description": "스킬 피해 저항과 속박 적중이 증가합니다.",
+        "Dagger_Normal_Tactic_10_UIName": "침묵 적중 증가",
+        "Dagger_Normal_Tactic_10_Description": "침묵 적중이 증가합니다.",
+        "Dagger_Normal_Tactic_11_UIName": "약화 지속 집중",
+        "Dagger_Normal_Tactic_11_Description": "약화 지속 시간 감소율이 증가하고, 생명력 재생이 감소합니다.",
+        "Dagger_Normal_TacticAttack_12_UIName": "쇠약 적중 공세",
+        "Dagger_Normal_TacticAttack_12_Description": "쇠약 적중과 추가 피해량이 증가합니다.",
+        "Dagger_High_Attack_01_UIName": "모든 치명 증가",
+        "Dagger_High_Attack_01_Description": "근거리, 원거리, 마법 치명타가 증가합니다.",
+        "Dagger_High_Attack_02_UIName": "근거리 치명 집중",
+        "Dagger_High_Attack_02_Description": "근거리 치명타가 증가하고, 근거리 방어가 감소합니다.",
+        "Dagger_High_AttackUtil_03_UIName": "최대 피해 숙련",
+        "Dagger_High_AttackUtil_03_Description": "마나 재생과 최대 피해가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Dagger_High_Util_04_UIName": "부무기 확률 증가",
+        "Dagger_High_Util_04_Description": "부무기 확률이 증가합니다.",
+        "Dagger_High_Util_05_UIName": "부무기 피해 집중",
+        "Dagger_High_Util_05_Description": "부무기 기본 피해가 증가하고, 모든 상태이상 내성이 감소합니다.",
+        "Dagger_High_UtilDefense_06_UIName": "마법 명중 대응",
+        "Dagger_High_UtilDefense_06_Description": "마법 회피와 스킬 재사용 속도가 증가합니다.",
+        "Dagger_High_Defense_07_UIName": "모든 회피 증가",
+        "Dagger_High_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Dagger_High_Defense_08_UIName": "최대 생명력 집중",
+        "Dagger_High_Defense_08_Description": "최대 생명력이 증가하고, 공격 속도가 감소합니다.",
+        "Dagger_High_DefenseTactic_09_UIName": "속박 적중 방비",
+        "Dagger_High_DefenseTactic_09_Description": "원거리 회피와 속박 내성이 증가합니다.",
+        "Dagger_High_Tactic_10_UIName": "공격 거리 증가",
+        "Dagger_High_Tactic_10_Description": "공격 거리가 증가합니다.",
+        "Dagger_High_Tactic_11_UIName": "상태이상 적중 집중",
+        "Dagger_High_Tactic_11_Description": "상태이상 적중이 증가하고, 마나 소모 효율이 감소합니다.",
+        "Dagger_High_TacticAttack_12_UIName": "쇠약 적중 공세",
+        "Dagger_High_TacticAttack_12_Description": "공격 속도와 쇠약 적중이 증가합니다.",
+        "Dagger_Rare_Attack_01_UIName": "모든 명중 증가",
+        "Dagger_Rare_Attack_01_Description": "근거리, 원거리, 마법 명중이 증가합니다.",
+        "Dagger_Rare_Attack_02_UIName": "기량의 치명 살수",
+        "Dagger_Rare_Attack_02_Description": "치명타 피해가 증가하고, 인내력이 감소합니다.",
+        "Dagger_Rare_AttackUtil_03_UIName": "치명 피해 숙련",
+        "Dagger_Rare_AttackUtil_03_Description": "치명타 피해와 아미토이 회복량이 증가합니다.",
+        "Dagger_Rare_Util_04_UIName": "영석 회복 증가",
+        "Dagger_Rare_Util_04_Description": "회복의 영석 회복량이 증가합니다.",
+        "Dagger_Rare_Util_05_UIName": "재사용 속도 집중",
+        "Dagger_Rare_Util_05_Description": "스킬 재사용 속도가 증가하고, 기절 내성이 감소합니다.",
+        "Dagger_Rare_UtilDefense_06_UIName": "마법 방어 숙련",
+        "Dagger_Rare_UtilDefense_06_Description": "최대 스태미나와 마법 방어가 증가합니다. 최대 스태미나는 2레벨부터 증가합니다.",
+        "Dagger_Rare_Defense_07_UIName": "원거리 방어 증가",
+        "Dagger_Rare_Defense_07_Description": "원거리 방어가 증가합니다.",
+        "Dagger_Rare_Defense_08_UIName": "극복의 회피 살수",
+        "Dagger_Rare_Defense_08_Description": "근거리, 원거리, 마법 회피가 증가하고, 치명타 피해가 감소합니다.",
+        "Dagger_Rare_DefenseTactic_09_UIName": "속박 적중 방비",
+        "Dagger_Rare_DefenseTactic_09_Description": "원거리 방어와 속박 내성이 증가합니다.",
+        "Dagger_Rare_Tactic_10_UIName": "모든 내성 증가",
+        "Dagger_Rare_Tactic_10_Description": "모든 상태이상 내성이 증가합니다.",
+        "Dagger_Rare_Tactic_11_UIName": "이동 속도 집중",
+        "Dagger_Rare_Tactic_11_Description": "이동 속도가 증가하고, 강화 지속 시간이 감소합니다.",
+        "Dagger_Rare_TacticAttack_12_UIName": "쇠약 적중 대응",
+        "Dagger_Rare_TacticAttack_12_Description": "스킬 피해 증폭과 쇠약 내성이 증가합니다.",
+        "Sword_Normal_Attack_01_UIName": "근거리 명중 증가",
+        "Sword_Normal_Attack_01_Description": "근거리 명중이 증가합니다.",
+        "Sword_Normal_Attack_02_UIName": "근거리 치명 집중",
+        "Sword_Normal_Attack_02_Description": "근거리 치명타가 증가하고, 마법 방어가 감소합니다.",
+        "Sword_Normal_AttackUtil_03_UIName": "기본 피해 숙련",
+        "Sword_Normal_AttackUtil_03_Description": "마나 재생, 기본 피해가 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Sword_Normal_Util_04_UIName": "생명 재생 증가",
+        "Sword_Normal_Util_04_Description": "생명력 재생이 증가합니다.",
+        "Sword_Normal_Util_05_UIName": "재사용 속도 집중",
+        "Sword_Normal_Util_05_Description": "스킬 재사용 속도가 증가하고, 속박 내성이 감소합니다.",
+        "Sword_Normal_UtilDefense_06_UIName": "피해 경감 숙련",
+        "Sword_Normal_UtilDefense_06_Description": "아미토이 회복량, 피해량 경감이 증가합니다.",
+        "Sword_Normal_Defense_07_UIName": "근거리 방어 증가",
+        "Sword_Normal_Defense_07_Description": "근거리 방어가 증가합니다.",
+        "Sword_Normal_Defense_08_UIName": "최대 생명력 집중",
+        "Sword_Normal_Defense_08_Description": "최대 생명력이 증가하고, 근거리 치명타가 감소합니다.",
+        "Sword_Normal_DefenseTactic_09_UIName": "원거리 치명 방어",
+        "Sword_Normal_DefenseTactic_09_Description": "원거리 인내력, 막기 확률이 증가합니다.",
+        "Sword_Normal_Tactic_10_UIName": "충돌 적중 증가",
+        "Sword_Normal_Tactic_10_Description": "충돌 적중이 증가합니다.",
+        "Sword_Normal_Tactic_11_UIName": "최대 스태미나 집중",
+        "Sword_Normal_Tactic_11_Description": "최대 스태미나가 증가하고, 생명력 재생이 감소합니다.",
+        "Sword_Normal_TacticAttack_12_UIName": "쇠약 적중 숙련",
+        "Sword_Normal_TacticAttack_12_Description": "쇠약 적중, 공격 거리가 증가합니다.",
+        "Sword_High_Attack_01_UIName": "근거리 치명 증가",
+        "Sword_High_Attack_01_Description": "근거리 치명타가 증가합니다.",
+        "Sword_High_Attack_02_UIName": "근거리 명중 집중",
+        "Sword_High_Attack_02_Description": "근거리 명중이 증가하고, 원거리 방어가 감소합니다.",
+        "Sword_High_AttackUtil_03_UIName": "최대 피해 숙련",
+        "Sword_High_AttackUtil_03_Description": "최대 마나, 최대 피해가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Sword_High_Util_04_UIName": "마나 재생 증가",
+        "Sword_High_Util_04_Description": "마나 재생이 증가합니다.",
+        "Sword_High_Util_05_UIName": "받는 회복 증가",
+        "Sword_High_Util_05_Description": "받는 스킬 회복량이 증가하고, 이동 속도가 감소합니다.",
+        "Sword_High_UtilDefense_06_UIName": "약화 지속 숙련",
+        "Sword_High_UtilDefense_06_Description": "마나 소모 효율, 약화 지속 시간 감소율이 증가합니다.",
+        "Sword_High_Defense_07_UIName": "모든 회피 증가",
+        "Sword_High_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Sword_High_Defense_08_UIName": "막기 집중",
+        "Sword_High_Defense_08_Description": "막기 확률이 증가하고, 근거리 명중이 감소합니다.",
+        "Sword_High_DefenseTactic_09_UIName": "피해 경감 숙련",
+        "Sword_High_DefenseTactic_09_Description": "이동 속도, 피해량 경감이 증가합니다.",
+        "Sword_High_Tactic_10_UIName": "충돌 내성 증가",
+        "Sword_High_Tactic_10_Description": "충돌 내성이 증가합니다.",
+        "Sword_High_Tactic_11_UIName": "보스 방어 집중",
+        "Sword_High_Tactic_11_Description": "보스 피해량 경감이 증가하고, 스태미나 재생이 감소합니다.",
+        "Sword_High_TacticAttack_12_UIName": "쇠약 적중 공세",
+        "Sword_High_TacticAttack_12_Description": "쇠약 적중, 최대 피해가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Sword_Rare_Attack_01_UIName": "모든 강타 적중",
+        "Sword_Rare_Attack_01_Description": "근거리, 원거리, 마법 강타 적중이 증가합니다.",
+        "Sword_Rare_Attack_02_UIName": "공격 속도 집중",
+        "Sword_Rare_Attack_02_Description": "공격 속도가 증가하고, 마법 인내력이 감소합니다.",
+        "Sword_Rare_AttackUtil_03_UIName": "피해 증폭 숙련",
+        "Sword_Rare_AttackUtil_03_Description": "스킬 피해 증폭, 마나 소모 효율이 증가합니다.",
+        "Sword_Rare_Util_04_UIName": "강화 지속 증가",
+        "Sword_Rare_Util_04_Description": "강화 지속 시간이 증가합니다.",
+        "Sword_Rare_Util_05_UIName": "투지의 내성 기사",
+        "Sword_Rare_Util_05_Description": "모든 상태이상 내성이 증가하고, 공격 거리가 감소합니다.",
+        "Sword_Rare_UtilDefense_06_UIName": "근거리 방어 숙련",
+        "Sword_Rare_UtilDefense_06_Description": "스태미나 재생, 근거리 방어가 증가합니다.",
+        "Sword_Rare_Defense_07_UIName": "막기 증가",
+        "Sword_Rare_Defense_07_Description": "막기 확률이 증가합니다.",
+        "Sword_Rare_Defense_08_UIName": "치명 피해 집중",
+        "Sword_Rare_Defense_08_Description": "치명타 피해 저항이 증가하고, 스킬 피해 증폭이 감소합니다.",
+        "Sword_Rare_DefenseTactic_09_UIName": "스킬 피해 대응",
+        "Sword_Rare_DefenseTactic_09_Description": "스킬 피해 저항, 스킬 재사용 속도가 증가합니다.",
+        "Sword_Rare_Tactic_10_UIName": "보스 피해 증가",
+        "Sword_Rare_Tactic_10_Description": "보스 추가 피해량이 증가합니다.",
+        "Sword_Rare_Tactic_11_UIName": "통찰의 충돌 기사",
+        "Sword_Rare_Tactic_11_Description": "충돌 적중이 증가하고, 마나 재생이 감소합니다.",
+        "Sword_Rare_TacticAttack_12_UIName": "기절 적중 대응",
+        "Sword_Rare_TacticAttack_12_Description": "기절 내성, 기본 피해가 증가합니다.",
+        "Sword2h_Normal_Attack_01_UIName": "양손검 최대 피해 증가",
+        "Sword2h_Normal_Attack_01_Description": "양손검의 최대 피해가 증가합니다.",
+        "Sword2h_Normal_Attack_02_UIName": "근거리 치명 집중",
+        "Sword2h_Normal_Attack_02_Description": "근거리 치명타가 증가하고, 마법 인내력이 감소합니다.",
+        "Sword2h_Normal_AttackUtil_03_UIName": "근거리 명중 숙련",
+        "Sword2h_Normal_AttackUtil_03_Description": "근거리 명중과, 스태미나 재생이 증가합니다.",
+        "Sword2h_Normal_Util_04_UIName": "마나 재생 증가",
+        "Sword2h_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Sword2h_Normal_Util_05_UIName": "재사용 속도 집중",
+        "Sword2h_Normal_Util_05_Description": "스킬 재사용 속도가 증가하고, 마나 소모 효율이 감소합니다.",
+        "Sword2h_Normal_UtilDefense_06_UIName": "근거리 인내 숙련",
+        "Sword2h_Normal_UtilDefense_06_Description": "근거리 인내력, 마나 재생이 증가합니다.",
+        "Sword2h_Normal_Defense_07_UIName": "근거리 방어 증가",
+        "Sword2h_Normal_Defense_07_Description": "근거리 방어가 증가합니다.",
+        "Sword2h_Normal_Defense_08_UIName": "피해 저항 집중",
+        "Sword2h_Normal_Defense_08_Description": "스킬 피해 저항이 증가하고, 근거리 치명타가 감소합니다.",
+        "Sword2h_Normal_DefenseTactic_09_UIName": "충돌 적중 방비",
+        "Sword2h_Normal_DefenseTactic_09_Description": "충돌 내성과, 원거리 방어가 증가합니다.",
+        "Sword2h_Normal_Tactic_10_UIName": "기절 적중 증가",
+        "Sword2h_Normal_Tactic_10_Description": "기절 적중이 증가합니다.",
+        "Sword2h_Normal_Tactic_11_UIName": "충돌 적중 집중",
+        "Sword2h_Normal_Tactic_11_Description": "충돌 적중이 증가하고, 마나 재생이 감소합니다.",
+        "Sword2h_Normal_TacticAttack_12_UIName": "충돌 적중 공세",
+        "Sword2h_Normal_TacticAttack_12_Description": "충돌 적중과 근거리 명중이 증가합니다.",
+        "Sword2h_High_Attack_01_UIName": "근거리 치명 증가",
+        "Sword2h_High_Attack_01_Description": "근거리 치명타가 증가합니다.",
+        "Sword2h_High_Attack_02_UIName": "근거리 피해 집중",
+        "Sword2h_High_Attack_02_Description": "양손검의 근거리 피해량이 증가하고, 근거리 방어가 감소합니다.",
+        "Sword2h_High_AttackUtil_03_UIName": "근거리 강타 숙련",
+        "Sword2h_High_AttackUtil_03_Description": "근거리 강타 적중, 강화 지속 시간이 증가합니다.",
+        "Sword2h_High_Util_04_UIName": "생명 재생 증가",
+        "Sword2h_High_Util_04_Description": "생명력 재생이 증가합니다.",
+        "Sword2h_High_Util_05_UIName": "약화 지속 집중",
+        "Sword2h_High_Util_05_Description": "약화 지속 시간 감소율이 증가하고, 쇠약 적중이 감소합니다.",
+        "Sword2h_High_UtilDefense_06_UIName": "상태이상 적중 방비",
+        "Sword2h_High_UtilDefense_06_Description": "상태이상 내성과 원거리 방어력이 증가합니다.",
+        "Sword2h_High_Defense_07_UIName": "받는 회복 증가",
+        "Sword2h_High_Defense_07_Description": "받는 스킬 회복량이 증가합니다.",
+        "Sword2h_High_Defense_08_UIName": "피해 경감 집중",
+        "Sword2h_High_Defense_08_Description": "피해량 경감이 증가하고, 공격 거리가 감소합니다.",
+        "Sword2h_High_DefenseTactic_09_UIName": "최대 생명력 숙련",
+        "Sword2h_High_DefenseTactic_09_Description": "최대 스태미나와 최대 생명력이 증가합니다. 최대 스태미나는 3레벨부터 증가합니다.",
+        "Sword2h_High_Tactic_11_UIName": "충돌 내성 집중",
+        "Sword2h_High_Tactic_11_Description": "충돌 내성이 증가하고, 회복의 영석 회복량이 감소합니다.",
+        "Sword2h_High_TacticAttack_12_UIName": "속박 적중 대응",
+        "Sword2h_High_TacticAttack_12_Description": "속박 내성과 근거리, 원거리, 마법 치명타가 증가합니다.",
+        "Sword2h_Rare_Attack_01_UIName": "근거리 명중 증가",
+        "Sword2h_Rare_Attack_01_Description": "근거리 명중이 증가합니다.",
+        "Sword2h_Rare_Attack_02_UIName": "통찰의 강타 전사",
+        "Sword2h_Rare_Attack_02_Description": "근거리 강타 적중이 증가하고, 근거리, 원거리, 마법 인내력이 감소합니다.",
+        "Sword2h_Rare_AttackUtil_03_UIName": "모든 강타 숙련",
+        "Sword2h_Rare_AttackUtil_03_Description": "근거리, 원거리, 마법 강타와 마나 소모 효율이 증가합니다.",
+        "Sword2h_Rare_Util_04_UIName": "모든 종족 공세",
+        "Sword2h_Rare_Util_04_Description": "모든 종족 피해 증폭이 증가합니다.",
+        "Sword2h_Rare_Util_05_UIName": "강화 지속 집중",
+        "Sword2h_Rare_Util_05_Description": "강화 지속 시간이 증가하고, 석화 내성이 감소합니다.",
+        "Sword2h_Rare_UtilDefense_06_UIName": "원거리 인내 숙련",
+        "Sword2h_Rare_UtilDefense_06_Description": "마나 재생과 원거리 인내력이 증가합니다.",
+        "Sword2h_Rare_Defense_07_UIName": "모든 회피 증가",
+        "Sword2h_Rare_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Sword2h_Rare_Defense_08_UIName": "혈기의 회피 전사",
+        "Sword2h_Rare_Defense_08_Description": "근거리, 원거리, 마법 강타 회피가 증가하고, 근거리 명중이 감소합니다.",
+        "Sword2h_Rare_DefenseTactic_09_UIName": "속박 내성 숙련",
+        "Sword2h_Rare_DefenseTactic_09_Description": "최대 생명력과 속박 내성이 증가합니다.",
+        "Sword2h_Rare_Tactic_10_UIName": "기절 적중 증가",
+        "Sword2h_Rare_Tactic_10_Description": "기절 적중이 증가합니다.",
+        "Sword2h_Rare_Tactic_11_UIName": "공격 속도 집중",
+        "Sword2h_Rare_Tactic_11_Description": "공격 속도가 증가하고, 상태이상 내성이 감소합니다.",
+        "Sword2h_Rare_TacticAttack_12_UIName": "피해 증폭 숙련",
+        "Sword2h_Rare_TacticAttack_12_Description": "강화 지속시간과 스킬 피해 증폭이 증가합니다.",
+        "Bow_Normal_Attack_01_UIName": "공격 거리 증가",
+        "Bow_Normal_Attack_01_Description": "공격 거리가 증가합니다.",
+        "Bow_Normal_Attack_02_UIName": "원거리 치명 집중",
+        "Bow_Normal_Attack_02_Description": "원거리 치명타가 증가하고, 근거리 강타 회피가 감소합니다.",
+        "Bow_Normal_AttackUtil_03_UIName": "기본 피해 숙련",
+        "Bow_Normal_AttackUtil_03_Description": "기본 피해, 마나 소모 효율이 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Bow_Normal_Util_04_UIName": "마나 재생 증가",
+        "Bow_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Bow_Normal_Util_05_UIName": "스킬 지속 회복 집중",
+        "Bow_Normal_Util_05_Description": "스킬 지속 회복량이 증가하고, 쇠약 내성이 감소합니다.",
+        "Bow_Normal_UtilDefense_06_UIName": "마법 공격 방비",
+        "Bow_Normal_UtilDefense_06_Description": "강화 지속 시간, 마법 방어가 증가합니다.",
+        "Bow_Normal_Defense_07_UIName": "약화 지속 감소",
+        "Bow_Normal_Defense_07_Description": "약화 지속 시간 감소율이 증가합니다.",
+        "Bow_Normal_Defense_08_UIName": "최대 생명력 집중",
+        "Bow_Normal_Defense_08_Description": "최대 생명력이 증가하고, 원거리 명중이 감소합니다.",
+        "Bow_Normal_DefenseTactic_09_UIName": "속박 적중 방비",
+        "Bow_Normal_DefenseTactic_09_Description": "속박 적중, 스킬 피해 저항이 증가합니다.",
+        "Bow_Normal_Tactic_10_UIName": "재사용 속도 증가",
+        "Bow_Normal_Tactic_10_Description": "스킬 재사용 속도가 증가합니다.",
+        "Bow_Normal_Tactic_11_UIName": "이동 속도 집중",
+        "Bow_Normal_Tactic_11_Description": "이동 속도가 증가하고, 받는 스킬 지속 회복량이 감소합니다.",
+        "Bow_Normal_TacticAttack_12_UIName": "원거리 명중 공세",
+        "Bow_Normal_TacticAttack_12_Description": "원거리 명중, 추가 피해량이 증가합니다.",
+        "Bow_High_Attack_01_UIName": "원거리 치명 증가",
+        "Bow_High_Attack_01_Description": "원거리 치명타가 증가합니다.",
+        "Bow_High_Attack_02_UIName": "치명 피해 집중",
+        "Bow_High_Attack_02_Description": "치명타 피해가 증가하고, 근거리 인내력이 감소합니다.",
+        "Bow_High_AttackUtil_03_UIName": "원거리 강타 숙련",
+        "Bow_High_AttackUtil_03_Description": "원거리 강타 적중, 마나 재생이 증가합니다.",
+        "Bow_High_Util_04_UIName": "마나 효율 증가",
+        "Bow_High_Util_04_Description": "마나 소모 효율이 증가합니다.",
+        "Bow_High_Util_05_UIName": "최대 스태미나 집중",
+        "Bow_High_Util_05_Description": "최대 스태미나가 증가하고, 속박 적중이 감소합니다.",
+        "Bow_High_UtilDefense_06_UIName": "피해 저항 숙련",
+        "Bow_High_UtilDefense_06_Description": "스킬 피해 저항, 생명력 재생이 증가합니다.",
+        "Bow_High_Defense_07_UIName": "치명 피해 저항",
+        "Bow_High_Defense_07_Description": "치명타 피해 저항이 증가합니다.",
+        "Bow_High_Defense_08_UIName": "마법 회피 집중",
+        "Bow_High_Defense_08_Description": "마법 회피가 증가하고, 원거리 치명타가 감소합니다.",
+        "Bow_High_DefenseTactic_09_UIName": "기절 적중 방비",
+        "Bow_High_DefenseTactic_09_Description": "기절 내성, 근거리, 원거리, 마법 강타 회피가 증가합니다.",
+        "Bow_High_Tactic_10_UIName": "상태이상 내성 증가",
+        "Bow_High_Tactic_10_Description": "모든 상태이상 내성이 증가합니다.",
+        "Bow_High_Tactic_11_UIName": "충돌 적중 집중",
+        "Bow_High_Tactic_11_Description": "충돌 적중이 증가하고, 생명력 재생이 감소합니다.",
+        "Bow_High_TacticAttack_12_UIName": "최대 피해 숙련",
+        "Bow_High_TacticAttack_12_Description": "최대 피해, 최대 마나가 증가합니다. 최대 피해는 4레벨부터 증가합니다. ",
+        "Bow_Rare_Attack_01_UIName": "공격 속도 증가",
+        "Bow_Rare_Attack_01_Description": "공격 속도가 증가합니다.",
+        "Bow_Rare_Attack_02_UIName": "기량의 증폭 명인",
+        "Bow_Rare_Attack_02_Description": "스킬 피해 증폭이 증가하고, 최대 생명력이 감소합니다. ",
+        "Bow_Rare_AttackUtil_03_UIName": "원거리 명중 숙련",
+        "Bow_Rare_AttackUtil_03_Description": "원거리 명중, 생명력 재생이 증가합니다.",
+        "Bow_Rare_Util_04_UIName": "재사용 속도 증가",
+        "Bow_Rare_Util_04_Description": "스킬 재사용 속도가 증가합니다.",
+        "Bow_Rare_Util_05_UIName": "강화 지속 집중",
+        "Bow_Rare_Util_05_Description": "강화 지속 시간이 증가하고, 침묵 내성이 감소합니다.",
+        "Bow_Rare_UtilDefense_06_UIName": "생명과 마나",
+        "Bow_Rare_UtilDefense_06_Description": "최대 생명력, 마나 재생이 증가합니다.",
+        "Bow_Rare_Defense_07_UIName": "모든 회피 증가",
+        "Bow_Rare_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Bow_Rare_Defense_08_UIName": "통찰의 저항 명인",
+        "Bow_Rare_Defense_08_Description": "스킬 피해 저항이 증가하고, 공격 속도가 감소합니다.",
+        "Bow_Rare_DefenseTactic_09_UIName": "마법 치명 대응",
+        "Bow_Rare_DefenseTactic_09_Description": "마법 인내력, 속박 적중이 증가합니다.",
+        "Bow_Rare_Tactic_11_UIName": "상태이상 내성 집중",
+        "Bow_Rare_Tactic_11_Description": "모든 상태이상 내성이 증가하고, 아미토이 회복량이 감소합니다.",
+        "Bow_Rare_TacticAttack_12_UIName": "원거리 치명 숙련",
+        "Bow_Rare_TacticAttack_12_Description": "공격 거리, 원거리 치명타가 증가합니다.",
+        "Crossbow_Normal_Attack_01_UIName": "공격 속도 증가",
+        "Crossbow_Normal_Attack_01_Description": "공격 속도가 증가합니다.",
+        "Crossbow_Normal_Attack_02_UIName": "원거리 치명 집중",
+        "Crossbow_Normal_Attack_02_Description": "원거리 치명타가 증가하고, 근거리 방어가 감소합니다.",
+        "Crossbow_Normal_AttackUtil_03_UIName": "기본 피해 숙련",
+        "Crossbow_Normal_AttackUtil_03_Description": "기본 피해, 마나 소모 효율이 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Crossbow_Normal_Util_04_UIName": "스태미나 재생 증가",
+        "Crossbow_Normal_Util_04_Description": "스태미나 재생이 증가합니다.",
+        "Crossbow_Normal_Util_05_UIName": "마나 재생 증가",
+        "Crossbow_Normal_Util_05_Description": "마나 재생이 증가하고, 약화 지속 시간이 증가합니다.",
+        "Crossbow_Normal_UtilDefense_06_UIName": "마법 방어, 강화 지속 시간",
+        "Crossbow_Normal_UtilDefense_06_Description": "마법 방어, 강화 지속 시간이 증가합니다.",
+        "Crossbow_Normal_Defense_07_UIName": "약화 지속 감소",
+        "Crossbow_Normal_Defense_07_Description": "약화 지속 시간 감소율이 증가합니다.",
+        "Crossbow_Normal_Defense_08_UIName": "최대 생명력 집중",
+        "Crossbow_Normal_Defense_08_Description": "최대 생명력이 증가하고, 원거리 명중이 감소합니다.",
+        "Crossbow_Normal_DefenseTactic_09_UIName": "피해 저항 숙련",
+        "Crossbow_Normal_DefenseTactic_09_Description": "스킬 피해 저항, 공격 거리가 증가합니다.",
+        "Crossbow_Normal_Tactic_10_UIName": "쇠약 적중 증가",
+        "Crossbow_Normal_Tactic_10_Description": "쇠약 적중이 증가합니다.",
+        "Crossbow_Normal_Tactic_11_UIName": "이동 속도 집중",
+        "Crossbow_Normal_Tactic_11_Description": "이동 속도가 증가하고, 아미토이 회복량이 감소합니다.",
+        "Crossbow_Normal_TacticAttack_12_UIName": "원거리 명중 공세",
+        "Crossbow_Normal_TacticAttack_12_Description": "원거리 명중, 공격 속도가 증가합니다.",
+        "Crossbow_High_Attack_01_UIName": "원거리 치명 증가",
+        "Crossbow_High_Attack_01_Description": "원거리 치명타가 증가합니다.",
+        "Crossbow_High_Attack_02_UIName": "원거리 피해 집중",
+        "Crossbow_High_Attack_02_Description": "가하는 원거리 피해가 증가하고, 근거리 인내력이 감소합니다.",
+        "Crossbow_High_AttackUtil_03_UIName": "원거리 강타 숙련",
+        "Crossbow_High_AttackUtil_03_Description": "원거리 강타 적중, 생명력 재생이 증가합니다.",
+        "Crossbow_High_Util_04_UIName": "받는 회복 증가",
+        "Crossbow_High_Util_04_Description": "받는 스킬 회복량이 증가합니다.",
+        "Crossbow_High_Util_05_UIName": "스태미나 재생 집중",
+        "Crossbow_High_Util_05_Description": "스태미나 재생이 증가하고, 기절 내성이 감소합니다.",
+        "Crossbow_High_UtilDefense_06_UIName": "스킬 피해 대응",
+        "Crossbow_High_UtilDefense_06_Description": "스킬 피해 저항, 스킬 재사용 속도가 증가합니다.",
+        "Crossbow_High_Defense_07_UIName": "치명 피해 저항",
+        "Crossbow_High_Defense_07_Description": "치명타 피해 저항이 증가합니다.",
+        "Crossbow_High_Defense_08_UIName": "마법 방어 집중",
+        "Crossbow_High_Defense_08_Description": "마법 방어가 증가하고, 원거리 치명타가 감소합니다.",
+        "Crossbow_High_DefenseTactic_09_UIName": "기절 적중 대응",
+        "Crossbow_High_DefenseTactic_09_Description": "기절 내성, 부무기 공격 확률이 증가합니다.",
+        "Crossbow_High_Tactic_10_UIName": "모든 내성 증가",
+        "Crossbow_High_Tactic_10_Description": "모든 상태이상 내성이 증가합니다.",
+        "Crossbow_High_Tactic_11_UIName": "쇠약 적중 집중",
+        "Crossbow_High_Tactic_11_Description": "쇠약 적중이 증가하고, 최대 마나가 감소합니다.",
+        "Crossbow_High_TacticAttack_12_UIName": "최대 피해 숙련",
+        "Crossbow_High_TacticAttack_12_Description": "최대 피해, 공격 거리가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Crossbow_Rare_Attack_01_UIName": "원거리 명중 증가",
+        "Crossbow_Rare_Attack_01_Description": "원거리 명중이 증가합니다.",
+        "Crossbow_Rare_Attack_02_UIName": "기량의 증폭 고수",
+        "Crossbow_Rare_Attack_02_Description": "스킬 피해 증폭이 증가하고, 스킬 피해 저항이 감소합니다.",
+        "Crossbow_Rare_AttackUtil_03_UIName": "원거리 강타 숙련",
+        "Crossbow_Rare_AttackUtil_03_Description": "원거리 강타 적중, 아미토이 회복량이 증가합니다.",
+        "Crossbow_Rare_Util_04_UIName": "마나 재생 증가",
+        "Crossbow_Rare_Util_04_Description": "마나 재생이 증가합니다.",
+        "Crossbow_Rare_Util_05_UIName": "재사용 속도 집중",
+        "Crossbow_Rare_Util_05_Description": "스킬 재사용 속도가 증가하고, 수면 내성이 감소합니다.",
+        "Crossbow_Rare_UtilDefense_06_UIName": "피해 저항 숙련",
+        "Crossbow_Rare_UtilDefense_06_Description": "스킬 피해 저항, 생명력 재생이 증가합니다.",
+        "Crossbow_Rare_Defense_07_UIName": "모든 회피 증가",
+        "Crossbow_Rare_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Crossbow_Rare_Defense_08_UIName": "통찰의 생존 고수",
+        "Crossbow_Rare_Defense_08_Description": "최대 생명력이 증가하고, 공격 속도가 감소합니다.",
+        "Crossbow_Rare_DefenseTactic_09_UIName": "충돌 적중 방비",
+        "Crossbow_Rare_DefenseTactic_09_Description": "근거리 인내력, 충돌 내성이 증가합니다.",
+        "Crossbow_Rare_Tactic_10_UIName": "이동 속도 증가",
+        "Crossbow_Rare_Tactic_10_Description": "이동 속도가 증가합니다.",
+        "Crossbow_Rare_Tactic_11_UIName": "마나 효율 집중",
+        "Crossbow_Rare_Tactic_11_Description": "마나 소모 효율이 증가하고, 생명력 재생이 감소합니다.",
+        "Crossbow_Rare_TacticAttack_12_UIName": "약화 지속 숙련",
+        "Crossbow_Rare_TacticAttack_12_Description": "약화 지속 시간 감소율, 공격 거리가 증가합니다.",
+        "Staff_Normal_Attack_01_UIName": "최대 피해 증가",
+        "Staff_Normal_Attack_01_Description": "지팡이 최대 피해가 증가합니다.",
+        "Staff_Normal_Attack_02_UIName": "마법 치명 집중",
+        "Staff_Normal_Attack_02_Description": "마법 치명타가 증가하고, 근거리, 원거리, 마법 강타 회피가 감소합니다.",
+        "Staff_Normal_AttackUtil_03_UIName": "모든 강타 숙련",
+        "Staff_Normal_AttackUtil_03_Description": "근거리, 원거리, 마법 강타 적중, 아미토이 회복량이 증가합니다.",
+        "Staff_Normal_Util_04_UIName": "마나 재생 증가",
+        "Staff_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Staff_Normal_Util_05_UIName": "재사용 속도 집중",
+        "Staff_Normal_Util_05_Description": "스킬 재사용 속도가 증가하고, 스태미나 재생이 감소합니다.",
+        "Staff_Normal_UtilDefense_06_UIName": "근거리 회피 숙련",
+        "Staff_Normal_UtilDefense_06_Description": "마나 재생, 근거리 회피가 증가합니다.",
+        "Staff_Normal_Defense_07_UIName": "모든 회피 증가",
+        "Staff_Normal_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Staff_Normal_Defense_08_UIName": "모든 방어 집중",
+        "Staff_Normal_Defense_08_Description": "근거리, 원거리, 마법 방어가 증가하고, 마법 치명타가 감소합니다.",
+        "Staff_Normal_DefenseTactic_09_UIName": "마법 강타 대응",
+        "Staff_Normal_DefenseTactic_09_Description": "쇠약 적중, 마법 강타 회피가 증가합니다.",
+        "Staff_Normal_Tactic_10_UIName": "모든 종족 공세",
+        "Staff_Normal_Tactic_10_Description": "모든 종족 피해 증폭이 증가합니다.",
+        "Staff_Normal_Tactic_11_UIName": "최대 마나 집중",
+        "Staff_Normal_Tactic_11_Description": "최대 마나가 증가하고, 아미토이 회복량이 감소합니다.",
+        "Staff_Normal_TacticAttack_12_UIName": "마법 명중 숙련",
+        "Staff_Normal_TacticAttack_12_Description": "강화 지속 시간, 마법 명중이 증가합니다.",
+        "Staff_High_Attack_02_UIName": "마법 피해 집중",
+        "Staff_High_Attack_02_Description": "가하는 마법 피해가 증가하고, 원거리 회피가 감소합니다.",
+        "Staff_High_AttackUtil_03_UIName": "마법 치명 숙련",
+        "Staff_High_AttackUtil_03_Description": "마나 재생, 마법 치명타가 증가합니다.",
+        "Staff_High_Util_04_UIName": "침묵 내성 증가",
+        "Staff_High_Util_04_Description": "침묵 내성이 증가합니다.",
+        "Staff_High_Util_05_UIName": "최대 스태미나 집중",
+        "Staff_High_Util_05_Description": "최대 스태미나가 증가하고, 공격 거리가 감소합니다.",
+        "Staff_High_UtilDefense_06_UIName": "모든 치명 대응",
+        "Staff_High_UtilDefense_06_Description": "근거리, 원거리, 마법 인내력, 스킬 재사용 속도가 증가합니다.",
+        "Staff_High_Defense_07_UIName": "근거리 방어 증가",
+        "Staff_High_Defense_07_Description": "근거리 방어가 증가합니다.",
+        "Staff_High_Defense_08_UIName": "근거리 회피 집중",
+        "Staff_High_Defense_08_Description": "근거리 회피가 증가하고, 마법 명중이 감소합니다.",
+        "Staff_High_DefenseTactic_09_UIName": "원거리 강타 대응",
+        "Staff_High_DefenseTactic_09_Description": "원거리 강타 회피, 공격 거리가 증가합니다.",
+        "Staff_High_Tactic_11_UIName": "종족 방어 집중",
+        "Staff_High_Tactic_11_Description": "모든 종족 피해량 경감이 증가하고, 공포 내성이 감소합니다.",
+        "Staff_High_TacticAttack_12_UIName": "공격 속도 숙련",
+        "Staff_High_TacticAttack_12_Description": "공격 속도, 최대 마나가 증가합니다.",
+        "Staff_Rare_Attack_01_UIName": "추가 피해 증가",
+        "Staff_Rare_Attack_01_Description": "추가 피해량이 증가합니다.",
+        "Staff_Rare_Attack_02_UIName": "지혜의 증폭 대가",
+        "Staff_Rare_Attack_02_Description": "스킬 피해 증폭이 증가하고, 원거리 인내력이 감소합니다.",
+        "Staff_Rare_AttackUtil_03_UIName": "기본 피해 숙련",
+        "Staff_Rare_AttackUtil_03_Description": "기본 피해, 마나 재생이 증가합니다. 기본 피해는 4레벨부터 증가합니다.",
+        "Staff_Rare_Util_04_UIName": "재사용 속도 증가",
+        "Staff_Rare_Util_04_Description": "스킬 재사용 속도가 증가합니다.",
+        "Staff_Rare_Util_05_UIName": "마나 효율 집중",
+        "Staff_Rare_Util_05_Description": "마나 소모 효율이 증가하고, 강화 지속 시간이 감소합니다.",
+        "Staff_Rare_UtilDefense_06_UIName": "침묵 적중 방비",
+        "Staff_Rare_UtilDefense_06_Description": "피해량 경감, 침묵 내성이 증가합니다.",
+        "Staff_Rare_Defense_07_UIName": "최대 생명력 증가",
+        "Staff_Rare_Defense_07_Description": "최대 생명력이 증가합니다.",
+        "Staff_Rare_Defense_08_UIName": "투지의 저항 대가",
+        "Staff_Rare_Defense_08_Description": "스킬 피해 저항이 증가하고, 마법 강타가 감소합니다.",
+        "Staff_Rare_DefenseTactic_09_UIName": "모든 인내 숙련",
+        "Staff_Rare_DefenseTactic_09_Description": "근거리, 원거리, 마법 인내력, 최대 마나가 증가합니다.",
+        "Staff_Rare_Tactic_11_UIName": "공격 거리 집중",
+        "Staff_Rare_Tactic_11_Description": "공격 거리가 증가하고, 받는 스킬 회복량이 감소합니다.",
+        "Staff_Rare_TacticAttack_12_UIName": "모든 치명 숙련",
+        "Staff_Rare_TacticAttack_12_Description": "스태미나 재생, 근거리, 원거리, 마법 치명타가 증가합니다.",
+        "Wand_Normal_Attack_01_UIName": "공격 거리 증가",
+        "Wand_Normal_Attack_01_Description": "공격 거리가 증가합니다.",
+        "Wand_Normal_Attack_02_UIName": "모든 명중 집중",
+        "Wand_Normal_Attack_02_Description": "근거리, 원거리, 마법 명중이 증가하고, 스킬 회복량이 감소합니다.",
+        "Wand_Normal_AttackUtil_03_UIName": "추가 피해 숙련",
+        "Wand_Normal_AttackUtil_03_Description": "추가 피해량, 마나 재생이 증가합니다.",
+        "Wand_Normal_Util_04_UIName": "마나 효율 증가",
+        "Wand_Normal_Util_04_Description": "마나 소모 효율이 증가합니다.",
+        "Wand_Normal_Util_05_UIName": "스킬 회복 집중",
+        "Wand_Normal_Util_05_Description": "스킬 회복량이 증가하고, 수면 적중이 감소합니다.",
+        "Wand_Normal_UtilDefense_06_UIName": "침묵 적중 방비",
+        "Wand_Normal_UtilDefense_06_Description": "침묵 내성, 피해량 경감이 증가합니다.",
+        "Wand_Normal_Defense_07_UIName": "근거리 강타 회피 증가",
+        "Wand_Normal_Defense_07_Description": "근거리 강타 회피가 증가합니다.",
+        "Wand_Normal_Defense_08_UIName": "받는 회복 집중",
+        "Wand_Normal_Defense_08_Description": "받는 스킬 회복량이 증가하고, 마법 명중이 감소합니다.",
+        "Wand_Normal_DefenseTactic_09_UIName": "모든 회피 숙련",
+        "Wand_Normal_DefenseTactic_09_Description": "최대 생명력, 근거리, 원거리, 마법 회피가 증가합니다.",
+        "Wand_Normal_Tactic_10_UIName": "모든 종족 방비",
+        "Wand_Normal_Tactic_10_Description": "모든 종족 피해 저항이 증가합니다.",
+        "Wand_Normal_Tactic_11_UIName": "재사용 속도 집중",
+        "Wand_Normal_Tactic_11_Description": "스킬 재사용 속도가 증가하고, 마나 소모 효율이 감소합니다.",
+        "Wand_Normal_TacticAttack_12_UIName": "쇠약 적중 공세",
+        "Wand_Normal_TacticAttack_12_Description": "쇠약 적중, 기본 피해가 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Wand_High_Attack_02_UIName": "공격 속도 집중",
+        "Wand_High_Attack_02_Description": "공격 속도가 증가하고, 원거리 방어가 감소합니다.",
+        "Wand_High_AttackUtil_03_UIName": "최대 피해 숙련",
+        "Wand_High_AttackUtil_03_Description": "최대 피해, 최대 마나가 증가합니다. 최대 피해는 4레벨부터 증가합니다. ",
+        "Wand_High_Util_04_UIName": "스킬 회복 증가",
+        "Wand_High_Util_04_Description": "스킬 회복량이 증가합니다.",
+        "Wand_High_Util_05_UIName": "최대 마나 집중",
+        "Wand_High_Util_05_Description": "최대 마나가 증가하고, 생명력 재생이 감소합니다.",
+        "Wand_High_UtilDefense_06_UIName": "기절 적중 방비",
+        "Wand_High_UtilDefense_06_Description": "기절 내성, 마법 방어가 증가합니다.",
+        "Wand_High_Defense_07_UIName": "근거리 방어 증가",
+        "Wand_High_Defense_07_Description": "근거리 방어가 증가합니다.",
+        "Wand_High_Defense_08_UIName": "마법 강타 회피 집중",
+        "Wand_High_Defense_08_Description": "마법 강타 회피가 증가하고, 마법 치명타가 감소합니다.",
+        "Wand_High_DefenseTactic_09_UIName": "절대 피해 대응",
+        "Wand_High_DefenseTactic_09_Description": "피해량 경감, 쇠약 적중이 증가합니다.",
+        "Wand_High_Tactic_10_UIName": "모든 종족 공세",
+        "Wand_High_Tactic_10_Description": "모든 종족 피해 증폭이 증가합니다.",
+        "Wand_High_Tactic_11_UIName": "강화 지속 집중",
+        "Wand_High_Tactic_11_Description": "강화 지속 시간이 증가하고, 마나 재생이 감소합니다.",
+        "Wand_High_TacticAttack_12_UIName": "스킬 피해 공세",
+        "Wand_High_TacticAttack_12_Description": "스킬 피해 증폭, 추가 피해량이 증가합니다.",
+        "Wand_Rare_Attack_02_UIName": "마법 강타 집중",
+        "Wand_Rare_Attack_02_Description": "마법 강타 적중이 증가하고, 원거리 강타 회피가 감소합니다.",
+        "Wand_Rare_AttackUtil_03_UIName": "침묵 적중 대응",
+        "Wand_Rare_AttackUtil_03_Description": "치명타, 침묵 내성이 증가합니다.",
+        "Wand_Rare_Util_04_UIName": "마나 재생 증가",
+        "Wand_Rare_Util_04_Description": "마나 재생이 증가합니다.",
+        "Wand_Rare_Util_05_UIName": "지혜의 회복 선인",
+        "Wand_Rare_Util_05_Description": "스킬 회복량이 증가하고, 수면 적중이 감소합니다.",
+        "Wand_Rare_UtilDefense_06_UIName": "약화 지속 방비",
+        "Wand_Rare_UtilDefense_06_Description": "약화 지속 시간 감소율, 스킬 회복량이 증가합니다.",
+        "Wand_Rare_Defense_07_UIName": "근거리 회피 증가",
+        "Wand_Rare_Defense_07_Description": "근거리 회피가 증가합니다.",
+        "Wand_Rare_Defense_08_UIName": "모든 인내 집중",
+        "Wand_Rare_Defense_08_Description": "근거리, 원거리, 마법 인내력이 증가하고, 마법 강타가 감소합니다.",
+        "Wand_Rare_DefenseTactic_09_UIName": "스킬 저항 숙련",
+        "Wand_Rare_DefenseTactic_09_Description": "스킬 피해 저항, 강화 지속 시간이 증가합니다.",
+        "Wand_Rare_Tactic_10_UIName": "상태이상 적중 증가",
+        "Wand_Rare_Tactic_10_Description": "모든 상태이상 적중이 증가합니다.",
+        "Wand_Rare_Tactic_11_UIName": "통찰의 재생 선인",
+        "Wand_Rare_Tactic_11_Description": "스태미나 재생이 증가하고, 최대 마나가 감소합니다.",
+        "Wand_Rare_TacticAttack_12_UIName": "스킬 피해 숙련",
+        "Wand_Rare_TacticAttack_12_Description": "강화 지속 시간, 스킬 피해 증폭이 증가합니다.",
+        "Spear_Normal_Attack_01_UIName": "근거리 명중 증가",
+        "Spear_Normal_Attack_01_Description": "근거리 명중이 증가합니다.",
+        "Spear_Normal_Attack_02_UIName": "근거리 치명 집중",
+        "Spear_Normal_Attack_02_Description": "근거리 치명타가 증가하고, 근거리 회피가 감소합니다.",
+        "Spear_Normal_AttackUtil_03_UIName": "공격 속도 공세",
+        "Spear_Normal_AttackUtil_03_Description": "공격 속도, 기본 피해가 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Spear_Normal_Util_04_UIName": "마나 재생 증가",
+        "Spear_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Spear_Normal_Util_05_UIName": "스태미나 재생 집중",
+        "Spear_Normal_Util_05_Description": "스태미나 재생이 증가하고, 기절 내성이 감소합니다.",
+        "Spear_Normal_UtilDefense_06_UIName": "근거리 명중 대응",
+        "Spear_Normal_UtilDefense_06_Description": "근거리 회피, 스킬 재사용 속도가 증가합니다.",
+        "Spear_Normal_Defense_07_UIName": "피해 저항 증가",
+        "Spear_Normal_Defense_07_Description": "스킬 피해 저항이 증가합니다.",
+        "Spear_Normal_Defense_08_UIName": "약화 지속 시간 집중",
+        "Spear_Normal_Defense_08_Description": "약화 지속 시간 감소율이 증가하고, 공격 거리가 감소합니다.",
+        "Spear_Normal_DefenseTactic_09_UIName": "원거리 회피 숙련",
+        "Spear_Normal_DefenseTactic_09_Description": "원거리 회피, 강화 지속 시간이 증가합니다.",
+        "Spear_Normal_Tactic_10_UIName": "공포 적중 증가",
+        "Spear_Normal_Tactic_10_Description": "공포 적중이 증가합니다.",
+        "Spear_Normal_Tactic_11_UIName": "상태이상 적중 집중",
+        "Spear_Normal_Tactic_11_Description": "모든 상태이상 적중이 증가하고, 회복의 영석 회복량이 감소합니다.",
+        "Spear_Normal_TacticAttack_12_UIName": "피해 증가 보법",
+        "Spear_Normal_TacticAttack_12_Description": "기본 피해, 이동 속도가 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Spear_High_Attack_02_UIName": "치명 피해 집중",
+        "Spear_High_Attack_02_Description": "치명타 피해가 증가하고, 근거리 방어가 감소합니다.",
+        "Spear_High_AttackUtil_03_UIName": "근거리 치명 숙련",
+        "Spear_High_AttackUtil_03_Description": "근거리 치명타, 강화 지속 시간이 증가합니다.",
+        "Spear_High_Util_04_UIName": "재사용 속도 증가",
+        "Spear_High_Util_04_Description": "스킬 재사용 속도가 증가합니다.",
+        "Spear_High_Util_05_UIName": "공격 거리 집중",
+        "Spear_High_Util_05_Description": "공격 거리가 증가하고, 침묵 내성이 감소합니다.",
+        "Spear_High_UtilDefense_06_UIName": "모든 인내 숙련",
+        "Spear_High_UtilDefense_06_Description": "근거리, 원거리, 마법 인내력, 최대 스태미나가 증가합니다. 최대 스태미나는 3레벨부터 증가합니다.",
+        "Spear_High_Defense_07_UIName": "모든 회피 증가",
+        "Spear_High_Defense_07_Description": "근거리, 원거리, 마법 회피가 증가합니다.",
+        "Spear_High_Defense_08_UIName": "받는 회복 집중",
+        "Spear_High_Defense_08_Description": "받는 스킬 회복량이 증가하고, 공격 속도가 감소합니다.",
+        "Spear_High_DefenseTactic_09_UIName": "마법 회피 숙련",
+        "Spear_High_DefenseTactic_09_Description": "마법 회피, 최대 생명력이 증가합니다.",
+        "Spear_High_Tactic_10_UIName": "수면 내성 증가",
+        "Spear_High_Tactic_10_Description": "수면 내성이 증가합니다.",
+        "Spear_High_Tactic_11_UIName": "방패 관통 집중",
+        "Spear_High_Tactic_11_Description": "막기 관통이 증가하고, 아미토이 회복량이 감소합니다.",
+        "Spear_High_TacticAttack_12_UIName": "근거리 명중 공세",
+        "Spear_High_TacticAttack_12_Description": "근거리 명중, 공격 속도가 증가합니다.",
+        "Spear_Rare_Attack_01_UIName": "추가 피해량 증가",
+        "Spear_Rare_Attack_01_Description": "추가 피해량이 증가합니다.",
+        "Spear_Rare_Attack_02_UIName": "통찰의 강타 달인",
+        "Spear_Rare_Attack_02_Description": "근거리 강타 적중이 증가하고, 근거리 인내력이 감소합니다.",
+        "Spear_Rare_AttackUtil_03_UIName": "스킬 사용 숙련",
+        "Spear_Rare_AttackUtil_03_Description": "마나 소모 효율, 스킬 피해 증폭이 증가합니다.",
+        "Spear_Rare_Util_04_UIName": "공격 거리 증가",
+        "Spear_Rare_Util_04_Description": "공격 거리가 증가합니다.",
+        "Spear_Rare_Util_05_UIName": "최대 생명력 집중",
+        "Spear_Rare_Util_05_Description": "최대 생명력이 증가하고, 공포 적중이 감소합니다.",
+        "Spear_Rare_UtilDefense_06_UIName": "원거리 치명 방비",
+        "Spear_Rare_UtilDefense_06_Description": "원거리 인내력, 스킬 피해 저항이 증가합니다.",
+        "Spear_Rare_Defense_07_UIName": "피해 경감 증가",
+        "Spear_Rare_Defense_07_Description": "피해량 경감이 증가합니다.",
+        "Spear_Rare_Defense_08_UIName": "불굴의 저항 달인",
+        "Spear_Rare_Defense_08_Description": "스킬 피해 저항이 증가하고, 근거리 치명타가 감소합니다.",
+        "Spear_Rare_DefenseTactic_09_UIName": "마법 강타 대응",
+        "Spear_Rare_DefenseTactic_09_Description": "마법 강타 회피, 스킬 재사용 속도가 증가합니다.",
+        "Spear_Rare_Tactic_10_UIName": "충돌 적중 증가",
+        "Spear_Rare_Tactic_10_Description": "충돌 적중이 증가합니다.",
+        "Spear_Rare_Tactic_11_UIName": "상태이상 내성 집중",
+        "Spear_Rare_Tactic_11_Description": "모든 상태이상 내성이 증가하고, 강화 지속 시간이 감소합니다.",
+        "Spear_Rare_TacticAttack_12_UIName": "기절 적중 공세",
+        "Spear_Rare_TacticAttack_12_Description": "기절 적중, 근거리 치명타가 증가합니다.",
+        "Orb_Normal_Attack_01_UIName": "마력구 최대 피해 증가",
+        "Orb_Normal_Attack_01_Description": "마력구 최대 피해가 증가합니다.",
+        "Orb_Normal_Attack_02_UIName": "공격 속도 집중",
+        "Orb_Normal_Attack_02_Description": "공격 속도가 증가하고, 원거리 방어가 감소합니다.",
+        "Orb_Normal_AttackUtil_03_UIName": "마나 소모 효율 공세",
+        "Orb_Normal_AttackUtil_03_Description": "기본 피해, 마나 소모 효율이 증가합니다. 기본 피해는 5레벨부터 증가합니다.",
+        "Orb_Normal_Util_04_UIName": "마나 재생 증가",
+        "Orb_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Orb_Normal_Util_05_UIName": "보호막 생명력 집중",
+        "Orb_Normal_Util_05_Description": "보호막 생명력이 증가하고, 쇠약 적중이 감소합니다.",
+        "Orb_Normal_UtilDefense_06_UIName": "침묵 내성 숙련",
+        "Orb_Normal_UtilDefense_06_Description": "침묵 내성, 근거리 회피가 증가합니다.",
+        "Orb_Normal_Defense_07_UIName": "근거리 방어 증가",
+        "Orb_Normal_Defense_07_Description": "근거리 방어가 증가합니다.",
+        "Orb_Normal_Defense_08_UIName": "보호막 생명력 집중",
+        "Orb_Normal_Defense_08_Description": "받는 보호막 생명력이 증가하고, 모든 명중이 감소합니다.",
+        "Orb_Normal_DefenseTactic_09_UIName": "최대 생명력 숙련",
+        "Orb_Normal_DefenseTactic_09_Description": "최대 생명력, 모든 인내력이 증가합니다.",
+        "Orb_Normal_Tactic_10_UIName": "이동 속도 증가",
+        "Orb_Normal_Tactic_10_Description": "이동 속도가 증가합니다.",
+        "Orb_Normal_Tactic_11_UIName": "재사용 속도 집중",
+        "Orb_Normal_Tactic_11_Description": "스킬 재사용 속도가 증가하고, 마나 소모 효율이 감소합니다.",
+        "Orb_Normal_TacticAttack_12_UIName": "스킬 피해 강화",
+        "Orb_Normal_TacticAttack_12_Description": "강화 지속 시간, 스킬 피해 증폭이 증가합니다.",
+        "Orb_High_Attack_01_UIName": "공격 거리 증가",
+        "Orb_High_Attack_01_Description": "공격 거리가 증가합니다.",
+        "Orb_High_Attack_02_UIName": "마법 강타 집중",
+        "Orb_High_Attack_02_Description": "마법 강타가 증가하고, 보호막 생명력이 감소합니다.",
+        "Orb_High_AttackUtil_03_UIName": "최대 마나 숙련",
+        "Orb_High_AttackUtil_03_Description": "추가 피해량, 최대 마나가 증가합니다.",
+        "Orb_High_Util_05_UIName": "보호막 생명력 증가",
+        "Orb_High_Util_05_Description": "보호막 생명력이 증가합니다.",
+        "Orb_High_UtilDefense_06_UIName": "마나 효율 집중",
+        "Orb_High_UtilDefense_06_Description": "마나 소모 효율이 증가하고, 강화 지속 시간이 감소합니다.",
+        "Orb_High_Defense_07_UIName": "약화 지속 숙련",
+        "Orb_High_Defense_07_Description": "약화 지속 시간 감소율, 최대 생명력이 증가합니다.",
+        "Orb_High_Defense_08_UIName": "근거리 회피 증가",
+        "Orb_High_Defense_08_Description": "근거리 회피가 증가합니다.",
+        "Orb_High_DefenseTactic_09_UIName": "보호막 피해 감소 집중",
+        "Orb_High_DefenseTactic_09_Description": "보호막 상태 피해 감소가 증가하고, 마법 치명타가 감소합니다.",
+        "Orb_High_Tactic_10_UIName": "피해 경감 숙련",
+        "Orb_High_Tactic_10_Description": "피해량 경감, 쇠약 적중이 증가합니다.",
+        "Orb_High_Tactic_11_UIName": "모든 종족 방비",
+        "Orb_High_Tactic_11_Description": "모든 종족 피해 저항이 증가합니다.",
+        "Orb_High_TacticAttack_12_UIName": "공격 거리 집중",
+        "Orb_High_TacticAttack_12_Description": "공격 거리가 증가하고, 마나 재생이 감소합니다.",
+        "Orb_Rare_Attack_01_UIName": "스태미나 재생 공세",
+        "Orb_Rare_Attack_01_Description": "스태미나 재생, 최대 피해가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Orb_Rare_Attack_02_UIName": "보호막 대상 피해 증가",
+        "Orb_Rare_Attack_02_Description": "보호막 대상 피해가 증가합니다.",
+        "Orb_Rare_AttackUtil_03_UIName": "마법 치명타 집중",
+        "Orb_Rare_AttackUtil_03_Description": "마법 치명타가 증가하고, 원거리 회피가 감소합니다.",
+        "Orb_Rare_Util_04_UIName": "마나 재생 공세",
+        "Orb_Rare_Util_04_Description": "공격 속도, 마나 재생이 증가합니다.",
+        "Orb_Rare_Util_05_UIName": "지혜의 보호막 진인",
+        "Orb_Rare_Util_05_Description": "보호막 생명력이 증가하고, 기절 적중이 감소합니다.",
+        "Orb_Rare_UtilDefense_06_UIName": "재생 증가",
+        "Orb_Rare_UtilDefense_06_Description": "생명력 재생, 마나 재생이 증가합니다.",
+        "Orb_Rare_Defense_07_UIName": "최대 생명력 증가",
+        "Orb_Rare_Defense_07_Description": "최대 생명력이 증가합니다.",
+        "Orb_Rare_Defense_08_UIName": "강타 저항 집중",
+        "Orb_Rare_Defense_08_Description": "강타 피해 저항이 증가하고, 마법 강타가 감소합니다.",
+        "Orb_Rare_DefenseTactic_09_UIName": "스킬 저항 숙련",
+        "Orb_Rare_DefenseTactic_09_Description": "스킬 피해 저항, 강화 지속 시간이 증가합니다.",
+        "Orb_Rare_Tactic_10_UIName": "모든 종족 공세",
+        "Orb_Rare_Tactic_10_Description": "모든 종족 피해 증폭이 증가합니다.",
+        "Orb_Rare_Tactic_11_UIName": "기량의 강화 현인",
+        "Orb_Rare_Tactic_11_Description": "강화 지속 시간이 증가하고, 최대 마나가 감소합니다.",
+        "Orb_Rare_TacticAttack_12_UIName": "스킬 피해 숙련",
+        "Orb_Rare_TacticAttack_12_Description": "공격 거리, 스킬 피해 증폭이 증가합니다.",
+        "Gauntlet_Normal_Attack_01_UIName": "근거리 치명 증가",
+        "Gauntlet_Normal_Attack_01_Description": "근거리 치명타가 증가합니다.",
+        "Gauntlet_Normal_Attack_02_UIName": "근거리 피해 집중",
+        "Gauntlet_Normal_Attack_02_Description": "근거리 피해가 증가하고 마법 방어가 감소합니다.",
+        "Gauntlet_Normal_AttackUtil_03_UIName": "근거리 강타 숙련",
+        "Gauntlet_Normal_AttackUtil_03_Description": "근거리 강타와 강화 지속 시간이 증가합니다.",
+        "Gauntlet_Normal_Util_04_UIName": "마나 재생 증가",
+        "Gauntlet_Normal_Util_04_Description": "마나 재생이 증가합니다.",
+        "Gauntlet_Normal_Util_05_UIName": "약화 지속 집중",
+        "Gauntlet_Normal_Util_05_Description": "약화 지속 시간 감소율이 증가하고 쇠약 적중이 감소합니다.",
+        "Gauntlet_Normal_UtilDefense_06_UIName": "모든 상태이상 숙련",
+        "Gauntlet_Normal_UtilDefense_06_Description": "모든 상태이상 내성과 근거리 방어가 증가합니다.",
+        "Gauntlet_Normal_Defense_07_UIName": "받는 회복 증가",
+        "Gauntlet_Normal_Defense_07_Description": "받는 스킬 회복량이 증가합니다.",
+        "Gauntlet_Normal_Defense_08_UIName": "피해 경감 집중",
+        "Gauntlet_Normal_Defense_08_Description": "피해량 경감이 증가하고, 공격 거리가 감소합니다.",
+        "Gauntlet_Normal_DefenseTactic_09_UIName": "최대 생명력 숙련",
+        "Gauntlet_Normal_DefenseTactic_09_Description": "최대 생명력과 기절 내성이 증가합니다.",
+        "Gauntlet_Normal_Tactic_10_UIName": "충돌 내성 증가",
+        "Gauntlet_Normal_Tactic_10_Description": "충돌 내성이 증가합니다.",
+        "Gauntlet_Normal_Tactic_11_UIName": "최대 스태미나 집중",
+        "Gauntlet_Normal_Tactic_11_Description": "최대 스태미나가 증가하고 회복의 영석 회복량이 감소합니다.",
+        "Gauntlet_Normal_TacticAttack_12_UIName": "강화 지속 시간 숙련",
+        "Gauntlet_Normal_TacticAttack_12_Description": "강화 지속시간과 스킬 피해 증폭이 증가합니다.",
+        "Gauntlet_High_Attack_01_UIName": "근거리 명중 증가",
+        "Gauntlet_High_Attack_01_Description": "근거리 명중이 증가합니다.",
+        "Gauntlet_High_Attack_02_UIName": "근거리 치명 집중",
+        "Gauntlet_High_AttackUtil_03_UIName": "마나 재생 숙련",
+        "Gauntlet_High_AttackUtil_03_Description": "마나 재생과 최대 피해가 증가합니다. 최대 피해는 4레벨부터 증가합니다.",
+        "Gauntlet_High_Util_04_UIName": "스태미나 재생 증가",
+        "Gauntlet_High_Util_04_Description": "스태미나 재생이 증가합니다.",
+        "Gauntlet_High_Util_05_UIName": "재사용 속도 집중",
+        "Gauntlet_High_Util_05_Description": "스킬 재사용 속도가 증가하고, 속박 내성이 감소합니다.",
+        "Gauntlet_High_UtilDefense_06_UIName": "아미토이 회복량 숙련",
+        "Gauntlet_High_UtilDefense_06_Description": "아미토이 회복량과 피해량 경감이 증가합니다.",
+        "Gauntlet_High_Defense_07_UIName": "원거리 방어 증가",
+        "Gauntlet_High_Defense_07_Description": "원거리 방어가 증가합니다.",
+        "Gauntlet_High_Defense_08_UIName": "최대 생명력 집중",
+        "Gauntlet_High_Defense_08_Description": "최대 생명력이 증가하고, 근거리 치명타가 감소합니다.",
+        "Gauntlet_High_DefenseTactic_09_UIName": "생명력 재생 숙련",
+        "Gauntlet_High_DefenseTactic_09_Description": "생명력 재생과 막기 확률이 증가합니다.",
+        "Gauntlet_High_Tactic_10_UIName": "충돌 적중 증가",
+        "Gauntlet_High_Tactic_10_Description": "충돌 적중이 증가합니다.",
+        "Gauntlet_High_Tactic_11_UIName": "공격 거리 집중",
+        "Gauntlet_High_Tactic_11_Description": "공격 거리가 증가하고, 마나 재생이 감소합니다.",
+        "Gauntlet_High_TacticAttack_12_UIName": "쇠약 적중 숙련",
+        "Gauntlet_High_TacticAttack_12_Description": "쇠약 적중과 공격 속도가 증가합니다.",
+        "Gauntlet_Rare_Attack_01_UIName": "공격 속도 증가",
+        "Gauntlet_Rare_Attack_01_Description": "공격 속도가 증가합니다.",
+        "Gauntlet_Rare_Attack_02_UIName": "투지의 강타 달인",
+        "Gauntlet_Rare_Attack_02_Description": "모든 강타가 증가하고, 치명타 피해 저항이 감소합니다.",
+        "Gauntlet_Rare_AttackUtil_03_UIName": "이동 속도 숙련",
+        "Gauntlet_Rare_AttackUtil_03_Description": "이동 속도와 기본 피해가 증가합니다. 기본 피해는 4레벨부터 증가합니다.",
+        "Gauntlet_Rare_Util_04_UIName": "강화 지속 시간 증가",
+        "Gauntlet_Rare_Util_04_Description": "강화 지속 시간이 증가합니다.",
+        "Gauntlet_Rare_Util_05_UIName": "스태미나 재생 집중",
+        "Gauntlet_Rare_Util_05_Description": "스태미나 재생이 증가하고, 충돌 내성이 감소합니다.",
+        "Gauntlet_Rare_UtilDefense_06_UIName": "받는 스킬 회복량 숙련",
+        "Gauntlet_Rare_UtilDefense_06_Description": "받는 스킬 회복량과 원거리 방어가 증가합니다.",
+        "Gauntlet_Rare_Defense_07_UIName": "원거리 강타 회피 증가",
+        "Gauntlet_Rare_Defense_07_Description": "원거리 강타 회피가 증가합니다.",
+        "Gauntlet_Rare_Defense_08_UIName": "통찰의 스킬 피해 대응",
+        "Gauntlet_Rare_Defense_08_Description": "스킬 피해 저항이 증가하고, 강타 피해가 감소합니다.",
+        "Gauntlet_Rare_DefenseTactic_09_UIName": "피해 경감 숙련",
+        "Gauntlet_Rare_DefenseTactic_09_Description": "피해량 경감과 공포 적중이 증가합니다.",
+        "Gauntlet_Rare_Tactic_10_UIName": "기절 적중 증가",
+        "Gauntlet_Rare_Tactic_10_Description": "기절 적중이 증가합니다.",
+        "Gauntlet_Rare_Tactic_11_UIName": "약화 지속 집중",
+        "Gauntlet_Rare_Tactic_11_Description": "약화 지속 시간 감소율이 증가하고, 마나 소모 효율이 감소합니다.",
+        "Gauntlet_Rare_TacticAttack_12_UIName": "쇠약 적중 숙련",
+        "Gauntlet_Rare_TacticAttack_12_Description": "쇠약 적중과 추가 피해량이 증가합니다.",
+        "Sword2h_High_Tactic_10": "기절 시간 증가",
+        "Bow_High_Tactic_10": "속박 시간 증가",
+        "Staff_High_Attack_01": "착화 피해 증가",
+        "Staff_Rare_Tactic_10": "지속 피해 증가",
+        "Staff_High_Tactic_10": "착화 확률 증가",
+        "Wand_High_Attack_01": "저주 시간 증가",
+        "Wand_Rare_Attack_01": "지속 피해 증가",
+        "Spear_High_Attack_01": "발화 피해 증가",
+        "Orb_Rare_Util_04": "왜곡 장막 시간 증가",
+        "Sword2h_Hero_Attack_01": "치명타 피해 증가",
+        "Sword2h_Hero_Attack_02": "치명타 피해 저항 증가",
+        "Sword2h_Hero_Util_01": "기절, 충돌 내성 증가",
+        "Sword2h_Hero_Defense_01": "회복량 증가",
+        "Sword2h_Hero_Tactic_01": "기절, 충돌 적중 증가",
+        "Sword2h_Hero_Tactic_02": "기절, 충돌 내성 증가",
+        "Sword_Hero_Attack_01": "지속 시간",
+        "Sword_Hero_Attack_02": "피해량 증가",
+        "Sword_Hero_Attack_03": "모든 방어력 감소",
+        "Sword_Hero_Util_01": "치명타 피해 저항 증가",
+        "Sword_Hero_Defense_01": "근거리, 원거리 인내력 증가",
+        "Sword_Hero_Defense_02": "기본 피해 감소",
+        "Sword_Hero_Tactic_01": "스킬, 받는 스킬 회복량 증가",
+        "Sword_Hero_Tactic_02": "최대 마나 증가",
+        "Dagger_Hero_Attack_01": "피해량 증가",
+        "Dagger_Hero_Util_01": "지속 시간 증가",
+        "Dagger_Hero_Util_02": "주무기 기본 피해 감소",
+        "Dagger_Hero_Util_03": "부무기 기본 피해 증가",
+        "Dagger_Hero_Util_04": "부무기 발동 확률 증폭",
+        "Dagger_Hero_Defense_01": "지속 시간 증가",
+        "Dagger_Hero_Tactic_01": "치명타 피해 증가",
+        "Dagger_Hero_Tactic_02": "모든 회피 증가",
+        "Bow_Hero_Attack_01": "확률 증가",
+        "Bow_Hero_Util_01": "지속 시간",
+        "Bow_Hero_Util_02": "주무기 기본 피해 증가",
+        "Bow_Hero_Defense_01": "확률 증가",
+        "Bow_Hero_Defense_02": "지속 시간",
+        "Bow_Hero_Tactic_01": "지속 시간",
+        "Bow_Hero_Tactic_02": "공격 거리 감소",
+        "Crossbow_Hero_Attack_01": "부무기 공격 확률 증폭",
+        "Crossbow_Hero_Util_01": "최대 마나 감소",
+        "Crossbow_Hero_Util_02": "마나 재생 증가",
+        "Crossbow_Hero_Defense_01": "지속 시간",
+        "Crossbow_Hero_Defense_02": "이동 속도 증가",
+        "Crossbow_Hero_Defense_03": "지속 시간",
+        "Crossbow_Hero_Defense_04": "원거리, 마법 회피 증가",
+        "Crossbow_Hero_Tactic_01": "이동 속도 증가",
+        "Crossbow_Hero_Tactic_02": "지속 시간",
+        "Crossbow_Hero_Tactic_03": "이동 속도 감소",
+        "Staff_Hero_Attack_01": "최대 피해 증가",
+        "Staff_Hero_Util_01": "확률 증가",
+        "Staff_Hero_Defense_01": "마나 재생 증가",
+        "Staff_Hero_Tactic_01": "마나 재생 증가",
+        "Wand_Hero_Attack_01": "확률",
+        "Wand_Hero_Attack_02": "피해량 비율 증가",
+        "Wand_Hero_Util_01": "회복량 증가",
+        "Wand_Hero_Util_02": "저주 지속 피해 감소",
+        "Wand_Hero_Defense_01": "회복 스킬 재사용 시간 감소",
+        "Wand_Hero_Tactic_01": "발동 확률",
+        "Spear_Hero_Attack_01": "폭파 피해 증가",
+        "Spear_Hero_Util_01": "스킬 재사용 속도 증가",
+        "Spear_Hero_Defense_01": "보호막 생명력 증가",
+        "Spear_Hero_Tactic_01": "기절, 충돌, 공포 적중 증가",
+        "Orb_Hero_Attack_01": "지속 시간",
+        "Orb_Hero_Attack_02": "치명타 피해 증가",
+        "Orb_Hero_Util_01": "강타 피해 증가",
+        "Orb_Hero_Defense_01": "회복량 증가",
+        "Orb_Hero_Tactic_01": "지속 시간 감소",
+        "GT_Hero_Attack_01": "모든 방어력 증가",
+        "GT_Hero_Attack_02": "기본 피해 감소",
+        "GT_Hero_Attack_03": "기본 피해 증가 (혈식)",
+        "GT_Hero_Attack_04": "모든 방어력 감소 (혈식)",
+        "GT_Hero_Util_01": "생명력 소모",
+        "GT_Hero_Defense_01": "지속 시간",
+        "GT_Hero_Defense_02": "받는 피해량 감소",
+        "GT_Hero_Tactic_01": "치명타 피해 증가",
+        "GT_Hero_Tactic_02": "치명타 피해 저항 증가",
+        "Gauntlet_High_Attack_02_Description": "근거리 치명타가 증가하고, 마법 방어가 감소합니다."
+      },
+      "KeysToMetaData": {
+        "Dagger_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Bow_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Spear_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Normal_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Tactic_11_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Attack_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Attack_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_AttackUtil_03_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Util_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Util_05_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Defense_07_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Defense_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Defense_08_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_DefenseTactic_09_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Util_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_DefenseTactic_09_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_AttackUtil_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Tactic_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Tactic_10_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_Tactic_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Attack_01_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_TacticAttack_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Rare_TacticAttack_12_Description": {
+          "MetaInfo": ""
+        },
+        "Sword2h_High_Tactic_10": {
+          "MetaInfo": ""
+        },
+        "Bow_High_Tactic_10": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Staff_Rare_Tactic_10": {
+          "MetaInfo": ""
+        },
+        "Staff_High_Tactic_10": {
+          "MetaInfo": ""
+        },
+        "Wand_High_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Wand_Rare_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Spear_High_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Orb_Rare_Util_04": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Attack_02": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Attack_02": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Attack_03": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Defense_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_UtilDefense_06_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_UtilDefense_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Util_04_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Defense_02": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Sword_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Util_02": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Util_03": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Util_04": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Dagger_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Util_02": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Defense_02": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Bow_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Util_02": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Defense_02": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Defense_03": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Defense_04": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Crossbow_Hero_Tactic_03": {
+          "MetaInfo": ""
+        },
+        "Staff_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Staff_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Staff_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Staff_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Attack_02": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Util_02": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Wand_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Spear_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Spear_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Spear_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Spear_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "Orb_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "Orb_Hero_Attack_02": {
+          "MetaInfo": ""
+        },
+        "Orb_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "Orb_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "Orb_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Attack_01": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Attack_02": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Attack_03": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Attack_04": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Util_01": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Defense_01": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Defense_02": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Tactic_01": {
+          "MetaInfo": ""
+        },
+        "GT_Hero_Tactic_02": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_High_Attack_02_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Normal_Attack_01_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

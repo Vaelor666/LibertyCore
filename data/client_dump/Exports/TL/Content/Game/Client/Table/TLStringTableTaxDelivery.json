@@ -1,0 +1,100 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTableTaxDelivery",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTableTaxDelivery",
+    "StringTable": {
+      "TableNamespace": "TLTableTaxDelivery",
+      "KeysToEntries": {
+        "TEST_TAX_DELIVERY_99901_Title": "테스트 세금 수송",
+        "WD_B01_TD_01_001_Title": "비엔타 마을 세금 수송",
+        "WD_B01_TD_01_001_PrepareDescription": "군단이 비엔타 마을에서 세금 수송을 준비 중입니다.",
+        "WD_B01_TD_01_001_TargetName": "타이탄카고",
+        "WD_B01_TD_01_001_ToolTipDescription": "군단이 비엔타 마을의 세금을 스톤가드 성으로 운반합니다.\r\n세금 수송 성공 시 솔란트와 루센트를 성 세금통에 누적할 수 있습니다.\r\n타이탄카고를 처치하면 세금 수송은 실패하고, 솔란트와 루센트는 기여도에 따라 분배됩니다.",
+        "WD_B01_TD_01_001_CastleOwnerSuccessDesc": "{0} 군단이 비엔타 마을 세금을 안전하게 수송했습니다.",
+        "WD_B01_TD_01_001_CastleOwnerFailedDesc": "{0} 군단이 비엔타 마을 세금을 운송하지 못하였습니다.",
+        "WD_B01_TD_01_001_CastleNotOwnerSuccessDesc": "{0} 군단으로부터 비엔타 마을 세금을 약탈했습니다.",
+        "WD_B01_TD_01_001_CastleNotOwnerFailedDesc": "{0} 군단으로부터 비엔타 마을 세금을 약탈하지 못했습니다.",
+        "WD_B01_TD_01_001_CastleOwnerTimeOutDesc": "시간이 초과하여 {0} 군단이 비엔타 마을 세금 수송에 실패하였습니다.",
+        "WD_B01_TD_01_001_CastleNotOwnerTimeOutDesc": "시간이 초과하여 {0} 군단으로부터 세금을 약탈하지 못하였습니다.",
+        "WD_B01_DE_01_001_Title": "비엔타 마을 세금 수송",
+        "WD_B01_DE_01_001_PrepareDescription": "군단이 비엔타 마을에서 세금 수송을 준비 중입니다.",
+        "WD_B01_DE_01_001_TargetName": "타이탄카고",
+        "WD_B01_DE_01_001_ToolTipDescription": "군단이 비엔타 마을의 세금을 스톤가드 성으로 운반합니다.\r\n세금 수송 성공 시 솔란트와 루센트를 성 세금통에 누적할 수 있습니다.\r\n타이탄카고를 처치하면 세금 수송은 실패하고, 솔란트와 루센트는 기여도에 따라 분배됩니다.",
+        "WD_B01_DE_01_001_CastleOwnerSuccessDesc": "{0} 군단이 비엔타 마을 세금을 안전하게 수송했습니다.",
+        "WD_B01_DE_01_001_CastleOwnerFailedDesc": "{0} 군단이 비엔타 마을 세금을 운송하지 못하였습니다.",
+        "WD_B01_DE_01_001_CastleNotOwnerSuccessDesc": "{0} 군단으로부터 비엔타 마을 세금을 약탈했습니다.",
+        "WD_B01_DE_01_001_CastleNotOwnerFailedDesc": "{0} 군단으로부터 비엔타 마을 세금을 약탈하지 못했습니다.",
+        "WD_B01_DE_01_001_CastleOwnerTimeOutDesc": "시간이 초과하여 {0} 군단이 비엔타 마을 세금 수송에 실패하였습니다.",
+        "WD_B01_DE_01_001_CastleNotOwnerTimeOutDesc": "시간이 초과하여 {0} 군단으로부터 세금을 약탈하지 못하였습니다."
+      },
+      "KeysToMetaData": {
+        "WD_B01_DE_01_001_CastleNotOwnerTimeOutDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_CastleOwnerTimeOutDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_CastleNotOwnerFailedDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_CastleNotOwnerSuccessDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_CastleOwnerFailedDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_CastleOwnerSuccessDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_ToolTipDescription": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_TargetName": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_PrepareDescription": {
+          "MetaInfo": ""
+        },
+        "WD_B01_DE_01_001_Title": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleNotOwnerTimeOutDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleOwnerTimeOutDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleNotOwnerFailedDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleNotOwnerSuccessDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleOwnerFailedDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_CastleOwnerSuccessDesc": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_ToolTipDescription": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_TargetName": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_PrepareDescription": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_Title": {
+          "MetaInfo": ""
+        },
+        "TEST_TAX_DELIVERY_99901_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

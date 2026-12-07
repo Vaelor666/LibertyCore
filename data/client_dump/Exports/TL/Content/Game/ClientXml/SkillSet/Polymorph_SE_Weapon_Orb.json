@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="980534500" id="Polymorph_SE_Weapon_Orb" revision="0" description="외전. 오브 무기 세트 - Weapon_Orb의 복제" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="980600036" is_basic_attack="true" is_for_polymorphed_only="false" description="기본 공격" unlock_level="1" id="SkillSet_WP_ORB_BasicAttack_copied" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kPrimeSkill">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="980665572">
+            <default uid="0" is_toggle_slot="true">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_BasicAttack_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_ORB_BasicAttack_1" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <simple skill_id="WP_ORB_BasicAttack_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_ORB_BasicAttack_2" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <simple skill_id="WP_ORB_BasicAttack_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_ORB_BasicAttack_3" next_combo_state="kComboState03" />
+                </transition>
+              </combo_state_02>
+              <combo_state_03>
+                <simple skill_id="WP_ORB_BasicAttack_4" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_ORB_BasicAttack_4" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_03>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980731108" id="SkillSet_WP_ORB_DefenseActionSkill_copied" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="[D] 디펜스 액션">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="980796644">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_ORB_DefenseActionSkill" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980862180" id="SkillSet_WP_ORB_Active_OrbSummon_copied" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A] 구체 소환">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="980927716">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_OrbSummon" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbSummon_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbSummon_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbSummon_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbSummon_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbSummon_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="980993252" id="SkillSet_WP_ORB_Active_Laser_copied" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="981058788">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_Laser" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_Laser_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Laser_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Laser_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Laser_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Laser_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="981124324" id="SkillSet_WP_ORB_Active_OrbExplosion_copied" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="981189860">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_OrbExplosion" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbExplosion_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbExplosion_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbExplosion_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbExplosion_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbExplosion_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="981255396" id="SkillSet_WP_ORB_Active_Phasing_copied" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="981320932">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_Phasing" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_Phasing_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Phasing_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Phasing_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Phasing_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Phasing_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="981386468" id="SkillSet_WP_ORB_Active_OrbShoot_copied" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="981452004">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_OrbShoot" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbShoot_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbShoot_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbShoot_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbShoot_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_OrbShoot_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="979420388" id="SkillSet_WP_ORB_Active_Shield_copied" skill_slot_affinity="kButton06" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="979485924">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_Shield" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_Shield_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Shield_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Shield_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Shield_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Shield_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="979551460" id="SkillSet_WP_ORB_Active_RollingBall_copied" skill_slot_affinity="kButton07" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="979616996">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_RollingBall" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_RollingBall_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_RollingBall_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_RollingBall_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_RollingBall_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_RollingBall_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="979682532" id="SkillSet_WP_ORB_Active_Satellite_copied" skill_slot_affinity="kButton08" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="979748068">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_Satellite" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_Satellite_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Satellite_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Satellite_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Satellite_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Satellite_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="979813604" id="SkillSet_WP_ORB_Active_Restoration_copied" skill_slot_affinity="kButton09" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="979879140">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_Restoration" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_Restoration_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Restoration_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Restoration_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Restoration_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_Restoration_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="979944676" id="SkillSet_WP_ORB_Active_GravityCollapse_copied" skill_slot_affinity="kButton10" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="980010212">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_ORB_Active_GravityCollapse" default_skill_id_disable="true">
+                  <if_abnormal_state abnormal_state_id="abn_WP_ORB_AoeOrb" min_count="0">
+                    <set_skill skill_id="WP_ORB_Active_GravityCollapse" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_GravityCollapse_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_GravityCollapse_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_GravityCollapse_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_GravityCollapse_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_GravityCollapse_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="980075748" id="SkillSet_WP_ORB_Active_TimeDelay_copied" skill_slot_affinity="kButton11" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveSp01" unlock_level="1" skill_grade="kAA" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="980141284">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_TimeDelay" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_TimeDelay_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_TimeDelay_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_TimeDelay_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_TimeDelay_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_TimeDelay_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="980206820" id="SkillSet_WP_ORB_Active_PartyBarrier_copied" skill_slot_affinity="kButton12" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveSp01" unlock_level="1" skill_grade="kAA" description="[A]">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="15" unlock_level="1">
+        <presets>
+          <preset guid="980272356">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_ORB_Active_PartyBarrier" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_ORB_Active_PartyBarrier_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_PartyBarrier_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_PartyBarrier_Trait_3" uid="2" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_PartyBarrier_Trait_4" uid="3" point="5" />
+        <trait trait_id="SkillSet_WP_ORB_Active_PartyBarrier_Trait_5" uid="4" point="5" />
+      </trait_list>
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

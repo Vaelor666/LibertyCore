@@ -1,0 +1,1412 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAchievementLooks_Live",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAchievementLooks_Live",
+    "StringTable": {
+      "TableNamespace": "TLAchievementLooks",
+      "KeysToEntries": {
+        "achv_live_gather_006_TitleText": "식용일까 아닐까{0}",
+        "test_codex_01_title": "#라슬란 모험가",
+        "test_codex_01_desc": "#라슬란의 모든 모험 코덱스 완료",
+        "test_codex_02_desc": "#스톤가드의 모든 모험 코덱스 완료",
+        "test_codex_02_title": "#스톤가드 모험가",
+        "test_codex_03_title": "#톨랜드 모험가 (기간제)",
+        "test_codex_03_desc": "#톨랜드의 모든 모험 코덱스 완료",
+        "test_hidden_01_title": "#초록초록",
+        "test_hidden_01_desc": "#고급 등급 이상 아미토이 획득",
+        "test_account_01_title": "#아마존의 눈물 (계정)",
+        "test_account_01_desc": "#아마존 ID 연동 보상 상자 획득 - Package_Fixed_AGID_001",
+        "test_accumulation_01_title": "#육식주의자{0}",
+        "test_accumulation_01_desc": "#우수한 솔루트 육포 획득하기",
+        "test_accumulation_01_step": "#우수한 솔루트 육포 {0}개 획득",
+        "test_multiple_01_title": "#회는 살 안쪄",
+        "test_multiple_01_step_1": "#우수한 아로마 파이 획득",
+        "test_multiple_01_desc": "#package_food_fix_02 상자의 모든 아이템 획득",
+        "test_multiple_01_step_2": "#우수한 솔루트 육포 획득",
+        "test_multiple_01_step_3": "#우수한 콰르바 샌드 획득",
+        "test_multiple_01_step_4": "#우수한 로테인 머핀 획득",
+        "test_multiple_02_title": "#3의 법칙",
+        "test_multiple_02_desc": "#3성 차원진 탐사 코덱스 3개 완료",
+        "Achivement_CO_Trait_TitleText": "콘텐츠 오픈_특성",
+        "Achievement_CO_Achievement": "유저 업적",
+        "achv_ad_codex_01_title": "라슬란 모험가",
+        "achv_ad_codex_01_desc": "라슬란 모험 코덱스 모두 완료",
+        "achv_ad_codex_02_title": "스톤가드 모험가",
+        "achv_ad_codex_02_desc": "스톤가드 모험 코덱스 모두 완료",
+        "achv_ad_codex_03_title": "톨랜드 모험가",
+        "achv_ad_codex_03_desc": "톨랜드 모험 코덱스 모두 완료",
+        "achv_ad_codex_04_title": "라슬란 필드의 탐사왕",
+        "achv_ad_codex_04_desc": "라슬란 필드 탐사 코덱스 모두 완료",
+        "achv_ad_codex_05_title": "라슬란 던전의 탐사왕",
+        "achv_ad_codex_05_desc": "라슬란 던전 탐사 코덱스 모두 완료",
+        "achv_ad_codex_06_title": "스톤가드 필드의 탐사왕",
+        "achv_ad_codex_06_desc": "스톤가드 필드 탐사 코덱스 모두 완료",
+        "achv_ad_codex_07_title": "스톤가드 던전의 탐사왕",
+        "achv_ad_codex_07_desc": "스톤가드 던전 탐사 코덱스 모두 완료",
+        "achv_ad_codex_08_title": "톨랜드 필드의 탐사왕",
+        "achv_ad_codex_08_desc": "톨랜드 필드 탐사 코덱스 모두 완료",
+        "achv_ad_codex_09_title": "톨랜드 던전의 탐사왕",
+        "achv_ad_codex_09_desc": "톨랜드 던전 탐사 코덱스 모두 완료",
+        "achv_ad_codex_10_title": "네뷸라 탐사왕",
+        "achv_ad_codex_10_desc": "네뷸라 탐사 코덱스 모두 완료",
+        "achv_ad_codex_11_title": "차원진 탐사왕",
+        "achv_ad_codex_11_desc": "차원진 탐사 코덱스 모두 완료",
+        "achv_ad_codex_12_title": "1성 차원진 탐사왕",
+        "achv_ad_codex_12_desc": "1성 차원진 탐사 코덱스 모두 완료",
+        "achv_ad_codex_13_title": "2성 차원진 탐사왕",
+        "achv_ad_codex_13_desc": "2성 차원진 탐사 코덱스 모두 완료",
+        "achv_ad_codex_14_title": "3성 차원진 탐사왕",
+        "achv_ad_codex_14_desc": "3성 차원진 탐사 코덱스 모두 완료",
+        "achv_ad_codex_15_title": "4성 차원진 탐사왕",
+        "achv_ad_codex_15_desc": "4성 차원진 탐사 코덱스 모두 완료",
+        "achv_char_01_title": "첫 발걸음",
+        "achv_char_01_desc": "30레벨 달성",
+        "achv_char_02_title": "길 위의 중급자",
+        "achv_char_02_desc": "40레벨 달성",
+        "achv_char_03_title": "정점이 보인다",
+        "achv_char_03_desc": "50레벨 달성",
+        "achv_char_04_title": "계속되는 여정",
+        "achv_char_04_desc": "55레벨 달성",
+        "achv_ad_codex_16_title": "라슬란의 수집왕",
+        "achv_ad_codex_16_desc": "라슬란 수집 코덱스 모두 수집",
+        "achv_ad_codex_17_title": "스톤가드의 수집왕",
+        "achv_ad_codex_17_desc": "스톤가드 수집 코덱스 모두 수집",
+        "achv_ad_codex_18_title": "톨랜드 수집왕",
+        "achv_ad_codex_18_desc": "톨랜드 수집 코덱스 모두 수집",
+        "achv_ad_codex_19_title": "네뷸라 수집왕",
+        "achv_ad_codex_19_desc": "네뷸라 수집 코덱스 모두 수집",
+        "achv_ad_codex_20_title": "크레딧 다 보는 편",
+        "achv_ad_codex_20_desc": "외전 코덱스 모두 완료",
+        "achv_ad_codex_21_title": "혼돈 그 후",
+        "achv_ad_codex_21_desc": "레이드 외전 코덱스 모두 완료",
+        "test_achv_category_01": "#테스트용 카테고리",
+        "test_achv_category_02": "#일반1",
+        "test_achv_category_03": "#일반2",
+        "Achivement_CO_Collection_kAAA_TitleText": "콘텐츠 오픈_유니크 탁본집",
+        "achv_ad_01_title": "라슬란 전문가",
+        "achv_ad_01_desc": "라슬란 모든 지역 개방",
+        "achv_ad_02_title": "스톤가드 전문가",
+        "achv_ad_02_desc": "스톤가드 모든 지역 개방",
+        "achv_ad_03_title": "톨랜드 전문가",
+        "achv_ad_03_desc": "톨랜드 모든 지역 개방",
+        "achv_char_col_01_title": "나의 동반자{0}",
+        "achv_char_col_01_desc": "아미토이 획득",
+        "achv_char_col_01_step": "아미토이 획득",
+        "achv_char_col_02_title": "내 집 마련의 꿈{0}",
+        "achv_char_col_02_desc": "솔란트 획득",
+        "achv_live_fishing_001_TitleText": "무..물고기{0}",
+        "achv_live_fishing_001_Description": "낚시 성공",
+        "achv_live_fishing_002_TitleText": "여기가 낚시 명당이라던데{0}",
+        "achv_live_fishing_002_Description": "명소에서 낚시 성공",
+        "achv_live_fishing_003_TitleText": "민물의 강태공{0}",
+        "achv_live_fishing_003_Description": "낚시로 민물 물고기 획득",
+        "achv_live_fishing_004_TitleText": "파도 위의 강태공{0}",
+        "achv_live_fishing_004_Description": "낚시로 바다 물고기 획득",
+        "achv_live_fishing_005_TitleText": "뜨거운 손맛",
+        "achv_live_fishing_005_Description": "용암 물고기 모두 획득",
+        "achv_live_fishing_006_TitleText": "물고기 맞아요?",
+        "achv_live_fishing_006_Description": "늪지 물고기 모두 획득",
+        "achv_live_fishing_007_TitleText": "응? 이건?{0}",
+        "achv_live_fishing_007_Description": "낚시로 자루 획득",
+        "achv_live_fishing_008_TitleText": "초보 낚시꾼",
+        "achv_live_fishing_008_Description": "낚시 레벨 5 달성",
+        "achv_live_community_001_TitleText": "너 내 동료가 돼라",
+        "achv_live_community_001_Description": "친구 추가",
+        "achv_live_guild_001_Description": "길드 기부",
+        "achv_live_fishing_009_TitleText": "환상의 낚시 실력",
+        "achv_live_fishing_009_Description": "환상 회랑 물고기 모두 획득",
+        "achv_live_guild_001_TitleText": "기부 버튼이 닳도록{0}",
+        "achv_live_item_001_TitleText": "싱크로율 100%",
+        "achv_live_item_001_Description": "모든 장비 슬롯에 연동 슬롯 최소 1개 해제",
+        "achv_live_community_002_TitleText": "승리 전문가{0}",
+        "achv_live_community_002_Description": "모의 전장 승리",
+        "achv_live_community_003_TitleText": "승리의 기운{0}",
+        "achv_live_community_003_Description": "투기장 승리",
+        "achv_live_community_004_TitleText": "기원을 이루다{0}",
+        "achv_live_community_004_Description": "기원석 승리",
+        "achv_live_community_005_TitleText": "차원의 주인{0}",
+        "achv_live_community_005_Description": "차원석 승리",
+        "achv_live_dungeon_001_TitleText": "이게 팀플이지",
+        "achv_live_dungeon_001_Description": "무작위 차원진 보스 처치",
+        "achv_live_character_002_TitleText": "새로운 나{0}",
+        "achv_live_character_002_Description": "변신 획득",
+        "achv_live_character_003_TitleText": "수호자 준비 완료",
+        "achv_live_character_003_Description": "수호자 획득",
+        "achv_live_exploration_001_TitleText": "공중부양",
+        "achv_live_exploration_001_Description": "지면에 닿지 않고 1,000m 활공",
+        "achv_live_exploration_002_TitleText": "이건 기획서에 없었는데요?",
+        "achv_live_exploration_002_Description": "개발자의 서신 모두 발견",
+        "achv_live_character_004_TitleText": "달려라 달려",
+        "achv_live_character_004_Description": "질주 변신 5레벨 달성",
+        "achv_live_character_005_TitleText": "날아라 날아",
+        "achv_live_character_005_Description": "활공 변신 5레벨 달성",
+        "achv_live_character_006_TitleText": "헤엄 헤엄",
+        "achv_live_character_006_Description": "수영 변신 5레벨 달성",
+        "achv_live_character_007_TitleText": "육해공 완비",
+        "achv_live_character_007_Description": "질주, 활공, 수영 변신 모두 3레벨 달성",
+        "achv_live_character_008_TitleText": "인생샷 찍기 힘드네..",
+        "achv_live_character_008_Description": "프로필 사진 변경",
+        "achv_live_character_009_TitleText": "오늘 코디 끝",
+        "achv_live_character_009_Description": "의상 10개 보유",
+        "achv_live_dungeon_003_TitleText": "어서 와, 차원진은 처음이지?",
+        "achv_live_dungeon_003_Description": "50레벨 미만 차원진 모두 성공",
+        "achv_live_character_010_TitleText": "돌메이커",
+        "achv_live_character_010_Description": "활기돌, 생기돌, 패기돌, 승기돌 모두 만들기",
+        "achv_live_item_002_TitleText": "태양과 달의 주인",
+        "achv_live_item_002_Description": "희귀 등급 루나스톤, 솔라스톤 모두 획득",
+        "achv_live_fishing_010_TitleText": "낚시는 장비발",
+        "achv_live_fishing_010_Description": "아크 보스 낚시대 모두 획득",
+        "achv_live_character_011_TitleText": "손님 이건 고데기에요",
+        "achv_live_character_011_Description": "머리 장식 10개 보유",
+        "achv_live_character_012_TitleText": "스킨 데미지 추가",
+        "achv_live_character_012_Description": "무기 외형 10개 보유",
+        "achv_live_character_013_TitleText": "별명 부자{0}",
+        "achv_live_character_013_Description": "칭호 보유",
+        "achv_live_combat_001_TitleText": "허수아비도 아파요{0}",
+        "achv_live_combat_001_Description": "허수아비 때리기",
+        "achv_live_combat_002_TitleText": "참치마요{0}",
+        "achv_live_combat_002_Description": "참치 때리기",
+        "achv_live_character_014_TitleText": "희노애락",
+        "achv_live_character_014_Description": "감정 표현 20개 보유",
+        "achv_live_combat_003_TitleText": "석상은 안 아파요{0}",
+        "achv_live_combat_003_Description": "아키움 석상 때리기",
+        "achv_live_character_015_Description": "전투력 1,000 달성",
+        "achv_live_character_015_TitleText": "힘을 일깨운 자",
+        "achv_live_character_016_TitleText": "힘의 무게를 견디며",
+        "achv_live_character_016_Description": "전투력 2,000 달성",
+        "achv_live_character_017_TitleText": "강자의 길로 나아가",
+        "achv_live_character_017_Description": "전투력 3,000 달성",
+        "achv_live_character_018_TitleText": "전장을 뒤흔들리라",
+        "achv_live_character_018_Description": "전투력 4,000 달성",
+        "achv_live_character_019_TitleText": "넘을 수 없는 벽이 되어",
+        "achv_live_character_019_Description": "전투력 5,000 달성",
+        "achv_live_character_020_TitleText": "마침내 두려움의 대상이 될 때",
+        "achv_live_character_020_Description": "전투력 6,000 달성",
+        "achv_live_character_021_TitleText": "절대자의 위엄이 빛나리",
+        "achv_live_character_021_Description": "전투력 7,000 달성",
+        "achv_live_character_015_obj_Description": "전투력 달성",
+        "achv_live_item_003_TitleText": "룬의 목소리^<imgf=IMG_Achievement_Step_01>",
+        "achv_live_item_004_TitleText": "룬의 목소리^<imgf=IMG_Achievement_Step_02>",
+        "achv_live_item_005_TitleText": "룬의 목소리^<imgf=IMG_Achievement_Step_03>",
+        "achv_live_item_006_TitleText": "룬의 목소리^<imgf=IMG_Achievement_Step_04>",
+        "achv_live_item_007_TitleText": "룬의 목소리^<imgf=IMG_Achievement_Step_05>",
+        "achv_live_item_008_TitleText": "룬의 메아리^<imgf=IMG_Achievement_Step_01>",
+        "achv_live_item_009_TitleText": "룬의 메아리^<imgf=IMG_Achievement_Step_02>",
+        "achv_live_item_010_TitleText": "룬의 메아리^<imgf=IMG_Achievement_Step_03>",
+        "achv_live_item_011_TitleText": "룬의 메아리^<imgf=IMG_Achievement_Step_04>",
+        "achv_live_item_012_TitleText": "룬의 메아리^<imgf=IMG_Achievement_Step_05>",
+        "achv_live_item_013_TitleText": "룬의 각성^<imgf=IMG_Achievement_Step_01>",
+        "achv_live_item_014_TitleText": "룬의 각성^<imgf=IMG_Achievement_Step_02>",
+        "achv_live_item_015_TitleText": "룬의 각성^<imgf=IMG_Achievement_Step_03>",
+        "achv_live_item_016_TitleText": "룬의 각성^<imgf=IMG_Achievement_Step_04>",
+        "achv_live_item_017_TitleText": "룬의 각성^<imgf=IMG_Achievement_Step_05>",
+        "achv_live_item_018_TitleText": "궁극의 룬^<imgf=IMG_Achievement_Step_01>",
+        "achv_live_item_019_TitleText": "궁극의 룬^<imgf=IMG_Achievement_Step_02>",
+        "achv_live_item_020_TitleText": "궁극의 룬^<imgf=IMG_Achievement_Step_03>",
+        "achv_live_item_021_TitleText": "궁극의 룬^<imgf=IMG_Achievement_Step_04>",
+        "achv_live_item_022_TitleText": "궁극의 룬^<imgf=IMG_Achievement_Step_05>",
+        "achv_live_item_023_TitleText": "룬의 지배자",
+        "achv_live_item_003_Description": "룬 레벨 100 달성",
+        "achv_live_item_004_Description": "룬 레벨 101 달성",
+        "achv_live_item_005_Description": "룬 레벨 102 달성",
+        "achv_live_item_006_Description": "룬 레벨 103 달성",
+        "achv_live_item_007_Description": "룬 레벨 104 달성",
+        "achv_live_item_008_Description": "룬 레벨 105 달성",
+        "achv_live_item_009_Description": "룬 레벨 106 달성",
+        "achv_live_item_010_Description": "룬 레벨 107 달성",
+        "achv_live_item_011_Description": "룬 레벨 108 달성",
+        "achv_live_item_012_Description": "룬 레벨 109 달성",
+        "achv_live_item_013_Description": "룬 레벨 110 달성",
+        "achv_live_item_014_Description": "룬 레벨 111 달성",
+        "achv_live_item_015_Description": "룬 레벨 112 달성",
+        "achv_live_item_016_Description": "룬 레벨 113 달성",
+        "achv_live_item_017_Description": "룬 레벨 114 달성",
+        "achv_live_item_018_Description": "룬 레벨 115 달성",
+        "achv_live_item_019_Description": "룬 레벨 116 달성",
+        "achv_live_item_020_Description": "룬 레벨 117 달성",
+        "achv_live_item_021_Description": "룬 레벨 118 달성",
+        "achv_live_item_022_Description": "룬 레벨 119 달성",
+        "achv_live_item_023_Description": "룬 레벨 120 달성",
+        "achv_live_character_022_TitleText": "걷는 것 보다 편해요{0}",
+        "achv_live_character_022_Description": "아무 변신으로 활공 시간 달성 (분)",
+        "achv_live_character_023_TitleText": "물에서도 숨 쉬나요?{0}",
+        "achv_live_character_023_Description": "아무 변신으로 수영 시간 달성 (분)",
+        "achv_live_character_022_01_Description": "활공 시간 달성",
+        "achv_live_character_023_01_Description": "수영 시간 달성",
+        "achv_live_guild_002_Description": "길드 공헌도 획득",
+        "achv_live_guild_002_TitleText": "길드의 기둥{0}",
+        "achv_live_combat_004_TitleText": "우리 길드 최고다",
+        "achv_live_combat_004_Description": "길드 타입 필드 보스 1위 보상 획득",
+        "achv_live_combat_005_TitleText": "내가 하늘에 서겠다",
+        "achv_live_combat_005_Description": "평화 타입 필드 보스 1위 보상 획득",
+        "achv_live_item_024_Description": "채집으로 통나무 획득",
+        "achv_live_item_025_Description": "채집으로 철광석 획득",
+        "achv_live_item_026_Description": "채집으로 암석 획득",
+        "achv_live_item_027_Description": "채집으로 모래 획득",
+        "achv_live_item_028_TitleText": "복슬복슬 폭신폭신",
+        "achv_live_item_028_Description": "채집으로 털뭉치 획득",
+        "achv_live_item_029_Description": "채집으로 가죽 획득",
+        "achv_live_item_024_TitleText": "통나무 같이 좀 들어줘",
+        "achv_live_item_027_TitleText": "모래모래모",
+        "achv_live_guild_003_TitleText": "우리 마크 어때",
+        "achv_live_guild_003_Description": "소속 길드가 기원석 승리",
+        "achv_live_guild_004_TitleText": "차원이 다른 승리",
+        "achv_live_guild_004_Description": "소속 길드가 차원석 승리",
+        "achv_live_dungeon_004_TitleText": "10초 컷",
+        "achv_live_dungeon_004_Description": "모든 무한의 관문 10초 이내로 완료",
+        "achv_live_guild_004_Description_obj": "차원석 승리",
+        "achv_live_guild_003_Description_obj": "기원석 승리",
+        "achv_live_item_024_obj": "통나무 획득",
+        "achv_live_item_025_obj": "철광석 획득",
+        "achv_live_item_026_obj": "암석 획득",
+        "achv_live_item_027_obj": "모래 획득",
+        "achv_live_item_028_obj": "털뭉치 획득",
+        "achv_live_item_029_obj": "가죽 획득",
+        "achv_live_combat_006_TitleText": "한주먹거리",
+        "achv_live_combat_006_Description": "맨 손으로 몬스터 처치",
+        "achv_live_item_031_TitleText": "보부상 끝판왕",
+        "achv_live_item_030_TitleText": "거거익선",
+        "achv_live_item_030_Description": "가방 공간 300칸 보유",
+        "achv_live_item_031_Description": "창고 공간 500칸 보유",
+        "achv_live_life_001_TitleText": "이 편지는 영국에서 시작되어...",
+        "achv_live_life_001_Description": "우편 발송",
+        "achv_live_guild_005_TitleText": "매 주 만나는 사이{0}",
+        "achv_live_guild_005_Description": "길드 레이드 보상 획득",
+        "achv_live_fishing_011_Description": "낚시 레벨 10 달성",
+        "achv_live_fishing_012_Description": "낚시 레벨 15 달성",
+        "achv_live_fishing_013_Description": "낚시 레벨 20 달성",
+        "achv_live_fishing_014_Description": "낚시 레벨 25 달성",
+        "achv_live_cook_001_TitleText": "신입 요리사",
+        "achv_live_cook_001_Description": "요리 레벨 5 달성",
+        "achv_live_cook_002_TitleText": "설거지 좀 해 본 솜씨",
+        "achv_live_cook_002_Description": "요리 레벨 10 달성",
+        "achv_live_cook_003_TitleText": "이 집 잘하네",
+        "achv_live_cook_003_Description": "요리 레벨 15 달성",
+        "achv_live_cook_004_TitleText": "맛의 연금술사",
+        "achv_live_cook_004_Description": "요리 레벨 20 달성",
+        "achv_live_cook_005_TitleText": "3스타 쉐프",
+        "achv_live_cook_005_Description": "요리 레벨 25 달성",
+        "achv_live_explore_001_TitleText": "동네 한 바퀴",
+        "achv_live_explore_001_Description": "원정 레벨 5 달성",
+        "achv_live_explore_002_Description": "원정 레벨 10 달성",
+        "achv_live_explore_003_Description": "원정 레벨 15 달성",
+        "achv_live_explore_004_TitleText": "세계 일주 꿈나무",
+        "achv_live_explore_004_Description": "원정 레벨 20 달성",
+        "achv_live_explore_005_TitleText": "전설의 탐험단",
+        "achv_live_explore_005_Description": "원정 레벨 25 달성",
+        "achv_live_fishing_012_TitleText": "신예 낚시꾼",
+        "achv_live_fishing_013_TitleText": "낚시터의 주인공",
+        "achv_live_fishing_014_TitleText": "이 몸 강태공",
+        "achv_live_explore_002_TitleText": "천 리 길도 한 걸음부터",
+        "achv_live_fishing_011_TitleText": "숙련된 손맛",
+        "achv_live_explore_003_TitleText": "원정의 즐거움",
+        "achv_live_combat_007_TitleText": "영광의 10인",
+        "achv_live_combat_007_Description": "평화 타입 필드 보스 10위 이내 보상 획득",
+        "achv_live_character_024_TitleText": "컵라면도 부는 시간",
+        "achv_live_character_024_Description": "한 번에 5분 이상 활공",
+        "achv_live_item_032_TitleText": "기간트리테의 피 땀 눈물",
+        "achv_live_item_032_Description": "신수의 결정 채집",
+        "achv_live_life_002_TitleText": "라슬란의 파파라치",
+        "achv_live_life_002_Description": "라슬란의 모든 동물 사진 찍기",
+        "achv_live_life_003_TitleText": "스톤가드의 파파라치",
+        "achv_live_life_003_Description": "스톤가드의 모든 동물 사진 찍기",
+        "achv_live_life_004_TitleText": "톨랜드의 파파라치",
+        "achv_live_life_004_Description": "톨랜드의 모든 동물 사진 찍기",
+        "achv_live_combat_004_Obj": "1위 보상 획득",
+        "achv_live_combat_007_Obj": "10위 이내 보상 획득",
+        "achv_live_item_025_TitleText": "철 좀 들었네",
+        "achv_live_item_026_TitleText": "돌고 돌아 돌",
+        "achv_live_item_029_TitleText": "내 손으로 구한 진짜 가죽",
+        "achv_live_item_033_TitleText": "걸어다니는 창고",
+        "achv_live_item_033_Description": "가방 공간 200칸 보유",
+        "achv_live_item_034_TitleText": "좀 버려도 되지 않아요?",
+        "achv_live_item_034_Description": "창고 공간 300칸 보유",
+        "achv_live_character_025_TitleText": "작고 소중해^<imgf=IMG_Achievement_Step_01>",
+        "achv_live_character_025_Description": "아미토이 20종 보유",
+        "achv_live_character_026_TitleText": "작고 소중해^<imgf=IMG_Achievement_Step_02>",
+        "achv_live_character_026_Description": "아미토이 30종 보유",
+        "achv_live_character_027_TitleText": "작고 소중해^<imgf=IMG_Achievement_Step_03>",
+        "achv_live_character_027_Description": "아미토이 50종 보유",
+        "achv_live_figpin_gigantrite_TitleText": "고래를 구해주세요.",
+        "achv_live_figpin_gigantrite_Description": "기간트리테와 미뉴트리테에서 채집하여 한정 굿즈와 외형 아이템에 접근하세요!",
+        "achv_live_figpin_oremong_TitleText": "과일 대잔치",
+        "achv_live_figpin_oremong_Description": "과일을 이용한 요리를 하여 한정 굿즈와 외형 아이템에 접근하세요!",
+        "achv_live_figpin_helpie_TitleText": "동물 애호가",
+        "achv_live_figpin_helpie_Description": "모든 동물들에게 먹이를 주어 한정 굿즈와 외형 아이템에 접근하세요!",
+        "achv_live_gather_001_TitleText": "멈추지 않는 곡괭이{0}",
+        "achv_live_gather_001_Description": "채광하기",
+        "achv_live_gather_002_TitleText": "숲의 이발사{0}",
+        "achv_live_gather_002_Description": "벌목하기",
+        "achv_live_gather_003_Description": "모피나 가죽 채집하기",
+        "achv_live_gather_004_Description": "손재주로 채집하기",
+        "achv_live_gather_005_Description": "약초 채집하기",
+        "achv_live_gather_006_Description": "버섯 채집하기",
+        "achv_live_gather_005_TitleText": "몸에 좋은 거야{0}",
+        "achv_live_gather_003_TitleText": "움직이지마{0}",
+        "achv_live_gather_004_TitleText": "땅 파서 얻은 손재주{0}",
+        "achv_live_character_028_TitleText": "더 많은 걸쇠{0}",
+        "achv_live_character_028_Description": "걸쇠 사용",
+        "achv_live_character_029_TitleText": "미지의 심연을 향해",
+        "achv_live_character_029_Description": "전투력 8,000 달성",
+        "achv_live_character_030_TitleText": "감히 맞설 자 없으니",
+        "achv_live_character_030_Description": "전투력 9,000 달성",
+        "achv_live_character_031_TitleText": "운명마저 초월하라",
+        "achv_live_character_031_Description": "전투력 10,000 달성",
+        "achv_char_05_Description": "60레벨 달성",
+        "achv_char_05_TitleText": "끝없는 수련"
+      },
+      "KeysToMetaData": {
+        "achv_live_character_016_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_016_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_017_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_017_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_018_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_018_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_019_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_019_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_020_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_020_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_021_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_021_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_015_obj_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_006_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_007_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_008_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_009_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_010_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_011_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_012_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_013_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_014_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_015_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_016_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_017_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_018_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_019_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_020_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_021_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_022_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_023_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_007_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_008_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_009_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_010_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_011_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_012_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_013_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_014_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_015_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_016_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_017_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_018_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_019_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_020_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_021_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_022_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_023_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_022_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_022_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_023_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_023_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_022_01_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_023_01_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_024_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_025_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_026_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_027_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_028_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_028_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_029_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_024_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_027_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_004_Description_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_003_Description_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_024_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_025_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_026_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_027_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_028_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_029_obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_006_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_031_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_030_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_030_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_031_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_011_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_012_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_013_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_014_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_cook_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_012_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_013_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_014_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_011_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_explore_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_007_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_007_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_024_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_024_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_032_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_032_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_life_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_004_Obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_007_Obj": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_025_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_026_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_029_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_033_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_033_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_034_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_034_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_025_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_025_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_026_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_026_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_027_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_027_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_gigantrite_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_gigantrite_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_oremong_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_oremong_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_helpie_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_figpin_helpie_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_028_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_028_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_029_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_029_Description": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_step_3": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_030_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_030_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_031_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_031_Description": {
+          "MetaInfo": ""
+        },
+        "achv_char_05_Description": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_step_4": {
+          "MetaInfo": ""
+        },
+        "test_multiple_02_title": {
+          "MetaInfo": ""
+        },
+        "test_multiple_02_desc": {
+          "MetaInfo": ""
+        },
+        "Achivement_CO_Trait_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_char_05_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_015_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_015_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_014_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_014_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_combat_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_013_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_013_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_012_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_012_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_011_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_011_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_010_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_010_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_010_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_010_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_009_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_009_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_008_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_008_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_007_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_007_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_006_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_exploration_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_exploration_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_exploration_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_exploration_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_character_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_dungeon_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_item_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_009_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_009_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_guild_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_community_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_008_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_008_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_007_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_007_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_006_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_live_fishing_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_char_col_02_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_col_02_title": {
+          "MetaInfo": ""
+        },
+        "achv_char_col_01_step": {
+          "MetaInfo": ""
+        },
+        "achv_char_col_01_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_col_01_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_03_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_03_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_02_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_02_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_01_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_01_title": {
+          "MetaInfo": ""
+        },
+        "Achivement_CO_Collection_kAAA_TitleText": {
+          "MetaInfo": ""
+        },
+        "test_achv_category_03": {
+          "MetaInfo": ""
+        },
+        "test_achv_category_02": {
+          "MetaInfo": ""
+        },
+        "test_achv_category_01": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_21_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_21_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_20_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_20_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_19_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_19_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_18_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_18_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_17_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_17_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_16_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_16_title": {
+          "MetaInfo": ""
+        },
+        "achv_char_04_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_04_title": {
+          "MetaInfo": ""
+        },
+        "achv_char_03_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_03_title": {
+          "MetaInfo": ""
+        },
+        "achv_char_02_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_02_title": {
+          "MetaInfo": ""
+        },
+        "achv_char_01_desc": {
+          "MetaInfo": ""
+        },
+        "achv_char_01_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_15_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_15_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_14_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_14_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_13_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_13_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_12_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_12_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_11_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_11_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_10_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_10_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_09_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_09_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_08_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_08_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_07_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_07_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_06_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_06_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_05_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_05_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_04_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_04_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_03_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_03_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_02_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_02_title": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_01_desc": {
+          "MetaInfo": ""
+        },
+        "achv_ad_codex_01_title": {
+          "MetaInfo": ""
+        },
+        "Achievement_CO_Achievement": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_step_2": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_desc": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_step_1": {
+          "MetaInfo": ""
+        },
+        "test_multiple_01_title": {
+          "MetaInfo": ""
+        },
+        "test_accumulation_01_step": {
+          "MetaInfo": ""
+        },
+        "test_accumulation_01_desc": {
+          "MetaInfo": ""
+        },
+        "test_accumulation_01_title": {
+          "MetaInfo": ""
+        },
+        "test_account_01_desc": {
+          "MetaInfo": ""
+        },
+        "test_account_01_title": {
+          "MetaInfo": ""
+        },
+        "test_hidden_01_desc": {
+          "MetaInfo": ""
+        },
+        "test_hidden_01_title": {
+          "MetaInfo": ""
+        },
+        "test_codex_03_desc": {
+          "MetaInfo": ""
+        },
+        "test_codex_03_title": {
+          "MetaInfo": ""
+        },
+        "test_codex_02_title": {
+          "MetaInfo": ""
+        },
+        "test_codex_02_desc": {
+          "MetaInfo": ""
+        },
+        "test_codex_01_desc": {
+          "MetaInfo": ""
+        },
+        "test_codex_01_title": {
+          "MetaInfo": ""
+        },
+        "achv_live_gather_006_TitleText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

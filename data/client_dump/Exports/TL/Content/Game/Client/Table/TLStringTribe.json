@@ -1,0 +1,705 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTribe",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTribe",
+    "StringTable": {
+      "TableNamespace": "TLTribe",
+      "KeysToEntries": {
+        "tribe.System.SandbagMonster_UIName": "[Develper] Sandbag",
+        "tribe.Silaves_UIName": "실라베스 교단",
+        "tribe.AzraelPawn_UIName": "아즈라엘의 하수인",
+        "tribe.GoblinAcorn_UIName": "도토리 부족",
+        "tribe.OrcZaraka_UIName": "자라카 부족",
+        "tribe.OrimUndead_UIName": "실레우스의 언데드",
+        "tribe.HadinPawn_UIName": "그리달의 하수인",
+        "tribe.LycanBlackWolfThief_UIName": "코완주키 부족",
+        "tribe.SandFlameThief_UIName": "모래불꽃 도적단",
+        "tribe.OrcAkidu_UIName": "아키두 부족",
+        "tribe.Sandworm_UIName": "샌드웜",
+        "tribe.GiantAnt_UIName": "거대 개미",
+        "tribe.BalrogPawn_UIName": "발록의 하수인",
+        "tribe.ElementEarth_UIName": "대지 정령",
+        "tribe.ElementNatural_UIName": "자연 정령",
+        "tribe.BlackmagicCorrupted_UIName": "흑마법 변이체",
+        "tribe.Crustacea_UIName": "갑각류",
+        "tribe.WildBoar_UIName": "멧돼지",
+        "tribe.Wolf_UIName": "늑대",
+        "tribe.Fox_UIName": "여우",
+        "tribe.Scorpion_UIName": "전갈",
+        "tribe.Snake_UIName": "뱀",
+        "tribe.Basilisk_UIName": "바실리스크",
+        "tribe.TeventPawn_UIName": "테벤트의 하수인",
+        "tribe.Timitran_UIName": "티미트란",
+        "tribe.CannibalPlant_UIName": "식인식물",
+        "tribe.Spider_UIName": "거미",
+        "tribe.Rat_UIName": "쥐",
+        "tribe.Deer_UIName": "사슴",
+        "tribe.Rabbit_UIName": "토끼",
+        "tribe.Turtle_UIName": "거북",
+        "tribe.Gludin_UIName": "캐슬러 마을",
+        "tribe.SteelGate_UIName": "강철의 문",
+        "tribe.TruthWave_UIName": "진실의 파도단",
+        "tribe.WindawoodGuard_UIName": "스톤가드 저항군",
+        "tribe.WindawoodTown_UIName": "비엔타 마을",
+        "tribe.OasisTrader_UIName": "오아시스 상단",
+        "tribe.OasisMercenary_UIName": "모래바람 용병단",
+        "tribe.SilverKnightsTown_UIName": "송곳니 마을",
+        "tribe.DawnResistance_UIName": "새벽의 저항군",
+        "tribe.FO_UIName": "일반 FO",
+        "tribe.RedKnight_UIName": "붉은기사단",
+        "tribe.TalkingIslandTown_UIName": "네뷸라 섬 마을",
+        "tribe.HornBug_UIName": "뿔벌레",
+        "tribe.DeporojuArmy.Enemy_UIName": "케시온 군",
+        "tribe.Civilian.Enemy_UIName": "마을 사람 (적대)",
+        "tribe.WindawoodGuard.Enemy_UIName": "스톤가드 수비대",
+        "tribe.BerethPawn_UIName": "카플로의 수하",
+        "tribe.CrystalMushroom_UIName": "크리스탈 버섯",
+        "tribe.GiantAnt.Neutral_UIName": "거대 개미 (버섯 중립)",
+        "tribe.TaxTransporter_UIName": "세금 수송대",
+        "tribe.AntiKingArmy.Joel_UIName": "아키움 군단 조엘 (인스)",
+        "tribe.ScholarExplorer_UIName": "스칼라 탐사대",
+        "tribe.NightSisterhood_UIName": "밤의 자매단",
+        "tribe.DeporojuGuard.Enemy_UIName": "케시온 호위대(적대)",
+        "tribe.GunterHouse_UIName": "레올트의 수련생",
+        "tribe.DeporojuGuard_UIName": "케시온 호위대",
+        "tribe.TalkingIsland.Actor_UIName": "네뷸라 주민(비공격)",
+        "tribe.GunterHouse.Neutral_UIName": "레올트의 수련생",
+        "tribe.Pc.Transform.OrcFonos_UIName": "변신체 오크 일반",
+        "tribe.Pc.Chaotic.Transform.OrcFonos_UIName": "변신체 오크 카오",
+        "tribe.DeporojuGuard.Actor_UIName": "케시온 호위대(중립)",
+        "tribe.Armadilo_UIName": "아르마딜로",
+        "tribe.TalkingIsland.Friendly_UIName": "네뷸라 섬 아군 전투용",
+        "tribe.Gunter_UIName": "레올트의 집(레올트본인)",
+        "tribe.Gunter.Actor_UIName": "레올트의 집(레올트본인)",
+        "tribe.GunterHouse.Friendly_UIName": "레올트의 수련생",
+        "tribe.GraveRobber_UIName": "전문 도굴꾼",
+        "tribe.Scarecrow_UIName": "허수아비",
+        "tribe.Overlord_UIName": "불완전한 존재",
+        "tribe.TamedBlackWolf_UIName": "회색 늑대",
+        "tribe.OrimConstruct_UIName": "실레우스의 피조물",
+        "tribe.CursedUndead_UIName": "저주받은 망자",
+        "tribe.OrcKalturan_UIName": "칼투란 부족",
+        "tribe.WDMasonGuild_UIName": "스톤가드 석공 조합",
+        "tribe.ElfElir_UIName": "엘리르 엘프",
+        "tribe.DarkelfVegas_UIName": "베가스 다크엘프",
+        "tribe.MasterofRedWood_UIName": "검붉은 숲의 주인",
+        "tribe.Lizardman_UIName": "리자드 부족",
+        "tribe.Nightmare_UIName": "악몽",
+        "tribe.Mitran_UIName": "미트란",
+        "tribe.UndeadSkulls_UIName": "스컬스 언데드",
+        "tribe.GnowlangPumpkin_UIName": "호박 놀랑",
+        "tribe.LycanTycan_UIName": "타이칸 부족",
+        "tribe.ThaliaInnocent_UIName": "순수의 나무",
+        "tribe.BelthePawn_UIName": "베르테의 수하",
+        "tribe.Vampire_UIName": "뱀파이어",
+        "tribe.LycanPanther_UIName": "판테라 족",
+        "tribe.DwarfGoldHammer_UIName": "황금망치 군단",
+        "tribe.ReptileTutro_UIName": "투트로 부족",
+        "tribe.Arteia_UIName": "아르테이아",
+        "tribe.TerrorBirds_UIName": "공포새",
+        "tribe.Koikoi_UIName": "코이코이",
+        "tribe.FGTEinhasadPriest_UIName": "FGT용 도우미 신관",
+        "tribe.DemonicMutant_UIName": "변종 마수",
+        "tribe.Devil_UIName": "악마종",
+        "tribe.ElementWisp_UIName": "위습",
+        "tribe.LightMushroom_UIName": "발광 버섯",
+        "tribe.GoatBighorn_UIName": "유니콘 산양",
+        "tribe.Owlverine_UIName": "아울버린",
+        "tribe.Gorilla_UIName": "고릴라",
+        "tribe.Molrek_UIName": "몰렉크",
+        "tribe.Drakhoul_UIName": "그라쿨",
+        "tribe.XerothUndead_UIName": "제로스의 언데드",
+        "tribe.VampireFly_UIName": "흡혈 파리",
+        "tribe.Drake_UIName": "드레이크",
+        "tribe.Harshcrow_UIName": "하쉬크로",
+        "tribe.FireGolem_UIName": "화염 골렘",
+        "tribe.Lizard_UIName": "도마뱀",
+        "tribe.Hornet_UIName": "말벌",
+        "tribe.TigerBeetle_UIName": "타이거 비틀",
+        "tribe.LandSnail_UIName": "달팽이",
+        "tribe.Gramaut_UIName": "그라모트",
+        "tribe.Python_UIName": "파이톤",
+        "tribe.PolymorphRat_UIName": "변신된 쥐",
+        "tribe.DracoHunterCamp_UIName": "드라코 헌터 캠프",
+        "tribe.WolfCorpse_UIName": "늑대시체",
+        "tribe.WaterGolem_UIName": "물의 골렘",
+        "tribe.Fishman_UIName": "어인",
+        "tribe.ElementWater_UIName": "물의 정령",
+        "tribe.ForestOgre_UIName": "숲 오우거",
+        "tribe.Frog_UIName": "개구리",
+        "tribe.MudShark_UIName": "진흙상어",
+        "tribe.BlackDwarf_UIName": "검은모루 드워프",
+        "tribe.FlowerHuman_UIName": "목화인간",
+        "tribe.CrimsonUndead_UIName": "크림슨 장원 언데드",
+        "tribe.AnimalMutant_UIName": "변종 동물",
+        "tribe.AnimalNormal_UIName": "일반 동물",
+        "tribe.BlueMushroom_UIName": "푸른 발광버섯",
+        "tribe.StoneGolem_UIName": "스톤 골렘",
+        "tribe.ElementDark_UIName": "어둠의 정령",
+        "tribe.ThronFlower_UIName": "가시꽃",
+        "tribe.MutantPlant_UIName": "변종 식물",
+        "tribe.PlantBanshee_UIName": "식물 망령",
+        "tribe.PlantThorn_UIName": "식물 가시",
+        "tribe.InvisibleChair_UIName": "투명 의자",
+        "tribe.TaedalsLabyrinth_UIName": "타이달의 탑",
+        "tribe.TaedalsLabyrinth.Friendly_UIName": "타이달섬아군전투용",
+        "tribe.ExtortedSoul_UIName": "마인제로크 강탈당한 영혼",
+        "tribe.GoblinRoughRock_UIName": "거친 바위 부족",
+        "tribe.TrollPorter_UIName": "짐꾼 트롤",
+        "tribe.GolemController_UIName": "골렘 조종장치",
+        "tribe.LizardmanBoss_UIName": "리자드 부족_보스",
+        "tribe.SilavesBoss_UIName": "실라베스 교단_보스",
+        "tribe.OrcAkiduBoss_UIName": "아키두 부족_보스",
+        "tribe.LycanBlackWolfThiefBoss_UIName": "코완주키 부족_보스",
+        "tribe.Sheep_UIName": "양",
+        "tribe.SilavesEvil_UIName": "실라베스 교단",
+        "tribe.TallandTown_UIName": "톨랜드 주민",
+        "tribe.TallandGuard_UIName": "톨랜드 경비병",
+        "tribe.MalakaPawn_UIName": "말라카 소환체",
+        "tribe.BotKiller_UIName": "봇 대응용 NPC",
+        "tribe.Watson_UIName": "왓슨 상단",
+        "tribe.SeedThieves_UIName": "씨앗 약탈자",
+        "tribe.AntiKingArmy.Camo_UIName": "잠입 아키움 군단",
+        "tribe.AntiKingArmy.Crimson_UIName": "아키움 군단 (크림슨)",
+        "tribe.SummonedTotem_UIName": "도전차원진 소환 토템",
+        "tribe.TreasureGoblin_UIName": "보물 고블린",
+        "tribe.GolemDragaile_UIName": "골렘",
+        "tribe.NerzatoumUndead_UIName": "네르자툼 세력 언데드",
+        "tribe.HostilePcAllNeutral_UIName": "공용 - PC 제외 모든 몬스터 뉴트럴",
+        "tribe.HostilePcSideAllNeutral": "공용 - PC 아군(경비병 등) 제외 모든 몬스터 뉴트럴",
+        "tribe.HostileAllArkeum_UIName": "공용 - 모든 아키움 호스틸",
+        "tribe.NixCordonArea_UIName": "경계 지구",
+        "tribe.NixCordonArea_0_UIName": "에테리온",
+        "tribe.Repairman_UIName": "정화의 성소 조력자",
+        "tribe.TimeSpacePortal.Monster_UIName": "시공의 특이점 몬스터",
+        "tribe.SaltStorage.Monster.A_UIName": "소금 창고 결투 전투 꾸밈 개체용 A",
+        "tribe.SaltStorage.Monster.B_UIName": "소금 창고 결투 전투 꾸밈 개체용 B",
+        "tribe.Nix.Scorpion_UIName": "설원 전갈",
+        "tribe.Nix.Pc.AntiKingArmy_UIName": "닉스 - 아키움병사 변신체",
+        "tribe.Nix.Detection.AntiKingArmy_UIName": "닉스 - 아키움병사 변신체 알아봄",
+        "tribe.Nix.FrozenStorm_UIName": "닉스 - 서리 폭풍(좀비 적대)"
+      },
+      "KeysToMetaData": {
+        "tribe.Nix.Detection.AntiKingArmy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Nix.Pc.AntiKingArmy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Nix.Scorpion_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SaltStorage.Monster.B_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SaltStorage.Monster.A_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TimeSpacePortal.Monster_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Repairman_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.NixCordonArea_0_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.NixCordonArea_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.HostileAllArkeum_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.HostilePcSideAllNeutral": {
+          "MetaInfo": ""
+        },
+        "tribe.HostilePcAllNeutral_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.NerzatoumUndead_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GolemDragaile_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TreasureGoblin_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SummonedTotem_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AntiKingArmy.Crimson_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AntiKingArmy.Camo_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SeedThieves_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Watson_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BotKiller_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.MalakaPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TallandGuard_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TallandTown_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SilavesEvil_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Sheep_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LycanBlackWolfThiefBoss_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrcAkiduBoss_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SilavesBoss_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LizardmanBoss_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GolemController_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TrollPorter_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GoblinRoughRock_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ExtortedSoul_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TaedalsLabyrinth.Friendly_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TaedalsLabyrinth_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.InvisibleChair_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.PlantThorn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.PlantBanshee_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.MutantPlant_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ThronFlower_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElementDark_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.StoneGolem_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BlueMushroom_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AnimalNormal_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AnimalMutant_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.CrimsonUndead_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.FlowerHuman_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BlackDwarf_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.MudShark_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Frog_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ForestOgre_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElementWater_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Fishman_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WaterGolem_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WolfCorpse_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DracoHunterCamp_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.PolymorphRat_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Python_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Gramaut_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LandSnail_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TigerBeetle_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Hornet_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Lizard_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.FireGolem_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Harshcrow_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Drake_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.VampireFly_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.XerothUndead_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Drakhoul_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Molrek_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Gorilla_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Owlverine_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GoatBighorn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LightMushroom_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElementWisp_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Devil_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DemonicMutant_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.FGTEinhasadPriest_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Koikoi_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TerrorBirds_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Arteia_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ReptileTutro_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DwarfGoldHammer_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LycanPanther_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Vampire_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BelthePawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ThaliaInnocent_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LycanTycan_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GnowlangPumpkin_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.UndeadSkulls_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Mitran_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Nightmare_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Lizardman_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.MasterofRedWood_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DarkelfVegas_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElfElir_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WDMasonGuild_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrcKalturan_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.CursedUndead_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrimConstruct_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TamedBlackWolf_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Overlord_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Scarecrow_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GraveRobber_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GunterHouse.Friendly_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Gunter.Actor_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Gunter_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TalkingIsland.Friendly_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Armadilo_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DeporojuGuard.Actor_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Pc.Chaotic.Transform.OrcFonos_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Pc.Transform.OrcFonos_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GunterHouse.Neutral_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TalkingIsland.Actor_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DeporojuGuard_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GunterHouse_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DeporojuGuard.Enemy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.NightSisterhood_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ScholarExplorer_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AntiKingArmy.Joel_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TaxTransporter_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GiantAnt.Neutral_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.CrystalMushroom_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BerethPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WindawoodGuard.Enemy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Civilian.Enemy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DeporojuArmy.Enemy_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.HornBug_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TalkingIslandTown_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.RedKnight_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.FO_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.DawnResistance_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SilverKnightsTown_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OasisMercenary_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OasisTrader_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WindawoodTown_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WindawoodGuard_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TruthWave_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SteelGate_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Gludin_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Turtle_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Rabbit_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Deer_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Rat_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Spider_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.CannibalPlant_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Timitran_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.TeventPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Basilisk_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Snake_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Scorpion_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Fox_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Wolf_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.WildBoar_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Crustacea_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BlackmagicCorrupted_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElementNatural_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.ElementEarth_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.BalrogPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GiantAnt_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Sandworm_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrcAkidu_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.SandFlameThief_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.LycanBlackWolfThief_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.HadinPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrimUndead_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.OrcZaraka_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.GoblinAcorn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.AzraelPawn_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.Silaves_UIName": {
+          "MetaInfo": ""
+        },
+        "tribe.System.SandbagMonster_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

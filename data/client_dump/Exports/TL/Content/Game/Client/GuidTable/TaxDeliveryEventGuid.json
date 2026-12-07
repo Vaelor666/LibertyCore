@@ -1,0 +1,29 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "TaxDeliveryEventGuid",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/Game/Client/GuidTable/TaxDeliveryEventGuid",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeGuidContent'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "746538132626B500": {
+        "Category": "ETLContentCategory::kTaxDelivery"
+      },
+      "744B38132624498F": {
+        "Category": "ETLContentCategory::kTaxDelivery"
+      },
+      "74BF3A132611F488": {
+        "Category": "ETLContentCategory::kTaxDelivery"
+      },
+      "74BF3A1329BD8785": {
+        "Category": "ETLContentCategory::kTaxDelivery"
+      }
+    }
+  }
+]

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="969400511" id="Polymorph_SE_OrcLance1_LV3" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="외전. 창 수호자" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="969007394" id="SkillSet_OrcLance1_LV3_ThrustPull" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="절개날" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969150723">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_ThrustPull_SE" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_WP_SP_ThrustPull_ContextSkill" min_count="0">
+                    <set_skill skill_id="WP_SP_S_SpinAttack_SE" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state abnormal_state_id="abn_WP_SP_ThrustPull_ContextSkill_Trait" min_count="0">
+                    <set_skill skill_id="WP_SP_S_SpinAttack_SE" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_SP_S_ThrustPull_SE" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="WP_SP_S_SpinAttack_SE" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="968941866" id="SkillSet_OrcLance1_LV3_RapidAttack" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="산산조각" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969285712">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_RapidAttack_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_RapidAttack_SE" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969138479" id="SkillSet_OrcLance1_LV3_StunAttack" skill_slot_affinity="kButton07" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="나락 가르기" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="968958221">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_StunAttack_SE" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969072945" id="SkillSet_OrcLance1_LV3_PushAttack" skill_slot_affinity="kButton06" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="돌풍가르기" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="968892774">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_PushAttack_SE" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969793842" id="SkillSet_OrcLance1_LV3_CrossAttack" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="십자 베기" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969089464">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_CrossAttack_SP_SE" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_WP_SP_CrossAttack_ContextSkill" min_count="0">
+                    <set_skill skill_id="WP_SP_S_CrossAttack_Finish_SE" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_SP_S_CrossAttack_SP_SE" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="WP_SP_S_CrossAttack_Finish_SE" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969153964" id="SkillSet_OrcLance1_LV3_BasicAttack" skill_slot_affinity="kPrimeSkill" skill_type="kActiveSkill" is_basic_attack="true" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="기본 공격">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969350728">
+            <default uid="0" is_toggle_slot="true">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_BasicAttack_1_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_BasicAttack_1_SE" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <complex default_skill_id="WP_SP_S_BasicAttack_2_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_BasicAttack_2_SE" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <complex default_skill_id="WP_SP_S_BasicAttack_3_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_BasicAttack_3_SE" next_combo_state="kComboState03" />
+                </transition>
+              </combo_state_02>
+              <combo_state_03>
+                <complex default_skill_id="WP_SP_S_BasicAttack_4_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_BasicAttack_4_SE" next_combo_state="kComboState04" />
+                </transition>
+              </combo_state_03>
+              <combo_state_04>
+                <complex default_skill_id="WP_SP_S_BasicAttack_1_SE" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_SP_S_BasicAttack_1_SE" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_04>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969197320" id="SkillSet_OrcLance1_LV3_CountMove_ActionSkill" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="방어 스킬">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969328642">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_CounterMove_ActionSkill_SE" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_WP_SP_CounterMove_ContextSkill" min_count="0">
+                    <set_skill skill_id="WP_SP_S_Windmill_SE" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state abnormal_state_id="abn_WP_SP_CounterMove_Tumbling_ContextSkill" min_count="0">
+                    <set_skill skill_id="WP_SP_S_ContextSkill_SpearThrower_SE" skill_id_disable="false" description="패링 컨텍스트" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969393935" id="SkillSet_OrcLance1_LV3_SpearThrower" skill_slot_affinity="kButton08" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description=" 화염 투창" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969001431">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_SpearThrower_SP_SE" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969155262" id="SkillSet_OrcLance1_LV3_DashAttack" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="질풍 쇄도">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969352158">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_DashAttack_SE" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969148254" id="SkillSet_OrcLance1_LV3_DropAttack" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="망령 폭풍">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969344962">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_SP_S_DropAttack_SE" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

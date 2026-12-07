@@ -1,0 +1,36 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillPcLooks_Resource",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillPcLooks_Resource",
+    "StringTable": {
+      "TableNamespace": "TLSkillPcLooks_Common",
+      "KeysToEntries": {
+        "Skill_Gather_Mining_Island_UIName": "채광하기",
+        "Skill_Gather_Shovel_UIName": "삽질",
+        "Skill_Gather_Mining_UIName": "채광하기",
+        "Skill_Gather_Logging_UIName": "벌목하기",
+        "Skill_Gather_Tanning_UIName": "무두질"
+      },
+      "KeysToMetaData": {
+        "Skill_Gather_Tanning_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Gather_Logging_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Gather_Mining_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Gather_Shovel_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Gather_Mining_Island_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

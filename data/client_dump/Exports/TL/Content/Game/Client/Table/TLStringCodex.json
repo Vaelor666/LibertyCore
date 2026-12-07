@@ -1,0 +1,609 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringCodex",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringCodex",
+    "StringTable": {
+      "TableNamespace": "TLStringCodex",
+      "KeysToEntries": {
+        "TEXT_CODEX_ACHIEVEMENT_ALARM_TITLE": "탐사",
+        "TEXT_CODEX_ACHIEVEMENT_COMPLETE_SCREENMSG": "최종 보상을 받을 수 있습니다.",
+        "TEXT_CODEX_ACHIEVEMENT_FINAL_CODE": "마지막 탐사",
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_CODENAME": "{0}",
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_CODEOBJECTIVE": "{0}",
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_TITLE": "코덱스 탐사 보상 획득",
+        "TEXT_CODEX_ACIEVEMNET_ALARM_EMPTY_TEXT": "탐사 코덱스를 등록하여 확인 할 수 있습니다.",
+        "TEXT_CODEX_ADVENTURE_ALARM_CODEGROUP_AND_LEVEL_TITLE": "[{0}] 완료 및  {1}레벨 달성시 ^<c=@Codex_Highlight>[{2}]^</c> 모험 코덱스를 수행할 수 있습니다",
+        "TEXT_CODEX_ADVENTURE_ALARM_CODEGROUP_TITLE": "[{0}] 완료시 ^<c=@Codex_Highlight>[{1}]^</c> 모험 코덱스를 수행할 수 있습니다",
+        "TEXT_CODEX_ADVENTURE_ALARM_EMPTY_CODEGROUP_TEXT": "수행할 수 있는 모험 코덱스가 없습니다.",
+        "TEXT_CODEX_ADVENTURE_ALARM_EMPTY_TEXT": "수행할 수 있는 모험 코덱스가 없습니다.",
+        "TEXT_CODEX_ADVENTURE_ALARM_LEVEL_TITLE": "^<c=@Codex_Highlight>[{1}]^</c>\n{0}레벨 달성 시 모험 코덱스를 수행할 수 있습니다.",
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_CODEGROUP_NAME": "^<c=@Codex_Highlight>[{0}]^</c>",
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_CODEGROUP_TEXT": "모험 코덱스를 수행할 수 있습니다",
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_LEVEL": "{0}레벨 달성 시",
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_PRECODEGROUP": "[{0}] 완료시",
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_TITLE": "^<c=@Codex_Highlight>[{0}]^</c> 모험 코덱스를 수행할 수 있습니다",
+        "TEXT_CODEX_ADVENTURE_ALARM_TITLE": "모험",
+        "TEXT_CODEX_ADVENTURE_ALARM_TITLE_GROUPNAME": "{0}",
+        "TEXT_CODEX_ADVENTURE_COMPLETE_SCREENMSG": "^<c=@Codex_Highlight>최종 보상을 받을 수 있습니다.^</c>",
+        "TEXT_CODEX_ADVENTURE_CUTSCENE_REPLAY": "컷신 다시보기",
+        "TEXT_CODEX_ADVENTURE_DETAILVIEWMODE": "모험 연대기",
+        "TEXT_CODEX_ADVENTURE_FRAGMENTKNOWLEDGE_REPLAY": "조각지식 다시 듣기",
+        "TEXT_CODEX_ADVENTURE_LEVELLIMIT_TEXT": "다양한 콘텐츠 활동으로 성장하여 넓은 월드로 모험을 떠나세요.",
+        "TEXT_CODEX_ADVENTURE_LEVELLIMIT_TITLE": "해당 모험을 수행하기 위해서는 {0}레벨을 달성해야 합니다",
+        "TEXT_CODEX_ADVENTURE_OBJECTIVELIST": "수행 목록",
+        "TEXT_CODEX_ADVENTURE_PRECODEGROUP_AND_LEVELLIMIT_TITLE": "해당 모험을 수행하기 위해서는 <{0}> 완료 및 {1}레벨을 달성해야 합니다.",
+        "TEXT_CODEX_ADVENTURE_PRECODEGROUP_TITLE": "해당 모험을 수행하기 위해서는 <{0}>를 완료해야 합니다.",
+        "TEXT_CODEX_ADVENTURE_PREVIOUS_SUMMARY": "지난 이야기",
+        "TEXT_CODEX_ADVENTURE_PROGRESS_COMPLETE": "{0} (완료)",
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_CODENAME": "{0}",
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_CODEOBJECTIVE": "{0}",
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_TITLE": "코덱스 모험 보상 획득",
+        "TEXT_CODEX_ATTAINED_TOTAL_FRACTION": "^<c=@Codex_Highlight>{0}^</c>/{1}",
+        "TEXT_CODEX_CATEGORY_ACHIEVEMENT": "탐사",
+        "TEXT_CODEX_CATEGORY_ADVENTURE": "모험",
+        "TEXT_CODEX_CATEGORY_COLLECTION": "수집",
+        "TEXT_CODEX_CATEGORY_PartyDungeonExplore": "차원진",
+        "TEXT_CODEX_CATEGORY_RAID": "레이드",
+        "TEXT_CODEX_CATEGORY_SPINOFF": "외전",
+        "TEXT_CODEX_CATEGORY_TEST": "테스트",
+        "TEXT_CODEX_CODE_LOCK": "잠김",
+        "TEXT_CODEX_CODE_PROGRESS": "진행 중",
+        "TEXT_CODEX_CODE_REWARD_TITLE": "완료 보상",
+        "TEXT_CODEX_CODE_REWARDABLE": "보상받기",
+        "TEXT_CODEX_CODE_VOICEAGAIN": "스토리 다시 듣기",
+        "TEXT_CODEX_CODEGROUP_NOCOMPLETE": "해당 코덱스를 모두 완료해야 합니다.",
+        "TEXT_CODEX_CODEGROUP_REWARD_TITLE": "최종 선택 보상",
+        "TEXT_CODEX_CODEGROUP_REWARD_TITLE_SINGLE": "최종 보상",
+        "TEXT_CODEX_CODEXALARM_CANPLAY_CODEX": "진행 할 수 있는 모험 코덱스가 있습니다.",
+        "TEXT_CODEX_CODEXGROUP_ACHIEVEMENT_REWARD_COMPLETE": "탐사 완료",
+        "TEXT_CODEX_CODEXGROUP_ADVENTURE_REWARD_COMPLETE": "모험 완료",
+        "TEXT_CODEX_CODEXGROUP_REWARD_COMPLETE": "코덱스 완료",
+        "TEXT_CODEX_CODEXGROUP_SPINOFF_REWARD_COMPLETE": "외전 완료",
+        "TEXT_CODEX_COLLECTION_COMPLETE": "수집 완료",
+        "TEXT_CODEX_COLLECTION_CONFIRM_BUTTON": "확인",
+        "TEXT_CODEX_COLLECTION_FORMAT": "{0}/{1}",
+        "TEXT_CODEX_COLLECTION_SUBTITLE_COUNT": "{0}/{1}",
+        "TEXT_CODEX_COLLECTION_UNIT_FORMAT": "{0}/{1}",
+        "TEXT_CODEX_COMMON_PROGRESS_COMPLETE": "완료",
+        "TEXT_CODEX_COMMON_PROGRESS_INPROGRESS": "진행중",
+        "TEXT_CODEX_COMMON_REWARD_COMPLETE": "보상을 받을 수 있습니다.",
+        "TEXT_CODEX_COMMON_REWARD_COMPLETE_RECEIVED": "보상 받기 완료 | {0}-{1}-{2}",
+        "TEXT_CODEX_COMMON_REWARD_INCOMPLETE": "아직 보상을 받을 수 없습니다. 해당 코덱스를 모두 완료해야 합니다.",
+        "TEXT_CODEX_EXLORE_NOREWARD": "보상이 없습니다.",
+        "TEXT_CODEX_EXPLORE_ALARM_EMPTY_TEXT": "수행할 수 있는 탐사 코덱스가 없습니다.",
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_CODEX": "{0} 완료 후 진행 가능",
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_LEVEL": "{0}레벨부터 진행 가능",
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_MAPFOG": "{0} 개방 후 진행 가능",
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_MEMORIAL": "{0} 개방 후 진행 가능",
+        "TEXT_CODEX_EXPLORE_PROGRESS_COMPLETE": "{0} (완료)",
+        "TEXT_CODEX_EXPOLORE_GROUP_PROGRESS": "지역 탐사 진행도",
+        "TEXT_CODEX_EXPOLORE_GROUP_PROGRESS_Count": "{0}/{1}",
+        "TEXT_CODEX_EXPOLORE_GROUP_UNFINISH_CHECK": "미완료 항목만 보기",
+        "TEXT_CODEX_FINAL_REWARD_BUTTON": "최종 보상 받기",
+        "TEXT_CODEX_FINALCODE_REWARD_DESCRITION": "하단의 최종 선택 보상을 받을 수 있습니다.",
+        "TEXT_CODEX_FINALCODE_REWARD_TITLE": "마지막 코드를 완료했습니다.",
+        "TEXT_CODEX_FRAGKNOWLEDGE_READ": "조각지식 읽기",
+        "TEXT_CODEX_GROUPREWARD_AFTER": "이미 보상을 지급 받았습니다.",
+        "TEXT_CODEX_GROUPREWARD_BEFORE": "보상 중 한가지를 선택하세요.",
+        "TEXT_CODEX_GROUPREWARD_NOTATTAIN": "아직 보상을 받을 수 없습니다.",
+        "TEXT_CODEX_MAIN_ADVENTURE_TITLE": "모험",
+        "TEXT_CODEX_MAIN_COLLECTION_TITLE": "수집",
+        "TEXT_CODEX_MAIN_EXPLORE_TITLE": "탐사",
+        "TEXT_CODEX_MAIN_PROGRESS_GAUGE": "{0}% {1} / {2}",
+        "TEXT_CODEX_MAIN_SPINOFF_TITLE": "외전",
+        "TEXT_CODEX_MAIN_TITLE": "코덱스",
+        "TEXT_CODEX_OBJECTIVE_DETAIL_ATTAINED_DATE": "{0}.{1}.{2}.",
+        "TEXT_CODEX_OBJECTIVE_FORMAT": "{0} - {1}회",
+        "TEXT_CODEX_OBJECTIVELIST": "수행 목록",
+        "TEXT_CODEX_REWARD_ACQUIRED": "획득",
+        "TEXT_CODEX_REWARD_ALL_BUTTON": "모두 받기",
+        "TEXT_CODEX_REWARD_BUTTON": "보상 받기",
+        "TEXT_CODEX_REWARD_CODE_TITLE": "진행 완료 보상",
+        "TEXT_CODEX_REWARD_CODEGROUP_TITLE": "최종 보상",
+        "TEXT_CODEX_REWARD_PCSUBTITLE_FORMAT": "{0}",
+        "TEXT_CODEX_REWARD_PCSUBTITLE_TOOLTIP": "^<c=@Codex_Highlight>[칭호]^</c> {0}",
+        "TEXT_CODEX_SPINOFF_ALARM_EMPTY_TEXT": "수행할 수 있는 외전 코덱스가 없습니다.",
+        "TEXT_CODEX_SPINOFF_CAN_PROGRESS": "외전 코덱스를 수행할 수 있습니다.",
+        "TEXT_CODEX_SPINOFF_CODE_LIST": "코드 목록",
+        "TEXT_CODEX_SPINOFF_COMPLETE_SCREENMSG": "최종 선택 보상을 받을 수 있습니다.",
+        "TEXT_CODEX_SPINOFF_PRECODE_ADVENTURE": "모험: <{0} - {1}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PRECODE_EXPLORE": "탐사: <{0} - {1}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PRECODE_SPINOFF": "외전: <{0} - {1}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_ADVENTURE": "모험: <{0}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_EXPLORE": "탐사: <{0}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_SPINOFF": "외전: <{0}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PREMEMORIAL": "연대기: <{0} - {1}>를 달성해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PREMEMORIALGROUP": "연대기: <{0}>를 달성해야 합니다.",
+        "TEXT_CODEX_SPINOFF_PROGRESS_COMPLETE": "{0} (완료)",
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE": "해당 외전을 수행하기 위해서는 <{0}>를 완료해야 합니다.",
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_AND_LEVEL": "해당 외전을 수행하기 위해서는 <{0}> 완료 및 {1}레벨을 달성해야 합니다.",
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_LEVEL": "{0}레벨을 달성해야 합니다.",
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_LIST": "<{0}> 완료 필요",
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_TITLE": "해당 외전을 수행하기 위해서는 아래 조건을 만족해야 합니다.",
+        "TEXT_CODEX_SPINOFF_REWARD_SCREEN_TITLE": "코덱스 외전 보상 획득",
+        "TEXT_CODEX_SYSTEM_COUNT": "{0}/{1}",
+        "TEXT_CODEX_SYSTEM_COUNT_ALARM": "{0}/{1}",
+        "TEXT_CODEX_SYSTEM_MSG_MAX_ATTENTION": "더 이상 관심 코덱스를 등록 할 수 없습니다. (최대 5개)",
+        "TEXT_CODEX_SYSTEM_OBJECTIVECOUNT": "{0} 처치",
+        "TEXT_CODEX_SYSTEM_TITLE": "코덱스",
+        "TEXT_CODEX_UNIT_Achievement_GD": "라슬란",
+        "TEXT_CODEX_UNIT_Achievement_TL": "톨랜드",
+        "TEXT_CODEX_UNIT_Achievement_WD": "스톤가드",
+        "TEXT_CODEX_UNIT_Explore_L02": "라슬란",
+        "TEXT_CODEX_UNIT_Explore_L03": "스톤가드",
+        "TEXT_CODEX_UNIT_Explore_L06": "네뷸라 섬",
+        "TEXT_CODEX_UNIT_INVISIBLE": "[개발 전용]",
+        "TEXT_CODEX_UNIT_TEST": "테스트 [삭제 예정]",
+        "TEXT_CONTRACT_PROGRESS_COMPLETE": "{0} (완료)",
+        "TEXT_RES_CODEX_ACHIEVEMENT_START_SCREENMSG": "지역 탐사 코덱스를 수행할 수 있습니다.",
+        "TEXT_RES_CODEX_ADVENTURE_START_SCREENMSG": "새로운 이야기가 시작 되었습니다.",
+        "TEXT_RES_CODEX_ADVENTURE_SUBCODE_COUNT": "진행 가능한 부록 : {0}개",
+        "TEXT_RES_CODEX_UNKNOWN_OBJECTIVE": "???",
+        "TEXT_RES_CODEX_UNKNOWN_OBJECTIVE_COUNT": "??",
+        "TEXT_CODEX_ADVENTURE_PART_001": "1부. 샛별에 이르는 길",
+        "TEXT_CODEX_ADVENTURE_PART_002": "2부. 구름 아래의 인연",
+        "TEXT_CODEX_ADVENTURE_PART_003": "3부. 설백의 동토",
+        "TEXT_CODEX_ADVENTURE_PART_004": "4막",
+        "TEXT_CODEX_ADVENTURE_PART_005": "5막",
+        "TEXT_CODEX_MAIN_EXPLORE_LOCKED": "라슬란 - 금빛호밀 농장 순간이동석 활성화 필요",
+        "TEXT_CODEX_MAIN_SPINOFF_LOCKED": "모험 코덱스 1부 2막. 회색송곳니의 최후 완료 필요",
+        "TEXT_CODEX_MAIN_COLLECTION_LOCKED": "흩어진 페이지 수집 필요",
+        "TEXT_CODEX_ADVENTURE_APPENDIX_TITLE": "부록",
+        "TEXT_CODEX_ADVENTURE_PART_000": "프롤로그\t",
+        "TEXT_CODEX_ADVENTURE_CHAPTER_TITLE": "CHAPTER",
+        "TEXT_CODEX_ADVENTURE_PART_0025": "간막",
+        "TEXT_RES_CODEX_COMPLETELIST_OPEN": "지난 이야기 열기",
+        "TEXT_RES_CODEX_COMPLETELIST_CLOSE": "지난 이야기 닫기"
+      },
+      "KeysToMetaData": {
+        "TEXT_CODEX_ADVENTURE_ALARM_CODEGROUP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_EMPTY_CODEGROUP_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_EMPTY_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_LEVEL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_CODEGROUP_NAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_CODEGROUP_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_PRECODEGROUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_NEXT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_TITLE_GROUPNAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_COMPLETE_SCREENMSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_CUTSCENE_REPLAY": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_DETAILVIEWMODE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_FRAGMENTKNOWLEDGE_REPLAY": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_LEVELLIMIT_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_LEVELLIMIT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_OBJECTIVELIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PRECODEGROUP_AND_LEVELLIMIT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PRECODEGROUP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PREVIOUS_SUMMARY": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PROGRESS_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_CODENAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_CODEOBJECTIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_REWARD_SCREEN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ATTAINED_TOTAL_FRACTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_ACHIEVEMENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_ADVENTURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_COLLECTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_PartyDungeonExplore": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_RAID": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_SPINOFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CATEGORY_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODE_LOCK": {
+          "MetaInfo": "코덱스 코드 순서도상 Text 표현"
+        },
+        "TEXT_CODEX_CODE_PROGRESS": {
+          "MetaInfo": "코덱스 코드 순서도상 Text 표현"
+        },
+        "TEXT_CODEX_CODE_REWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODE_REWARDABLE": {
+          "MetaInfo": "코덱스 코드 순서도상 Text 표현"
+        },
+        "TEXT_CODEX_CODE_VOICEAGAIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEGROUP_NOCOMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEGROUP_REWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEGROUP_REWARD_TITLE_SINGLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEXALARM_CANPLAY_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEXGROUP_ACHIEVEMENT_REWARD_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEXGROUP_ADVENTURE_REWARD_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEXGROUP_REWARD_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_CODEXGROUP_SPINOFF_REWARD_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COLLECTION_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COLLECTION_CONFIRM_BUTTON": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COLLECTION_FORMAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COLLECTION_SUBTITLE_COUNT": {
+          "MetaInfo": "0: 완료한 책 수량. 1: 번들 내 전체 코책수량"
+        },
+        "TEXT_CODEX_COLLECTION_UNIT_FORMAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COMMON_PROGRESS_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COMMON_PROGRESS_INPROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COMMON_REWARD_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COMMON_REWARD_COMPLETE_RECEIVED": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_COMMON_REWARD_INCOMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXLORE_NOREWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_ALARM_EMPTY_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_MAPFOG": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_CODE_CONDITION_MEMORIAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPLORE_PROGRESS_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPOLORE_GROUP_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_EXPOLORE_GROUP_PROGRESS_Count": {
+          "MetaInfo": "0: 완료한 코드 수량. 1: 그룹내 전체 코드 수량"
+        },
+        "TEXT_CODEX_EXPOLORE_GROUP_UNFINISH_CHECK": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_FINAL_REWARD_BUTTON": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_FINALCODE_REWARD_DESCRITION": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_FINALCODE_REWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_FRAGKNOWLEDGE_READ": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_GROUPREWARD_AFTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_GROUPREWARD_BEFORE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_GROUPREWARD_NOTATTAIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_ADVENTURE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_COLLECTION_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_EXPLORE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_PROGRESS_GAUGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_SPINOFF_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_OBJECTIVE_DETAIL_ATTAINED_DATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_OBJECTIVE_FORMAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_OBJECTIVELIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_ACQUIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_ALL_BUTTON": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_BUTTON": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_CODE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_CODEGROUP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_PCSUBTITLE_FORMAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_REWARD_PCSUBTITLE_TOOLTIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_ALARM_EMPTY_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_CAN_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_CODE_LIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_COMPLETE_SCREENMSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODE_ADVENTURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODE_EXPLORE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODE_SPINOFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_ADVENTURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_EXPLORE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PRECODEGROUP_SPINOFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PREMEMORIAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PREMEMORIALGROUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_PROGRESS_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_AND_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_CODEX_COMPLETE_LIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REQUIRE_CONDITION_GUIDE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SPINOFF_REWARD_SCREEN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SYSTEM_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SYSTEM_COUNT_ALARM": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SYSTEM_MSG_MAX_ATTENTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SYSTEM_OBJECTIVECOUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_SYSTEM_TITLE": {
+          "MetaInfo": "메타데이터 테스트"
+        },
+        "TEXT_CODEX_UNIT_Achievement_GD": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_Achievement_TL": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_Achievement_WD": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_Explore_L02": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_Explore_L03": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_Explore_L06": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_INVISIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_UNIT_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_CONTRACT_PROGRESS_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_ACHIEVEMENT_START_SCREENMSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_ADVENTURE_START_SCREENMSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_ADVENTURE_SUBCODE_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_UNKNOWN_OBJECTIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_UNKNOWN_OBJECTIVE_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_EXPLORE_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_SPINOFF_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_MAIN_COLLECTION_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_APPENDIX_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_000": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_CHAPTER_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_PART_0025": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_COMPLETELIST_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CODEX_COMPLETELIST_CLOSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ADVENTURE_ALARM_CODEGROUP_AND_LEVEL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACIEVEMNET_ALARM_EMPTY_TEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_CODEOBJECTIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_REWARD_SCREEN_CODENAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_FINAL_CODE": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_COMPLETE_SCREENMSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_CODEX_ACHIEVEMENT_ALARM_TITLE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

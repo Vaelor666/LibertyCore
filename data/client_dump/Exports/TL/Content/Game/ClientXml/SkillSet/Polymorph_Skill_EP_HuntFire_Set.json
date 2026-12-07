@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="1345508685" id="Polymorph_Skill_EP_HuntFire_Set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="횃불" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="1345705293" id="SkillSet_L13_HuntFire_Skill_1" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="횃불 스윙">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="1345639757" description="횃불 스윙">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_L13_HuntFire_Skill_1" skill_id_disable="false" description="횃불 스윙" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1345836365" id="SkillSet_L13_HuntFire_Skill_2" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="횃불 바닥">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="1345770829" description="횃불 다운">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_L13_HuntFire_Skill_2" skill_id_disable="false" description="횃불 다운" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1345902000" id="SkillSet_L13_HuntFire_Skill_3" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="횃불 해제">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="1345902100" description="횃불 해제">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_L13_HuntFire_Skill_3" skill_id_disable="false" description="횃불 해제" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

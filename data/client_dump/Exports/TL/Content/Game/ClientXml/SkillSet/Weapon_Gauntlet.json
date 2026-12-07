@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="964332544" id="Weapon_Gauntlet" revision="0" feature_tag="UP_B032" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="건틀릿 무기 세트" defense_complex_guid="940760105">
+  <skill_complex_list>
+    <skill_complex guid="940825301" id="SkillSet_WP_GT_BasicAttack" skill_slot_affinity="kPrimeSkill" skill_type="kActiveSkill" is_basic_attack="true" skill_enchant_category="kNone" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="기본공격">
+      <context uid="0" feature_tag="UP_B032" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="940580851">
+            <default uid="0" is_toggle_slot="true">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_BasicAttack_1" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_BasicAttack_1" skill_id_disable="false" conditional_skill_id="WP_CL_D_BasicAttack_1" conditional_formula="DA_Both_Attack_Rate" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_GT_BasicAttack_1" next_combo_state="kComboState01" />
+                  <use_skill skill_id="WP_CL_D_BasicAttack_1" next_combo_state="kComboState01" />
+                  <use_skill skill_id="WP_CL_S_BasicAttack_1" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <complex default_skill_id="WP_GT_BasicAttack_2" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_BasicAttack_2" skill_id_disable="false" conditional_formula="DA_Both_Attack_Rate" conditional_skill_id="WP_CL_D_BasicAttack_2" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_GT_BasicAttack_2" next_combo_state="kComboState02" />
+                  <use_skill skill_id="WP_CL_S_BasicAttack_2" next_combo_state="kComboState02" />
+                  <use_skill skill_id="WP_CL_D_BasicAttack_2" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <complex default_skill_id="WP_GT_BasicAttack_3" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_D_BasicAttack_3" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_GT_BasicAttack_3" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="WP_CL_D_BasicAttack_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_02>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940760105" id="SkillSet_WP_GT_DefenseActionSkill" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kRecovery" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="[D] 디펜스 액션" growth_exchangeable_group="kActiveB">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="1">
+        <presets>
+          <preset guid="940956713">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="CM_GT_CounterMove_ActionSkill_Slot" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" description="넘어짐 해제 - NPC" contents_tag="kNPC_Knockdown">
+                    <set_skill skill_id="CM_GT_CounterMove_ActionSkill_Tumbling_Escape" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_Countermove_Context">
+                    <set_skill skill_id="CM_GT_CounterMove_ActionSkill_Context" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_CL_Countermove_Context">
+                    <set_skill skill_id="CM_CL_CounterMove_ActionSkill_Context" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="CM_CL_CounterMove_ActionSkill_Slot" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="941024216" id="SkillSet_WP_GT_Active_ChainAttack" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A] 연계타격">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="1">
+        <presets>
+          <preset guid="941220824">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_ChainAttack" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <if_abnormal_state min_count="100" abnormal_state_id="abn_WP_GT_ChainScartch_Flag">
+                      <set_skill skill_id="WP_CL_S_SCratch_5" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                    <if_abnormal_state min_count="50" abnormal_state_id="abn_WP_GT_ChainScartch_Flag">
+                      <set_skill skill_id="WP_CL_S_SCratch_3" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                    <set_skill skill_id="WP_CL_S_SCratch_1" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_ChainAttack_Upper_Ready">
+                    <set_skill skill_id="WP_GT_ChainAttack_Upper" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_ChainAttack_Smash_Ready">
+                    <set_skill skill_id="WP_GT_ChainAttack_Aoe" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_ChainAttack_Default_Ready">
+                    <set_skill skill_id="WP_GT_ChainAttack" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="WP_GT_ChainAttack" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="WP_GT_ChainAttack_Upper" next_combo_state="kComboState01" />
+                  <use_skill skill_id="WP_GT_ChainAttack_Aoe" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_ChainAttack_trait_1" uid="0" point="5" unlock_level="15" trait_dynamic_stat_id_01="WP_GT_ChainAttack_Trait_1" trait_dynamic_stat_multiplier_formula_01="WP_GT_ChainAttack_Trait_1" />
+        <trait trait_id="SkillSet_WP_GT_ChainAttack_trait_2" uid="1" point="5" unlock_level="15" trait_dynamic_stat_id_01="WP_GT_ChainAttack_Trait_2" trait_dynamic_stat_multiplier_formula_01="WP_GT_ChainAttack_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_ChainAttack_trait_3" uid="2" point="5" unlock_level="15" trait_dynamic_stat_id_01="WP_GT_ChainAttack_Trait_3" trait_dynamic_stat_multiplier_formula_01="WP_GT_ChainAttack_Trait_3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="941156170" id="SkillSet_WP_GT_Active_MoveAttack" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kMove" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A] 기동타격">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="1">
+        <presets>
+          <preset guid="941352778">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_MoveAttack" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_PhantomStep" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+            <specialization traits="SkillSet_WP_GT_MoveAttack_Trait_2" is_toggle_slot="false" uid="1">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_MoveAttack_SP" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_PhantomStep" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </specialization>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_MoveAttack_Trait_1" uid="0" point="7" />
+        <trait trait_id="SkillSet_WP_GT_MoveAttack_Trait_2" uid="1" point="5" trait_dynamic_stat_multiplier_formula_01="WP_GT_MoveAttack_Trait_2" trait_dynamic_stat_id_01="WP_GT_MoveAttack_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_MoveAttack_Trait_3" uid="2" point="5" trait_dynamic_stat_id_01="WP_GT_MoveAttack_Trait_3" trait_dynamic_stat_adder_formula_01="WP_GT_MoveAttack_Trait_3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="941287270" id="SkillSet_WP_GT_Active_Bulldozer" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A] 휩쓸기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="1">
+        <presets>
+          <preset guid="941483878">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_Bulldozer" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_Grap" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_Bulldozer_Trait_1" uid="0" point="7" description="속박/광역" />
+        <trait trait_id="SkillSet_WP_GT_Bulldozer_Trait_2" uid="1" point="5" description="스킬 사용 중 충돌 내성 증가 / 충돌 적중 증가" />
+        <trait trait_id="SkillSet_WP_GT_Bulldozer_Trait_3" uid="2" point="3" description="이동 속도 / 공격 거리 증가" trait_dynamic_stat_id_01="WP_GT_Bulldozer_Trait_3" trait_effect="WP_GT_Bulldozer_Trait_3_DynamicStat" trait_dynamic_stat_multiplier_formula_01="WP_GT_Bulldozer_Trait_3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="941549906" id="SkillSet_WP_GT_Active_Taunt" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kRecovery" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="1" skill_grade="kB" description="[A] 조롱">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="1">
+        <presets>
+          <preset guid="939649362">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_Taunt" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_DrainLife" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_Taunt_trait_1" uid="0" point="5" trait_dynamic_stat_id_01="WP_GT_Taunt_Trait_1" trait_dynamic_stat_multiplier_formula_01="WP_GT_Taunt_Trait_1" description="사거리증가" />
+        <trait trait_id="SkillSet_WP_GT_Taunt_trait_2" uid="1" point="5" description="대상 이속 감소" />
+        <trait trait_id="SkillSet_WP_GT_Taunt_trait_3" uid="2" point="5" description="스테미나 회복" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="941418389" id="SkillSet_WP_GT_Active_ChargeAttack" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="9" skill_grade="kB" description="[A] 일격타">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="9">
+        <presets>
+          <preset guid="941614997">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_ChargeAttack" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_ChargeAttack_Trait_4_Context">
+                    <set_skill skill_id="WP_CL_S_BloodWind_Context" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_BloodWind" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_ChargeAttack_Short">
+                    <set_skill skill_id="WP_GT_ChargeAttack_Short" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_ChargeAttack_Trait_1" uid="0" point="5" description="스킬 시전 중 방어력 증가" />
+        <trait trait_id="SkillSet_WP_GT_ChargeAttack_Trait_2" uid="1" point="5" description="어그로 획득량 증가" trait_dynamic_stat_id_01="WP_GT_ChargeAttack_Trait_2" trait_dynamic_stat_adder_formula_01="WP_GT_ChargeAttack_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_ChargeAttack_Trait_3" uid="2" point="5" description="피해량 증가" trait_dynamic_stat_id_01="WP_GT_ChargeAttack_Trait_3" trait_dynamic_stat_multiplier_formula_01="WP_GT_ChargeAttack_Trait_3" />
+        <trait trait_id="SkillSet_WP_GT_ChargeAttack_Trait_4" uid="3" point="10" description="혈풍 전용 - 컨텍스트 추가" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="939583843" id="SkillSet_WP_GT_Active_GatlingAttack" skill_slot_affinity="kButton06" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kMove" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="15" skill_grade="kB" description="[A] 폭발연타">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="15">
+        <presets>
+          <preset guid="939780451">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_GatlingAttack" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_GatlingAttack_Short">
+                    <set_skill skill_id="WP_GT_GatlingAttack_Shot" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_GT_GatlingAttack" skill_id_disable="true" description="스킬사용불가" />
+                    <set_skill skill_id="WP_GT_GatlingAttack_Shot" skill_id_disable="true" description="스킬사용불가" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_GatlingAttack_trait_1" uid="0" point="5" description="적중 시 스태미나 회복" />
+        <trait trait_id="SkillSet_WP_GT_GatlingAttack_trait_2" uid="1" point="5" description="공격 거리 증가" trait_dynamic_stat_id_01="WP_GT_GatlingAttack_Trait_2" trait_dynamic_stat_multiplier_formula_01="WP_GT_GatlingAttack_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_GatlingAttack_trait_3" uid="2" point="5" description="돌진 시 대상 기절" />
+        <trait trait_id="SkillSet_WP_GT_GatlingAttack_trait_4" uid="3" point="5" description="타격 회수 증가" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="939716117" id="SkillSet_WP_GT_Active_EclipseOfBlood" skill_slot_affinity="kButton07" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="18" skill_grade="kB" description="[A] 혈식">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="18">
+        <presets>
+          <preset guid="939912725">
+            <default uid="0" is_toggle_slot="false" passive_id="WP_GT_EclipseOfBlood_Passive">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_EclipseOfBlood" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_GT_EclipseOfBlood_Off" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_EclipseOfBlood_Trait_1" uid="0" point="7" trait_dynamic_stat_id_01="WP_GT_EclipseOfBlood_Trait_1" trait_dynamic_stat_adder_formula_01="WP_GT_EclipseOfBlood_Trait_1" />
+        <trait trait_id="SkillSet_WP_GT_EclipseOfBlood_Trait_2" uid="1" point="5" trait_dynamic_stat_id_01="WP_GT_EclipseOfBlood_Trait_2" trait_dynamic_stat_adder_formula_01="WP_GT_EclipseOfBlood_Trait_2" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="939847249" id="SkillSet_WP_GT_Active_Earthquake" skill_slot_affinity="kButton08" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="24" skill_grade="kB" description="[A] 지진파">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="24">
+        <presets>
+          <preset guid="940043857">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_Earthquake" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_BloodSpiral_0" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_Item_Gear_GT_02_1">
+                    <set_skill skill_id="WP_GT_Earthquake_Gear_02_1" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_Earthquake_Trait_1" uid="0" point="7" description="마지막 타격 피해량 증가" trait_dynamic_stat_id_01="WP_GT_Earthquake_Trait_1" trait_dynamic_stat_multiplier_formula_01="WP_GT_Earthquake_Trait_1" />
+        <trait trait_id="SkillSet_WP_GT_Earthquake_Trait_2" uid="1" point="5" description="적중 시 이동 속도 감소" />
+        <trait trait_id="SkillSet_WP_GT_Earthquake_Trait_3" uid="2" point="5" description="재사용 시간 감소" trait_dynamic_stat_id_01="WP_GT_Earthquake_Trait_3" trait_dynamic_stat_multiplier_formula_01="WP_GT_Earthquake_Trait_3" />
+        <trait trait_id="SkillSet_WP_GT_Earthquake_Trait_4" uid="3" point="3" description="마나 소모량 감소" trait_dynamic_stat_id_01="WP_GT_Earthquake_Trait_4" trait_dynamic_stat_multiplier_formula_01="WP_GT_Earthquake_Trait_4" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="940109515" id="SkillSet_WP_GT_Active_AggroBuff" skill_slot_affinity="kButton10" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="30" skill_grade="kB" description="[A] 위협 증폭">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="30">
+        <presets>
+          <preset guid="940306123">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_AggroBuff" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_AttackBuff" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_AggroBuff_Trait_1" uid="0" point="7" trait_dynamic_stat_id_01="WP_GT_AggroBuff_Trait_1" trait_dynamic_stat_multiplier_formula_01="WP_GT_AggroBuff_Trait_1" />
+        <trait trait_id="SkillSet_WP_GT_AggroBuff_Trait_2" uid="1" point="5" trait_dynamic_stat_id_01="WP_GT_AggroBuff_Trait_2" trait_dynamic_stat_adder_formula_01="WP_GT_AggroBuff_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_AggroBuff_Trait_3" uid="2" point="5" trait_effect="WP_GT_AggroBuff_Trait_3_AddCost" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="940240869" id="SkillSet_WP_GT_Active_BattleTrance" skill_slot_affinity="kButton12" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kRecovery" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveB" unlock_level="36" skill_grade="kB" description="[A] 무아지경">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="21" unlock_level="36">
+        <presets>
+          <preset guid="940437477">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_BattleTrance" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_DispelDebuff" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_BattleTrance_Trait_1" uid="0" point="5" />
+        <trait trait_id="SkillSet_WP_GT_BattleTrance_Trait_2" uid="1" point="5" trait_dynamic_stat_multiplier_formula_01="WP_GT_BattleTrance_Trait_2" trait_dynamic_stat_id_01="WP_GT_BattleTrance_Trait_2" />
+        <trait trait_id="SkillSet_WP_GT_BattleTrance_Trait_3" uid="2" point="3" trait_dynamic_stat_multiplier_formula_01="WP_GT_BattleTrance_Trait_3" trait_dynamic_stat_id_01="WP_GT_BattleTrance_Trait_3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="939978394" id="SkillSet_WP_GT_Active_TurtleStance" skill_slot_affinity="kButton09" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kRecovery" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveSp01" unlock_level="50" skill_grade="kAA" description="[A] 불굴의 갑각">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="21" unlock_level="50">
+        <presets>
+          <preset guid="940175002">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_TurtleStance" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_SmokeVanish" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_TurtleStance_Trait_1" uid="0" point="10" />
+        <trait trait_id="SkillSet_WP_GT_TurtleStance_Trait_2" uid="1" point="5" />
+        <trait trait_id="SkillSet_WP_GT_TurtleStance_Trait_3" uid="2" point="3" />
+        <trait trait_id="SkillSet_WP_GT_TurtleStance_Trait_4" uid="3" point="3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="940371944" id="SkillSet_WP_GT_Active_OneInchPunch" skill_slot_affinity="kButton11" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kActiveSp01" unlock_level="50" skill_grade="kAA" description="[A] 일촌타">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="21" unlock_level="50">
+        <presets>
+          <preset guid="940568552">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="WP_GT_OneInchPunch" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_EclipseOfBlood">
+                    <set_skill skill_id="WP_CL_S_Burst" skill_id_disable="false" conditional_skill_id="WP_CL_D_Burst" conditional_formula="DA_Both_Attack_Rate" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_WP_GT_OneInchPunch_Short">
+                    <set_skill skill_id="WP_GT_OneInchPunch_Short" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list>
+        <trait trait_id="SkillSet_WP_GT_OneInchPunch_Trait_1" uid="0" point="5" trait_dynamic_stat_id_01="WP_GT_OneInchPunch_Trait_1" trait_dynamic_stat_multiplier_formula_01="WP_GT_OneInchPunch_Trait_1" />
+        <trait trait_id="SkillSet_WP_GT_OneInchPunch_Trait_2" uid="1" point="7" />
+        <trait trait_id="SkillSet_WP_GT_OneInchPunch_Trait_3" uid="2" point="3" />
+      </trait_list>
+    </skill_complex>
+    <skill_complex guid="940503414" id="SkillSet_WP_GT_Passive_WeightClassUp" skill_slot_affinity="kPassiveSkill01" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="3" skill_grade="kB" description="[P] 체급단련">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="3">
+        <presets>
+          <preset guid="942797174">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_WeightClassUp" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="942731639" id="SkillSet_WP_GT_Passive_UnpredictableFlow" skill_slot_affinity="kPassiveSkill02" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="6" skill_grade="kB" description="[P] 변화무쌍">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="6">
+        <presets>
+          <preset guid="942928247">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_UnpredictableFlow" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="943255932" id="SkillSet_WP_GT_Passive_DirectBreakthrough" skill_slot_affinity="kPassiveSkill03" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="12" skill_grade="kB" description="[P] 정면돌파">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="12">
+        <presets>
+          <preset guid="943452540">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_DirectBreakthrough" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="942862712" id="SkillSet_WP_GT_Passive_Hardening" skill_slot_affinity="kPassiveSkill04" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="21" skill_grade="kB" description="[P] 경화">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="21">
+        <presets>
+          <preset guid="943059320">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_Hardening" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="942993787" id="SkillSet_WP_GT_Passive_Neutralize" skill_slot_affinity="kPassiveSkill05" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="27" skill_grade="kB" description="[P] 무력화">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="27">
+        <presets>
+          <preset guid="943190395">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_Neutralize" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="943124859" id="SkillSet_WP_GT_Passive_TauntMaster" skill_slot_affinity="kPassiveSkill06" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="33" skill_grade="kB" description="[P] 도발의 달인">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="33">
+        <presets>
+          <preset guid="943321467">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_TauntMaster" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940893131" id="SkillSet_WP_GT_Passive_ImpactAbsorption" skill_slot_affinity="kPassiveSkill07" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="39" skill_grade="kB" description="[P] 기세">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="39">
+        <presets>
+          <preset guid="941089739">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_ImpactAbsorption" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940593583" id="SkillSet_WP_GT_Passive_CrimsonClaw" skill_slot_affinity="kPassiveSkill08" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="UP_B032" publisher_tag="ALL" is_for_polymorphed_only="false" growth_exchangeable_group="kPassiveB" unlock_level="60" skill_grade="kB" description="[P] 선혈의 발톱">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="20" unlock_level="60">
+        <presets>
+          <preset guid="940790191">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_GT_CrimsonClaw" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

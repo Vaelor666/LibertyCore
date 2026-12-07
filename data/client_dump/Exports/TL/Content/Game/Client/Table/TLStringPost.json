@@ -1,0 +1,713 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringPost",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringPost",
+    "StringTable": {
+      "TableNamespace": "TLPost",
+      "KeysToEntries": {
+        "Post_LevelUp_Reward_001_Sender": "시스템",
+        "Post_LevelUp_Reward_001_Title": "레벨업 보상",
+        "Post_LevelUp_Reward_001_Body": "가방 보관 개수나 무게 초과를 해서 보상을 못 받을 때 지급 되는 우편",
+        "Post_GM_Reward_Muiti_001_Sender": "운영자",
+        "Post_GM_Reward_Muiti_001_Title": "운영자 우편 (대량)",
+        "Post_GM_Reward_001_Sender": "운영자",
+        "Post_GM_Reward_001_Title": "운영자 우편",
+        "Post_Siege_001_Sender": "시스템",
+        "Post_Siege_001_Title": "공성전 회수금",
+        "Post_DE_Windawood_A02_001_Sender": "버섯수집 상인",
+        "Post_DE_Windawood_A02_001_Title": "핏빛 버섯 채취 보상",
+        "Post_DE_Windawood_A02_001_Body": "버섯수집 상인이 획득한 핏빛 버섯 조각에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A09_001_Sender": "스톤가드 석공 조합",
+        "Post_DE_Windawood_A09_001_Title": "숨겨진 금운모 보상",
+        "Post_DE_Windawood_A09_001_Body": "스톤가드 석공 조합에서 획득한 금운모 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A03_001_Sender": "중개상",
+        "Post_DE_Windawood_A03_001_Title": "사막의 카라반 보상",
+        "Post_DE_Windawood_A03_001_Body": "재봉 조합 중개상이 획득한 주화에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A05_001_Sender": "아이너",
+        "Post_DE_Windawood_A05_001_Title": "달빛 주술 해제 보상",
+        "Post_DE_Windawood_A05_001_Body": "회색발톱 숲 감시 초소장 아이너가 사용한 늑대의 룬에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A07_001_Sender": "알리슨",
+        "Post_DE_Windawood_A07_001_Title": "마력 폭주 저지 보상",
+        "Post_DE_Windawood_A07_001_Body": "베네룩스 조사단 알리슨이 획득한 증표에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A01_001_Sender": "엘테르",
+        "Post_DE_Gludio_A01_001_Title": "어둠의 폭주자 보상",
+        "Post_DE_Gludio_A01_001_Body": "베네룩스 마법사 엘테르가 납품한 혼돈수에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A04_001_Title": "늑대 사냥 대회 보상",
+        "Post_DE_Gludio_A04_001_Body": "라슬란 영주 홉스가 납품한 늑대 꼬리에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A05_001_Sender": "빅터",
+        "Post_DE_Gludio_A05_001_Title": "불의 축제 보상",
+        "Post_DE_Gludio_A05_001_Body": "라슬란 감시대 대장 빅터가 공헌도에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A07_001_Sender": "아리엘라",
+        "Post_DE_Gludio_A07_001_Title": "별빛 비석 제전 보상",
+        "Post_DE_Gludio_A07_001_Body": "떠돌이 마법사 아리엘라가 반납한 별의 가루에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A08_001_Sender": "레온",
+        "Post_DE_Gludio_A08_001_Title": "자연의 기운 획득 보상",
+        "Post_DE_Gludio_A08_001_Body": "마법사 레온이 자연의 기운을 획득한 보상을 보냈습니다.",
+        "Post_DE_Gludio_A11_001_Sender": "왓슨 상단",
+        "Post_DE_Gludio_A11_001_Title": "초롱씨앗 대축제 보상",
+        "Post_DE_Gludio_A11_001_Body": "왓슨 상단에서 획득한 전표에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_Guild_Distribution_Item_Sender": "분배자",
+        "Post_Guild_Distribution_Item_Title": "길드 보관함 아이템 획득",
+        "Post_Guild_Distribution_Item_Body": "길드 아이템 보관함의 아이템을 획득하였습니다. 첨부된 아이템을 수령하세요.",
+        "Post_Guild_Distribution_Profit_Sender": "분배자",
+        "Post_Guild_Distribution_Profit_Title": "길드 수익금 정산",
+        "Post_Guild_Distribution_Profit_Body": "길드로부터 수익금을 정산 받았습니다. 첨부된 금액을 수령하세요.",
+        "Post_Guild_Distribution_Expire_Sender": "시스템",
+        "Post_Guild_Distribution_Expire_Body": "길드에서 보관 기간이 만료된 물품을 길드장에게 보내드립니다.",
+        "Post_Guild_Distribution_Refund_Sender": "시스템",
+        "Post_Guild_Distribution_Refund_Title": "길드 구매 신청금 반환",
+        "Post_Guild_Distribution_Refund_Body": "희망하신 아이템을 구매하지 못하였습니다. 구매 신청 금액을 반환해 드립니다.",
+        "Post_DE_Gludio_A02_001_Sender": "리즌 챈들러",
+        "Post_DE_Gludio_A02_001_Title": "빛의 진혼제 보상",
+        "Post_DE_Gludio_A02_001_Body": "창조의 빛 학회 소속 리즌 챈들러가 진혼에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A06_001_Sender": "카일",
+        "Post_DE_Windawood_A06_001_Title": "탈리스만 전송 작전 보상",
+        "Post_DE_Windawood_A06_001_Body": "송곳니 마을 경비대의 카일이 전송한 탈리스만에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A06_001_Sender": "연구소",
+        "Post_DE_L04_A06_001_Title": "최악을 막는 최선 보상",
+        "Post_DE_L04_A06_001_Body": "연구소에서 납품한 변종핵에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A02_Guild_Sender": "버섯수집 상인",
+        "Post_DE_Windawood_A02_Guild_Title": "핏빛 버섯 채취 보상",
+        "Post_DE_Windawood_A02_Guild_Body": "버섯수집 상인이 획득한 핏빛 버섯 조각에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A09_Guild_Sender": "스톤가드 석공 조합",
+        "Post_DE_Windawood_A09_Guild_Title": "숨겨진 금운모 보상",
+        "Post_DE_Windawood_A09_Guild_Body": "스톤가드 석공 조합에서 획득한 금운모 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A03_Guild_Sender": "중개상",
+        "Post_DE_Windawood_A03_Guild_Title": "사막의 카라반 보상",
+        "Post_DE_Windawood_A03_Guild_Body": "재봉 조합 중개상이 획득한 주화에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A05_Guild_Sender": "아이너",
+        "Post_DE_Windawood_A05_Guild_Title": "달빛 주술 해제 보상",
+        "Post_DE_Windawood_A05_Guild_Body": "회색발톱 숲 감시 초소장 아이너가 사용한 늑대의 룬에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A07_Guild_Sender": "알리슨",
+        "Post_DE_Windawood_A07_Guild_Title": "증표 교환 노력 보상",
+        "Post_DE_Windawood_A07_Guild_Body": "베네룩스 조사단 알리슨이 획득한 증표에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Windawood_A06_Guild_Sender": "카일",
+        "Post_DE_Windawood_A06_Guild_Title": "탈리스만 전송 작전 보상",
+        "Post_DE_Windawood_A06_Guild_Body": "송곳니 마을 경비대의 카일이 전송한 탈리스만에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A01_Guild_Sender": "엘테르",
+        "Post_DE_Gludio_A01_Guild_Title": "어둠의 폭주자 보상",
+        "Post_DE_Gludio_A01_Guild_Body": "베네룩스 마법사 엘테르가 납품한 혼돈수에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A04_Guild_Title": "늑대 사냥 대회 보상",
+        "Post_DE_Gludio_A04_Guild_Body": "라슬란 영주 홉스가 납품한 늑대 꼬리에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A05_Guild_Sender": "빅터",
+        "Post_DE_Gludio_A05_Guild_Title": "불의 축제 보상",
+        "Post_DE_Gludio_A05_Guild_Body": "라슬란 감시대 대장 빅터가 공헌도에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A07_Guild_Sender": "아리엘라",
+        "Post_DE_Gludio_A07_Guild_Title": "별빛 비석 제전 보상",
+        "Post_DE_Gludio_A07_Guild_Body": "떠돌이 마법사 아리엘라가 반납한 별의 가루에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A11_Guild_Sender": "왓슨 상단",
+        "Post_DE_Gludio_A11_Guild_Title": "초롱씨앗 대축제 보상",
+        "Post_DE_Gludio_A11_Guild_Body": "왓슨 상단에서 획득한 전표에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_Gludio_A02_Guild_Sender": "리즌 챈들러",
+        "Post_DE_Gludio_A02_Guild_Title": "빛의 진혼제 보상",
+        "Post_DE_Gludio_A02_Guild_Body": "창조의 빛 학회 소속 리즌 챈들러가 진혼에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_Guild_Master_Change_Announce_Sender": "{0}",
+        "Post_Guild_Master_Change_Announce_Title": "길드장 강제 위임 안내",
+        "Post_Guild_Master_Change_Announce_Body": "길드장 {0}님의 장기간 미접속으로 인해, 3일 뒤 길드장 선정 조건에 따라 정해진 길드원에게 위임될 예정입니다.",
+        "Post_Guild_Master_Channe_Complete_Sender": "{0}",
+        "Post_Guild_Master_Channe_Complete_Title": "길드장 강제 위임 완료",
+        "Post_Guild_Master_Channe_Complete_Body": "이전 길드장 {0}님의 장기간 미접속으로 {1}님이 새로운 길드장으로 위임 되었습니다.",
+        "Post_Guild_Master_Change_Cancel_Sender": "{0}",
+        "Post_Guild_Master_Change_Cancel_Title": "길드장 강제 위임 취소",
+        "Post_Guild_Master_Change_Cancel_Body": "길드장 {0}님의 접속으로, 길드장 위임이 취소되었습니다.",
+        "Post_Guild_Master_Change_Fail_Sender": "{0}",
+        "Post_Guild_Master_Change_Fail_Title": "길드장 강제 위임 실패",
+        "Post_Guild_Master_Change_Fail_Body": "활동 중인 길드원이 없어, 길드장 위임이 진행되지 않았습니다.",
+        "Post_Guild_Distribution_Expire_LIMITED_Sender": "시스템",
+        "Post_DE_L04_A04_001_Sender": "코이 가문",
+        "Post_DE_L04_A04_001_Title": "흑요석 확보 작전 보상",
+        "Post_DE_L04_A04_001_Body": "코이 가문에서 납품한 흑요석 파편에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A05_Guild_Sender": "로꼬",
+        "Post_DE_L04_A05_Guild_Title": "페이포르 수확 축제 보상",
+        "Post_DE_L04_A05_Guild_Body": "로꼬가 납품한 페이포르 꽃잎에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_Guild_Distribution_Expire_Participant_Sender": "시스템",
+        "Post_WeeklyReward_Sender": "시스템",
+        "Post_ChallengePartyDungeonRankingReward_Sender": "시스템",
+        "Post_ChallengePartyDungeonScoreReward_Sender": "시스템",
+        "Post_DE_L04_A01_001_Sender": "베네룩스 마법사",
+        "Post_DE_L04_A01_001_Title": "서리 폭풍 봉인 보상",
+        "Post_DE_L04_A01_001_Body": "베네룩스 마법사가 납품한 마력의 핵에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A04_Guild_Sender": "코이 가문",
+        "Post_DE_L04_A04_Guild_Title": "흑요석 확보 작전 보상",
+        "Post_DE_L04_A04_Guild_Body": "코이 가문에서 납품한 흑요석 파편에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A01_Guild_Sender": "베네룩스 마법사",
+        "Post_DE_L04_A01_Guild_Title": "서리 폭풍 봉인 보상",
+        "Post_DE_L04_A01_Guild_Body": "베네룩스 마법사가 납품한 마력의 핵에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A06_001_Peace_Sender": "연구소",
+        "Post_DE_L04_A06_001_Peace_Title": "최악을 막는 최선 보상",
+        "Post_DE_L04_A06_001_Peace_Body": "연구소에서 납품한 변종핵에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A06_001_Guild_Sender": "연구소",
+        "Post_DE_L04_A06_001_Guild_Title": "최악을 막는 최선 보상",
+        "Post_DE_L04_A06_001_Guild_Body": "연구소에서 납품한 변종핵에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A05_001_Sender": "로꼬",
+        "Post_DE_L04_A05_001_Title": "페이포르 수확 축제 보상",
+        "Post_DE_L04_A05_001_Body": "로꼬가 납품한 페이포르 꽃잎에 대한 노력 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A01_Peace_Sender": "베네룩스 마법사",
+        "Post_DE_L04_A01_Peace_Title": "서리 폭풍 봉인 보상",
+        "Post_DE_L04_A01_Peace_Body": "베네룩스 마법사가 납품한 마력의 핵에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A04_Coop_Sender": "코이 가문",
+        "Post_DE_L04_A04_Coop_Title": "흑요석 확보 작전 보상",
+        "Post_DE_L04_A04_Coop_Body": "코이 가문에서 납품한 흑요석 파편에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A02_Coop_Sender": "거목의 정령",
+        "Post_DE_L04_A02_Coop_Title": "거목의 천도제 보상",
+        "Post_DE_L04_A02_Coop_Body": "거목의 정령들이 납품한 엘프의 영혼에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A02_Peace_Sender": "거목의 정령",
+        "Post_DE_L04_A02_Peace_Title": "거목의 천도제 보상",
+        "Post_DE_L04_A02_Peace_Body": "거목의 정령들이 납품한 엘프의 영혼에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A02_Guild_Sender": "거목의 정령",
+        "Post_DE_L04_A02_Guild_Title": "거목의 천도제 보상",
+        "Post_DE_L04_A02_Guild_Body": "거목의 정령들이 납품한 엘프의 영혼에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_DE_L04_A03_Coop_Title": "신수를 치유하는 손길 보상",
+        "Post_DE_L04_A03_Coop_Body": "창조의 빛 학회에서 획득한 치유의 증표에 대한 보상을 보냈습니다. 우편 보상에는 경험치 보상이 포함되지 않습니다.",
+        "Post_Interserver_Siege_Reward_Body": "인터서버 공성전 개인 보상이 도착했습니다.",
+        "Post_GrowthMissionReward_Sender": "시스템",
+        "Post_GrowthMissionReward_Title": "지난 성장 일지 보상",
+        "Post_GrowthMissionReward_Body": "지난 성장 일지 보상을 보내드립니다.",
+        "Post_GrowthPassReward_Sender": "시스템",
+        "Post_GrowthPassReward_Title": "지난 성장 일지 {0}~{1} 패스 보상",
+        "Post_GrowthPassReward_Body": "지난 성장 일지 {0}~{1} 패스 보상을 보내드립니다.",
+        "Post_Codex_withWorldCanival_Sender": "{0}",
+        "Post_Codex_withWorldCanival_Title": "{0} 코덱스 보상",
+        "Post_Codex_withWorldCanival_Body": "종료 된 {0}코덱스 보상을 전달 드립니다.",
+        "Post_GM_Assistance_Reward_Sender": "운영자",
+        "Post_GM_Assistance_Reward_Title": "운영자 우편",
+        "Post_GM_Assistance_Reward_Body": "운영 지원 품목을 보내드립니다.",
+        "Post_GM_Mystic_Reward_Replace_Body": "기존 미스틱 키를 사용할 수 없게 됨에 따라 소지한 미스틱 키 하나당 미스틱 키 확률 상자를 1개 지급합니다.",
+        "Post_GM_Skill_Core_431_Replace_Title": "유니크 방어구/장신구의 장비 스킬 대체 물품 지급",
+        "Post_GM_Skill_Core_431_Replace_Body": "유니크 방어구/장신구에서 장비 스킬이 제거됨에 따라 이를 대체하는 유니크 스킬 코어 아이템을 지급합니다. 유니크 방어구 1개당 스킬 코어: 검은 날개의 방벽을 지급하며, 유니크 장신구 1개당 스킬 코어: 검은 날개의 권능을 지급합니다.",
+        "Post_GM_RubbingScroll_431_Replace_Title": "탁본지 대체 물품 지급",
+        "Post_GM_RubbingScroll_431_Replace_Body": "소지한 탁본지를 제거하고 대신 탁본지로 만들 수 있는 거래 가능 장비로 대체합니다.",
+        "Post_GM_Mystic_Reward_Replace_Title": "미스틱 키 대체품 지급",
+        "Post_GM_EQUIP_SYNC_431_2": "장비 강화 시스템 제거로 인해 장비 성장 연동 기능이 더이상 제공되지 않게 됨에 따라 보상을 지급해드립니다.\r\n\r\n모든 모험가 분들께 솔리시움의 축복 (12시간) 1개를 지급해 드리며, 기존에 개방하신 장비 성장 연동 슬롯 수량에 따라 슬롯당 추가 보상이 함께 지급되었습니다.\r\n\r\n앞으로도 더 나은 플레이 환경을 제공해 드릴 수 있도록 노력하겠습니다.\r\n\r\n감사합니다.",
+        "Post_GM_EQUIP_SYNC_431_1": "장비 성장 연동 보상",
+        "Post_GM_Unique_Enchant_431_Body": "장비 강화 시스템 제거로 인해 유니크 장비의 강화 단계가 더 이상 유지되지 않게 됨에 따라 보상을 지급해드립니다.\r\n기존에 강화하신 유니크 장비의 강화도에 비례하여 혼돈의 결정을 지급해 드리며, 해당 아이템은 유니크 장비의 스탯 전환에 사용할 수 있습니다.\r\n앞으로도 더 나은 플레이 환경을 제공해 드릴 수 있도록 노력하겠습니다.\r\n감사합니다.",
+        "Post_GM_Unique_Enchant_431_Title": "유니크 장비 강화 아이템 보상",
+        "Post_GM_PurchaseHouse_431_Body": "주택 및 가구 시스템 개편으로 인해 일부 아이템이 더 이상 사용되지 않게 됨에 따라 아이템 교체 및 보상을 지급해드립니다.\r\n\r\n보유 중인 라슬란 주택 구매권과 스톤가드 주택 구매권은 모두 신규 주택 구매권으로 교체됩니다.\r\n보유 수량에 따라 동일한 수량의 주택 구매권이 지급되며, 기존 아이템은 삭제됩니다.\r\n\r\n또한, 가구 이용권은 더 이상 사용되지 않게 되어 삭제 처리되며, 보유 중인 가구 이용권 1개당 생활 주화 1개를 지급해드립니다.\r\n\r\n앞으로도 더 나은 플레이 환경을 제공해 드릴 수 있도록 노력하겠습니다.\r\n\r\n감사합니다.",
+        "Post_GM_PurchaseHouse_431_Title": "개인 주택 개편 보상",
+        "Post_GM_BlessPoint_431_Title": "특성 개편 보상",
+        "Post_GM_BlessPoint_431_Body": "특성 강화의 재료로 추출물이 아닌 특성 강화석을 이용하도록 시스템이 개편됨에 따라\r\n보유하고 있던 특성 추출물 및 축복 포인트에 따른 보상을 지급해드립니다.\r\n \r\n앞으로도 더 나은 플레이 환경을 제공해 드릴 수 있도록 노력하겠습니다.\r\n\r\n감사합니다."
+      },
+      "KeysToMetaData": {
+        "Post_GM_RubbingScroll_431_Replace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GM_RubbingScroll_431_Replace_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Skill_Core_431_Replace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Skill_Core_431_Replace_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Mystic_Reward_Replace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Assistance_Reward_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Assistance_Reward_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Assistance_Reward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Codex_withWorldCanival_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Codex_withWorldCanival_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Codex_withWorldCanival_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthPassReward_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthPassReward_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthPassReward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthMissionReward_Body": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthMissionReward_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GrowthMissionReward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Interserver_Siege_Reward_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A03_Coop_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A03_Coop_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Peace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Peace_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Peace_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Coop_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Coop_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A02_Coop_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Coop_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Coop_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Coop_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Peace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Peace_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Peace_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Peace_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Peace_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Peace_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A01_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_ChallengePartyDungeonScoreReward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_ChallengePartyDungeonRankingReward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_WeeklyReward_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Expire_Participant_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A05_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A04_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Expire_LIMITED_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Fail_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Fail_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Fail_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Cancel_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Cancel_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Cancel_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Channe_Complete_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Channe_Complete_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Channe_Complete_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Announce_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Announce_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Master_Change_Announce_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A04_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A04_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_Guild_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_Guild_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_Guild_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_L04_A06_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A06_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A02_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Refund_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Refund_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Refund_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Expire_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Expire_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Profit_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Profit_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Profit_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Item_Body": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Item_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Guild_Distribution_Item_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A11_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A08_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A08_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A08_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A07_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A05_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A04_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A04_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Gludio_A01_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A07_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A05_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A03_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A09_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_DE_Windawood_A02_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_Siege_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_Siege_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Reward_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Reward_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Reward_Muiti_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_GM_Reward_Muiti_001_Sender": {
+          "MetaInfo": ""
+        },
+        "Post_LevelUp_Reward_001_Body": {
+          "MetaInfo": ""
+        },
+        "Post_LevelUp_Reward_001_Title": {
+          "MetaInfo": ""
+        },
+        "Post_LevelUp_Reward_001_Sender": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

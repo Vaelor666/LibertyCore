@@ -1,0 +1,153 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLTablePcScanSkill",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLTablePcScanSkill",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLInfoPcScanSkill'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Skill_Archaeologist_Mining": {
+        "ScanFoSubTypes": [
+          "EFoSubType::PointableFO"
+        ],
+        "TargetAbnormalContentsGroup": {
+          "RowName": "CG_Event_MysteryObject"
+        },
+        "ScanMinDistance": 200.0,
+        "ScanMinDownDistance": -1.0,
+        "ScanMaxUpDistance": -1.0,
+        "ScanNearArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Near.AT_FX_PC_MysticIndicator_Near",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1500.0,
+          "MaxCountLimit": -1
+        },
+        "ScanMidArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Mid.AT_FX_PC_MysticIndicator_Mid",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1000.0,
+          "MaxCountLimit": -1
+        },
+        "ScanFarArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Far.AT_FX_PC_MysticIndicator_Far",
+            "SubPathString": ""
+          },
+          "MaxDistance": 3000.0,
+          "MaxCountLimit": -1
+        }
+      },
+      "Skill_Field_Item_Mining_Detection": {
+        "ScanFoSubTypes": [
+          "EFoSubType::PointableFO"
+        ],
+        "TargetAbnormalContentsGroup": {
+          "RowName": "CG_Field_Item_MysteryObject"
+        },
+        "ScanMinDistance": 200.0,
+        "ScanMinDownDistance": 1500.0,
+        "ScanMaxUpDistance": 1500.0,
+        "ScanNearArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/FieldItem/Support/AT_FX_PC_Detection_Near.AT_FX_PC_Detection_Near",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1500.0,
+          "MaxCountLimit": -1
+        },
+        "ScanMidArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/FieldItem/Support/AT_FX_PC_Detection_Mid.AT_FX_PC_Detection_Mid",
+            "SubPathString": ""
+          },
+          "MaxDistance": 3000.0,
+          "MaxCountLimit": -1
+        },
+        "ScanFarArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/FieldItem/Support/AT_FX_PC_Detection_Far.AT_FX_PC_Detection_Far",
+            "SubPathString": ""
+          },
+          "MaxDistance": 8000.0,
+          "MaxCountLimit": -1
+        }
+      },
+      "Skill_Archaeologist_Mining_0": {
+        "ScanFoSubTypes": [],
+        "TargetAbnormalContentsGroup": {
+          "RowName": "CG_Xmas_IcePlate"
+        },
+        "ScanMinDistance": 300.0,
+        "ScanMinDownDistance": -1.0,
+        "ScanMaxUpDistance": -1.0,
+        "ScanNearArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Near.AT_FX_PC_MysticIndicator_Near",
+            "SubPathString": ""
+          },
+          "MaxDistance": 500.0,
+          "MaxCountLimit": -1
+        },
+        "ScanMidArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Mid.AT_FX_PC_MysticIndicator_Mid",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1000.0,
+          "MaxCountLimit": -1
+        },
+        "ScanFarArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Far.AT_FX_PC_MysticIndicator_Far",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1500.0,
+          "MaxCountLimit": -1
+        }
+      },
+      "Skill_Archaeologist_SetBomb": {
+        "ScanFoSubTypes": [],
+        "TargetAbnormalContentsGroup": {
+          "RowName": "None"
+        },
+        "ScanMinDistance": 300.0,
+        "ScanMinDownDistance": -1.0,
+        "ScanMaxUpDistance": -1.0,
+        "ScanNearArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Near.AT_FX_PC_MysticIndicator_Near",
+            "SubPathString": ""
+          },
+          "MaxDistance": 500.0,
+          "MaxCountLimit": -1
+        },
+        "ScanMidArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Mid.AT_FX_PC_MysticIndicator_Mid",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1000.0,
+          "MaxCountLimit": -1
+        },
+        "ScanFarArea": {
+          "SkillAT": {
+            "AssetPathName": "/Game/ActionTree/PC/Common/AT_FX_PC_MysticIndicator_Far.AT_FX_PC_MysticIndicator_Far",
+            "SubPathString": ""
+          },
+          "MaxDistance": 1500.0,
+          "MaxCountLimit": -1
+        }
+      }
+    }
+  }
+]

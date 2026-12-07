@@ -1,0 +1,1428 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDialogue_L10_SE_01",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDialogue_L10_SE_01",
+    "StringTable": {
+      "TableNamespace": "TLStringDialogue_L10_SE_01",
+      "KeysToEntries": {
+        "D_L10_Codex_Side_Test_DialogueStr": "테이블 생성 데이터",
+        "D_L10_Codex_SE_011_Vineyard_00_Robert_001_DialogueStr": "당신 혹시, 시간 좀 있습니까? 부탁할 것이 있습니다.",
+        "D_L10_Codex_SE_011_Vineyard_00_Robert_002_DialogueStr": "직접 만나서 이야기하는 게 좋을 것 같으니, 가능하면 이쪽으로 와주면 좋겠습니다. ^<c=@MK_D_Place>비엔타에 있는 분수^</c> 옆에서 기다리고 있겠습니다. - ^<c=@MK_D_Dialogue>로버트^</c> -",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_001_SPK_DialogueStr": "빨리 좀 오면 좋을텐데....",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_002_DialogueStr": "아, 와줬군요! 고마워요. 뜬금없지만 당신 혹시, ^<c=@Codex_SPINOFF>리베르타 상단^</c>에 대해 들어본 적이 있습니까?",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_002_PC_DialogueStr": "없다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_004_DialogueStr": "그렇군요! 아, 이걸 어쩐다.... 사실 리베르타 상단은 이 비엔타 마을의 특산품을 만들어내고 판매하는 가장 큰 상단입니다. 당신, 저 아래쪽 ^<c=@MK_D_Dialogue>포도밭^</c>은 본 적 있죠?",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_004_PC_DialogueStr": "무슨 말인지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_006_DialogueStr": "그래요! 바로 거기에서 재배하는 포도들이 비엔타의 주력 농산물이예요. 리베르타 상단은 그 포도를 수확해서 온갖 걸 만들어 팝니다. 포도잼, 건포도, 포도주, 포도 주스....",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_007_DialogueStr": "그런데 갑자기 그 상단에서, 당분간 ^<c=@MK_D_Dialogue>거래 사절^</c>이라면서 문을 걸어 잠궜다는군요. 내가 아는 사람들이 물건을 못사게 됐다며 난리가 나서는, 무슨 일인지 알아봐 달라고 쫓아왔지 뭡니까.",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_007_PC_DialogueStr": "어떻게 하면 되는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_009_DialogueStr": "아, 역시 말이 통하는 친구라니까! 리베르타 상단은 이 지역 경제를 책임지는 아주 큰 손이예요. 혹시라도 이대로 계속 문을 닫는다면 스톤가드 전체에 타격이 클 겁니다.",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_010_DialogueStr": "무슨 일이 생긴 건지 꼭 알아봐 줘요. 해결까지 해줄 수 있으면 더 좋구요! 잘 좀 부탁할게요!",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_011_SPK_DialogueStr": "하아, 이대론 진짜 망할 거야! 어떻게든 처리해야 하는데...",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_012_DialogueStr": "무슨 일이신가요? 보시다시피 지금은 좀 바빠서요. ",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_012_PC_DialogueStr": "상단에 무슨 문제가 생겼는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_014_DialogueStr": "문제요? 아, 아무 문제 없습니다! 지금 당장은 손님을 받을 수 없지만, 그... 금방 해결될 겁니다! 예! 돌아가서 아무 문제 없다고 사람들에게 알려주십쇼!",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_014_PC_DialogueStr": "저항군이라고 하며 다빈치의 증표를 보여준다",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_016_DialogueStr": "저항군이라고요? 게다가 그 증표는... 아이고, 제발 저희 좀 도와주십쇼. 사실은 지금 난리가 났습니다. ",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_016_PC_DialogueStr": "무슨 문제가 생긴 건지 다시 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_018_DialogueStr": "저희 상단은 비엔타의 포도를 수확해서 여러가지 상품을 만들어낸단 말입니다. 그런데 며칠 전부터 만들어내는 상품들이 전부 ^<c=@Codex_SPINOFF>구정물 같은 맛이 나는 쓰레기^</c>가 되어버렸습니다!",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_019_DialogueStr": "아무래도 물이 뭔가 잘못된 것 같은데... 정확히 뭐가 문제인지 알아낼 수가 없어 발만 동동 구르고 있었습니다. 이게 소문이 났다간 우리 상단은 완전히 망할 겁니다!",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_019_PC_DialogueStr": "물은 어디서 가져오는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_021_DialogueStr": "그건 이 뒤쪽의 ^<c=@MK_D_Place>정화 시설^</c>에서 가져옵니다. 물 문제 때문에 상단주님도 요 며칠 계속 저 안에 계십니다. 혹시 들어가서 만나보시겠습니까? 지금 도움이 아주 절실합니다.",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_022_DialogueStr": "상단주님은 뒤쪽에 있는 ^<c=@MK_D_Place>정화 시설^</c> 안에 계십니다. 꼭 만나봐 주십시오.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_023_SPK_DialogueStr": "물 때문에 그 많은 걸 다 버려야 하다니. ",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_024_DialogueStr": "지금 좀 바쁜데, 무슨 일이시오?",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_024_PC_DialogueStr": "물 문제에 대해 돕고 싶다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_026_DialogueStr": "^<c=@Codex_SPINOFF>물 문제^</c>? 어흠, 어흠! 그... 당신 뭘 알고 온 거요?",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_026_PC_DialogueStr": "로버트와 상단원에게 들은 이야기를 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_028_DialogueStr": "아아, 그랬군! 하... 그 말이 맞소. 해수를 담수로 정화해 주는 이곳 ^<c=@Codex_SPINOFF>시설^</c>에 문제가 생겼다오. 포도 밭에 주는 물도, 생산품을 만들 때 쓰는 물도 전부 여기서 나오지. ",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_029_DialogueStr": "사막 지대에서 포도를 재배할 수 있는 것도 다 ^<c=@MK_D_Dialogue>이 장치^</c> 덕분이라오. 그런데 이 장치는 만들어진지 벌써 이백년이 넘었고, 이걸 만든 사람들은 그 당시의 마법사들이라오.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_030_DialogueStr": "지금 이 마을엔 장치를 어떻게 고쳐야 하는지 아는 사람이 하나도 없다는 뜻이지! 그래서 남몰래 마법사를 초빙하려고 조용히 의뢰를 내놨는데... 소식이 없구려.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_030_PC_DialogueStr": "왜 조용히 처리하려 하는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_032_DialogueStr": "이게 소문이 나면 우리 상단의 평판이 땅에 떨어질 거요! 소문 한 번 잘못 나면 잘나가던 상단도 순식간에 망할 수 있는게 이 바닥이라오. 게다가 마을 사람들도 불안해지겠지.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_033_DialogueStr": "그러기 전에 빨리 고치는 게 상책이오. 혹시 도와줄 수 있다면, 이 옆의 여과기를 한번 살펴봐주지 않겠소? 더 고장날까봐 건드리지 못하고 있는데, 당신이라면 또 혹시 모르니.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_034_DialogueStr": "옆에 있는 정화 ^<c=@Codex_SPINOFF>여과기^</c>를 살펴보고, 뭔가 알아내면 말해주시오.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_035_DialogueStr": "뭐? 안에 ^<c=@Codex_SPINOFF>아미토이^</c>가 들어가 있었다고?",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_035_PC_DialogueStr": "끼어 있던 상황을 설명한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_037_DialogueStr": "고장 난 게 이 녀석 때문이었나? 하지만 그랬다면 꺼냈을 때 해결이 됬겠지. 아직도 정화 장치는 먹통이고... 정신을 잃었으니 뭘 물어볼 수도 없고 큰일이구려.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_037_PC_DialogueStr": "한번 깨워보겠다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_039_DialogueStr": "그럴 수 있소? 그럼, 좀 깨워서 데려와 주겠소? 정말 중요한 일이니 꼭 좀 부탁하오.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_039_PC_DialogueStr": "알겠다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_041_DialogueStr": "그럼 기다리겠소.",
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_042_DialogueStr": "그걸 깨워서 데리고 와주시오.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_001_SPK_DialogueStr": "어떤 아미토이를 만나려나?",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_DialogueStr": "우와, ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님. 오랜만이에요. 잘 지내셨나요?\n",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_PC_DialogueStr": "부탁할 것이 있어 왔다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_DialogueStr": "음... 어디보자 아하! 이 아이는 물을 좀 많이 먹은 것 같네요. 잠시만 기다려보세요.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_005_DialogueStr": "자, 다 됐다.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_006_DialogueStr": "그럼 다음에 또 봬요~!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_007_SPK_DialogueStr": "켈록, 퉤퉤퉤. 윽... 정말 짜다핀!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_008_DialogueStr": "아, 날 구해준 친구냐핀? 고맙다핀!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_008_PC_DialogueStr": "괜찮은지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_010_DialogueStr": "응, 이제 말짱하다핀!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_010_PC_DialogueStr": "어쩌다 그곳에 들어갔는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_012_DialogueStr": "정화 장치가 ^<c=@Codex_SPINOFF>고장^</c> 났길래, 실력 발휘 좀 해보려고 했다핀! 그런데 그만... 안에 갇히고 말았다핀!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_013_DialogueStr": "절대로 똑같은 실수 안 한다핀! 다시 가서 고칠 거다핀!",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_013_PC_DialogueStr": "고칠 줄 아냐고 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_015_DialogueStr": "물론이다핀! 내가 수리하지 못하는 장치는 없다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_001_SPK_DialogueStr": "어휴, 포도밭은 어쩌나....",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_002_DialogueStr": "녀석은 깨웠소?",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_002_PC_DialogueStr": "재봉사 노언을 찾아가서 있었던 일을 말한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_004_DialogueStr": "정말이오? 수리하려 했다니, 무슨 아미토이가.... 휴, 알겠소. 고장난 게 그 아미토이 탓도 아니라니 뭐라 야단치기도 그렇군. 다음부턴 함부로 들어가지 말라고 좀 타일러 주시오. ",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_005_DialogueStr": "다행히도 그 사이에 ^<c=@Codex_SPINOFF>정화 장치^</c>를 고쳐줄 마법사가 ^<c=@MK_D_Place>정화의 탑^</c>에서 오셨다오.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_005_PC_DialogueStr": "잘됐다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_007_DialogueStr": "그렇소. 그런데 아까 슬쩍 보니 ^<c=@MK_D_Dialogue>'혼자서는 마법이...'^</c> 어쩌고 하면서 고민하는 것 같던데, 괜찮은지 모르겠구려. 당신은 마법에 대해 좀 아시오?",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_007_PC_DialogueStr": "알긴 안다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_009_DialogueStr": "그럼 이야기라도 한번 나눠봐 주시오. 도와줄 수 있다면, 도와주면 더 좋고. 내가 어떻게든 보답할 테니 말이오.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_010_SPK_DialogueStr": "에휴, 이걸 어쩌지....",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_DialogueStr": "아, 안녕하세요. ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님. 저는 정화의 탑에서 파견 나온 ^<c=@MK_D_Dialogue>수리^</c>라고 해요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_PC_DialogueStr": "무슨 문제가 있는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_013_DialogueStr": "^<c=@MK_D_Place>스톤가드^</c>에서도 한번 의뢰를 해보고 싶었는데, 때마침 이 장치 수리 의뢰를 봤어요. 기쁜 마음으로 수락하고 바로 달려왔죠. 그런데... 혼자서는 고칠 수가 없네요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_PC_PC_DialogueStr": "어떤 이유인지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_DialogueStr": "그게... 이 장치는 제가 태어나기도 훨씬 전에 만들어진 거라서요. ^<c=@MK_D_Dialogue>축소 마법^</c>을 통해 안으로 직접 들어가서만 고칠 수 있어요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_016_DialogueStr": "축소 마법이야 제가 쓸 수 있는데, 안에 들어가서 고치려고 해도 ^<c=@MK_D_Dialogue>2인 1조^</c>로 들어가서 수리해야 하는 부분도 있다고 해서요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_DialogueStr": "같이 들어가 도와주겠다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_018_DialogueStr": "정말이신가요? 아, 말씀만이라도 감사합니다. 그렇긴 한데... 요. ",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_PC_DialogueStr": "또 무슨 문제가 있는지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_020_DialogueStr": "저 스스로에겐 축소 마법을 사용할 수가 없거든요. ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님께서 도와주셔도 둘이서 들어가야 하니... ^<c=@Codex_SPINOFF>한 명 더^</c> 필요하네요. 꼭 하고 싶었는데... 이만 포기해야 할까 봐요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_PC_PC_DialogueStr": "같이 갈 아미토이가 있다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022_DialogueStr": "아미토이하고요? 아하, 그럼 할 수 있겠네요! 다행이에요! 아참, 정화 장치 안에 들어가 주시면 ^<c=@Codex_SPINOFF>주의하실 것^</c>이 있어요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022_PC_DialogueStr": "그게 무엇인지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_024_DialogueStr": "이 축소 마법은 물에 닿으면 풀리고 말거든요. 저 정화 장치 안에서 몸이 커져 버리면 위험해요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_025_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님이 다치실 수도 있고 오래된 장치라 내부에 충격을 받으면 크게 망가질 수도 있어서요. 그러니 ^<c=@Codex_SPINOFF>물에 닿지 않게^</c> 꼭 조심하세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_026_DialogueStr": "그럼 준비하겠습니다. ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님! 아미토이와 함께 ^<c=@Codex_SPINOFF>마법진 위^</c>로 올라가 주세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027_DialogueStr": "어, ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님! 오랜만이네요. 이런 우연이 있다니....",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027_PC_DialogueStr": "인사하며 여긴 어쩐 일인지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_029_DialogueStr": "마법진을 찾아서 이동해주세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_030_DialogueStr": "마법진을 활성화해 주세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_031_DialogueStr": "둘이서 함께 해주셔야 합니다!",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_032_DialogueStr": "서둘러주세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_033_DialogueStr": "어서 나오세요.",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_034_DialogueStr": "맞아요. 바로 그거예요!",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_035_DialogueStr": "잘하고 계세요!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_036_DialogueStr": "좋소! 아주 잘하고 있소.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_037_DialogueStr": "둘의 호흡이 아주 좋구려!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_038_DialogueStr": "우리 상단의 미래가 달려 있소!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_039_DialogueStr": "포기하지 말고! 힘내시오!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_040_DialogueStr": "이번에는 꼭 고칠 거라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_041_DialogueStr": "고인 물방울을 조심해라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_042_DialogueStr": "자, 이제 출발하자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_043_DialogueStr": "^<c=@Codex_SPINOFF>물방울^</c>이 떨어진다핀! 조심하라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_044_DialogueStr": "물이 어디에서 떨어지나 살펴야 한다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_045_DialogueStr": "위로 넘어가야 하는데, 너무 높다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_046_DialogueStr": "내 가방에 ^<c=@Codex_SPINOFF>걸쇠^</c>를 걸 수 있다핀! ",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_047_DialogueStr": "적당한 위치를 지정해주면, 내가 버텨주겠다핀! ",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_048_DialogueStr": "자, ^<c=@Codex_SPINOFF>걸쇠^</c>를 걸어봐라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_049_DialogueStr": "잘했다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_050_DialogueStr": "다시 해보자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_051_DialogueStr": "자, 이번에도 ^<c=@Codex_SPINOFF>걸쇠^</c>를 타고 올라가라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_052_DialogueStr": "아주 잘했다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_053_DialogueStr": "나도 데려가라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_054_DialogueStr": "오, 밖에서 우릴 보고 있다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_055_DialogueStr": "아래로 내려가야 한다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_056_DialogueStr": "저게 ^<c=@Codex_SPINOFF>마법진^</c>인가 보다핀! 활성화해 봐라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_057_DialogueStr": "마법진이 움직인다핀! 타고 올라가자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_058_DialogueStr": "수리가 필요한 부분은 ^<c=@Codex_SPINOFF>위^</c>다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_059_DialogueStr": "정화 장치가 작동한다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_060_DialogueStr": "이쪽으로 와라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_061_DialogueStr": "수면이 높아져서 아래는 위험하다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_062_DialogueStr": "이제 나가자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_063_DialogueStr": "^<c=@Codex_SPINOFF>아직^</c> 마법진이 ^<c=@Codex_SPINOFF>불안정^</c>하다핀! 사라질 것 같다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_064_DialogueStr": "실패했다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_065_DialogueStr": "물은 위험하다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_066_DialogueStr": "큰일날 뻔했다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_067_DialogueStr": "아까처럼 ^<c=@Codex_SPINOFF>걸쇠^</c>를 걸고 올라와라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_068_DialogueStr": "물을 조심해라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_069_DialogueStr": "이쪽이다핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_070_DialogueStr": "다시 올라가자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_071_DialogueStr": "괜찮다핀! 다시 가보자핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_072_DialogueStr": "정말 수고하셨어요. ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님과 아미토이 덕분에 고칠 수 있었네요!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_073_DialogueStr": "정말 다 고쳤소?",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_073_PC_DialogueStr": "그렇다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_075_DialogueStr": "정말 고맙소. 이제 정화 시설이 잘 작동하겠구려. 덕분에 제대로 된 상품들을 다시 만들 수 있겠군.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_076_DialogueStr": "당신이 아니었다면 우리 상단이 어떻게 됐을지... 포도를 키워서 먹고 살아야 하는 농부들까지 포함해서 마을 전체가 난리가 났을 거요! ",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_076_PC_DialogueStr": "도움이 될 수 있어 다행이라고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_078_DialogueStr": "비엔타의 구세주나 마찬가지인데 겸손하기까지 하군. 혹시 뭔가 필요한 게 생기거든 언제든지 와서 말하시오! 최고의 VIP로 대접할 테니까. 다시 한 번 고맙소!",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_078_PC_DialogueStr": "맞다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_080_DialogueStr": "역시 그랬구려! 당신의 활약은 익히 들어왔다오. 게다가 이렇게 우리까지 도와줬으니....",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_081_DialogueStr": "좋소! 우리 비엔타 포도주의 구세주가 하는 부탁이니, 내가 개인적으로 보관하고 있던 ^<c=@Codex_SPINOFF>최고급 포도주^</c>를 보내주도록 하겠소.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_080_PC_DialogueStr": "고맙다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_083_DialogueStr": "천만이오. 내가 더 고맙소. 나중에 또 필요한 게 있으면 언제든 말해주시오.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_084_DialogueStr": "포도주는 내가 로버트에게 전달해 두겠소.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_085_DialogueStr": "정말 고맙소. 당신이 비엔타 포도주의 명맥을 지켜준 것이오.",
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_011_SPK_Speaker": "리노",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_000_DialogueStr": "^<c=@MK_UI_Siege_Enemy>거미^</c>도 질색! ^<c=@MK_UI_Siege_Enemy>쥐^</c>도 질색! ^<c=@Codex_SPINOFF>이사^</c>를 가야 하는데 큰일이라네!",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_001_DialogueStr": "어 ^<c=@MK_D_Dialogue>{gva_PcName}^</c>! 오랜만이야! 혹시 지금 시간 좀 있어? 내가 ^<c=@Codex_SPINOFF>이사^</c>를 좀 가야하는데 말이야. 문제가 좀 있어서...",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_002_PC_DialogueStr": "무슨 일인지 묻는다",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_002_DialogueStr": "아, 그게... 나는 ^<c=@Codex_SPINOFF>헨슨^</c> 대장님이 분명 ^<c=@MK_D_Place>라슬란^</c>에 오래 머무를 것처럼 그러시길래 저항군에게 제공되는 ^<c=@Codex_SPINOFF>조그만 집^</c>에 짐을 다 일단 가져다 놨었단 말이지!",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_003_DialogueStr": "그런데, 이게 상황을 보아하니 라슬란 뿐만 아니라 너무 여기 저기 임무를 받으신단 말이야. 현역때보다 더 한 거 같아.",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_004_DialogueStr": "그래서 어차피 순간이동석도 있겠다, 내 ^<c=@Codex_SPINOFF>취향에 맞는 동네^</c>에서 살고 싶어지더란 말이지. 그래서 ^<c=@MK_D_Place>비엔타 마을^</c>로 ^<c=@Codex_SPINOFF>이사^</c>를 가려고 해.",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_005_PC_DialogueStr": "문제가 있는지 묻는다",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_005_DialogueStr": "이게 이삿짐까지 다 싸 놓긴 했는데 말이지. 짐을 가지고 나오려고 딱 봤는데 집에 ^<c=@MK_UI_Siege_Enemy>쥐^</c>가 막 나오지 뭐야. 이게 짐만 가져다놓고 허구한날 작전나가고 야전에서 자고 하다보니 그런 것 같아.",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_006_DialogueStr": "내가 고블린, 거미, 오크 뭐 이런 애들이랑은 싸워도 ^<c=@MK_UI_Siege_Enemy>쥐^</c>는 정말 질색이라. 네가 쥐 좀 어떻게 잡아 줄 수 없을까? 사람 한 번 살리는 셈 치고말야. 응?",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_007_PC_DialogueStr": "한숨을 쉬며, 알겠다고 한다",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_007_DialogueStr": "정말이지? 고마워 고마워!! 그럼 부탁 할게. ^<c=@Codex_SPINOFF>우리 집^</c>은 이쪽을 통해서 갈 수 있어.",
+        "D_L10_SE_HomeSweetHome_JiJay_C00_008_DialogueStr": "이야호! 드디어 ^<c=@Codex_SPINOFF>이사^</c> 갈 수 있겠어!",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_000_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c>! 큰 소리가 들리던데 해결했어?",
+        "D_L10_SE_HomeSweetHome_Elia_C01_000_DialogueStr": "어머~ 정말 깨끗해졌네~",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_001_DialogueStr": "이야 역시 ^<c=@MK_D_Dialogue>{gva_PcName}^</c>! 완전 깔끔하게 다 처리해 줬구나!",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_002_PC_DialogueStr": "함께 온 사람에 대해 묻는다",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_002_DialogueStr": "아 이분. 이분은 ^<c=@Codex_SPINOFF>엘리아^</c>라고 이곳 ^<c=@Codex_SPINOFF>캐슬러 마을^</c>에 있는 ^<c=@Codex_SPINOFF>주택 조합^</c>에서 일하시는 분이야.",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_003_DialogueStr": "사실 저항군이라고 ^<c=@Codex_SPINOFF>제공받은 집^</c>이라, 집을 깨끗이 치워 놔야 이사 갈 수 있게 해주겠다고 해서 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 너한테 급하게 부탁한 거였거든. ",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_004_DialogueStr": "너도 슬슬 ^<c=@Codex_SPINOFF>집^</c> 알아볼 거면, 이분 괜찮으니까 한번 물어봐. ",
+        "D_L10_SE_HomeSweetHome_JiJay_C01_005_DialogueStr": "아이고 드디어 이사한다!",
+        "D_L10_SE_HomeSweetHome_Elia_C01_001_DialogueStr": "와~ 와~ 정말 깨끗하게 치우셨다~",
+        "D_L10_SE_HomeSweetHome_Elia_C01_002_DialogueStr": "안녕하세요~ 안녕하세요~ 당신! 지저분한 이 방을 치워주신 분이죠? 정말 고마워요~ 저는 ^<c=@Codex_SPINOFF>솔리시움 주택 조합 캐슬러 마을 지부^</c>의 ^<c=@Codex_SPINOFF>엘리아^</c> 라고 해요.",
+        "D_L10_SE_HomeSweetHome_Elia_C01_003_PC_DialogueStr": "인사하며, 자기 소개를 한다",
+        "D_L10_SE_HomeSweetHome_Elia_C01_003_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님! ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님이시구나! 지제이가 갑자기 이사를 간다길래, 이 방에 바로 다음 입주자를 받았거든요. 그런데 집을 오래 비워둬서 그런지 쥐도 나오고 그래서 어쩌나 걱정이었는데, 너무 깨끗하게 잘 처리해 주셔서 너무 감사해요~",
+        "D_L10_SE_HomeSweetHome_Elia_C01_004_PC_DialogueStr": "여긴 어떤 곳인지 묻는다",
+        "D_L10_SE_HomeSweetHome_Elia_C01_004_DialogueStr": "어? 혹시 모르시나요? 이곳 캐슬러 마을과 비엔타 마을에는 주민들에게 저렴하게 제공되는 집들이 꽤 있어요. 케시온님의 왕령으로 나라를 위해 아키움과 싸워주신 저항군 분들께는 더 저렴한 가격에 제공중이죠.",
+        "D_L10_SE_HomeSweetHome_Elia_C01_005_DialogueStr": "음~ 음~ 일단 모두에게 다 좋은 집을 저렴하게 드리고 싶지만, 정해진 자원에서 분배를 하다보니 다 좋은 집을 드릴 수는 없네요. ",
+        "D_L10_SE_HomeSweetHome_Elia_C01_006_DialogueStr": "조금, 아주 조금 비좁기는 하지만 이런 ^<c=@Codex_SPINOFF>지하실^</c>은 ^<c=@Codex_SPINOFF>무료^</c>로 제공되고 있어요. 이 공간이 충분하다고 하시는 분들도 계시기는 하지만 저희 주택 조합에서는 집을 잘 꾸미고 관리를 꾸준히 하시는 분들을 더 넓고 좋은 집으로 안내해 드리는 일을 하고 있답니다. ",
+        "D_L10_SE_HomeSweetHome_Elia_C01_007_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님이라고 하셨죠? 당신도 이제 슬슬 ^<c=@Codex_SPINOFF>본인만의 안식처^</c>를 가지시는게 어떠신가요? ",
+        "D_L10_SE_HomeSweetHome_Elia_C01_008_DialogueStr": "고되고 고된 전투 후에 ^<c=@Codex_SPINOFF>내 집에서만 누릴 수 있는 편안함! 안락함! 행복감!^</c> 이 모든 걸 누리시는 방법! 바로 바로 이 아늑한 캐슬러 마을에 본인만의 집을 갖는 거라구요.",
+        "D_L10_SE_HomeSweetHome_Elia_C01_009_PC_DialogueStr": "당황하며 한발 물러선다",
+        "D_L10_SE_HomeSweetHome_Elia_C01_009_DialogueStr": "자자, 자자, 무서워하시거나 그러지 마시고, 여기 ^<c=@Codex_SPINOFF>명함^</c>을 하나 두고 갈게요. 생각있으면 언제든지 찾아오시라구요~ 그럼 저는 집보러 온다는 사람이 있어서 이만 실례할께요!",
+        "D_L10_SE_HomeSweetHome_Elia_C01_010_DialogueStr": "꼭, 꼭, 오세요!",
+        "D_L10_SE_HomeSweetHome_Elia_C02_000_DialogueStr": "그럼 저는 ^<c=@Codex_SPINOFF>비엔타 마을^</c>로 가있을게요. 천천히 구경하고 오세요.",
+        "D_L10_SE_HomeSweetHome_Elia_C02_001_DialogueStr": "언니, 언니는 빨리가. ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님 저희 ^<c=@Codex_SPINOFF>사무실^</c>부터 한번 둘러보시겠어요?",
+        "D_L10_SE_HomeSweetHome_Elia_C02_002_DialogueStr": "다 둘러보셨어요? 다 둘러보셨으면 저희 ^<c=@Codex_SPINOFF>캐슬러 마을 주택^</c> 구경하러 가요~",
+        "D_L10_SE_HomeSweetHome_Elia_C03_000_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님! ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님!",
+        "D_L10_SE_HomeSweetHome_Elia_C03_001_DialogueStr": "오셨어요? 오셨어요? 바로 이 ^<c=@Codex_SPINOFF>집^</c>이에요. ^<c=@Codex_SPINOFF>남매^</c>가 살고 계시는데, 집 주인분들께는 양해를 구해놓았으니, 걱정마시고 들어가세요.",
+        "D_L10_SE_HomeSweetHome_Elia_C03_002_DialogueStr": "자, 자 이곳입니다~ 한번 구경해보세요~",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_000_DialogueStr": "^<c=@Codex_SPINOFF>소피아^</c>는 훈련에 열중했는지 누가 왔는지도 모르는 것 같다.",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_000_DialogueStr": "어? ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님?",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_001_DialogueStr": "저희 집 구경하러 오신다는 분이 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님 이셨군요~ 이럴 줄 알았으면 좀 더 깨끗하게 치워두는 건데.",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_002_PC_DialogueStr": "이미 깨끗하고 멋지다고 한다",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_002_DialogueStr": "별 말씀을요~ 누나랑 제가 집에 거의 없어서 최대한 깨끗하게 유지한다고 하는데 쉽진 않네요.",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_003_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님도 ^<c=@Codex_SPINOFF>캐슬러 마을^</c>에 집을 구하시려구요?",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_004_PC_DialogueStr": "아직 잘 모르겠다고 한다",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_004_DialogueStr": "저희도 꽤 고민을 많이 하다가 캐슬러 마을로 정했는데요. 이 곳은 날씨도 너무 좋고 항구도 멋지고, 무엇보다 저항군이 창설된 곳이니까요. ",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_005_DialogueStr": "아 참, 오신 김에 ^<c=@Codex_SPINOFF>누나^</c>도 한 번 만나보세요.",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_006_DialogueStr": "누나~ 누나~ 아이참. 훈련에 열중해서 또 아무것도 못 듣나 보네요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_001_DialogueStr": "엇? 누가 왔나? 앗 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님!",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_002_DialogueStr": "오신다던 손님이 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님 이셨군요. 제가 집중하느라 오시는 줄도 몰랐네요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_003_PC_DialogueStr": "엄청 집중한 것 같다고 한다",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_003_DialogueStr": "지난 번 ^<c=@MK_UI_Siege_Enemy>레너드^</c>에게 당했던 것도 있고, 더 강해져야 할 것 같아서요. 스스로 반성하고 있어요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_004_DialogueStr": "^<c=@MK_UI_Siege_Enemy>레너드^</c>, ^<c=@MK_UI_Siege_Enemy>베르제^</c> 그리고 이제 ^<c=@MK_UI_Siege_Enemy>칼란시아^</c>에 이어 ^<c=@MK_UI_Siege_Enemy>레빌 루피우스^</c>까지 돌아 올 수도 있잖아요. 더 강해져야겠다고 생각하고 있어요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_005_PC_DialogueStr": "집이 멋지다며 감탄한다",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_005_DialogueStr": "저는 비엔타 마을 왔다 갔다 하느라 어지르기만 하고, ^<c=@Codex_SPINOFF>루테인^</c>이 대부분 꾸몄어요. 여기까지 오는데 저희도 오래 걸렸죠.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_006_DialogueStr": "처음에는 다들 ^<c=@Codex_SPINOFF>지하실^</c>에서 시작하거든요. 저와 루테인도 그랬는데 그 좁은 방에서 서로 구역을 나누고 생활하면서 저항군 임무 외 시간에 틈틈이 채집하고 가구 제작하고 배치해보고 하면서 차근차근 집을 늘려갔거든요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_007_DialogueStr": "아무리 저항군이라도 집 관리를 잘 안 하는 사람에게는 더 전망 좋고 큰 집을 제공해주지 않거든요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_PC_DialogueStr": "비엔타 마을을 오가는게 불편하진 않은지 묻는다",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_DialogueStr": "무엇보다 이 캐슬러 마을의 장점은 항구에 지는 해를 바라보며 저녁을 맞는 풍경에서 오는 안정감, 안락함인데 저걸 포기할 순 없었어요. 저기 발코니로 한번 나가보세요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_002_DialogueStr": "네. 그거야 뭐 순간이동석이 있으니까 크게 불편하진 않아요.",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_009_DialogueStr": "무언가 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님께 집을 보여드리려니 부끄럽네요. 좋은 집 선택하는데 도움이 되시길 빌어요.",
+        "D_L10_SE_HomeSweetHome_Elia_C03_003_DialogueStr": "다 둘러보셨어요?",
+        "D_L10_SE_HomeSweetHome_Elia_C03_004_DialogueStr": "벌써 벌써 다 둘러 보셨어요? 자세히 좀 구경하시지. 캐슬러 마을은 넓은 바다와 평원을 모두 끼고 있어서 편안한 휴식을 선사하죠. ^<c=@Codex_SPINOFF>편안한 휴식^</c>을 원하신다면 이 ^<c=@Codex_SPINOFF>캐슬러 마을^</c>이 제격이에요.",
+        "D_L10_SE_HomeSweetHome_Elia_C03_005_PC_DialogueStr": "잘 봤다고 한다",
+        "D_L10_SE_HomeSweetHome_Elia_C03_005_DialogueStr": "그래요 그래요. 그러면 여기서 바로 계약! 하고 싶지만, 그래도 언니랑 약속은 약속이니 ^<c=@Codex_SPINOFF>비엔타 마을^</c> 집도 보고 오세요. 언니가 아마 그쪽 집 앞에서 기다리고 있을 거예요.",
+        "D_L10_SE_HomeSweetHome_Elia_C03_006_DialogueStr": "저는 그럼 주택 조합 사무실에 다시 가 있을게요~ 그쪽으로 다시 오세요~",
+        "D_L10_SE_HomeSweetHome_Elia_C03_007_DialogueStr": "여기 집 잘 기억하세요~ 잊어버리시면 안돼요~",
+        "D_L10_SE_HomeSweetHome_Rutein_C03_007_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님 안녕히 가세요~",
+        "D_L10_SE_HomeSweetHome_Sophia_C03_010_DialogueStr": "좋은 집 찾길 바래요~",
+        "D_L10_SE_HomeSweetHome_Selia_C04_000_DialogueStr": "언제쯤 오시려나~",
+        "D_L10_SE_HomeSweetHome_Selia_C04_001_DialogueStr": "아 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님! 오셨군요~ 자 그럼 이제 이 사막의 오아시스 같은 ^<c=@Codex_SPINOFF>비엔타 마을의 주택^</c>을 한번 둘러 보실까요?",
+        "D_L10_SE_HomeSweetHome_Robert_C04_000_DialogueStr": "응? 당신?",
+        "D_L10_SE_HomeSweetHome_Robert_C04_001_DialogueStr": "집 구경 온다는 사람이 당신이었습니까? 캬~ 아는 사람이 오는 줄 알았으면 준비를 더 해둘 걸 그랬군요.",
+        "D_L10_SE_HomeSweetHome_Robert_C04_002_PC_DialogueStr": "괜찮다고 하며 멋진 집이라고 말한다",
+        "D_L10_SE_HomeSweetHome_Robert_C04_002_DialogueStr": "그렇죠? 1층은 소피아와 루테인이 오면 저희끼리 다음 작전에 대해 회의도 하는 공간으로 사용하고 있어요.",
+        "D_L10_SE_HomeSweetHome_Robert_C04_003_DialogueStr": "혼자 사는데 이만한 공간까지 필요하지는 않지만 나름 가구 제작과 배치를 열심히 하다 보니, 이렇게 큰 집이 제 것이 되었네요. ",
+        "D_L10_SE_HomeSweetHome_Robert_C04_004_DialogueStr": "엇 혹시 당신도 이곳 ^<c=@Codex_SPINOFF>비엔타 마을^</c>에 집을 얻을 건가요?",
+        "D_L10_SE_HomeSweetHome_Robert_C04_005_PC_DialogueStr": "아직 결정하지 못했다고 한다",
+        "D_L10_SE_HomeSweetHome_Robert_C04_005_DialogueStr": "이곳 비엔타는 사막 한가운데긴 하지만 유명한 포도밭도 있고, 사막의 오아시스라는 말처럼 사막 한가운데서 있는 고독과 고요. 그 정취를 느끼는 맛이 있다구요.",
+        "D_L10_SE_HomeSweetHome_Robert_C04_006_DialogueStr": "바로 나 같은 외로운 늑대에게 딱 어울리는 마을 아니겠어요? 저기 바깥에 발코니로 한 번 나가봐요.",
+        "D_L10_SE_HomeSweetHome_Robert_C04_007_DialogueStr": "고민하지 말고, 이 동네로 와요. 동네 주민 생기고 좋겠네~",
+        "D_L10_SE_HomeSweetHome_Selia_C04_002_DialogueStr": "잘 둘러보셨나요?",
+        "D_L10_SE_HomeSweetHome_Selia_C04_003_DialogueStr": "다 보셨어요? 이곳 비엔타 마을은 말씀하신 것처럼 사막 한가운데 있는 마을인데도 바다가 닿아 있고 항구 그리고 커다란 포도밭이 있죠. ^<c=@Codex_SPINOFF>이색적인 풍경^</c>을 찾으시려면 이 ^<c=@Codex_SPINOFF>비엔타 마을^</c>이 제격이예요.",
+        "D_L10_SE_HomeSweetHome_Selia_C04_004_PC_DialogueStr": "참고하겠다고 한다",
+        "D_L10_SE_HomeSweetHome_Selia_C04_004_DialogueStr": "이런, 제가 너무 설명이 길었나요? 그럼 이제 다시 ^<c=@Codex_SPINOFF>사무실^</c>로 돌아가시죠. 엘리아가 기다리겠어요.",
+        "D_L10_SE_HomeSweetHome_Selia_C04_005_DialogueStr": "마음의 준비가 되시면 ^<c=@Codex_SPINOFF>주택 조합 사무실^</c>로 오세요~",
+        "D_L10_SE_HomeSweetHome_Elia_C05_000_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님, ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님~ 오셨네요~",
+        "D_L10_SE_HomeSweetHome_Selia_C05_000_DialogueStr": "이쪽으로 오세요.",
+        "D_L10_SE_HomeSweetHome_Elia_C05_001_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님, ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님 ^<c=@Codex_SPINOFF>좋은 집^</c> 꾸미세요~",
+        "D_L10_SE_HomeSweetHome_Selia_C05_001_DialogueStr": "그럼, 안녕히 가세요.",
+        "D_L04_Codex_04_Kailos_S01_001_DialogueStr": "^<c=@Codex_SPINOFF>카일로스의 환상 회랑^</c>으로 당신을 초대합니다.",
+        "D_L04_Codex_04_Kailos_S01_002_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님께서는 강력한 별조각의 힘과 출중한 실력, 그리고 올곧은 마음을 지닌 시대의 영웅으로서, 많은 이들의 추천과 엄정한 심사를 거쳐 특별히 선정되었습니다.",
+        "D_L04_Codex_04_Kailos_S01_003_DialogueStr": "저, 환상 회랑의 관장 카일로스는 그간의 헌신과 노고에 깊이 감사드리며, 당신을 특별한 공간으로 모시고자 합니다.",
+        "D_L04_Codex_04_Kailos_S01_004_DialogueStr": "환상 회랑은 평생을 바쳐 수집한 신비로운 작품들을 총망라한 공간으로, 그동안 세상에 공개된 어떤 전시보다도 아름답고 환상적인 경험을 선사할 것입니다.",
+        "D_L04_Codex_04_Kailos_S01_005_DialogueStr": "부디 이곳에서 시간과 공간을 초월하는 경이로운 세계를 마주해 보시기 바랍니다.",
+        "D_L04_Codex_04_Kailos_S01_006_DialogueStr": "당신과 만날 날을 고대하며, 존경과 감사를 담아 이 초대장을 전합니다. -^<c=@MK_D_Dialogue>환상 회랑 관장, 카일로스^</c>-",
+        "D_L04_Codex_04_Kailos_S02_001_DialogueStr": "당신이 이 편지를 보고 있다면, 내 회랑에서 이미 많은 것을 경험하셨겠군요.",
+        "D_L04_Codex_04_Kailos_S02_002_DialogueStr": "눈치채셨겠지만, 이 회랑의 작품들은 단순한 예술품이 아닙니다.",
+        "D_L04_Codex_04_Kailos_S02_003_DialogueStr": "이 세계와 다른 세계를 연결하는 통로이며, 오직 별 조각을 가진 사람만이 열 수 있는 문이기도 하지요.",
+        "D_L04_Codex_04_Kailos_S02_004_DialogueStr": "저는 우연히 그 문을 발견하고, 한 번도 상상하지 못한 아름다운 세계를 보았습니다. 그리고 그 신비로운 여행에 깊이 매료되고 말았지요.",
+        "D_L04_Codex_04_Kailos_S02_005_DialogueStr": "그때부터 저는 전설 속에 기록된 예술품들을 하나하나 찾아내, 이 환상 회랑에 수집했습니다. 그림과 그림 사이를 누비며 수많은 세계를 자유롭게 여행했지요.",
+        "D_L04_Codex_04_Kailos_S02_006_DialogueStr": "하지만 즐거운 시간은 오래 가지 않았습니다. 완전히 단절되어 있던 그림 속 세계들이 다른 세계의 영향을 받기 시작한 것입니다.",
+        "D_L04_Codex_04_Kailos_S02_007_DialogueStr": "그 이유는 단 한 사람의 불청객, 바로 저 때문이었습니다. 저의 무책임한 개입이 세상의 균형을 무너뜨린 것입니다.",
+        "D_L04_Codex_04_Kailos_S02_008_DialogueStr": "한 번 균형이 깨지자, 그림 속 세계들은 저마다 끔찍한 혼돈 속으로 빠져들었습니다. 혼자서는 도저히 감당할 수 없었지요.",
+        "D_L04_Codex_04_Kailos_S02_009_DialogueStr": "그래서 저는 마법의 힘을 빌려 모험가들에게 초대장을 보내기 시작했습니다. 모두 별 조각을 가진 뛰어난 모험가들이었어요. 바로 당신처럼요.",
+        "D_L04_Codex_04_Kailos_S02_010_DialogueStr": "저는 당신과 여러 모험가들이 작품 속에 벌어진 문제를 해결해 주길 바랍니다. 그렇게 조금씩 바로잡다 보면, 언젠가는 다시 조화롭고 평화로운 세상이 돌아올 테니까요.",
+        "D_L04_Codex_04_Kailos_S02_011_DialogueStr": "어쩌면 당신은 저에게 실망하셨을 수도 있겠군요. 하지만 저는 환상 회랑의 관장으로서, 마지막까지 이곳을 지켜낼 것입니다",
+        "D_L04_Codex_04_Kailos_S02_012_DialogueStr": "회랑에는 아직도 수많은 작품들이 당신의 손길을 기다리고 있습니다. 부디 그 아름다운 세계들을 외면하지 말아 주십시오.",
+        "D_L04_Codex_04_Kailos_S02_013_DialogueStr": "제가 할 수 있는 모든 지원을 아끼지 않겠습니다. -환상 회랑 관장, 카일로스-",
+        "D_L04_Codex_04_Windman_S03_000_DialogueStr": "숨겨진 보물이 묻혀진 신비한 섬에 입도하실 분 계십니까~ 흐흐흐.",
+        "D_L04_Codex_04_Windman_S03_001_DialogueStr": "아, 모험가님! 혹시 ^<c=@Codex_SPINOFF>네뷸라 섬^</c>에 대해 아십니까요?",
+        "D_L04_Codex_04_Windman_S03_002_PC_DialogueStr": "그게 어디인지 묻는다",
+        "D_L04_Codex_04_Windman_S03_002_DialogueStr": "^<c=@Codex_SPINOFF>네뷸라 섬^</c>이라고, ^<c=@Codex_AD_HN>저항군^</c>과 ^<c=@MK_UI_Siege_Enemy>아키움^</c> 뿐만 아니라 ^<c=@MK_UI_Siege_Enemy>오크^</c>와 ^<c=@MK_UI_Siege_Enemy>마물^</c>들까지 득실거리는 무시무시한 섬입죠.",
+        "D_L04_Codex_04_Windman_S03_003_DialogueStr": "그곳에서 ^<c=@MK_UI_Siege_Enemy>아키움 군단^</c>이 ^<c=@Codex_AD_HN>보물^</c>을 찾으려 한다는 정보를 입수하고 저항군이 ^<c=@MK_D_Dialogue>탐사기지^</c>를 구축하기는 했습니다. 하지만...",
+        "D_L04_Codex_04_Windman_S03_004_PC_DialogueStr": "무슨 문제가 있는지 묻는다",
+        "D_L04_Codex_04_Windman_S03_004_DialogueStr": "그게 그곳이 워낙 무법천지인 곳이라 우선은 서로의 이익을 위한 저항군끼리의 충돌도 허용되는 곳입죠.",
+        "D_L04_Codex_04_Windman_S03_005_DialogueStr": "모험가님도 생각있으시다면 한 번 방문해보십시오. 그래도 저항군끼리는 적어도 탐사 기지 내에서의 전투는 허용되지 않고 있으니 말입니다.",
+        "D_L04_Codex_04_Windman_S03_006_DialogueStr": "혹시 압니까요? ^<c=@Codex_SPINOFF>엄청 좋은 장비^</c>라도 얻으실 수 있을지?",
+        "D_L04_Codex_04_Windman_S03_007_DialogueStr": "그럼 행운을 빕니다요~ 흐흐흐.",
+        "D_L04_Codex_04_Ashien_S01_001_DialogueStr": "앗 이 기운은...",
+        "D_L04_Codex_04_Ashien_S01_002_DialogueStr": "혹시, ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님? 여기까진 어쩐 일이세요?",
+        "D_L04_Codex_04_Ashien_S01_003_PC_DialogueStr": "인사하며 ^<c=@Codex_SPINOFF>카일로스^</c>라는 자를 아는지 묻는다",
+        "D_L04_Codex_04_Ashien_S01_003_DialogueStr": "^<c=@Codex_SPINOFF>카일로스^</c>... 잠시만요. 분명히 들어봤는데... 아! 기억났어요!",
+        "D_L04_Codex_04_Ashien_S01_004_DialogueStr": "어느날 저에게 찾아와서 다짜고짜 그림을 팔아달라고 했었는데...",
+        "D_L04_Codex_04_Ashien_S01_005_PC_DialogueStr": "그림을?",
+        "D_L04_Codex_04_Ashien_S01_005_DialogueStr": "네. 저의 그림에 마력이 있는 걸 알고있는 눈치였어요. 하지만 혹시 무슨 일이 생길까봐 팔지 않았죠.",
+        "D_L04_Codex_04_Ashien_S01_006_DialogueStr": "아시다시피 제 그림은... 그런데 ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 님은 ^<c=@Codex_SPINOFF>카일로스^</c> 님은 왜 찾으세요?",
+        "D_L04_Codex_04_Ashien_S01_007_PC_DialogueStr": "카일로스의 앵무새 우편에 대해 이야기해준다",
+        "D_L04_Codex_04_Ashien_S01_007_DialogueStr": "음... ^<c=@Codex_SPINOFF>환상 회랑^</c>이라... 그때 저와 이야기 했을 때를 생각해보면 그렇게까지 경계하지는 않으셔도 될 것 같아요. ",
+        "D_L04_Codex_04_Ashien_S01_008_DialogueStr": "뭔가 다급해보이기는 했지만 나쁜 기운은 느껴지지 않았거든요.",
+        "D_L04_Codex_04_Ashien_S01_009_PC_DialogueStr": "고맙다고 말한다",
+        "D_L04_Codex_04_Ashien_S01_009_DialogueStr": "아 맞다! 하나 더 기억났는데, 혹시 마음이 바뀌어서 그림을 팔고 싶으면 톨랜드 ^<c=@Codex_SPINOFF>헤르바 마을^</c>의 ^<c=@Codex_SPINOFF>양수기^</c> 쪽으로 찾아오라고 했었어요.",
+        "D_L04_Codex_04_Ashien_S01_010_DialogueStr": "^<c=@Codex_SPINOFF>헤르바 마을^</c>의 ^<c=@Codex_SPINOFF>양수기^</c> 쪽으로 한 번 가보세요.",
+        "D_L04_Codex_04_MisticPaint_S01_001_DialogueStr": "양수기 근처에 못보던 이젤이 하나 놓여있다.",
+        "D_L04_Codex_04_MisticPaint_S01_002_DialogueStr": "그림 속에서 희미하게 마력이 느껴지는 것 같다.",
+        "D_L04_Codex_04_MisticPaint_S01_003_DialogueStr": "기운을 집중해보자.",
+        "D_L10_SE_HomeSweetHome_Ret_C01_001_DialogueStr": "상자 뒤에서 ^<c=@MK_UI_Siege_Enemy>쥐소리^</c>가 나는 것 같다.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_C01_001_DialogueStr": "^<c=@Codex_SPINOFF>신비한 힘^</c>이 깃든 것 같다.",
+        "D_L10_SE_HomeSweetHome_Spiderweb_C01_001_DialogueStr": "손이 닿지 않는다.",
+        "D_L10_SE_HomeSweetHome_PropertyListingsBoard_C02_001_DialogueStr": "캐슬러, 비엔타, 헤르바 마을의 풍경이 그려졌있고, 각 마을의 주택 현황이 쓰여져있다.",
+        "D_L10_SE_HomeSweetHome_RuteinMagicBookStand_C03_001_DialogueStr": "루테인의 마법책인 것 같다. 알 수 없는 도식과 주문들이 쓰여있다.",
+        "D_L10_SE_HomeSweetHome_RobertTarget_C04_001_DialogueStr": "낡은 연습용 과녁이다. 로버트가 장궁 연습을 하는 용도로 보인다.",
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_001_DialogueStr": "작은 물고기들이 장난치듯 어항 속을 헤엄치고 있다.",
+        "D_L10_SE_HomeSweetHome_VientaL_C04_001_DialogueStr": "소피아와 루테인의 주택에 있던 허수아비와 같은 외형을 하고 있다.",
+        "D_L10_SE_HomeSweetHome_Union_C02_001_DialogueStr": "다양한 지역의 주택 관련 많은 문서들이 어지럽게 놓여 있다.",
+        "D_L10_SE_HomeSweetHome_RetHole_C01_001_DialogueStr": "구멍 안에서 ^<c=@MK_UI_Siege_Enemy>쥐소리^</c>가 들리는 것 같다. 한 번 살펴보자.",
+        "D_L10_SE_HomeSweetHome_HousingManual_001_DialogueStr": "^<c=@Codex_SPINOFF>하나. 마을에 있는 가구 공방 제작대를 통해 재료를 가공하고 가구를 제작하세요!^</c>",
+        "D_L10_SE_HomeSweetHome_HousingManual_002_DialogueStr": "^<c=@Codex_SPINOFF>둘. 가구를 등록하고 배치하세요!^</c>",
+        "D_L10_SE_HomeSweetHome_HousingManual_000_DialogueStr": "솔리시움 주택 조합에서 보내준 주택 사용 설명서다. 가구 제작과 배치, 꾸미기에 대한 내용이 간단히 적혀있다. 집을 잘 꾸미려면 하나, 둘, 셋 이것만 기억하세요!",
+        "D_L10_SE_HomeSweetHome_HousingManual_003_DialogueStr": "^<c=@Codex_SPINOFF>셋. 집을 가꾸고 꾸미며, 더 큰 집으로 이사하세요!^</c>",
+        "D_L10_SE_HomeSweetHome_BoxStep_001_DialogueStr": "^<c=@Codex_SPINOFF>상자^</c>를 움직여 밟고 올라가보자.",
+        "D_L10_SE_HomeSweetHome_BussinessCard_001_DialogueStr": "엘리아가 놓고 간 ^<c=@Codex_SPINOFF>명함^</c>이다.",
+        "D_L10_SE_HomeSweetHome_BussinessCard_002_DialogueStr": "『^<c=@Codex_SPINOFF>사용 시, 솔리시움 주택 조합 캐슬러 지부로 순간이동 됩니다.^</c>』 라고 적혀있다.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_003_DialogueStr": "셀리아가 놓고 간 ^<c=@Codex_SPINOFF>명함^</c>이다.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_004_DialogueStr": "『^<c=@Codex_SPINOFF>사용 시, 솔리시움 주택 조합 캐슬러 지부로 순간이동 됩니다.^</c>』 라고 적혀있다.",
+        "D_L10_SE_HomeSweetHome_HousingManual_000_Speaker": "주택 사용 설명서",
+        "D_L10_SE_HomeSweetHome_HousingManual_001_Speaker": "주택 사용 설명서",
+        "D_L10_SE_HomeSweetHome_HousingManual_002_Speaker": "주택 사용 설명서",
+        "D_L10_SE_HomeSweetHome_HousingManual_003_Speaker": "주택 사용 설명서",
+        "D_L10_SE_HomeSweetHome_Spiderweb_C01_001_Speaker": "거미줄",
+        "D_L10_SE_HomeSweetHome_BoxPush_001_DialogueStr": "^<c=@Codex_SPINOFF>상자^</c>를 밀어 확인해보자.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_001_DialogueStr": "떨어져 있는 ^<c=@Codex_SPINOFF>명함^</c>이다.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_002_DialogueStr": "『^<c=@Codex_SPINOFF>저항군이라면 지하실 주택 무상 지급! 어서 받아가세요.^</c>』라고 적혀있다.",
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_003_DialogueStr": "아래에 조그맣게 『^<c=@Codex_SPINOFF>사용 시, 캐슬러 마을 지하실 주택 앞으로 순간이동 됩니다.^</c>』 라고도 적혀있다.",
+        "D_L10_SE_HomeSweetHome_Union_C02_000_DialogueStr": "바다 너머 멀리 등대가 보인다.",
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_000_DialogueStr": "익숙한 캐슬러 마을 너머 넓은 바다의 풍경이 보인다.",
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_002_DialogueStr": "루테인이 사용하는 듯한 마법과 관련된 물건들인 것 같다.",
+        "D_L10_SE_HomeSweetHome_VientaL_C04_000_DialogueStr": "고요하고 적막한 사막의 풍경이 보인다.",
+        "D_L10_SE_HomeSweetHome_VientaL_C04_002_DialogueStr": "달콤한 과일과 찻잎의 향기가 풍긴다. 로버트가 즐겨 마시는 것으로 보인다.",
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_003_DialogueStr": "소피아가 여러가지 집무를 보는 책상으로 보인다.",
+        "D_L04_Codex_04_Ashien_S01_002_PC_DialogueStr": "오랜만이라고 한다",
+        "D_L04_Codex_04_Kailos_S02_001_Speaker": "카일로스",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_02_DialogueStr": "부탁이요? 제가 해드릴 수 있는거라면 얼마든지요. 아미토이와 관련된 거라면 더 좋구요.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_02_SPK_DialogueStr": "자 아미토이야, 정신차려보자.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_03_SPK_DialogueStr": "이렇게 해주고... 또 여기를 이렇게....",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_007_DialogueStr": "무슨 일인지 바닷물을 엄청 많이 먹었네요. 그래서 일단 물을 빼주고 염분을 없애줬어요.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_008_DialogueStr": "아, 정화기에 들어갔엇군요. 이 친구는 뭔가 수리하는 걸 굉장히 좋아하는 친구 같은데 아마 자기가 고장난 장치를 고쳐보려고 한 것 같네요.",
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_008_PC_DialogueStr": "잘 안다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_085_DialogueStr": "오, 친구! 포도주는 어떻게 됐습니까?",
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_085_PC_DialogueStr": "문제를 해결했고 최고급 포도주가 올 거라고 한다",
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_087_DialogueStr": "정말로? 이야, 재주도 좋다니까! 하하, 고마워요! 빚 진 건 내가 추후에 꼭 갚겠습니다!",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_001_Speaker": "정화 장치 여과기",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_010_Speaker": "정화 장치 여과기",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_011_Speaker": "정화 장치 여과기",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_001_DialogueStr": "상단주 브루노가 말한 정화 여과기가 이것인 것 같다.",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_010_DialogueStr": "무슨 문제가 있는지 잘 살펴본다",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_011_DialogueStr": "여과기의 뚜껑 안쪽 깊은 곳에 뭔가가 끼어있는 것 같다. 이게 혹시 문제를 일으키고 있는 걸까? 뚜껑을 열어보자.",
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_003_PC_DialogueStr": "여과기에서 빼내온 아미토이를 건넨다",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_016_DialogueStr": "고생했다핀! ",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_017_DialogueStr": "좋다핀! 이번에는 꼭 고치겠다핀!",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_020_DialogueStr": "뚜껑을 벗겨내 보자 웬 인형처럼 생긴 것이 들어있다.",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_020_Speaker": "정화 장치 내부",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_021_DialogueStr": "인형을 자세히 본다",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_021_Speaker": "정화 장치 내부",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_022_DialogueStr": "처음 보는 노란색 아미토이가 물에 폭삭 젖은 채 내부에 끼어있다. 대체 왜 여기 아미토이가...? 빼내서 상단주 브루노에게 보여주자.",
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_022_Speaker": "정화 장치 내부",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_072_DialogueStr": "다른 마법진으로 옮겨타라핀!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_072_Speaker": "수리 장인 핀",
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_016_PC_DialogueStr": "그럼 같이 가자고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_003_PC_DialogueStr": "잘 모르겠다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_005_PC_DialogueStr": "물론 있다고 한다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_008_DialogueStr": "그런데 내가 하필 이 일이 일어나기 직전에 다빈치 님의 명을 받아서, 급히 다른 지역으로 나가봐야 하게 생겼거든요....",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_009_PC_DialogueStr": "내 도움이 필요한지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_011_DialogueStr": "^<c=@MK_D_Place>비엔타 항구^</c> 근처에 있는 ^<c=@Codex_SPINOFF>리베르타 상단^</c>을 찾아가 보세요. 잘 부탁해요!",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_016_PC_DialogueStr": "다 된 건지 묻는다",
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_017_DialogueStr": "다 고쳤으니까 이제 나가면 된다핀!"
+      },
+      "KeysToMetaData": {
+        "D_L10_Codex_Side_Test_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_Side_Test"
+        },
+        "D_L10_Codex_SE_011_Vineyard_00_Robert_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_00_Robert_001\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_00_Robert_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_00_Robert_002\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_001_SPK\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_002\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_004\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_006\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_007\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_007_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_007_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_009_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_009\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_010_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_010\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_011_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_011_SPK\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_012_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_012\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_012_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_013_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_014_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_014\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_014_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_015_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_016_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_016\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_016_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_017_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_018_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_018\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_019_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_019\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_019_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_020\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_021_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_021\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_022_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Lino_022\nSpeaker: 상단원 리노\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 마른 체형으로 의문이 들어도 상사에게 문의하지 않고 자기 할 일을 함. 정중하게 손님을 맞이하는 캐릭터"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_023_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_023_SPK\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_024_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_024\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_024_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_024_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_026_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_026\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_026_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_027_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_028_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_028\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_029_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_029\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_030_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_030\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_030_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_031_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_032_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_032\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_033_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_033\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_034_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_034\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_035_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_035\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_035_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_036_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_037_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_037\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_037_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_038_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_039_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_039\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_039_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_040_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_041_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_041\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Bruno_042_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Bruno_042\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_001_SPK\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_002\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_004\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_005\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_006\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_007_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_007_SPK\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_008\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_008_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_008_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_010_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_010\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_010_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_010_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_012_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_012\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_013_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_013\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_013_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_013_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_015_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_015\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_001_SPK\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_002\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_004\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_005\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_007\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_007_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_007_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_009_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_009\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_010_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_010_SPK\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_013_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_013\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_011_PC_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_014_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_016_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_016\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_016_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_018_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_018\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_018_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_020_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_020\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_015_PC_PC_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_020_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_022_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_024_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_024\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_025_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_025\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_026_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_026\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_027_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_029_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_029\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_030_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_030\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_031_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_031\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_032_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_032\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_033_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_033\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_034_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_034\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_035_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_TimeLine_035\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_036_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_036\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_037_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_037\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_038_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_038\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_039_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_TimeLine_039\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_040_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_040\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_041_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_041\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_042_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_042\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_043_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_043\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_044_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_044\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_045_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_045\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_046_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_046\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_047_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_047\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_048_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_048\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_049_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_049\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_050_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_050\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_051_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_051\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_052_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_052\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_053_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_053\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_054_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_054\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_055_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_055\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_056_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_056\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_057_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_057\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_058_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_058\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_059_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_059\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_060_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_060\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_061_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_061\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_062_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_062\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_063_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_063\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_064_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_064\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_065_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_065\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_066_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_066\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_067_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_067\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_068_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_068\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_069_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_069\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_070_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_070\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_071_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_071\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_072_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_MagicRepairMan_072\nSpeaker: 마법사 수리\nSpeakerGender: Feminine\nSpeakerAge: 10대 중반\nSpeakerDesc: 정화의 탑에서 공부하고 있는 수련 마법사. 아직 어리지만 뛰어난 실력으로 이곳저곳 의뢰를 수행하며 경험을 쌓고 있다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_073_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_073\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_073_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_073_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_075_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_075\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_076_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_076\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_076_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_076_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_078_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_078\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_078_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_078_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_080_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_080\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_081_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_081\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_080_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_080_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_083_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_083\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_084_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_084\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_085_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_085\nSpeaker: 상단주 부르노\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 포도주를 제대로 만들지 못해 곤혹스러운 상단주. 평소 정중한 말투에 호의적이다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Lino_011_SPK_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_000\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_001\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_002\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_003\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_004\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_005\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_006\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_007_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_007_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_007\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C00_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C00_008\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_000\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_000\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_001\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_002\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_003\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_004\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_JiJay_C01_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_JiJay_C01_005\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_001\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_002\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_003\nSpeaker: 감시대원E - 지제이\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 모험 3 인스 등장"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_004\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_005\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_006\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_007\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_008\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_009_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_009_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_009_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_009\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C01_010_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C01_010\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C02_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C02_000\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C02_001\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C02_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C02_002\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_000\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_001\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_002\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_000\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_000\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_001\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_002\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_003\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_004\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_005\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_006\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_001\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_002\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_003\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_004\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_005\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_006\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_007\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_008_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_008\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_008_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_008_002\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_009_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_009\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_003\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_004\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_005\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_006\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C03_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C03_007\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Rutein_C03_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Rutein_C03_007\nSpeaker: 루테인\nSpeakerGender: Masculine\nSpeakerAge: 20대 초반\nSpeakerDesc: 마법사. 저항군 장교. 친절하고 정직함. 정의감이 넘침."
+        },
+        "D_L10_SE_HomeSweetHome_Sophia_C03_010_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Sophia_C03_010\nSpeaker: 소피아\nSpeakerGender: Feminine\nSpeakerAge: 20대 중반\nSpeakerDesc: 전사. 터프하고 강한 성격의 저항군 장교. 베테랑의 내공이 느껴짐."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_000\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_001\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_000\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_001\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_002\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_003\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_004\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_005\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_006_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_006\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Robert_C04_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Robert_C04_007\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_002\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_003\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_004\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C04_005_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C04_005\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C05_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C05_000\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C05_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C05_000\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L10_SE_HomeSweetHome_Elia_C05_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Elia_C05_001\nSpeaker: 엘리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 캐슬러 지부 담당 중개인//셀리아와 쌍둥이//동생//통통 튀는 매력을 가지고 있다. 맨 앞 단어를 2번씩 말하는 습관"
+        },
+        "D_L10_SE_HomeSweetHome_Selia_C05_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Selia_C05_001\nSpeaker: 셀리아\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 솔리시움 주택 조합의 비엔타 지부 담당 중개인//엘리아와 쌍둥이//언니//차분하다."
+        },
+        "D_L04_Codex_04_Kailos_S01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_001\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S01_002_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_002\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S01_003_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_003\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S01_004_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_004\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S01_005_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_005\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S01_006_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S01_006\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_001\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_002_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_002\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_003_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_003\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_004_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_004\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_005_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_005\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_006_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_006\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_007_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_007\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_008_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_008\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_009_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_009\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_010_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_010\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_011_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_011\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_012_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_012\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Kailos_S02_013_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Kailos_S02_013\nSpeaker: 카일로스\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 마력이 깃든 수상한 그림을 수집하는 수집상. 환상회랑의 관장. 근엄하고 엄숙한 분위기를 풍긴다"
+        },
+        "D_L04_Codex_04_Windman_S03_000_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_000\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_001\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L04_Codex_04_Windman_S03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_002\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_003\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L04_Codex_04_Windman_S03_004_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_004\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_005_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_005\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_006_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_006\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Windman_S03_007_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Windman_S03_007\nSpeaker: 호객꾼\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 저항군들을 개척지로 유도하는 호객꾼.\n가볍고, 말이 빠른편이다."
+        },
+        "D_L04_Codex_04_Ashien_S01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_001\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_002_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_002\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_003_PC\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_003_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_003\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_004_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_004\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_005_PC\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_005_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_005\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_006_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_006\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_007_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_007_PC\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_007_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_007\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_008_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_008\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_009_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_009_PC\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_009_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_009\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Ashien_S01_010_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_010\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_MisticPaint_S01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_MisticPaint_S01_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L04_Codex_04_MisticPaint_S01_002_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_MisticPaint_S01_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L04_Codex_04_MisticPaint_S01_003_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_MisticPaint_S01_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_Ret_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Ret_C01_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_C01_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_Spiderweb_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Spiderweb_C01_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_PropertyListingsBoard_C02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_PropertyListingsBoard_C02_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_RuteinMagicBookStand_C03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_RuteinMagicBookStand_C03_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_RobertTarget_C04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_RobertTarget_C04_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_CastlerL_C03_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_VientaL_C04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_VientaL_C04_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_Union_C02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Union_C02_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_RetHole_C01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_RetHole_C01_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_HousingManual_001"
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_HousingManual_002"
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_HousingManual_000"
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_HousingManual_003"
+        },
+        "D_L10_SE_HomeSweetHome_BoxStep_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BoxStep_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BussinessCard_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BussinessCard_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_004_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_000_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_002_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_HousingManual_003_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_Spiderweb_C01_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_SE_HomeSweetHome_BoxPush_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BoxPush_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_FD_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_FD_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_BusinessCard_FD_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_BusinessCard_FD_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_Union_C02_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_Union_C02_000\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_CastlerL_C03_000\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_CastlerL_C03_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_VientaL_C04_000_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_VientaL_C04_000\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_VientaL_C04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_VientaL_C04_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_SE_HomeSweetHome_CastlerL_C03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L10_SE_HomeSweetHome_CastlerL_C03_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L04_Codex_04_Ashien_S01_002_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L04_Codex_04_Ashien_S01_002_PC\nSpeaker: 애시핸\nSpeakerGender: Feminine\nSpeakerAge: 10대\nSpeakerDesc: "
+        },
+        "D_L04_Codex_04_Kailos_S02_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_002_02_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_002_02\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_02_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_004_02_SPK\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_004_03_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_004_03_SPK\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_007_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_007\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_008\nSpeaker: 노언\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 아미토이를 수리해주는 재봉사 소년. 겉보기 모습은 10대 초반의 소년이지만 실제 나이는 잘 알 수 없다. 아미토이와 대화할 수 있고 그들을 사랑하고 아껴준다."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Bruno_008_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Bruno_008_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_085_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_04_Robert_085\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_085_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_04_Robert_085_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_04_Robert_087_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_04_Robert_087\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_010_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_011_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_001_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_010_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_010\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_011_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_011\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_seamstress_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_seamstress_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_016_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_016\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_017_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_017\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_020_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_020\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_020_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_021_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_021\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_021_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_022_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_022\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_PurifyFilter_022_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_072_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_072\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_TimeLine_072_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L10_Codex_SE_011_Vineyard_02_Finn_016_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_02_Finn_016_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_005_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_008_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_008\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_009_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_009_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_01_Robert_011_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_01_Robert_011\nSpeaker: 로버트\nSpeakerGender: Masculine\nSpeakerAge: 20대 중반\nSpeakerDesc: 궁사. 외모는 귀티나고 기품 있음. 멋내는 성격. 쿨하게 보이려는 말투. "
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_016_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_016_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L10_Codex_SE_011_Vineyard_03_Finn_017_DialogueStr": {
+          "MetaInfo": "Name: D_L10_Codex_SE_011_Vineyard_03_Finn_017\nSpeaker: 수리 장인 핀\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 아미토이"
+        }
+      }
+    }
+  }
+]

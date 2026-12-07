@@ -1,0 +1,1337 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLEffectPropLooks_L04_AD",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLEffectPropLooks_L04_AD",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLInfoEffectPropLooks'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Skill_ImmortalGuardianBerserker_LeapAttack_CallArea_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_LeapAttack_Area_AD.AT_FX_ImmortalGuardianBerserker_LeapAttack_Area_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_LeapAttackDown_Indicator_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_LeapAttackDown_Indicator_AD.AT_FX_ImmortalGuardianBerserker_LeapAttackDown_Indicator_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_LeapAttackDown_CallArea_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_LeapAttackDown_CallArea_AD.AT_FX_ImmortalGuardianBerserker_LeapAttackDown_CallArea_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_SelfJump_CallArea_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_SelfJump_Area_AD.AT_FX_ImmortalGuardianBerserker_SelfJump_Area_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_Swing_DD_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_Swing_Hit_AD.AT_FX_ImmortalGuardianBerserker_Swing_Hit_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_TimingDefence_CallArea_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_Effect_MazeImmortalGuardianBerserker_TimingDeffence_Area_AD.AT_Effect_MazeImmortalGuardianBerserker_TimingDeffence_Area_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_TripleHit_DD1_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_TripleHit_Hit1_AD.AT_FX_ImmortalGuardianBerserker_TripleHit_Hit1_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_TripleHit_DD2_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_TripleHit_Hit2_AD.AT_FX_ImmortalGuardianBerserker_TripleHit_Hit2_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianBerserker_TripleHit_DD3_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardianBerserker_TripleHit_Hit3_AD.AT_FX_ImmortalGuardianBerserker_TripleHit_Hit3_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianKnight_Slash_DD_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Knight_AD/AT_FX_ImmortalGuardianKnight_Slash_Hit_AD.AT_FX_ImmortalGuardianKnight_Slash_Hit_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_ImmortalGuardianWarrior_Swing_DD_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Warrior_AD/AT_Effect_ImmortalGuardianWarrior_Swing_Hit_AD.AT_Effect_ImmortalGuardianWarrior_Swing_Hit_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Effect_ImmortalGuardian_Stay_DND_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Monster/Construct/ImmortalGuardian/M_ImmortalGuardian_Berserker_AD/AT_FX_ImmortalGuardian_Stay_AD.AT_FX_ImmortalGuardian_Stay_AD",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Skill_NamedTheodor_Burst_CallArea_AD": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/NPC/Citizen/Named/CT_Named_Theodor/AT_FX_NamedTheodor_Burst_CallArea.AT_FX_NamedTheodor_Burst_CallArea",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Effect_Codex_Adv_DwarfTransformSound_DND": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/PC/Codex/AT_Effect_Codex_Adv_DwarfTransformSound_DND.AT_Effect_Codex_Adv_DwarfTransformSound_DND",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      },
+      "Effect_Codex_SharkSwarm_DND": {
+        "FloaterIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EffectPropAT": {
+          "AssetPathName": "/Game/ActionTree/FO/Toggle/FO_Toggle_SharkSwam/AT_Effect_FO_SharkSwarm.AT_Effect_FO_SharkSwarm",
+          "SubPathString": ""
+        },
+        "EffectPropATBySkillTrait": [],
+        "EffectPropATCondition": {
+          "ActionTreeConditionRelation": "ETLActionTreeConditionRelation::All"
+        },
+        "bUseOverrideFxSetting": false,
+        "FxSettingOverride": {
+          "VirtualSocketHeightScale": 0.75,
+          "bOverrideEffectDirection": false,
+          "HitEffectDirection": "EHitEffectDirection::kSnNeutral",
+          "EffectRotationRoll": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationPitch": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          },
+          "EffectRotationYaw": {
+            "LowerBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            },
+            "UpperBound": {
+              "Type": "ERangeBoundTypes::Open",
+              "Value": 0.0
+            }
+          }
+        },
+        "Ragdoll": {
+          "RagdollType": "ERagdollType::Normal",
+          "RagdollPosition": "ERagdollPosition::FromCaster",
+          "RagdollPower": "ERagdollPower::Medium"
+        },
+        "SkipDefaultHitSound": false,
+        "SkipDefaultHitArmorSound": false,
+        "HitSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "PrimeSkillToggleSlotOnWhenFail": false,
+        "PrimeSkillToggleSlotOnWhenSuccess": false,
+        "SctForAbnormalCaster": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SctForGuildMember": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "bOverrideHitEffectDirectionByLastUsedSkill": false,
+        "bOverrideHitEffectDirectionByLastHitSkill": false,
+        "bOverrideAttackDirectionByLastUsedSkill": false,
+        "bOverrideAttackDirectionByLastHitSkill": false,
+        "IgnoreSameAbnormalFloater": false,
+        "SetFixTargetWhenDefenceActionSuccessAndNoFixTarget": false,
+        "ShieldHitSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "LandingEffect": false,
+        "ToggleSkillsOff": false,
+        "RecoverFloaterType": "ERecoverFloaterType::Default",
+        "EffectPropProjectileTypeClient": "ETLEffectPropProjectileTypeClient::Default",
+        "bAdjustPitchForAreaObjectMovement": false,
+        "NpcHeavyAttackNotifyDurationSec": -1.0,
+        "OverrideOtherPcEffectOpacity": -1.0
+      }
+    }
+  }
+]

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="965988938" id="Polymorph_Field_Item_Skill_Set_004_Mining" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="채굴" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="965792330" id="SkillSet_Field_Item_Mining" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="채굴">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="965857866">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_Mining" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965990863" id="SkillSet_Field_Item_Mining_Detection" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="탐색">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="965794255" description="탐색">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_Mining_Detection" default_skill_id_disable="false" description="탐색" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965859862" id="SkillSet_Field_Item_Mining_Dispel" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="변신 해제">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="966187542" description="변신 해제">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_Mining_Dispel" default_skill_id_disable="false" description="변신 해제" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

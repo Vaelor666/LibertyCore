@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="947548902" id="CP_DA_Vmp_001" revision="0" description="전투 변신체 - 단검" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="955853373" id="SkillSet_CP_DA_Vmp_001_Passive_Polymorph2" is_basic_attack="false" is_for_polymorphed_only="true" description="변신 패시브 스킬2" unlock_level="1" unlock_condition="kPolymorphLevel" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="955918909">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="967093314">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="967289923">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="967224388">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="966896709">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="967089491" id="SkillSet_CP_DA_Vmp_001_Stat" is_basic_attack="false" is_for_polymorphed_only="false" description="서약 스텟" unlock_level="1" unlock_condition="kPolymorphLevel" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="967286099">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="967220563">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="966892883">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="966827347">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="967023955">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="967613904" id="SkillSet_CP_DA_Vmp_001_Stat_Summon" is_basic_attack="false" is_for_polymorphed_only="true" description="소환 스텟" unlock_level="1" unlock_condition="kPolymorphLevel" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="967810512">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="967744976">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="967417296">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="967351760">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="967548368">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="967050586" id="SkillSet_CP_DA_Vmp_001_Passive_Polymorph" is_basic_attack="false" is_for_polymorphed_only="true" description="변신 패시브 스킬1" unlock_level="1" unlock_condition="kPolymorphLevel" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="967247194">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Vmp_001_Polymorph_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Vmp_001_Polymorph_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

@@ -1,0 +1,1376 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTableActionGuide",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/UI/System/TLStringTableActionGuide",
+    "StringTable": {
+      "TableNamespace": "TLTableActionGuide",
+      "KeysToEntries": {
+        "ActionUIC_Accept_ActionNameList_Index0": "선택",
+        "ActionUIC_Accept_ActionNameList_Index1": "소환",
+        "ActionUIC_Back_ActionNameList_Index0": "뒤로",
+        "ActionUIC_Back_ActionNameList_Index1": "뒤로",
+        "ActionUIC_Back_ActionNameList_Index2": "취소",
+        "ActionUIC_CloseAll_ActionNameList_Index0": "모두 닫기",
+        "ActionUIC_Cancel_ActionNameList_Index0": "나가기",
+        "ActionUIC_MainMenu_Close_ActionNameList_Index0": "나가기",
+        "ActionUIC_MainMenu_OpenSystemMenu_ActionNameList_Index0": "시스템",
+        "ActionUIC_Equip_ChangeEquipCategory_ActionNameList_Index0": "장비 슬롯 선택",
+        "ActionUIC_Equip_ShowStatDetails_ActionNameList_Index0": "스탯 정보",
+        "ActionUIC_Equip_StatEdit_ActionNameList_Index0": "포인트 분배",
+        "ActionUIC_Equip_StatEdit_Apply_ActionNameList_Index0": "적용",
+        "ActionUIC_Equip_StatEdit_Back_ActionNameList_Index0": "취소",
+        "ActionUIC_StatEdit_PointEdit_ActionNameList_Index0": "포인트 조정",
+        "ActionUIC_ToggleTooltip_ActionNameList_Index0": "상세 끄기",
+        "ActionUIC_ToggleTooltip_ActionNameList_Index1": "상세 켜기",
+        "ActionUIC_ToggleTooltipWindow_ActionNameList_Index0": "툴팁보기",
+        "ActionUIC_ToggleTooltipWindow_ActionNameList_Index1": "툴팁닫기",
+        "ActionUIC_Item_Enchant_ActionNameList_Index0": "강화",
+        "ActionUIC_Item_Use_ActionNameList_Index0": "사용",
+        "ActionUIC_Item_Use_ActionNameList_Index1": "착용",
+        "ActionUIC_Item_Use_ActionNameList_Index2": "착용 해제",
+        "ActionUIC_Item_Use_ActionNameList_Index3": "판매",
+        "ActionUIC_Item_Use_ActionNameList_Index4": "등록",
+        "ActionUIC_Item_Use_ActionNameList_Index5": "등록 해제",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index0": "사용",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index1": "착용",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index2": "착용 해제",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index3": "판매",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index4": "등록",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index5": "등록 해제",
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index6": "구매",
+        "ActionUIC_Item_QuickSlot_ActionNameList_Index0": "퀵슬롯 등록",
+        "ActionUIC_Item_QuickSlot_ActionNameList_Index1": "링메뉴 등록",
+        "AcitonUIC_Item_Equip_Acc1_ActionNameList_Index0": "첫 번째 슬롯 착용",
+        "AcitonUIC_Item_Equip_Acc2_ActionNameList_Index0": "두 번째 슬롯 착용",
+        "ActionUIC_Item_Equip_Preset1_ActionNameList_Index0": "1세트에 착용",
+        "ActionUIC_Item_Equip_Preset2_ActionNameList_Index0": "2세트에 착용",
+        "ActionUIC_Item_Unequip_Preset1_ActionNameList_Index0": "1세트 착용해제",
+        "ActionUIC_Item_Unequip_Preset2_ActionNameList_Index0": "2세트 착용해제",
+        "ActionUIC_Item_Collection_ActionNameList_Index0": "장비 탁본집",
+        "ActionUIC_Item_Acquisition_ActionNameList_Index0": "획득처 보기",
+        "ActionUIC_Polymorph_Acquisition_ActionNameList_Index0": "획득처 보기",
+        "ActionUIC_Item_Usage_ActionNameList_Index0": "사용처 보기",
+        "ActionUIC_Item_TradeSearch_ActionNameList_Index0": "거래소 검색",
+        "ActionUIC_Cursor_AltClick_ActionNameList_Index0": "채팅 공유",
+        "ActionUIC_ShareOnChat_ActionNameList_Index0": "채팅 공유",
+        "ActionUIC_ShareOnChat_Tooltip_ActionNameList_Index0": "채팅 공유",
+        "ActionUIC_GuildSkill_RegistQuickSlot_ActionNameList_Index0": "슬롯 등록",
+        "ActionUIC_Item_RingMenu_ActionNameList_Index0": "링메뉴 등록",
+        "ActionUIC_Item_Decompose_Probability_ActionNameList_Index0": "상세 확률 보기",
+        "ActionUIC_Cursor_ContextMenu_ActionNameList_Index0": "메뉴",
+        "ActionUIC_Cursor_Accept_ActionNameList_Index0": "선택",
+        "ActionUIC_CharacterInfo_WeaponSwap_ActionNameList_Index0": "무기 전환",
+        "ActionUIC_CharacterInfo_ShowDetailPage_ActionNameList_Index0": "스탯 상세",
+        "ActionUIC_WarpMagicDollHouse_ActionNameList_Index0": "아미토이 하우스",
+        "Jump_ActionNameList_Index0": "점프",
+        "NextTarget_ActionNameList_Index0": "타깃 전환",
+        "GamepadTargetMode_ActionNameList_Index0": "조작 모드",
+        "GamepadTargetMode_ActionNameList_Index1": "조작 모드 종료",
+        "KeyboardEscape_ActionNameList_Index0": "공격 취소",
+        "MakeSelfDefense_ActionNameList_Index0": "정당방위 상태 전환",
+        "ToggleWaitMount_ActionNameList_Index0": "탑승 대기/방출",
+        "AnalogCursorLeftClick_ActionNameList_Index0": "마우스 좌클릭",
+        "AnalogCursorRightClick_ActionNameList_Index0": "마우스 우클릭",
+        "AnalogCursorScrollUp_ActionNameList_Index0": "위로 스크롤",
+        "AnalogCursorScrollDown_ActionNameList_Index0": "아래로 스크롤",
+        "TargetScanFromMe_ActionNameList_Index0": "스텔라비전",
+        "PartyCommanderTargetAttack_ActionNameList_Index0": "파티장 어시스트",
+        "ActionUIC_Interaction_ActionNameList_Index0": "상호작용",
+        "TooltipChangeSlot_ActionNameList_Index0": "비교 툴팁 슬롯 전환",
+        "MouseZoomIn_ActionNameList_Index0": "줌인",
+        "MouseZoomOut_ActionNameList_Index0": "줌아웃",
+        "CameraReset_ActionNameList_Index0": "카메라 초기화",
+        "MapPositionReset_ActionNameList_Index0": "내 위치 찾기",
+        "ActionUI_MapPositionReset_ActionNameList_Index0": "내 위치 찾기",
+        "ActionUI_Inspection_Reset_ActionNameList_Index0": "인스펙션 카메라 초기화",
+        "ActionUI_RingMenu_AutoUse_ActionNameList_Index0": "자동",
+        "ActionUI_RingMenu_AutoUse_ActionNameList_Index1": "자동 취소",
+        "ActionUI_RingMenu_Use_ActionNameList_Index0": "사용",
+        "ActionUI_RingMenu_Use_ActionNameList_Index1": "착용",
+        "ActionUI_RingMenu_Use_ActionNameList_Index2": "착용 해제",
+        "CameraRotateLeft_ActionNameList_Index0": "카메라 왼쪽 이동",
+        "CameraRotateRight_ActionNameList_Index0": "카메라 오른쪽 이동",
+        "ToggleAnalogCursor_ActionNameList_Index0": "커서 꺼내기/넣기",
+        "MoveBackward_ActionNameList_Index0": "아래로 이동",
+        "MoveForward_ActionNameList_Index0": "위로 이동",
+        "MoveLeft_ActionNameList_Index0": "왼쪽으로 이동",
+        "MoveRight_ActionNameList_Index0": "오른쪽으로 이동",
+        "ToggleKeepMoveForward_ActionNameList_Index0": "자동 이동",
+        "ToggleWalkMode_ActionNameList_Index0": "걷기/뛰기",
+        "ToggleInventory_ActionNameList_Index0": "가방",
+        "ToggleCharacter_ActionNameList_Index0": "캐릭터",
+        "ToggleGuild_ActionNameList_Index0": "길드",
+        "ToggleOption_ActionNameList_Index0": "환경설정",
+        "TogglePolymorph_ActionNameList_Index0": "변신",
+        "ToggleWorldmap_ActionNameList_Index0": "지도",
+        "ToggleContentsCuration_ActionNameList_Index0": "추천 콘텐츠",
+        "TogglePost_ActionNameList_Index0": "우편",
+        "ToggleSavedPlace_ActionNameList_Index0": "기억 장소",
+        "ToggleRanking_ActionNameList_Index0": "랭킹",
+        "ToggleJournal_ActionNameList_Index0": "저널",
+        "ToggleCodex_ActionNameList_Index0": "코덱스",
+        "OpenChatInput_ActionNameList_Index0": "채팅",
+        "ScreenCapture_ActionNameList_Index0": "스크린샷",
+        "ScreenCaptureHighRes_ActionNameList_Index0": "고화질 스크린샷",
+        "ScreenCaptureRapid_ActionNameList_Index0": "연속 스크린샷",
+        "VideoCapture_ActionNameList_Index0": "화면 녹화",
+        "ToggleHelpPage_ActionNameList_Index0": "도움말",
+        "ToggleGameMenu_ActionNameList_Index0": "게임 메뉴",
+        "DefenseSkillSlot_ActionNameList_Index0": "방어 기술",
+        "KeyboardForceAttack_ActionNameList_Index0": "스킬 사용 시 관계무시",
+        "ToggleForceAttack_ActionNameList_Index0": "스킬 사용 시 관계무시",
+        "UseReturn_ActionNameList_Index0": "귀환",
+        "ActionUIC_Hud_Quickslot_AutoUse_ActionNameList_Index0": "자동/해제",
+        "ActionUI_Hud_QuickSlot_ActionNameList_Index0": "아이템 사용",
+        "ActionUI_Hud_QuickSlot_ChangeIndex_ActionNameList_Index0": "아이템 변경",
+        "ActionUI_Hud_UseSkillToMe_ActionNameList_Index0": "자신에게 사용",
+        "ActionUI_Hud_UseSkillToMe_KeyGuideMarkup": "+[스킬]",
+        "ActionUI_Hud_AutoUseSkill_ActionNameList_Index0": "자동사용/해제",
+        "ActionUI_Hud_AutoUseSkill_KeyGuideMarkup": "+[스킬]",
+        "ActionUIC_Hud_AutoUseMagicDollSkill_ActionNameList_Index0": "아미토이 효과 자동",
+        "WeaponSwap_ActionNameList_Index0": "무기 교체",
+        "ActionUIC_Hud_ToggleKeyGuide_ActionNameList_Index0": "조작가이드 보기",
+        "ActionUIC_Hud_ToggleKeyGuide_ActionNameList_Index1": "닫기",
+        "ActionUI_TargetScan_ChangeState_ActionNameList_Index0": "목록 기준 전환",
+        "ActionUIC_TargetScan_Setting_ActionNameList_Index0": "스텔라비전 대상 설정",
+        "ActionUI_TargetScan_Hide_ActionNameList_Index0": "스텔라비전 닫기",
+        "ActionUI_TargetScan_Focus_ActionNameList_Index0": "스텔라비전 목록 조작",
+        "ActionUIC_PartyList_Focus_ActionNameList_Index0": "파티 목록 조작",
+        "ActionUIC_TargetMode_TargetScan_ActionNameList_Index0": "스텔라 비전 갱신",
+        "LockOnTarget_ActionNameList_Index0": "락온 설정 / 해제",
+        "ActionUI_Hud_Party_ActionNameList_Index0": "파티 목록 선택",
+        "ActionUI_Hud_TargetChangeLock_ActionNameList_Index0": "타깃 잠금",
+        "ActionUI_Hud_TargetPriority_ActionNameList_Index0": "공격 대상 변경",
+        "ActionUI_Hud_Target_Stick_ActionNameList_Index0": "대상 변경",
+        "ActionUIC_Hud_TargetFriendlyByMyPc_ActionNameList_Index0": "우호 대상 타깃 취소",
+        "ActionUI_Hub_Character_ActionNameList_Index0": "캐릭터",
+        "ActionUI_Hub_Inventory_ActionNameList_Index0": "가방",
+        "ActionUI_Hub_SavedPlace_ActionNameList_Index0": "기억 장소",
+        "ActionUI_Hub_ContentsHolder_ActionNameList_Index0": "알리미 상세",
+        "ActionUI_Hub_Party_ActionNameList_Index0": "파티 관리",
+        "ActionUI_Hub_Buff_ActionNameList_Index0": "나 / 타깃 버프",
+        "ActionUIC_Hub_MagicDollInteraction_ActionNameList_Index0": "아미토이 교감",
+        "ActionUI_ToggleMap_ActionNameList_Index0": "지도",
+        "ActionUI_Minimap_ZoomIn_ActionNameList_Index0": "확대",
+        "ActionUI_Minimap_ZoomOut_ActionNameList_Index0": "축소",
+        "ActionUI_ChangeItemQuickSlot_Reset_ActionNameList_Index0": "모두 초기화",
+        "ActionUI_ContentsWindow_Accept_ActionNameList_Index0": "상세",
+        "ActionUI_ContentsWindow_Accept_ActionNameList_Index1": "상세 닫기",
+        "ActionUI_ContentsWindow_Select_ActionNameList_Index0": "상세",
+        "ActionUI_ContentsWindow_ListBookmark_ActionNameList_Index0": "주시",
+        "ActionUIC_ContractDetailInfo_UseWaypoint_ActionNameList_Index0": "조작 모드",
+        "ActionUIC_ContractDetailInfo_UseWaypoint_ActionNameList_Index1": "조작 모드 종료",
+        "ActionUI_ContentsWindow_ContractWaypoint_ActionNameList_Index0": "즉시이동",
+        "ActionUI_ContentsWindow_ContractDetail_Stop_ActionNameList_Index0": "포기",
+        "ActionUI_ContentsWindow_ContractDetail_Reward_ActionNameList_Index0": "보상",
+        "ActionUI_ContentsHoder_Contract_Bookmark_ActionNameList_Index0": "주시할 항목을 선택해 주세요.",
+        "ActionUI_ContentsHoder_Contract_Reward_ActionNameList_Index0": "보상 받기",
+        "ActionUI_ContentsHolderWindow_Waypoint_ActionNameList_Index0": "순간이동",
+        "ActionUI_ContentsHolderWindow_Reward_ActionNameList_Index0": "보상 받기",
+        "ActionUI_ContentsHolderWindow_FindMap_ActionNameList_Index0": "추천 수행 지역",
+        "ActionUI_ContentsHolderWindow_ToggleTarget_ActionNameList_Index0": "목표 대상 표시",
+        "ActionUIC_SkillBook_SkillLevelup_ActionNameList_Index0": "스킬 성장",
+        "ActionUIC_SkillSlot_SkillUpgrade_ActionNameList_Index0": "스킬 성장",
+        "ActionUIC_SkillTooltipShowNextContextSkill_ActionNameList_Index0": "연결 스킬 보기",
+        "ActionUIC_SkillSlot_RegistQuickSlot_ActionNameList_Index0": "스킬 등록",
+        "ActionUIC_SkillBook_RegistQuickSlot_ActionNameList_Index0": "스킬 등록",
+        "ActionUIC_SkillBook_RegistQuickSlotSub_ActionNameList_Index0": "두번째 슬롯 등록",
+        "ActionUIC_SkillBook_UnregistQuickSlot_ActionNameList_Index0": "슬롯 해제",
+        "ActionUIC_SkillBook_SwapQuickSlot_ActionNameList_Index0": "위치 변경",
+        "ActionUIC_ItemCollection_ToggleFavorite_ActionNameList_Index0": "관심등록",
+        "ActionUIC_Polymorph_ToggleAcquisition_ActionNameList_Index0": "획득처 보기",
+        "ActionUIC_ItemCollection_RegistItem_ActionNameList_Index0": "아이템등록",
+        "ActionUIC_ItemCollection_ItemRegister_RegistItem_ActionNameList_Index0": "아이템등록",
+        "ActionUI_ContentsWindow_RewardMode_ActionNameList_Index0": "보상보기",
+        "ActionUIC_SpecialAccept_ActionNameList_Index0": "수락",
+        "ActionUIC_SpecialBack_ActionNameList_Index0": "닫기",
+        "ActionUI_ContentsWindow_DetailRewardMode_ActionNameList_Index0": "보상정보",
+        "ActionUI_EventPopup_OpenHelper_ActionNameList_Index0": "도움말",
+        "ActionUI_EventPopup_DetailMode_ActionNameList_Index0": "상세보기",
+        "ActionUI_ContentsWindow_MoveToMyPc_ActionNameList_Index0": "내 위치",
+        "ActionUI_ContentsWindow_Legend_ActionNameList_Index0": "범례",
+        "ActionUI_ContentsWindow_RightClick_ActionNameList_Index0": "핀 설정",
+        "ActionUI_ContractReward_Accept_ActionNameList_Index0": "보상받기",
+        "ActionUIC_Cursor_Contract_Accept_ActionNameList_Index0": "계약",
+        "ActionUIC_Cursor_Contract_Stop_ActionNameList_Index0": "포기",
+        "ActionUI_ContentsWindow_MapMenuInfoOff_ActionNameList_Index0": "리스트",
+        "ActionUI_ContentsWindow_TimeTableFold_ActionNameList_Index0": "타임테이블 확장",
+        "ActionUI_ContentsWindow_TimeTableToggle_ActionNameList_Index0": "타임테이블",
+        "ActionUI_CutScene_Skip_ActionNameList_Index0": "건너뛰기",
+        "ActionUI_CutScene_NextFrame_ActionNameList_Index0": "다음",
+        "ActionUI_Tooltip_Option_ActionNameList_Index0": "옵션",
+        "ActionUI_Tooltip_Select_ActionNameList_Index0": "선택",
+        "ActionUI_Party_Draw_ActionNameList_Index0": "탈퇴",
+        "ActionUI_Party_Setting_PinAuthority_ActionNameList_Index0": "파티핀 권한 :",
+        "ActionUIC_Inventory_UnregistQuickSlot_ActionNameList_Index0": "아이템 등록 해제",
+        "ActionUIC_ChangeItemQuickSlot_UnequipSlot_ActionNameList_Index0": "슬롯 해제",
+        "ActionUIC_ChangeItemQuickSlot_SwapSlot_ActionNameList_Index0": "위치 변경",
+        "ActionUIC_ChangeItemQuickSlot_AddSlot_ActionNameList_Index0": "아이템 추가",
+        "ActionUIC_ChangeItemQuickSlot_ChangeSlot_ActionNameList_Index0": "아이템 변경",
+        "ActionUIC_ChangeItemQuickSlot_ChangeLocation_ActionNameList_Index0": "위치 변경",
+        "ActionUIC_Tutorial_Help_ActionNameList_Index0": "자세히 보기",
+        "ActionUIC_ShowDetail_ActionNameList_Index0": "자세히 보기",
+        "ActionUIC_ToggleWorldEvent_ActionNameList_Index0": "사냥터 콘텐츠",
+        "ActionUI_RegistEntry_ActionNameList_Index0": "지정 슬롯 등록",
+        "ActionUIC_TimeLimitDungeon_Charge_ActionNameList_Index0": "충전",
+        "ActionUIC_TimeLimitDungeon_Enter_ActionNameList_Index0": "입장",
+        "ActionUIC_PartyDungeon_Enter_ActionNameList_Index0": "입장",
+        "ActionUIC_ReplaceItem_Confirm_ActionNameList_Index0": "적용",
+        "ActionUIC_SeasonPass_GetReward_ActionNameList_Index0": "보상 받기",
+        "ActionUIC_Storage_Extend_ActionNameList_Index0": "확장",
+        "ActionUIC_Storage_MultiSelection_ActionNameList_Index0": "아이템 복수 선택",
+        "ActionUIC_ColorPicker_ChangeState_ActionNameList_Index0": "채도 변경",
+        "ActionUIC_ColorPicker_ChangeState_ActionNameList_Index1": "색조 변경",
+        "ActionUIC_ColorPicker_Move_ActionNameList_Index0": "이동",
+        "ActionUIC_CraftingReplaceMaterial_Apply_ActionNameList_Index0": "적용",
+        "ActionUIC_Hud_TimeTableTooltip_Accept_ActionNameList_Index0": "위치",
+        "ActionUIC_Hud_TimeTableTooltip_Waypoint_ActionNameList_Index0": "순간이동",
+        "ActionUIC_MagicDoll_Growth_ActionNameList_Index0": "성장",
+        "ActionUIC_MagicDoll_Favorite_ActionNameList_Index0": "즐겨찾기",
+        "ActionUIC_Polymorph_Growth_ActionNameList_Index0": "성장",
+        "ActionUIC_Polymorph_Favorite_ActionNameList_Index0": "즐겨찾기 등록/해제",
+        "ActionUIC_Polymorph_Entry_ActionNameList_Index0": "지정 변신 등록/해제",
+        "ActionUIC_AutoPathFollow_Accept_ActionNameList_Index0": "자동이동",
+        "ActionUIC_CustomizeZoom_ActionNameList_Index0": "확대/축소",
+        "ActionUIC_InspectionCameraRotate_ActionNameList_Index0": "회전",
+        "ActionUIC_InspectionCameraZoomOut_ActionNameList_Index0": "축소",
+        "ActionUIC_InspectionSelect_ActionNameList_Index0": "조사",
+        "ActionUIC_InspectionControl_ActionNameList_Index0": "조작",
+        "ActionUIC_PinList_Edit_ActionNameList_Index0": "수정",
+        "ActionUIC_PinList_Move_ActionNameList_Index0": "이동",
+        "ActionUIC_PinList_Delete_ActionNameList_Index0": "삭제",
+        "ActionUIC_PinList_DeleteAll_ActionNameList_Index0": "전체 삭제",
+        "ActionUIC_PinList_Edit_Ok_ActionNameList_Index0": "확인",
+        "ActionUIC_GuildViewer_List_ActionNameList_Index0": "리스트로",
+        "ActionUIC_GuildViewer_Prev_ActionNameList_Index0": "뒤로",
+        "ActionUIC_GuildViewer_Next_ActionNameList_Index0": "다음",
+        "ActionUI_AutoCombat_Option_ActionNameList_Index0": "설정",
+        "ActionUIC_CameraZoomGuide_ActionNameList_Index0": "카메라 줌 인/아웃",
+        "ActionUIC_CharCameraZoom_ActionNameList_Index0": "카메라 줌 인/아웃",
+        "ActionUIC_ContentsViewer_Exit_ActionNameList_Index0": "나가기",
+        "ActionUIC_WorldMapList_RegionInfo_ActionNameList_Index0": "사냥터 정보",
+        "ActionUIC_WorldMapList_Move_ActionNameList_Index0": "이동",
+        "ActionUIC_Codex_ToggleAlarm_ActionNameList_Index0": "콘텐츠 관리창 등록",
+        "ActionUIC_Codex_ToggleAlarm_ActionNameList_Index1": "콘텐츠 관리창 해제",
+        "ActionUIC_Trade_Search_Refresh_ActionNameList_Index0": "새로고침",
+        "ActionUIC_SkillEnchant_Detail_ResetSkill_ActionNameList_Index0": "슬롯 비움",
+        "ActionUIC_Skill_Enchant_SkillReset_ActionNameList_Index0": "슬롯 비움",
+        "ActionUIC_CharCameraZoomOut_ActionNameList_Index0": "축소",
+        "ActionUIC_CustomizeCloseDetail_ActionNameList_Index0": "상세설정 닫기",
+        "ActionUI_ItemEnchant_DeselectTarget_ActionNameList_Index0": "슬롯 비움",
+        "ActionUIC_ContentAlarm_Toggle_OnlyFavorite_ActionNameList_Index0": "핀 모아보기",
+        "ActionUIC_ContentAlarm_Toggle_OnlyFavorite_ActionNameList_Index1": "전체 보기",
+        "ActionUIC_ContentAlarm_Batch_Regist_ActionNameList_Index0": "핀 일괄 등록",
+        "ActionUIC_ContentAlarm_Batch_UnRegist_ActionNameList_Index0": "핀 일괄 해제",
+        "ActionUIC_ShopInventory_Toggle_ActionNameList_Index0": "가방",
+        "ActionUIC_ShopInventory_Toggle_ActionNameList_Index1": "길드창고",
+        "ActionUIC_ContentsAlarmManager_ViewInfo_ActionNameList_Index0": "상세",
+        "ActionUIC_ContentsAlarmManager_AutoPlay_ActionNameList_Index0": "자동 이동",
+        "ActionUIC_Inventory_WeaponSwap_ActionNameList_Index0": "무기 세트 교체",
+        "ActionUIC_Environment_Detail_ActionNameList_Index0": "날씨 정보",
+        "ActionUI_Hud_RingMenu_ActionNameList_Index0": "링메뉴 [길게 누르기]",
+        "ActionUI_Hud_RingMenu_ActionNameList_Index1": "링메뉴",
+        "ContextPolymorph_ActionNameList_Index0": "야성변신",
+        "ActionUIC_ToggleBoost_ActionNameList_Index0": "질주 변신",
+        "ToggleAutoCombat_ActionNameList_Index0": "스텔라포스",
+        "PrimeSkillSlot_ActionNameList_Index0": "공격",
+        "GamepadMoveForward_ActionNameList_Index0": "이동",
+        "GamepadCameraForward_ActionNameList_Index0": "카메라 조작",
+        "GamepadCameraRight_ActionNameList_Index0": "타깃 변경",
+        "ActionUIC_WeaponMastery_Up_ActionNameList_Index0": "강화",
+        "ActionUIC_WeaponMastery_Open_ActionNameList_Index0": "활성화",
+        "ActionUIC_WeaponMastery_Reset_ActionNameList_Index0": "초기화",
+        "ActionUIC_ToggleVisibleTooltip_ActionNameList_Index0": "아이템 정보 보기",
+        "ActionUIC_ToggleVisibleTooltip_ActionNameList_Index1": "아이템 정보 숨기기",
+        "ActionUIC_TooltipChangeSlot_ActionNameList_Index0": "다른 슬롯 아이템과 비교하기",
+        "ActionUIC_TooltipChangeDetailValue_ActionNameList_Index0": "수치 자세히 보기",
+        "ActionUI_Chat_OpenEmoji_ActionNameList_Index0": "이모티콘",
+        "ActionUI_Chat_OpenSocialExpression_ActionNameList_Index0": "감정 표현",
+        "ActionUI_Chat_RecordVoice_ActionNameList_Index0": "음성 녹음",
+        "ActionUI_Chat_RecordVoice_ActionNameList_Index1": "음성 녹음 종료",
+        "ActionUI_Chat_Dice_ActionNameList_Index0": "주사위",
+        "ActionUI_Chat_Close_ActionNameList_Index0": "닫기",
+        "ActionUIC_Hub_GuildButtonGroup_ActionNameList_Index0": "알림",
+        "ActionUIC_ChangeItemQuickSlot_AutoUse_ActionNameList_Index0": "자동 사용",
+        "ActionUIC_ChangeItemQuickSlot_Edit_ActionNameList_Index0": "퀵슬롯 편집",
+        "ActionUIC_StatTooltipChangeDetailValue_ActionNameList_Index0": "연관 스탯 자세히 보기",
+        "ActionUIC_ToggleInventory_ActionNameList_Index0": "가방",
+        "ActionUIC_LobbyGameQuit_ActionNameList_Index0": "게임 종료",
+        "ActionUI_SkillQuickSlotGroup_Activate3_ActionNameList_Index0": "스킬 사용(3세트)",
+        "ActionUI_SkillQuickSlotGroup_Activate2_ActionNameList_Index0": "스킬 사용(2세트)",
+        "ActionUI_SkillQuickSlotGroup_Activate1_ActionNameList_Index0": "스킬 사용(1세트)",
+        "ActionUI_MsgBox_Reset_ActionNameList_Index0": "초기화",
+        "ActionUI_MsgBox_Max_ActionNameList_Index0": "최대 수량",
+        "ActionUIC_Hud_ItemUse_Guide_ActionNameList_Index0": "아이템 사용",
+        "ActionUI_HubMenu_ActionNameList_Index0": "허브메뉴 (길게 누르기)",
+        "ActionUIC_Number_Minium_Value_ActionNameList_Index0": "최저 단가",
+        "ActionUIC_Number_Minium_Count_ActionNameList_Index0": "최소 수량",
+        "ActionUIC_Number_Increase_10_ActionNameList_Index0": "+10",
+        "ActionUIC_Number_Increase_100_ActionNameList_Index0": "+100",
+        "ActionUIC_Number_Increase_1000_ActionNameList_Index0": "+1000",
+        "ActionUIC_Option_RemoveKey_ActionNameList_Index0": "지정 키 삭제",
+        "ActionUI_Chat_VoiceChatOpen_ActionNameList_Index0": "음성 채팅 호출",
+        "ActionUIC_SeasonPass_PreviewActor_ActionNameList_Index0": "외형 미리보기",
+        "ActionUIC_SeasonPass_FocusTaskList_ActionNameList_Index0": "과제 보기",
+        "ActionUIC_Common_Dpad_XY_ActionNameList_Index0": "조작",
+        "ActionUIC_SeasonPassPremiumShop_ActionNameList_Index0": "왕좌의 길 상점",
+        "ActionUIC_Craft_OpenReplace_ActionNameList_Index0": "대체 아이템",
+        "ActionUIC_ViewDetailMode_ActionNameList_Index0": "상세보기",
+        "ActionUIC_Option_TogglePressed_ActionNameList_Index0": "즉시 사용 안함",
+        "ActionUIC_Option_TogglePressed_ActionNameList_Index1": "즉시 사용",
+        "ActionUIC_Option_CancelEdit_ActionNameList_Index0": "입력 상태 취소",
+        "ActionUIC_OnboardTutorialAdvance_ActionNameList_Index0": "다음",
+        "ActionUIC_OnboardTutorialSkip_ActionNameList_Index0": "다시 보지 않기",
+        "ActionUIC_MembershipPopup_Specialshop_ActionNameList_Index0": "특수 상점",
+        "ActionUIC_Rune_Frame_RuneSynergyInfo_ActionNameList_Index0": "룬 시너지 목록 보기",
+        "ActionUIC_Rune_Frame_RuneSynergyInfo_ActionNameList_Index1": "룬 시너지 목록 닫기",
+        "ActionUIC_FishingCasting_ActionNameList_Index0": "찌 던지기",
+        "ActionUIC_OpenSiegeWarfareStatusBoard_ActionNameList_Index0": "공성전 현황",
+        "ActionUIC_VivoxVoiceChat_AddChannel_ActionNameList_Index0": "채널 선택",
+        "ActionUIC_SpecialShop_ServerTransfer_ActionNameList_Index0": "서버이전",
+        "ActionUIC_SpecialShop_Warehouse_ActionNameList_Index0": "보관함",
+        "ActionUIC_SpecialShop_Detail_ViewDetail_ActionNameList_Index0": "자세히보기",
+        "ActionUIC_SpecialShop_Detail_Purchase_ActionNameList_Index0": "구매",
+        "ActionUIC_SpecialShop_Detail_ResetPurchaseCount_ActionNameList_Index0": "최소개수",
+        "ActionUIC_SpecialShop_Detail_MaxPurchaseCount_ActionNameList_Index0": "최대개수",
+        "ActionUIC_SpecialShop_ServerTransfer_RefreshServerList_ActionNameList_Index0": "서버 새로고침",
+        "ActionUIC_SpecialShop_ServerTransfer_Apply_ActionNameList_Index0": "신청",
+        "ActionUIC_SpecialShop_Warehouse_Apply_ActionNameList_Index0": "받기",
+        "ActionUIC_SpecialShop_Warehouse_ApplyAll_ActionNameList_Index0": "모두받기",
+        "ActionUIC_RuneFilter_Reset_ActionNameList_Index0": "탐색 초기화",
+        "ActionUIC_Craft_MultiMaterialFocus_ActionNameList_Index0": "다음 재료 보기",
+        "ActionUIC_Copy_Button_ActionNameList_Index0": "채팅 공유",
+        "ActionUIC_InterSiege_Applicant_AddOtherPriorityMember_ActionNameList_Index0": "인원 추가",
+        "ActionUIC_InterSiege_Applicant_RemoveOtherPriorityMember_ActionNameList_Index0": "인원 제외",
+        "ActionUIC_InterSiege_Applicant_GuildInfo_ActionNameList_Index0": "길드 정보 보기",
+        "ActionUIC_InterSiege_Match_GuildInfo_ActionNameList_Index0": "길드 정보 보기",
+        "ActionUIC_InterSiege_GameResult_GuildInfo_ActionNameList_Index0": "길드 정보 보기"
+      },
+      "KeysToMetaData": {
+        "ActionUIC_InterSiege_GameResult_GuildInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InterSiege_Match_GuildInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InterSiege_Applicant_GuildInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InterSiege_Applicant_RemoveOtherPriorityMember_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InterSiege_Applicant_AddOtherPriorityMember_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Copy_Button_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Craft_MultiMaterialFocus_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_RuneFilter_Reset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Warehouse_ApplyAll_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Warehouse_Apply_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_ServerTransfer_Apply_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_ServerTransfer_RefreshServerList_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Detail_MaxPurchaseCount_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Detail_ResetPurchaseCount_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Detail_Purchase_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Detail_ViewDetail_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_Warehouse_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialShop_ServerTransfer_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_VivoxVoiceChat_AddChannel_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_OpenSiegeWarfareStatusBoard_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_FishingCasting_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Rune_Frame_RuneSynergyInfo_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Rune_Frame_RuneSynergyInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_MembershipPopup_Specialshop_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_OnboardTutorialSkip_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_OnboardTutorialAdvance_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Option_CancelEdit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Option_TogglePressed_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Option_TogglePressed_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ViewDetailMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Craft_OpenReplace_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SeasonPassPremiumShop_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Common_Dpad_XY_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SeasonPass_FocusTaskList_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SeasonPass_PreviewActor_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_VoiceChatOpen_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Option_RemoveKey_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Number_Increase_1000_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Number_Increase_100_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Number_Increase_10_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Number_Minium_Count_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Number_Minium_Value_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_HubMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_ItemUse_Guide_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_MsgBox_Max_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_MsgBox_Reset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_SkillQuickSlotGroup_Activate1_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_SkillQuickSlotGroup_Activate2_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_SkillQuickSlotGroup_Activate3_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_LobbyGameQuit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleInventory_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_StatTooltipChangeDetailValue_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_Edit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_AutoUse_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hub_GuildButtonGroup_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_Close_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_Dice_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_RecordVoice_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_RecordVoice_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_OpenSocialExpression_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Chat_OpenEmoji_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TooltipChangeDetailValue_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TooltipChangeSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleVisibleTooltip_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleVisibleTooltip_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WeaponMastery_Reset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WeaponMastery_Open_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WeaponMastery_Up_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "GamepadCameraRight_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "GamepadCameraForward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "GamepadMoveForward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "PrimeSkillSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleAutoCombat_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleBoost_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ContextPolymorph_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_RingMenu_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_RingMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Environment_Detail_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Inventory_WeaponSwap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentsAlarmManager_AutoPlay_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentsAlarmManager_ViewInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ShopInventory_Toggle_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ShopInventory_Toggle_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentAlarm_Batch_UnRegist_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentAlarm_Batch_Regist_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentAlarm_Toggle_OnlyFavorite_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentAlarm_Toggle_OnlyFavorite_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ItemEnchant_DeselectTarget_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CustomizeCloseDetail_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CharCameraZoomOut_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Skill_Enchant_SkillReset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillEnchant_Detail_ResetSkill_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Trade_Search_Refresh_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Codex_ToggleAlarm_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Codex_ToggleAlarm_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WorldMapList_Move_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WorldMapList_RegionInfo_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContentsViewer_Exit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CharCameraZoom_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CameraZoomGuide_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_AutoCombat_Option_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_GuildViewer_Next_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_GuildViewer_Prev_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_GuildViewer_List_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PinList_Edit_Ok_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PinList_DeleteAll_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PinList_Delete_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PinList_Move_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PinList_Edit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InspectionControl_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InspectionSelect_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InspectionCameraZoomOut_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_InspectionCameraRotate_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CustomizeZoom_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_AutoPathFollow_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Polymorph_Entry_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Polymorph_Favorite_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Polymorph_Growth_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_MagicDoll_Favorite_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_MagicDoll_Growth_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_TimeTableTooltip_Waypoint_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_TimeTableTooltip_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CraftingReplaceMaterial_Apply_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ColorPicker_Move_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ColorPicker_ChangeState_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ColorPicker_ChangeState_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Storage_MultiSelection_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Storage_Extend_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SeasonPass_GetReward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ReplaceItem_Confirm_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PartyDungeon_Enter_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TimeLimitDungeon_Enter_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TimeLimitDungeon_Charge_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RegistEntry_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleWorldEvent_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ShowDetail_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Tutorial_Help_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_ChangeLocation_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_ChangeSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_AddSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_SwapSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ChangeItemQuickSlot_UnequipSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Inventory_UnregistQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Party_Setting_PinAuthority_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Party_Draw_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Tooltip_Select_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Tooltip_Option_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_CutScene_NextFrame_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_CutScene_Skip_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_TimeTableToggle_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_TimeTableFold_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_MapMenuInfoOff_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Contract_Stop_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Contract_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContractReward_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_RightClick_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_Legend_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_MoveToMyPc_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_EventPopup_DetailMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_EventPopup_OpenHelper_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_DetailRewardMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialBack_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SpecialAccept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_RewardMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ItemCollection_ItemRegister_RegistItem_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ItemCollection_RegistItem_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Polymorph_ToggleAcquisition_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ItemCollection_ToggleFavorite_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillBook_SwapQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillBook_UnregistQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillBook_RegistQuickSlotSub_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillBook_RegistQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillSlot_RegistQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillTooltipShowNextContextSkill_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillSlot_SkillUpgrade_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_SkillBook_SkillLevelup_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHolderWindow_ToggleTarget_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHolderWindow_FindMap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHolderWindow_Reward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHolderWindow_Waypoint_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHoder_Contract_Reward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsHoder_Contract_Bookmark_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_ContractDetail_Reward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_ContractDetail_Stop_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_ContractWaypoint_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContractDetailInfo_UseWaypoint_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ContractDetailInfo_UseWaypoint_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_ListBookmark_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_Select_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_Accept_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ContentsWindow_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ChangeItemQuickSlot_Reset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Minimap_ZoomOut_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Minimap_ZoomIn_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_ToggleMap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hub_MagicDollInteraction_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_Buff_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_Party_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_ContentsHolder_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_SavedPlace_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_Inventory_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hub_Character_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_TargetFriendlyByMyPc_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_Target_Stick_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_TargetPriority_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_TargetChangeLock_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_Party_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "LockOnTarget_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TargetMode_TargetScan_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_PartyList_Focus_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_TargetScan_Focus_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_TargetScan_Hide_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_TargetScan_Setting_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_TargetScan_ChangeState_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_ToggleKeyGuide_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_ToggleKeyGuide_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "WeaponSwap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_AutoUseMagicDollSkill_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_AutoUseSkill_KeyGuideMarkup": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_AutoUseSkill_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_UseSkillToMe_KeyGuideMarkup": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_UseSkillToMe_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_QuickSlot_ChangeIndex_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Hud_QuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Hud_Quickslot_AutoUse_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "UseReturn_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleForceAttack_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "KeyboardForceAttack_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "DefenseSkillSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleGameMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleHelpPage_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "VideoCapture_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ScreenCaptureRapid_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ScreenCaptureHighRes_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ScreenCapture_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "OpenChatInput_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleCodex_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleJournal_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleRanking_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleSavedPlace_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "TogglePost_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleContentsCuration_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleWorldmap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "TogglePolymorph_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleOption_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleGuild_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleCharacter_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleInventory_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleWalkMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleKeepMoveForward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MoveRight_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MoveLeft_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MoveForward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MoveBackward_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleAnalogCursor_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "CameraRotateRight_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "CameraRotateLeft_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RingMenu_Use_ActionNameList_Index2": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RingMenu_Use_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RingMenu_Use_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RingMenu_AutoUse_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUI_RingMenu_AutoUse_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_Inspection_Reset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUI_MapPositionReset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MapPositionReset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "CameraReset_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MouseZoomOut_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MouseZoomIn_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "TooltipChangeSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Interaction_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyCommanderTargetAttack_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "TargetScanFromMe_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AnalogCursorScrollDown_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AnalogCursorScrollUp_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AnalogCursorRightClick_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AnalogCursorLeftClick_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ToggleWaitMount_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "MakeSelfDefense_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "KeyboardEscape_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "GamepadTargetMode_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "GamepadTargetMode_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "NextTarget_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "Jump_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_WarpMagicDollHouse_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CharacterInfo_ShowDetailPage_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CharacterInfo_WeaponSwap_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_ContextMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Decompose_Probability_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_RingMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_GuildSkill_RegistQuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ShareOnChat_Tooltip_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ShareOnChat_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_AltClick_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_TradeSearch_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Usage_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Polymorph_Acquisition_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Acquisition_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Collection_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Unequip_Preset2_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Unequip_Preset1_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Equip_Preset2_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Equip_Preset1_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AcitonUIC_Item_Equip_Acc2_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "AcitonUIC_Item_Equip_Acc1_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_QuickSlot_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_QuickSlot_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index6": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index5": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index4": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index3": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index2": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cursor_Item_Use_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index5": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index4": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index3": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index2": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Use_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Item_Enchant_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleTooltipWindow_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleTooltipWindow_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleTooltip_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_ToggleTooltip_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_StatEdit_PointEdit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Equip_StatEdit_Back_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Equip_StatEdit_Apply_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Equip_StatEdit_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Equip_ShowStatDetails_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Equip_ChangeEquipCategory_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_MainMenu_OpenSystemMenu_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_MainMenu_Close_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Cancel_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_CloseAll_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Back_ActionNameList_Index2": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Back_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Back_ActionNameList_Index0": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Accept_ActionNameList_Index1": {
+          "MetaInfo": ""
+        },
+        "ActionUIC_Accept_ActionNameList_Index0": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

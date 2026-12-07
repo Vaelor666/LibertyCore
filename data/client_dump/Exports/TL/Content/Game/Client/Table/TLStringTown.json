@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTown",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTown",
+    "StringTable": {
+      "TableNamespace": "TLTown",
+      "KeysToEntries": {
+        "WD_Town_Woodbeck_DisplayName": "비엔타 마을",
+        "WD_Town_Woodbeck_TransportDescription": "비엔타 마을에서 세금을 수송할 수 있습니다."
+      },
+      "KeysToMetaData": {
+        "WD_Town_Woodbeck_TransportDescription": {
+          "MetaInfo": ""
+        },
+        "WD_Town_Woodbeck_DisplayName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3600 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLString_StringSystem",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLString_StringSystem",
+    "StringTable": {
+      "TableNamespace": "TLStringStringSystem",
+      "KeysToEntries": {
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_ELITE_EVENT_FROM_PEACE": "{0} 지역에 들어왔습니다.",
+        "CONSOLE_TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TARGETSCAN_01": "스텔라비전을 실행한 뒤, ^[Action.GamepadTargetMode] 를 길게 입력하여 조작 모드에 진입하면 스텔라비전 대상을 선택할 수 있습니다.",
+        "TEXT_MSG_CLICKMOVE_CAN_NOT_MOVE": "더 이상 이동할 수 없는 위치입니다.",
+        "TEXT_MSG_GET_FIELDBOSS_COMPLETE_REWARD": "{0} 필드 보스를 처치하여 보상을 획득했습니다.",
+        "TEXT_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY_NOTICE": "{1}님이 획득한 {0}|hpp(이,가) 길드 보관함으로 획득되었습니다.",
+        "TEXT_MSG_KILL_MONSTER_INFO": "{0}|hpp(을,를) 처치하였습니다.",
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST": "Privacy 설정으로 인해 다른 사람의 친구 초대 요청을 제한합니다.",
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST_TO": "Privacy 설정으로 인해 친구 초대 할 수 없습니다.",
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_PRIVATE_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_VOICE_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_RES_AGIDLINKING_ERROR": "AG 계정 연결에 오류가 발생하였습니다.",
+        "TEXT_RES_AGIDLINKING_FAIL": "Amazon 계정 연동이 완료되지 않았습니다.",
+        "TEXT_RES_AGIDLINKING_SUCCESS": "Amazon 계정 연동이 완료되었습니다.",
+        "TEXT_RES_EVENTEFFECT_FULLSTACK": "{0}는 최대 999까지 보유 할 수 있습니다.",
+        "TEXT_RES_FAIL_CONTRACT_COMPLETE_STATE_CONTRACT_CRITERIA": "보상을 수령하지 않은 의뢰를 너무 많이 보유하여 추가 계약이 불가능합니다.",
+        "TEXT_RES_GUILD_MEMBER_KICK_FAIL_01": "분배 가능한 수익, 아이템이 있을 때는 길드원을 추방할 수 없습니다.",
+        "TEXT_RES_MSG_ADMIN_LOCK_RESPONSE": "현재 사용이 제한되어 있습니다.",
+        "TEXT_RES_MSG_ARENA_CHANGE_WEAPON_ERROR": "투기장에서는 장비를 변경할 수 없습니다.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_CONTENT": "진행 중인 이벤트로 인해 지금은 변경할 수 없습니다.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_NAME": "사용할 수 없는 이름입니다.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_PARTY": "파티에 속한 상태에서는 이름 변경을 할 수 없습니다.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_TIME": "다음 이름 변경은 {0} 후 가능합니다.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_PC_FAIL_COMMON": "이름을 변경할 수 없습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_SUCCESS": "잠시 후 이름 변경이 진행됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_CHANGE_SIEGE_PROGRESS_END_SIEGEPOLYMORPH": "{1} 변신 상태가 해제됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_COMBAT": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_FREEDUEL": "결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_PEACE": "다른 플레이어와 전투를 할 수 있는 지역입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_SAFETY": "다른 플레이어와 전투를 할 수 있는 지역입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_WAR": "전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_COMBAT": "{0} 점령전은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_FREEDUEL": "{0} 점령전은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_PEACE": "{0} 점령전은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_SAFETY": "{0} 점령전은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_WAR": "{0} 점령전은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_COMBAT": "{0}|hpp(은,는) 입장 시 무작위로 팀이 결정되는 진영전 지역입니다. 진영전 지역에서는 다른 팀 플레이어와 전투를 할 수 있으며, 다른 팀 플레이어의 정보는 숨겨집니다. 이 지역에서는 사망 시 페널티를 받습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_FREEDUEL": "{0}|hpp(은,는) 입장 시 무작위로 팀이 결정되는 진영전 지역입니다. 진영전 지역에서는 다른 팀 플레이어와 전투를 할 수 있으며, 다른 팀 플레이어의 정보는 숨겨집니다. 이 지역에서는 사망 시 페널티를 받습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_PEACE": "{0}|hpp(은,는) 입장 시 무작위로 팀이 결정되는 진영전 지역입니다. 진영전 지역에서는 다른 팀 플레이어와 전투를 할 수 있으며, 다른 팀 플레이어의 정보는 숨겨집니다. 이 지역에서는 사망 시 페널티를 받고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_SAFETY": "{0}|hpp(은,는) 입장 시 무작위로 팀이 결정되는 진영전 지역입니다. 진영전 지역에서는 다른 팀 플레이어와 전투를 할 수 있으며, 다른 팀 플레이어의 정보는 숨겨집니다. 이 지역에서는 사망 시 페널티를 받고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_WAR": "{0}|hpp(은,는) 입장 시 무작위로 팀이 결정되는 진영전 지역입니다. 진영전 지역에서는 다른 팀 플레이어와 전투를 할 수 있으며, 다른 팀 플레이어의 정보는 숨겨집니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_COMBAT": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_FREEDUEL": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_PEACE": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_SAFETY": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_WAR": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_COMBAT": "같은 파티원이 아닌 플레이어를 모두 적대합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_FREEDUEL": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_PEACE": "다른 플레이어와 전투가 가능한 지역입니다. 같은 파티원이 아닌 플레이어를 모두 적대합니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_SAFETY": "다른 플레이어와 전투가 가능한 지역입니다. 같은 파티원이 아닌 플레이어를 모두 적대합니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_WAR": "같은 파티원이 아닌 플레이어를 모두 적대합니다. 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_COMBAT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_FREEDUEL": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_PEACE": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_SAFETY": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_WAR": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_COMBAT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_FREEDUEL": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_PEACE": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_SAFETY": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_WAR": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_COMBAT": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_FREEDUEL": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_PEACE": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_SAFETY": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_WAR": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_COMBAT": "{0}|hpp(은,는) 다른 플레이어를 공격할 수 없는 평화 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_FREEDUEL": "{0}|hpp(은,는) 다른 플레이어를 공격할 수 없는 평화 지역입니다. 결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_PEACE": "{0}|hpp(은,는) 다른 플레이어를 공격할 수 없는 평화 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_SAFETY": "{0}|hpp(은,는) 다른 플레이어를 공격할 수 없는 평화 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_WAR": "{0}|hpp(은,는) 다른 플레이어를 공격할 수 없는 평화 지역입니다. 전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_COMBAT": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. ",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_FREEDUEL": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. 결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. ",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_PEACE": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_SAFETY": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. ",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_WAR": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. 전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_COMBAT": "다른 플레이어를 공격할 수 없는 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_FREEDUEL": "다른 플레이어를 공격할 수 없는 지역입니다. 결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_PEACE": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_SAFETY": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_WAR": "다른 플레이어를 공격할 수 없는 지역입니다. 전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_COMBAT": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_FREEDUEL": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. 결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_PEACE": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_SAFETY": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_WAR": "{0} 영역은 다른 플레이어를 공격할 수 없는 평화 지역입니다. 전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 시 페널티를 받지 않습니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_COMBAT": "다른 플레이어를 공격할 수 없는 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_FREEDUEL": "다른 플레이어를 공격할 수 없는 지역입니다. 결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_PEACE": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_SAFETY": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_WAR": "다른 플레이어를 공격할 수 없는 지역입니다. 전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다. 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_COMBAT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다. 공성전 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_FREEDUEL": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다. 공성전 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_PEACE": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다. 공성전 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_SAFETY": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다. 공성전 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_WAR": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다. 공성전 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_COMBAT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다. 세금수송 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_FREEDUEL": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 세금수송 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_PEACE": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 세금수송 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_SAFETY": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다. 세금수송 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_WAR": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다. 세금수송 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_COMBAT": "전쟁 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_FREEDUEL": "전쟁 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_PEACE": "다른 플레이어와 전투가 가능한 지역입니다. 전쟁 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_SAFETY": "다른 플레이어와 전투가 가능한 지역입니다. 전쟁 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_WAR": "#ERROR::SHOW_WRONG_SYSTEM_MESSAGE_ID",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_COMBAT": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_FREEDUEL": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 사망 시 페널티를 받을 수 있습니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_PEACE": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_SAFETY": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 사망 시 페널티를 받을 수 있고 플레이어 캐릭터 간에 충돌이 발생합니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_WAR": "{0} 영역은 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. 이 지역에서는 아군 이외의 플레이어를 모두 적대합니다. 같은 파티, 길드, 우호 길드 소속 플레이어는 아군입니다. 이 지역에서는 플레이어 캐릭터 간에 충돌이 발생합니다. {0} 영역에서는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT": "{0} 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT_EE_LOSS": "{1}|hpp(이,가) 모두 사라졌습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT_UNSET_TEAMBATTLE": "진영전 지역에서 적용된 팀 관계 설정이 해제됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_SIEGE_PROGRESS_SIEGEPOLYMORPH": "{1} 변신 상태가 해제됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_TAXDELIVARY_SIEGEPOLYMORPH": "{1} 변신 상태가 해제됩니다. ",
+        "TEXT_RES_MSG_CHAT_VOICE_CAN_USE": "퍼플톡으로 음성 채팅을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_VOICE_CONNECT_NOT": "파티나 길드에 가입하거나 그룹 대화에 참여 후 음성 채팅을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_VOICE_USAGE_GUIDE": "퍼플톡에서 보이스 버튼을 눌러 음성 채팅에 참여할 수 있습니다.",
+        "TEXT_RES_MSG_CHATTING_FAIL_GUILD_NOTICE_NO_PERMISSION": "길드장, 참모관만 사용할 수 있습니다.",
+        "TEXT_RES_MSG_COMPLETE_CONTRACT_PASS": "의뢰 완료권을 {0} 장 소모하여 의뢰 보상을 즉시 획득하였습니다. (남은 의뢰 완료권 :{1}장)",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_CANCEL": "{0}|hpp(이, 가) 점령전 참가 선포를 취소했습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_COMPLETE": "{0}|hpp(이, 가) 점령전 참가를 선포 하였습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_ALREADY_DECLARED": "이미 선포 중입니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_CANNOT_FIND_MYGUILDINFO": "선포 길드 정보에 오류가 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_NOT_ENOUGH_GUILDRESOURCE": "선포에 필요한 길드 용품이 부족합니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_NOT_GUILD_MANAGER": "길드장, 참모관만 선포할 수 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_WRONGGUID": "선포 대상이 잘못 지정되어 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_WRONREALM": "선포 길드의 서버 정보에 오류가 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_AREA_APPROACH_WARNNIG": "{0} 점령전 지역 근처 입니다. 참가 길드가 아닌 캐릭터가 점령전 영역에 진입하면 관전 상태로 변경됩니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_AREA_ENTER_NOT_MATCH_PC": "{0} 점령전 참가 길드가 아니어서 관전 상태가 되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_FAILED_ALREADY_OWNED": "이미 차원석을 소유 중입니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_FAILED_NOT_DECLAREDSTATE": "선포 가능 상태가 아닌 차원석이 포함되어 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_START": "차원석 점령전 선포 기간이 시작되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_END_BY_TIMEOVER": "{0} 점령전 시간이 종료되어 쟁탈에 실패하였습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_INTERSERVER_START": "{0}|hpp(이, 가) 시작되었습니다. ",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_MATCH_FAIL_OWNER_IS_ALLY_GUILD": "우호 길드가 소유한 차원석에 참가를 선포하여 매칭에서 제외되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_SCHEDULE_END": "{0} 길드가 {1}의 주인이 되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_SCHEDULE_END_NO_OWNER": "{1}의 주인이 가려지지 않았습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_START": "{0} 점령전이 시작되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_USURP_FAIL": "{0} 길드가 {1} 쟁탈에 실패하였습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_USURP_JOIN": "{0} 길드가 {1} 쟁탈에 참여합니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCH_NO_ONE": "{0}은 아무도 참가 선포를 하지 않았습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCHUP_FAIL": "{0} {1} {2} 점령전의 참가 길드로 선택되지 못했습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCHUP_SUCCESS": "{0} 점령전의 참가 길드로 확정되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_FAILED_ALREADY_OWNED": "이미 기원석을 소유 중입니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_FAILED_NOT_DECLAREDSTATE": "선포 가능 상태가 아닌 기원석이 포함되어 있습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_START": "기원석 점령전 선포 기간이 시작되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_INTERSERVER_START": "{0}|hpp(이, 가) 시작되었습니다. ",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_MATCH_FAIL_OWNER_IS_ALLY_GUILD": "우호 길드가 소유한 기원석에 참가를 선포하여 매칭에서 제외되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_SCHEDULE_END": "{0} 길드가 {1}의 주인이 되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_SCHEDULE_END_NO_OWNER": "{1}의 주인이 가려지지 않았습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_START": "{0} 점령전이 시작되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_USURP_FAIL": "{0} 길드가 {1} 쟁탈에 실패하였습니다.",
+        "TEXT_RES_MSG_CONQUEST_CORE_OBJECT_WAIVER_FAILED_OWNERSHIP_REASON_STATE": "지금은 소유권을 포기할 수 없습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_ALCHEMY": "물질 변환을 이용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_ARENA": "투기장을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_COOKING": "요리 레시피를 확인하고 요리를 할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_FISHING": "낚시를 이용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_MAGICDOLLEXPEDITION": "아미토이를 원정 보낼 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_MEMBERSHIP": "솔리시움의 축복 플러스를 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_NOTOPENCONTENT": "아직 사용할 수 없는 기능입니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_RUNE": "룬 북을 이용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_TIMEATTACKDUNGEON": "무한의 관문을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_WEEKLYREWARD": "주간 미션을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_ITEMACQUIRE": "아이템의 획득처와 사용처를 확인할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_PARTYMATCHING": "파티 매칭을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_PARTYRECRUIT": "파티 게시판을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_01": "파티원들에게 의뢰를 공유했습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_02": "의뢰를 공유할 파티원이 존재하지 않습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_03": "현재 지역에서는 의뢰를 공유할 수 없습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_04": "다른 캐릭터에게 공유 받은 의뢰는 공유할 수 없습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_05": "의뢰 계약권이 부족합니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_06": "이미 동일한 의뢰를 진행하고 있어 계약할 수 없습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_07": "{0}님이 공유 받은 ^<Imgf={1}>^<c=@Contract>{2}^</c> 의뢰를 계약하였습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_08": "{0}님이 공유 받은 ^<Imgf={1}>^<c=@Contract>{2}^</c> 의뢰를 거절하였습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_09": "해당 의뢰를 계약할 수 있는 파티원이 한명도 존재하지 않습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_10": "{0}님이 ^<Imgf={1}>^<c=@Contract>{2}^</c> 의뢰를 공유하였습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_11": "아직 파티원의 응답을 기다리고 있습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_12": "레벨 조건이 맞지 않아 의뢰를 공유할 수 없습니다.",
+        "TEXT_RES_MSG_CONTRACT_SHARE_13": "공유 받은 의뢰를 계약할 수 있는 시간이 초과되었습니다.",
+        "TEXT_RES_MSG_DEATH_PENALTY_DISPEL_LEVEL": "이제 진영전, 전쟁 지역에서 사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_DEATH_PENALTY_NOTICE": "{0}|hpp(이, 가) 되었습니다. 아이나르 신관을 통해 치료할 수 있습니다. (부활 대기 시간 {1}초)",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_CANCEL": "팀 파티 매칭을 취소합니다.",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_CANCEL_FAIL": "팀 파티 매칭이 진행 중이 아닙니다.",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_FAIL_ALREADYMATCHING": "이미 파티 매칭 중입니다.",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_FAIL_NOT_INTEAM": "진영전에 참가 중이 아니어서 사용할 수 없습니다.",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_START": "{0}{1}팀 파티 매칭을 시작합니다.",
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_SUCCESS": "{0}{1}팀 파티에 참가하였습니다.",
+        "TEXT_RES_MSG_ERR_INTERACTION_DISABLE": "상호 작용을 할 수 없는 상태입니다.",
+        "TEXT_RES_MSG_ERR_SKILL_DISABLE": "스킬을 사용할 수 없는 상태입니다.",
+        "TEXT_RES_MSG_ERR_SKILL_FAIL_NOTALLOWEDINCONTENTEVENT": "콘텐츠 참여 중에는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_ERR_SKILL_TARGET_EXCLUDE_GATHERING": "보호를 받고 있는 대상에게는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_ERR_SKILL_TARGET_OTHER_REGION_TYPE": "서로 다른 지역 성격에 있는 대상에게는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_GUILD_INVITE_IN_OCCUPATION": "점령전을 진행 하고 있는 동안에는 초대할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_GUILD_INVITE_OTHER_SERVER": "다른 서버의 캐릭터는 길드로 초대할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_RANK_LIST_OTHER_SERVER": "다른 서버의 랭킹 정보는 볼 수 없습니다.",
+        "TEXT_RES_MSG_EVENTEFFECT_FULLSTACK": "{0}는 최대 999까지 보유 할 수 있습니다.",
+        "TEXT_RES_MSG_FAIL_CONTRACT_PASS_COUNT": "의뢰 완료권이 부족하여 즉시 완료가 불가능합니다. (요구량: {0} / 보유량: {1})",
+        "TEXT_RES_MSG_FAIL_CONTRACT_PASS_INVENTORY": "가방에 여유 공간이 부족하여 즉시 완료가 불가능합니다.",
+        "TEXT_RES_MSG_FIELDBOSS_REWARD_LIMIT": "최근 필드 보스 정벌 보상을 획득하여, 정벌 보상 획득이 제한되었습니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_CANCEL": "낚시가 취소되었습니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_CROWDCONTROL": "현재 상태에서는 미끼 장착이 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_DEATH": "사망한 상태에서 미끼 장착이 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_FAILED": "알 수 없는 오류로 미끼 장착이 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_INVALIDITEM": "유효하지 않은 미끼입니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_NOTEQUIPROD": "낚싯대를 장착하지 않아 미끼 장착이 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_CROWDCONTROL": "현재 상태에서는 미끼 해제가 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_DEATH": "사망한 상태에서 미끼 해제가 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_FAILED": "알 수 없는 오류로 미끼 해제가 불가능합니다.",
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_NOTEQUIPROD": "낚싯대를 장착하지 않아 미끼 해제가 불가능합니다.",
+        "TEXT_RES_MSG_FISHINGPUTON_COMBAT": "전투 상태에서 낚싯대를 꺼내들 수 없습니다.",
+        "TEXT_RES_MSG_GET_REWARD_DUNGEON_POINT": "계약의 증표: 심연이 {0} 충전되었습니다.",
+        "TEXT_RES_MSG_GET_REWARD_DUNGEON_REWARD_POINT": "계약의 증표: 차원이 {0} 충전되었습니다.",
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD": "무한의 관문 {0}의 공략에 성공하여 보상을 획득 했습니다. (최고 기록 ^<c=@Notification_Highlight>{1}^</c> | 이번 기록 {2})",
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD_BEST_RECORD": "무한의 관문 {0}의 공략에 성공하여 보상을 획득 했습니다. (최고 기록 갱신 ^<c=@Notification_Highlight>{1}^</c>)",
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD_NOT_PERIOD": "무한의 관문 {0}의 공략에 성공하여 보상을 획득했습니다. ( 최고 기록 ^<c=@Notification_Highlight>{1}^</c>  | 이번 기록 {2}은 진행 기간 초과로 랭킹 미반영)",
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_FIRST_CLEAR_REWARD_NOT_PERIOD": "무한의 관문 {0}의 공략에 성공하여 보상을 획득 했습니다. (이번 기록 {1}은 진행 기간 초과로 랭킹 미반영) ",
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_RANK_REWARD": "무한의 관문 {0}에서 {1}-{2} 랭킹 {3}위를 달성하여 보상을 획득 했습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_CANNOTFINDUNIONREWARD": "분배할 공성전 보상이 없습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_MINLIMITDIAMOND": "루센트가 분배 가능한 최소 금액보다 낮게 설정되어 있습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_MINLIMITGOLD": "솔란트가 분배 가능한 최소 금액보다 낮게 설정되어 있습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_NOTLEADGUILD": "군단 길드가 아니어서 분배할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY": "획득한 {0}|hpp(이,가) 길드 보관함으로 획득되었습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY_NOTICE": "{1}님이 획득한 {0}|hpp(이,가) 길드 보관함으로 획득되었습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_SELL_GUILD_AUCTION_NEW_EXTEND": "{0}의 판매가 마감되기 전에 입찰이 발생하여, 판매 시간이 {1} 연장되었습니다.",
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_TEMPORARY_MONEY_SIEGE_EXPIRE": "길드 공성전 수익의 보관 기간이 지나서, 참여자에게 균등하게 분배되었습니다.",
+        "TEXT_RES_MSG_GUILD_DONATE_FAIL_ITEM": "{0}|hpp(이,가) 부족하여 기부할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_GUILDSETTING_GET_BOSS_ITEM_GUILD_TEMPORARY_DIRECTLY": "이제부터 보스 처치 후 획득하는 아이템은 길드 소유로 획득합니다.",
+        "TEXT_RES_MSG_GUILD_JOIN_ACCEPT_FAIL_IN_SIEGE": "공성전 진행 중에는 수락할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_JOIN_FAIL_IN_SIEGE": "공성전 진행 중에는 길드에 가입할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_JOIN_FAIL_OCCUPATION": "점령전을 진행 하고 있는 길드에는 가입할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_MEMBER_KICK_FAIL_DISTRIBUTION_MONEY": "공성전 수익이 분배되기 전까지 길드원을 추방할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_MEMBER_KICK_FAIL_SIEGEWARFARE_PROGRESS": "공성전 진행 중에는 길드원을 추방할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_NOTICE_COPY": "복사되었습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_CANCEL": "{0} {1} {2} 길드와 우호 관계가 되어 기존의 적대 관계는 취소되었습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_CANCEL_ERROR_IN_SIEGE": "공성전 진행 중에는 우호 관계를 철회할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OCCUPATION_DECLARE": "점령전 선포를 한 길드에게 우호 관계 신청을 할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OCCUPATION_MATCH": "점령전이 예정된 길드에게 우호 관계 신청을 할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVER_MAXIMUM_ALLIANCE": "{0} 길드와 우호 길드의 수가 등록 가능한 우호 길드 숫자보다 커서 우호 관계 신청을 할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVERALLY": "더 이상 다른 길드와 우호 관계를 맺을 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVERASK": "더 이상 다른 길드에게 우호 관계를 요청할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_DISTRIBUTION_MONEY": "공성전 수익이 분배되기 전까지 우호 관계를 변경할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_SIEGEWARFARE_PROGRESS": "공성전 진행 중에는 우호 관계를 변경할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE": "{0} 길드에게 우호 관계를 요청 받았습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE_ACCEPT": "{0} 길드가 요청한 우호 관계를 수락하였습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE_ACCEPT_ERROR_IN_SIEGE": "공성전 진행 중에는 우호 관계 신청을 수락할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST": "{0} 길드에게 우호 관계를 요청하였습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST_ACCEPT": "{0} 길드가 우호 관계를 수락하였습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST_ERROR_IN_SIEGE": "공성전 진행 중에는 우호 관계를 신청할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ENEMY_RESISTER_CANCEL_BY_ALLY": "{0} {1} {2} 길드와 우호 관계가 되어 기존의 적대 관계는 취소되었습니다.",
+        "TEXT_RES_MSG_GUILD_REQUEST_ACCEPT_FAIL_IN_OCCUPATION": "점령전을 진행 하고 있는 동안에는 가입을 수락할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED": "{0} 지역의 길드 부활석이 파괴되었습니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_SIEGE_PROGRESS": "{0} 공성전이 시작되어 {1} 지역의 길드 부활석이 파괴되었습니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_USURPING_BOSS_STONE": "{0} 점령전이 시작되어 {1} 지역의 길드 부활석이 파괴되었습니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_USURPING_REGION_STONE": "{0} 점령전이 시작되어 {1} 지역의 길드 부활석이 파괴되었습니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_HP_LOSS_50P": "{0} 지역의 길드 부활석의 체력이 50%이하입니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_HP_LOSS_90P": "{0} 지역의 길드 부활석이 곧 파괴됩니다.",
+        "TEXT_RES_MSG_GUILD_RESURRECTION_USE_FAILED_NO_COUNT": "{0} 지역의 길드 부활석의 부활 횟수를 모두 소모하였습니다.",
+        "TEXT_RES_MSG_GUILD_SKILL_USE_FAIL_NOT_SUMMON_RESURRECTION_IN_MAP": "길드 부활석을 소환할 수 없는 지역입니다.",
+        "TEXT_RES_MSG_GUILD_SKILL_USE_FAILED_CALLCLAN_IN_MAP": "길드 소환문을 소환할 수 없는 지역입니다.",
+        "TEXT_RES_MSG_GUILDHOME_SCROLL_FAILBYNOTUSABLEITEM": "사용할 수 없는 아이템입니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_COMMON": "이름을 변경할 수 없습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_CONTENT": "진행 중인 이벤트로 인해 지금은 변경할 수 없습니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_GUILDMASTER": "길드장만 길드 이름을 변경할 수 있습니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_ITEM": "길드 이름을 변경하려면 {0}|hpp(이,가) 필요합니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_NAME": "사용할 수 없는 이름입니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_TIME": "다음 길드 이름 변경은 {0} 후 가능합니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_ITEM_BUY_FAIL": "길드장만 아이템을 구매할 수 있습니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_ITEM_USE_FAIL": "길드장만 아이템을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_SUCCESS": "{0}님이 길드 이름을 {1}에서 {2}|hpp(으로,로) 변경하였습니다.",
+        "TEXT_RES_MSG_INTERACTION_FAIL_GUILD_MAX_USER_COUNT": "입장 가능한 인원이 가득찼습니다.",
+        "TEXT_RES_MSG_KICKOUT_WARP_INTERSERVER_GUILD_MATCH_REASON_GUILD_MEMBER_MAX_COUNT_OVER": "입장 가능한 최대 인원을 초과하여 순간 이동에 실패했습니다.",
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_CANT_JOIN_01": "소환중인 아미토이는 원정대에 참여할 수 없어요.",
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_CANT_JOIN_02": "더이상 원정대에 참여시킬 수 없어요.",
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_COMPLETE": "아미토이 원정을 완료하였습니다.",
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_GET_EXP": "{0} 아미토이 원정대 경험치를 획득하였습니다.",
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_POINT": "계약의 증표: 심연이 {0} 충전 되었습니다. 보유량이 최대치를 초과하여 {1}이 소멸되었습니다.",
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_REWARD_POINT": "계약의 증표: 차원 I이 {0} 충전 되었습니다. 보유량이 최대치를 초과하여 {1}이 소멸되었습니다. ({2}/{3})",
+        "TEXT_RES_MSG_PARTY_CREATE_FAIL": "파티를 만들 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_FIND_BOARD_REFRESH_COOLDOWN": "지금은 새로고침을 할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_FIND_BOARD_REFRESH_FAIL": "{0}초 뒤에 시도할 수 있습니다.",
+        "TEXT_RES_MSG_PARTY_FOLLOW_FAIL": "입장 조건을 만족하지 않아, 입장할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_ALREADY": "추방 제안이 진행되는 동안에는 새로운 추방 제안을 할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_APPROVAL": "{0}님에 대한 추방 제안이 가결 되었습니다.",
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_CANCEL": "파티원이 변경되어 제안된 추방 투표가 취소되었습니다.",
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_REJECTED": "{0}님에 대한 추방 제안이 부결 되었습니다.",
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_SUGGEST": "{0}님에 대한 추방이 제안되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE": "파티 모집 게시글이 삭제되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_FIVEMINUTE": "5분 후 파티 모집 게시글이 삭제됩니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_ONEMINUTE": "1분 후 파티 모집 게시글이 삭제됩니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_TENSECOND": "10초 후 파티 모집 게시글이 삭제됩니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_EXTENSION": "파티 모집 시간이 연장되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_ALREADY_CANCLE": "이미 모집 등록이 취소된 파티입니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_ALREADY_PARTY": "이미 파티에 가입되어 있습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_BOARD_DISABLE_BY_DYNAMICEVENT": "진영전 참여 중에는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_CANCLE": "파티 모집이 취소되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_CHANGES": "파티 모집이 변경되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION": "파티 모집이 등록되었습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION_FAIL": "이미 파티 모집이 등록되어 있습니다.",
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION_NOTLEADER": "파티장이 아니므로 등록할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL": "가입 신청이 되었습니다.",
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_CANCLE": "가입 신청을 취소하였습니다.",
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_FAIL": "가입 신청이 거절되었습니다.",
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_RECEIVE": "{0}님이 파티에 가입 신청하였습니다.",
+        "TEXT_RES_MSG_PARTYDUNGEON_WARP_FAIL_DYNAMICEVENT_TEAMBATLE": "진영전 참가 중에는 입장할 수 없습니다.",
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEADD": "{0}님을 채팅 숨김 대상으로 등록하였습니다.",
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEADD_FAIL_INVALID": "존재하지 않는 캐릭터입니다.",
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEREMOVE": "{0}님의 채팅 숨김을 취소하였습니다.",
+        "TEXT_RES_MSG_POLYMORPH_FAIL_QUICKSLOT_MAPTYPE": "지금은 수호자로 변신할 수 없습니다.",
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST": "Privacy 설정으로 인해 다른 사람의 친구 초대 요청을 제한합니다.",
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST_TO": "Privacy 설정으로 인해 친구 초대 할 수 없습니다.",
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_PRIVATE_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_VOICE_CHAT": "Privacy 설정으로 인해 다른 사람과 대화할 수 없습니다.",
+        "TEXT_RES_MSG_RECOVER_DEATH_PENALTY_SUCCESS": "사망 후유증을 모두 치료했습니다.",
+        "TEXT_RES_MSG_RECOVERY_FAILED_INVALID_STATE": "지금은 치유할 수 없습니다.",
+        "TEXT_RES_MSG_RECOVERY_FAILED_NOT_ENOUGH_COIN": "치유에 필요한 복구 주화가 부족합니다.",
+        "TEXT_RES_MSG_RECOVERY_FAILED_NOT_ENOUGH_GOLD": "치유에 필요한 솔란트가 부족합니다.",
+        "TEXT_RES_MSG_RECOVERY_FAILED_RESPAWNTIME": "지금은 치유할 수 없습니다.",
+        "TEXT_RES_MSG_RECOVERY_FAILED_SYSTEMERROR": "지금은 치유할 수 없습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_ECLIPSE_END_PEACE_IN_DUNGEON": "일식의 영향이 사라지며 {0}|hpp(이,가) 평화 지역이 되었습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_ECLIPSE_START_CONFLICT_IN_DUNGEON": "일식의 영향으로 {0}|hpp(이,가) 전쟁 지역이 되었습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_SIEGE": "{0}이 시작되었습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_TIMEPHASE_CONFLICT_IN_DUNGEON": "밤의 영향으로 {0}|hpp(이,가) 전쟁 지역이 되었습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_TIMEPHASE_PEACE_IN_DUNGEON": "낮의 영향으로 {0}|hpp(이,가) 평화 지역이 되었습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_COMBAT": "전투 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CONQUESTBATTLE": "{0} 점령전 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_DYNAMIC_EVENT": "{0} 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_FIELDBOSS_EVENT": "{0} 영역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_FREEDUEL": "결투 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_MODE_TITLE": "{0} 모드 {1} 지역",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_MODE_TITLE_BATTLEGROUND": "{0} 모드 {1}",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_PEACE": "평화 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_SAFETY": "안전 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_SIEGE": "{0} 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_TAXDELIVARY": "{0} 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_WAR": "전쟁 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_WORLDBOSS_EVENT": "{0} 영역에 들어왔습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_BATTLEGROUND": "^<c=@Dynamic_Event>[전장]^</c> {0} 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_CONQUESTBATTLE": "{0} 점령전 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_DYNAMIC_EVENT": "{0} 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_FIELDBOSS_EVENT": "{0} 영역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_SIEGE": "{0} 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_TAXDELIVARY": "{0} 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_WORLDBOSS_EVENT": "{0} 영역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_EXECUTE": "잠시 후 서버 이전이 진행됩니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_CLOSED_BY_CONGESTION": "선택한 서버는 인원을 초과하여 이전할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COMMON": "서버 이전에 실패하였습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COMMON_CONDITION": "이전 가능 조건을 충족하지 못하였습니다. 조건을 확인 후 다시 시도해주세요. ({0})",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COOLTIME": "아직 서버 이전을 진행할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_DISABLE_ADMIN": "해당 서버는 현재 서버 이전을 진행할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_DISABLE_SERVER": "선택한 서버는 이전할 수 없는 서버입니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_EXISTS": "이미 서버 이전을 진행 중입니다. 재접속 후 확인해주세요.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_MAX": "선택한 서버로 이전 가능한 인원이 초과하였습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_MEMORIAL": "선택한 서버는 연대기가 달라 이전할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_NO_ITEM": "{0}|hpp(이,가) 없어서 서버 이전을 할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_NP_ERROR": "서버 이전에 실패하였습니다. (응답 없음) 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_SHARINGFOOD_FAIL_GUILDFO": "주변에 {0}|hpp(이, 가) 있어 요리를 배치할 수 없습니다.",
+        "TEXT_RES_MSG_SIEGE_PLUNDER_PLUNDER_POSSESS": "{0}에서 5분마다 세금을 약탈합니다. 약탈한 세금은 공성전 종료 후 우호 길드를 포함해 분배할 수 있습니다.",
+        "TEXT_RES_MSG_SUMMON_FAIL_CONTENT": "현재 참여중인 콘텐츠가 있어 배치할 수 없습니다.",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CANCEL_UPDATE_RECORD": "이번 기록의 랭킹 등록을 취소하였습니다.",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CHANGE_RANKING": "무한의 관문 {0}의 최고 기록이 {1}-{2} 랭킹에 등록되었습니다. (최고 기록: {3})",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR": "무한의 관문 {0}의 공략에 성공하였습니다. (최고 기록 ^<c=@Notification_Highlight>{1}^</c> | 이번 기록 {2})",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR_BEST_RECORD": "무한의 관문 {0}에서 최고 기록을 갱신하였습니다. (최고 기록 ^<c=@Notification_Highlight>{1}^</c>)",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR_NOT_PERIOD": "무한의 관문 {0}의 공략에 성공하였습니다. ( 최고 기록 ^<c=@Notification_Highlight>{1}^</c> | 이번 기록 {2}은 진행 기간 초과로 랭킹 미반영)",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_INVALID_WEAPON_TYPE": "무기를 장비하지 않아 랭킹에 등록되지 않습니다.",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_RETRY": "무한의 관문 {0}에 재도전 합니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_ABYSPOINTRESET_01": "계약의 증표: 차원은 레벨에 따라 충전량이 증가합니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_BLOCK_01": "다른 플레이어를 차단하면 해당 플레이어의 메시지, 파티 초대, 길드 초대를 받지 못하게 됩니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_COUNTER_01": "반격하지 않은 대상을 처치하였을 때는 처치 점수가 오르지 않습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPICON_01": "지도에서 아이콘 필터를 설정하여 지도 또는 미니맵에서 표시할 아이콘을 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPWEATHER_01": "지도에서 지역을 선택하면 해당 영지의 날씨를 확인할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPWEATHER_02": "지도 또는 미니맵에서 바람의 방향을 확인할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MODE_01": "[환경설정] - [단축키] - [캐릭터]에서 액션 모드일 때 마우스 커서를 사용할 수 있는 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_PARTYTARGET_01": "[환경설정] - [단축키]에서 파티원 선택 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SELP_FRIENDSHIP_01": "우호 대상은 파티원, 길드원, 우호 관계를 맺은 길드의 길드원을 의미합니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SELP_SKILL_01": "[환경설정] - [단축키]에서 자신에게 스킬 사용 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SKILL_01": "[환경설정] - [단축키]에서 가리키고 있는 대상에게 스킬을 사용할 수 있는 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TAPTARGET_01": "[환경설정] - [단축키]에서 다음 대상 선택과, 이전 대상 선택 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TARGETSCAN_01": "[환경설정] - [단축키]에서 스텔라비전 대상 선택 단축키를 설정할 수 있습니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_UISIZE_01": "[환경설정] - [게임 플레이] - [HUD] 설정으로 UI 크기를 조절할 수 있습니다.",
+        "TEXT_RES_MSG_USE_FAILED_CONQUEST_CORE_STONE_WARP_IN_PROGRESS": "점령전 진행 중에는 순간 이동할 수 없습니다.",
+        "TEXT_RES_MSG_USE_ITEM_FAILBYITEMTYPE_RENAME": "캐릭터 정보 창이나 길드 창에서 캐릭터 이름과 길드 이름을 변경할 수 있습니다.",
+        "TEXT_RES_MSG_USE_SKILL_FAILED_GUILDRESURRECTION_INVAILD_SUMMON_POSITION": "길드 부활석을 소환할 수 없는 위치입니다.",
+        "TEXT_RES_SUMMON_MEMBERSHIP_NPC_FAIL_INVALIDTERRITORYFORCONTRACT": "현재 위치에서는 의뢰 관리인 솔리아를 소환할 수 없습니다.",
+        "TEXT_RES_TUTORIAL_SYSTEM_TIP_PARTYSIGN_01": "파티장은 목표 대상에게 ^[Action.ActionUI_PCContext]파티 징표를 사용할 수 있습니다.",
+        "TEXT_RES_TUTORIAL_SYSTEM_TIP_WARP_01": "순간 이동을 하면 잠시 동안 다른 대상으로부터 보호를 받게 됩니다. 보호받는 동안 다른 대상을 공격하고 상호작용을 하면 즉시 해제됩니다.",
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_EXPRESTORE_01": "심각한 사망 후유증은 아이나르 신관에게 솔란트나 복구주화를 지불하여 복구할 수 있습니다.",
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_REWARD_POINT_2": "계약의 증표: 차원 II가 {0} 충전 되었습니다. 보유량이 최대치를 초과하여 {1}이 소멸되었습니다. ({2}/{3})",
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_CHARGE_ITEM": "^<imgf=IMG_PartyDungeon_SpecialPoint>계약의 증표: 차원 I을 {0} 충전하였습니다.",
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_2_CHARGE_ITEM": "^<imgf=IMG_PartyDungeon_SpecialPoint_2>계약의 증표: 차원 II를 {0} 충전하였습니다.",
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_OVERFLOW_CHARGE": "사용 시 최대 ^<imgf=IMG_PartyDungeon_SpecialPoint>계약의 증표: 차원 I을 초과하므로 사용할 수 없습니다. ({0}/{1})",
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_2_OVERFLOW_CHARGE": "사용 시 최대 ^<imgf=IMG_PartyDungeon_SpecialPoint_2>계약의 증표: 차원 II를 초과하므로 사용할 수 없습니다. ({0}/{1})",
+        "TEXT_RES_MSG_FEATURELOCK_WARP_MAP": "현재 공간에서는 다른 공간으로 이동할 수 없습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_TRADE": "현재 공간에서는 아이템을 구매하거나 판매할 수 없습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_PARTYMATCHING": "현재 공간에서 파티 매칭을 할 수 없습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_PARTYJOIN": "현재 공간에서는 파티에 생성할 수 없습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_PARTYJOIN_REQ": "대상이 파티 초대를 받을 수 없는 공간에 있습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_PARTYRECRUITMENT_FAIL": "현재 공간에서 파티에 가입 신청을 할 수 없습니다.",
+        "TEXT_RES_MSG_FEATURELOCK_GUILD": "현재 공간에서는 길드를 창설하거나, 가입할 수 없습니다.",
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_INVALID_ITEM_ID": "서버 이전권이 유효하지 않습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_CHAT_TTS_FAIL_INVALID_LANGUAGE": "지원되지 않는 언어입니다.",
+        "TEXT_RES_MSG_PARTY_KICK_RESTRICT": "지금부터 파티 추방 및 추방 제안이 제한됩니다.",
+        "TEXT_RES_MSG_PARTY_KICK_UNRESTRICT": "파티 추방 제한이 해제되었습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_LIST": "이제부터 {0}{1}{2}길드와 우호 관계입니다.",
+        "TEXT_RES_MSG_CHAT_FAIL_PARTY_LINK": "월드 채팅에서는 파티 링크를 사용할 수 없습니다.",
+        "TEXT_RES_MSG_CONSOLE_PRIVILEGE_ONLINEPLAYRESTRICTED": "권한 설정으로 인해 온라인 플레이를 할 수 없습니다.",
+        "TEXT_RES_MSG_CONSOLE_PRIVILEGE_CROSSPLAYRESTRICTED": "권한 설정으로 인해 다른 플랫폼 유저와 플레이를 할 수 없습니다.",
+        "TEXT_RES_MSG_CHAT_VIEWER_OPEN_FAIL_MAX": "뷰어 최대 개수를 초과하여 더 이상 열 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_PORTRAITLINE_ACQUIRE_SUCCESS": "{0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_RES_MSG_COSTUME_PORTRAITLINE_ACQUIRE_ALREADY": "이미 보유하고 있는 프로필 프레임입니다.",
+        "TEXT_RES_MSG_WORLDBOSS_REWARD_LIMIT": "최근 아크 보스 정벌 보상을 획득하여, 정벌 보상 획득이 제한되었습니다.",
+        "TEXT_RES_MSG_USE_CHAT_PRIVACY_NOTICE": "개인 정보를 타인과 절대 공유하지 마시기 바랍니다.",
+        "TEXT_RES_MSG_SIEGE_PLUNDER_PLUNDER_LOSE": "{0}에서 5분마다 세금을 약탈합니다. 약탈한 세금은 공성전 종료 후 우호 길드를 포함해 분배할 수 있습니다.",
+        "TEXT_RES_FISHBOOK_NEWREGISTER_TITLE": "어류 도감 물고기 등록",
+        "TEXT_RES_FISHBOOK_NEWREGISTER_MESSAGE": "{0}|hpp(을,를) 도감에 신규 등록하였습니다.",
+        "TEXT_MSG_FISHBOOK_REGISTERCOMPLETE_TITLE": "모든 어류 도감 등록",
+        "TEXT_MSG_FISHBOOK_REGISTERCOMPLETE_MESSAGE": "모든 물고기가 어류 도감에 등록되었습니다.",
+        "TEXT_RES_FISH_GET_SUCCESS": "{0}|hpp(을,를) 획득하였습니다. (크기 : {1}cm)",
+        "TEXT_RES_FISHRALLY_START": "낚시 대회 일정이 시작되었습니다.",
+        "TEXT_RES_FISHRALLY_FIRST_CATCH": "{0}|hpp(을,를) 최초 획득하여 {1}점 획득 (총 점수 : {2}점)",
+        "TEXT_RES_FISHRALLY_RENEW_MINSIZE": "{0}|hpp(을,를) 최소 크기를 경신하여 {1}점 획득 (총 점수 : {2}점)",
+        "TEXT_RES_FISHRALLY_RENEW_MAXSIZE": "{0}|hpp(을,를) 최대 크기를 경신하여 {1}점 획득 (총 점수 : {2}점)",
+        "TEXT_RES_FISHRALLY_END": "낚시 대회 일정이 종료되었습니다.",
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_CHARGE_SUCCESS": "{0}|hpp(이,가) 자동 충전 되었습니다. ({0}:{1})",
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_CHARGE_FAIL_ALREADY_MAX": "{0}|hpp(이,가) 최대치여서 자동 충전되지 않았습니다.",
+        "TEXT_RES_MSG_USE_ITEM_TIMELIMIT_DUNGEON_CHARGE_SUCCESS": "{0}|hpp(을, 를) 사용하여 {1}|hpp(이,가) {2}분이 충전되었습니다. ({1}: {3})",
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_REMAIN_TIME_ALERT": "{0}|hpp(이,가) {1}분 이하가 되었습니다. ",
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_MAX_USER_COUNT_OVER": "입장 제한 인원으로 인해 {0} 입장에 실패했습니다. ",
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_REMAIN_TIME_ZERO": "{0}|hpp(을,를) 모두 소진하여 {1}에서 퇴장하였습니다.",
+        "TEXT_RES_MSG_BATTLEFIELD_REMATCHING_SERVER": "새로운 서버 매칭을 위해 {0}에서 퇴장하였습니다. ",
+        "TEXT_RES_MSG_BATTLEFIELD_EVENT_SCHEDULE_ONGOING": "{0}|hpp(이, 가) 시작되었습니다.",
+        "TEXT_MSG_GET_WORLDBOSS_COMPLETE_REWARD": "{0} 아크 보스를 처치하여 보상을 획득했습니다.",
+        "TEXT_RES_MSG_REPORT_FAIL_UPLOAD_FILE": "파일 업로드에 실패했습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_REPORT_FAIL_INVALID_FILE": "파일이 유효하지 않습니다. 확인 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_COSMETIC_USE_EXPIRED": "{0} 사용 기간이 만료되었습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_BATTLEFIELD": "네뷸라 섬에 입장할 수 있습니다.",
+        "TEXT_MSG_TOTALSETTING_PRESETNAME_MODIFY": "전투 설정 명칭이 변경되었습니다.",
+        "TEXT_MSG_TOTALSETTING_NOTOPEN_CONTENTS": "해당 기능이 오픈되지 않아 설정 할 수 없습니다.",
+        "TEXT_MSG_TOTALSETTING_PRESET_MODIFY": "전투 설정이 변경되었습니다.",
+        "TEXT_MSG_TOTALSETTING_FAIL_OPTION_EXPIRE": "이용 불가능한 옵션이 설정되어 있어 적용이 불가능합니다.",
+        "TEXT_MSG_TOTALSETTING_FAIL_SKILL_COOLTIME": "재사용 시간이 적용 중인 스킬이 있어 전투 설정 적용이 불가능합니다.",
+        "TEXT_MSG_TOTALSETTING_FAIL_PRESET_COOLTIME": "전투 설정 프리셋 변경 대기 시간이 존재하여 적용이 불가능합니다.",
+        "TEXT_RES_MSG_SAGE_ACHIEVE_NOTICE": "솔리시움의 현자 자격을 갖추었습니다. 캐릭터창에서 설정할 수 있습니다.",
+        "TEXT_RES_MSG_SAGE_NOVICE_GRADUATE_NOTICE": "충분한 자격을 갖추어 솔리시움 초심자로 활동할 수 없습니다. 이제 솔리시움의 현자 자격을 갖출 수 있습니다. 캐릭터창에서 확인해주세요.",
+        "TEXT_RES_MSG_WEEKLYREWARD_GET_REWARD": "주간 미션 보상 {0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_RES_MSG_WEEKLYREWARD_FIX_SCREEN_GET": "주간 미션 - {0} 확정 보상",
+        "TEXT_MSG_TOTALSETTING_OPTION_SAVE_COMPLETE": "변경 사항이 저장되었습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_CODEX_SPINOFF_NOTICE": "새로운 이야기가 시작 되었습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_CUSTOMGAME_NOTICE": "모의 전장에 참가할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_FISHINGCOLLECTION_NOTICE": "어류 도감을 이용할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_FISHINGRALLY_NOTICE": "낚시 대회를 이용할 수 있습니다.",
+        "TEXT_MSG_CONSOLE_GAME_INVITATION_ACCEPTED": "게임 초대가 도착 했습니다. 월드 서버에 입장해주세요.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_UNKNOWN": "알 수 없는 이유로 보상 수령에 실패하였습니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOTFOUNDUID": "유효하지 않은 보상입니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOTENOUGHPOINT": "보상 획득을 위한 서식지 달성도 점수가 부족합니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_ALREADYRECEIVED": "이미 획득한 보상입니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOREWARD": "존재하지 않는 보상입니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_INVALIDITEM": "유효하지 않은 아이템이 포함되어 있습니다.",
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_OVERINVENTORY": "가방에 여유 공간이 부족하여 보상 수령이 불가능합니다.",
+        "TEXT_RES_MSG_SAGE_ON": "현자로 활동합니다.",
+        "TEXT_RES_MSG_SAGE_OFF": "현자 활동을 종료합니다.",
+        "TEXT_RES_MSG_SAGE_NOVICE_ON": "초심자로 활동합니다.",
+        "TEXT_RES_MSG_SAGE_NOVICE_OFF": "초심자 활동을 종료합니다.",
+        "TEXT_MSG_TOTALSETTING_PRESET_APPLY": "^<c=@Notification_Highlight>{0}^</c> 전투 설정을 적용하였습니다.",
+        "TEXT_RES_MSG_ERROR_GUILD_RELATION_OTHER_SERVER": "다른 서버의 길드에게는 신청할 수 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_GAME_START": "{0} 점령전이 시작되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_START": "{0}|hpp(이,가) {1} 쟁탈을 시도합니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_EXTEND": "{0}|hpp(이,가) {1}에 대한 마지막 쟁탈을 시도합니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_EXTEND_FAIL": "{0}|hpp(이,가) {1}에 대한 마지막 쟁탈을 실패하였습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_SUCCESS": "{0}|hpp(이,가) {1}의 주인이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_SUCCESS_FOR_FORMER_OWNER": "{1}|hpp(을,를) {0}에게 빼앗겼습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FAIL": "{0}|hpp(이,가) {1} 쟁탈에 실패하였습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FINAL_SUCCESS": "{0}|hpp(이,가) {1}의 최종 주인이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FINAL_FAIL": "누구도 {0}의 주인이 되지 못했습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURPING_POSSIBLE_REMAIN_TIME": "{0}의 쟁탈 가능 시간이 {1} 남았습니다.",
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_END_BY_TIMEOVER": "쟁탈 가능한 시간이 지나서 {0} 점령전이 종료되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_GAME_START": "{0} 점령전이 시작되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_START": "{0}|hpp(이,가) {1} 쟁탈을 시도합니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_JOIN": "{0}|hpp(이,가) {1} 쟁탈에 참여합니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_SUCCESS": "{0}|hpp(이,가) {1}의 주인이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_SUCCESS_FOR_FORMER_OWNER": "{1}|hpp(을,를) {0}에게 빼앗겼습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FINAL_SUCCESS": "{0}|hpp(이,가) {1}의 최종 주인이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FAIL": "{0}|hpp(이,가) {1}의 쟁탈에 실패했습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_ALL_FAIL": "모든 팀이 {0}의 쟁탈에 실패했습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FINAL_FAIL": "누구도 {0}의 주인이 되지 못했습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURPING_POSSIBLE_REMAIN_TIME": "{0}의 쟁탈 가능 시간이 {1} 남았습니다.",
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_END_BY_TIMEOVER": "쟁탈 가능한 시간이 지나서 {0} 점령전이 종료되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_CAPTAIN_CHANGED": "방장이 {0}님으로 변경 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_CAPTAIN_DELLEGATED": "방장 권한을 위임 받았습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED": "{0}님이 팀장이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_SELF": "팀장으로 임명 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED": "{0}님의 팀장 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_SELF": "팀장 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED": "{0}님이 팀수호대가 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_SELF": "팀수호대로 임명 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED": "{0}님의 팀수호대 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_SELF": "팀수호대 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_TEAM_CHANGED": "소속이 {0}|hpp(으로,로) 변경되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_TEAM_EXPELLED": "{0}에서 제외 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_ROOM_EXPELLED": "대기실에서 제외 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GAME_START": "게임이 시작 됩니다.",
+        "TEXT_MSG_CUSTOMGAME_GAME_VICRORY": "게임에서 승리했습니다.",
+        "TEXT_MSG_CUSTOMGAME_GAME_DEFEAT": "게임에서 패배했습니다.",
+        "TEXT_MSG_TOTALSETTING_PRESET_RELEASE": "이용 불가능한 옵션이 포함되어 있어 전투 설정이 해제되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_NO_DUPLICATE_ENTRIES_ALLOWED": "대기실 입장 상태에서 다른 대기실에 입장할 수 없습니다.",
+        "TEXT_RES_MSG_CONTENTSOPEN_TOTALPRESET_NOTICE": "전투 설정을 이용할 수 있습니다.",
+        "TEXT_MSG_GUILD_DISTRIBUTION_OWN_SELECT": "{0}|hpp(이,가) 길드 보관함에 등록되었습니다. 24시간 안에 소유권을 결정해주세요.",
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL_LIMIT": "오늘 전송할 수 있는 좋아요 회수를 모두 소진하였습니다.",
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL": "좋아요를 전송할 수 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_NUMBER_EXEED": "추가로 팀수호대를 임명하려면 기존 수호대 중 한명의 임명을 취소해야 합니다",
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_INVALID_ROOM": "대기실이 존재하지 않아 입장할 수 없습니다.",
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_PLAYER_LIMIT": "대기실 입장 인원이 최대에 도달하여 입장할 수 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_TEAM_MOVE_PARTIAL_SUCCESS": "빈 슬롯이 부족하여 일부 인원의 팀 이동이 실패했습니다.",
+        "TEXT_MSG_TOTALSETTING_FAIL_WARDEN_APPLY": "수호자 소환 중에는 전투 설정 프리셋 적용이 불가능합니다.",
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_RESTART": "사용 중인 조작 기기가 단절되었습니다. 게임을 재 시작하여 설정을 바꿔야 합니다.",
+        "TEXT_MSG_CUSTOMGAME_EXIT_FOR_JOIN_OTHER_CONTENTS": "다른 콘텐츠에 참가하기 위해 모의 전장 대기실에서 퇴장했습니다.",
+        "TEXT_MSG_FISHING_FAIL_CANCEL_SPOT_DESPAWN": "낚시 명소가 소멸되어 낚시가 취소되었습니다.",
+        "TEXT_RES_MSG_SAGE_LIKE": "초심자에게 좋아요를 받았습니다.",
+        "TEXT_MSG_PARTY_MATCH_PENALTY_APPLY": "파티 매칭 패널티가 {0} 적용되었습니다.",
+        "TEXT_MSG_PARTY_MATCH_PENALTY_CLEAR": "파티 매칭 패널티가 제거되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_DETAIL": "{0}님이 {1}의 팀장이 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_SELF_DETAIL": "{0} 팀장으로 임명 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_DETAIL": "{0}님의 {1} 팀장 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_SELF_DETAIL": "{0} 팀장 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_DETAIL": "{0}님이 {1}의 팀수호대가 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_SELF_DETAIL": "{0} 팀수호대로 임명 되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_DETAIL": "{0}님의 {1} 팀수호대 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_SELF_DETAIL": "{0} 팀수호대 권한이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_QUIT_PARTY_DUNGEON_MATCHING": "모의 전장 전투에 참가하여 파티 매칭 신청이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_QUIT_ARENA_MATCHING": "모의 전장 전투에 참가하여 투기장 매칭 신청이 취소되었습니다.",
+        "TEXT_MSG_CUSTOMGAME_CANNOT_USE_OTHER_TEAMS_PARTY_LINK": "다른 팀 소속 캐릭터의 파티에 가입할 수 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_START_COUNTDOWN": "{0} 후 게임이 시작됩니다.",
+        "TEXT_RES_MSG_SAGE_ACHIEVE_NOTICE_SCREEN": "솔리시움 현자로 활동할 수 있습니다.",
+        "TEXT_RES_MSG_SAGE_NOVICE_GRADUATE_NOTICE_SCREEN": "충분한 자격을 갖추어 솔리시움 초심자 활동이 종료됩니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_COMBAT": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전은 플레이어들이 결정한 팀으로 다른 팀 플레이어과 전투를 할 수 있는 진영전 지역입니다. 이 지역에서는 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_FREEDUEL": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전은 플레이어들이 결정한 팀으로 다른 팀 플레이어과 전투를 할 수 있는 진영전 지역입니다. 이 지역에서는 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_PEACE": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전은 플레이어들이 결정한 팀으로 다른 팀 플레이어과 전투를 할 수 있는 진영전 지역입니다. 이 지역에서는 사망 시 페널티를 받지 않고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_SAFETY": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전은 플레이어들이 결정한 팀으로 다른 팀 플레이어과 전투를 할 수 있는 진영전 지역입니다. 이 지역에서는 사망 시 페널티를 받지 않고 플레이어 캐릭터 간에 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_WAR": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전은 플레이어들이 결정한 팀으로 다른 팀 플레이어과 전투를 할 수 있는 진영전 지역입니다. 이 지역에서는 사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_CUSTOMGAME_CONQUESTBATTLE": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전 지역에서 벗어났습니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_NOT_PARTICIATE_TEAM": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전의 팀에 소속되지 않아 관전 상태가 되었습니다.",
+        "TEXT_RES_MSG_CONTRACTSHOP_CONDITION_POSSIBLE": "^<c=@Codex_Highlight>[3막. 노병은 죽지 않는다 - 부록 ▶ 저항군의 의뢰주화]^</c> 코덱스 완료 필요",
+        "TEXT_RES_MSG_CONTRACTSHOP_CONDITION_IMPOSSIBLE": "^<c=@Codex_Highlight>[3막. 노병은 죽지 않는다 - 부록 ▶ 저항군의 의뢰주화]^</c> 코덱스 완료 시 사용 불가",
+        "TEXT_RES_MSG_ARENA_FAIL_BYADMIN": "지금은 투기장을 이용할 수 없습니다.",
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_ONLINE_IN_BATTLFIELD": "{0}|hpp(으로,로) 접속하여 안전한 위치로 귀환합니다.",
+        "TEXT_RES_MSG_GUILD_NAME_COPY": "길드 이름이 복사 되었습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_REWARD_VICOTRY": "{0} 점령전 승리 보상을 획득했습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_REWARD": "{0} 점령전 참가 보상을 획득했습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_REWARD_VICOTORY": "{0} 점령전 승리 보상을 획득했습니다.",
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_REWARD": "{0} 점령전 참가 보상을 획득했습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_START": "길드 리그에 참가 신청할 수 있습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_PROGRESS": "{0}님이 {1}{2}에 참가를 신청하였습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_CANCEL": "{0}님이 {1}{2}에 참가 신청을 취소하였습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_END": "{0}{1}에 참가가 확정되었습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_PROGRESS_START": "{0}{1}가 시작되었습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_MAX_USER_COUNT_OVER_PER_GUILD": "최대 입장 인원을 초과하여 길드 리그 맵에 입장할 수 없습니다.",
+        "TEXT_RES_MSG_GUILDLEAGUE_END": "길드 리그가 종료되었습니다.",
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE": "외전 완료: {0}",
+        "TEXT_MSG_CODEX_SPINOFF_START": "{0}",
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE_CONTENTALARM": "<{0}> 완료",
+        "TEXT_MSG_GET_CODEX_SPINOFF_REWARD": "^<c=@Codex_SpinOff>{0}^</c>의 완료 보상을 획득하였습니다.",
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE_REWARD": "^<c=@Codex_SpinOff>{0}|hpp(^</c>을,^</c>를) 완료하여 {1}|hpp(을,를) 획득하였습니다.",
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL": "{0} 채팅 채널에 입장하였습니다.",
+        "TEXT_RES_MSG_CHAT_EXIT_CHANNEL": "{0} 채팅 채널에서 퇴장하였습니다.",
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL_COOLDOWN": "좋아요 처리 중입니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_RES_MSG_CHAT_FAIL_PERMISSION": "해당 채팅 채널 권한이 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_QUIT_PARTY_BY_DIFFERENT_TEAM": "파티장과 소속 팀이 달라서 파티에서 제외되었습니다.",
+        "TEXT_MSG_ALL_GET_CODEX_SPINOFF_FINAL_REWARD": "외전 코덱스 최종 보상을 {0}개 획득하였습니다.",
+        "TEXT_MSG_GET_CODEX_SPINOFF_FINAL_REWARD": "^<c=@Codex_SpinOff>{0}^</c>의 최종 보상을 획득하였습니다.",
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_WAITING": "사용 중인 조작 기기가 단절되었습니다. 확인을 누르면 게임 패드 조작으로 변경됩니다.",
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_WAITING_PROGRESS": "사용 중인 조작 기기가 단절되었습니다. 시간 내 다시 연결되지 않거나, 확인을 누르면 게임 패드 조작으로 변경됩니다.",
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_COMPLETED_ROOM": "종료된 대기실에는 입장할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_JOIN_ERROR_IN_PARTY": "파티 중에는 공격대에 가입할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_PIN_ERROR_1": "핀 생성 권한이 없어, 핀을 생성할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_TARGET_MARKER_ERROR_1": "징표 생성 권한이 없어, 징표를 생성할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_PARTY_MATCHING_ERROR": "공격대에 가입한 상태에서는 파티 매칭을 할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_ENTRUST_ERROR_1": "공격대장에게는 파티장 위임을 할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_ENTRUST": "{0} 님이 공격대장이 되었습니다.",
+        "TEXT_MSG_MULTIPARTY_MOVE_USER_ERROR": "다른 컨텐츠를 이용중인 유저는 파티간 이동을 할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_MOVE_PARTY_ERROR": "다른 컨텐츠를 이용중인 파티원이 있어, 파티 그룹 이동을 할 수 없습니다.",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_1": "타이달의 탑 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_2": "무한의 관문 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_3": "네뷸라 섬 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_4": "아미토이 하우스 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_5": "길드 아지트 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_6": "파티 던전 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_7": "투기장 이용 중",
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_8": "모의 전장 이용 중",
+        "TEXT_MSG_MULTIPARTY_LIMIT_ARENA": "공격대 중에는 투기장에 참여할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_LIMIT_CHALLANGE": "공격대 중에는 도전 차원진에 입장할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_LIMIT_PARTY_DUNGEON": "공격대 중에는 파티 던전에 입장할 수 없습니다.",
+        "TEXT_MSG_MULTIPARTY_LIMIT_CUSTOM_GAME": "공격대 중에는 모의 전장을 이용할 수 없습니다.",
+        "TEXT_MSG_DUNGEON_WARP_FAIL_SAMEMAP": "현재 위치한 공간과 같은 공간으로는 이동할 수 없습니다.",
+        "TEXT_MSG_CUSTOMGAME_NOT_HAVE_INSERT_AUTHORITY": "해당 위치로 이동 시킬 권한이 없습니다.",
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_SAME_WEAPON_TYPE": "동일 무기를 장비할 경우 도전 과제 달성이 불가능하고 랭킹에 등록되지 않습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_SUCCESS": "{0}에 참가 신청했습니다.",
+        "TEXT_RES_MSG_UI_USE_FAILED_AS_BOSS_EVENT_REGISTANT": "{0}에 참가 신청 상태에서는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_PARTY_BREAK_REASON_NOT_REGISTER_MEMBER": "모든 파티원이 참가 신청하지 않아 파티가 해산되었습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_PARTY_MATHCING_COMPLETE": "참가 신청한 사람을 기준으로 파티 매칭이 됩니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCH_COMPLETE": "{0} 참가를 위해 이동합니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCH_FAIL_MIN_REGISTRANT_COUNT": "{0} 참가 신청자가 {1}명 미만이어서 매칭을 취소합니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_WEEKLYMISSONPASS": "주간 미션을 사용할 수 있습니다.",
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_GET_REWARD": "주간 미션 보상 {0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_NOTUSE": "현재 주간 미션을 이용할 수 없습니다.",
+        "TEXT_RES_MSG_INTERSERVER_SIEGE_ALTERNATE": "수성 진영과 공성 진영을 교대합니다.",
+        "TEXT_RES_MSG_RINGMENU_CUSTOMIZE_OPEN": "링 메뉴 편집 모드를 사용할 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_POINT_DYNAMIC_EVENT": "지역 공헌 증서를 소지한 경우 더 많은 보상이 지급됩니다.",
+        "TEXT_MSG_CUSTOMGAME_CANNOT_MOVE_TO_OCCUPIED_SLOT": "드래그 조작으로 팀장을 임명하려면 팀장 슬롯이 비어 있어야 합니다.",
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_PIN_OVER": "상단 고정 최대 개수를 초과하여 더 이상 고정할 수 없습니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_ERROR": "알 수 없는 오류로 인해 보상 획득이 불가능합니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTCURRENT": "이미 종료된 주간 미션 보상이므로 획득이 불가능합니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTCOMPLETE": "완료하지 않은 미션이므로 보상 획득이 불가능합니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_RECIVED": "이미 획득한 보상입니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_CONTENTSOPEN": "보상 획득이 불가능합니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_INVEN": "가방에 여유 공간이 부족하여 보상 획득이 불가능합니다.",
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTOBJECTIVE": "알 수 없는 미션이므로 보상 획득이 불가능합니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_FAIL_NOT_PARTY_LEADER": "파티장만 참가 신청할 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL_WARGAME": "^<c=@Chat_CustomGame>모의 전장^</c> 채팅 채널에 입장하였습니다. 모든 팀이 함께 채팅하는 공간입니다.",
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL_TEAM": "^<c=@Chat_Instant>팀^</c> 채팅 채널에 입장하였습니다. 팀 채팅 모드로 팀원들만 볼 수 있는 채팅을 입력할 수 있습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_CHALLENGESINGLEDUNGEON": "환상 회랑을 이용할 수 있습니다.",
+        "TEXT_RES_MSG_ANTICHEAT_GHUB": "지속적으로 비정상적인 동작이 감지되어 게임이 자동 종료 됩니다. 공정한 게임 환경 조성을 위해 이용 약관을 확인해주세요.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_LEAVE_PARTY": "파티를 탈퇴하여 {0} 참가 신청이 취소 되었습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_LEAVE_GUILD": "길드를 탈퇴하여 {0} 참가 신청이 취소 되었습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_PARTY_LEADER": "파티장 {0}님이 {1} 참가 신청을 취소했습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_UNKNOWN": "매칭 등록이 취소되었습니다. (사유: {0})",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_UNKOWN": "매칭에 실패하였습니다. (사유: {0})",
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_00": "알려지지 않은 이유",
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_01": "매칭이 이미 종료됨",
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_02": "매칭 실패",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_01": "잘못된 이벤트 정보",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_02": "이벤트 진행 중이 아님",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_09": "매칭이 종료됨",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_99": "알려지지 않은 이유",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_NOT_GUILD_MEMBER": "길드에 소속되어 있지 않습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_LOW_GUILD_RANKING": "참가 신청 가능한 길드 랭킹보다 순위가 아래입니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_EXCEED_MAX_MEMBER_COUNT": "참가 가능한 최대 길드원 숫자를 초과하였습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_ALREADY_PARTY_REGISTERED": "이미 이벤트에 참가 신청한 파티원이 있어서 신청할 수 없습니다.",
+        "TEXT_RES_MSG_RESTRICTED_WORLDMAP": "지도에서 확인할 수 없는 공간에 있습니다.",
+        "TEXT_RES_MSG_MAP_SPECIALDUNGEON_MYPCLOCATION": "지도에서 확인할 수 없는 공간에 있습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_JOIN_NOT_REGISTERED_PARTY": "이벤트에 참가 신청하지 않은 파티에 가입하여 {0} 참가 신청이 취소 되었습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_CHANGE_JOIN_PARTY": "{0}님의 파티에 가입하여 {1}에 참가 신청되었습니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_BOMB_ACQUIRE": "채굴용 폭탄을 획득하였습니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_REWARD_CLEAR": "최대 보상을 획득하여 럭키 미스틱 포탈 공간이 닫힙니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_TIMEOVER_CLEAR": "제한 시간이 만료되어 럭키 미스틱 포탈 공간이 닫힙니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_REGION": "{0}",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_DYNAMICEVENT": "{0} 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_FIELDBOSS": "{0} 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_WORLDBOSS": "{0} 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_TAXDELIVARY": "{0} 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_CONQUESTBATTLE": "{0} 점령전 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_SIEGE": "{0} 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_CONQUESTBATTLE_CUSTOM": "^<c=@Dynamic_Event>[모의 전장]^</c> {0} 점령전 지역",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_COMBAT_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전투 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_PEACE_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 없는 평화 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_SAFETY_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 없는 안전 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_FREEDUEL_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 결투 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_WAR_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 전쟁 지역입니다. ",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_TEAMBATTLE_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 진영전 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_GULDWAR_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 길드전 지역입니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_FREEDUEL": "콘텐츠가 진행 단계 동안 지역 내 같은 파티원이 아닌 플레이어를 모두 적대합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_WAR": "콘텐츠가 진행 단계 동안 지역 내 같은 파티, 길드, 우호 길드 소속 플레이어 이외에는 모두 적대합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_TEAMBATTLE": "콘텐츠가 진행 단계 동안 지역 내 같은 팀 플레이어 이외에는 모두 적대합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_GUILDWAR": "콘텐츠가 진행 단계 동안 지역 내 같은 파티, 길드 소속 플레이어 이외에는 모두 적대합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_DEATH_PENALTY": "사망 시 페널티를 받을 수 있습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_UNSET_DEATH_PENALTY": "사망 시 페널티를 받지 않습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_COLLISION_BETWEEN_PC": "플레이어 캐릭터간 충돌이 발생합니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_CAMERA_DISTANCE": "{0} 참여 중에는 화면 줌아웃 최대치가 늘어납니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_ENTRY_ORDER": "같은 팀은 입장 시점에 랜덤하게 구성됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_CUSTOM": "같은 팀은 플레이어들이 결정한 팀으로 구성됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_MATCHING": "같은 팀은 참가 신청자들로 랜덤하게 구성됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_FREEDUEL": "결투 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_WAR": "전쟁 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_TEAMBATTLE": "진영전 지역의 팀 관계 설정이 해제됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_GUILDWAR": "길드전 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMMON": "{0}",
+        "TEXT_RES_MSG_ANTICHEAT_GHUB_WARNING": "비정상적인 동작이 감지되었습니다. 지속적으로 비정상적인 동작이 감지될 경우 게임 이용이 제한 될 수 있습니다. 공정한 게임 환경 조성을 위해 이용 약관을 확인해주세요.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_SUCCESS": "{0}에 참가 신청을 취소하였습니다.",
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_REASON_CODE_07": "알 수 없는 이유",
+        "TEXT_RES_MSG_MAGICPORTAL_BOMB_EVENT": "이상 현상 발생! 촉수 모래꽃 군단 사이에서 황금 보물 상자가 번쩍 모습을 드러냅니다!",
+        "TEXT_RES_MSG_MAGICPORTAL_LOTTERY_EVENT": "황금 보물 상자를 몬스터들이 노립니다!",
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_TREASURE": "이상 현상 발생! 거세진 모래 바람이 숨겨져 있던 보물들의 위치를 드러냅니다!",
+        "TEXT_RES_MSG_POLYMORPH_REGISTER_UNDER_1": "최소 1개 이상의 변신이 지정 변신으로 설정되어야 합니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_CONTENTCURRENCY": "콘텐츠 포인트를 확인할 수 있습니다.",
+        "TEXT_RES_MSG_EQUIP_COSTUME_APPLY": "장비 외형을 적용하였습니다.",
+        "TEXT_RES_MSG_EQUIP_COSTUME_DELETE": "장비 외형을 해제하였습니다. ",
+        "TEXT_RES_MSG_EQUIP_COSTUME_FAIL_BY_COMBAT_APPLY": "전투 중에는 장비 외형을 변경할 수 없습니다.",
+        "TEXT_RES_MSG_EQUIP_COSTUME_FAIL_BY_COMBAT_DELETE": "전투 중에는 장비 외형을 해제할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_PC_DIED": "사망 상태에서는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_NOT_ENOUGH_COST": "비용이 부족하여 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_INVALID_TARGET_ITEM": "장착 중이거나 유효하지 않은 아이템입니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_LOCKED": "잠금 상태에서는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_FEATURE_LOCKED": "시스템 잠금 상태에서는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_POST_DELETE_CHECK_ALL": "아직 읽지 않은 우편과 첨부 아이템이 있는 우편을 제외한 {0}개의 우편을 삭제하였습니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_LEVER": "어디선가 낯선 기계음과 함께, 의문의 장치가 모습을 드러냅니다!",
+        "TEXT_RES_GET_SEASONPASS_MAXLEVEL_POINT": "{0}|hpp(을,를) {1}개 획득하였습니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_GOLDTREASURE": "보물 사냥꾼의 예리한 감각이 황금 보물 상자의 위치를 밝혀냅니다!",
+        "TEXT_RES_MSG_CARNIVAL_WC40_START": "황금 고블린이 솔리시움 전역에 출몰했습니다!",
+        "TEXT_RES_MSG_CARNIVAL_WC40_END": "황금 고블린이 모두 도망쳤습니다.",
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_TARGET_FOLLOW_CAMERA_FAIL_BY_NO_TARGET": "선택된 캐릭터가 없어 대상 추적 모드로 변경할 수 없습니다.",
+        "TEXT_RES_MSG_MAGICPORTAL_SPEEDUP_ACQUIRE": "작은 친구의 응원에 힘입어 이동 속도가 한층 빨라집니다! 야호!",
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_TARGET_FOLLOW_CAMERA_SUCCEED": "대상 추적 모드로 변경되었습니다.",
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_FREE_CAMERA_SUCCEED": "자유 이동 모드로 변경되었습니다.",
+        "TEXT_MSG_SPECTATORMODE_TRY_FORBIDDEN_ACTION": "관전 상태에서 할 수 없는 행동입니다.",
+        "TEXT_RES_MSG_EQUIP_COSTUME_APPLY_ALL": "장착 중인 장비에 외형을 적용하였습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_COMBAT_PRESET": "장비 프리셋에 등록된 아이템은 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_ENCHANT_SYNCED": "장비 연동에 등록되어있어 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_RUNE_EQUIPPED": "룬을 장착하고 있어 추출할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_ALREADY_ACQUIRED": "이미 외형을 보유하고 있습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_START": "인터서버 공성전 참가 신청 기간이 시작되었습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_REGISTER": "인터서버 공성전에 참가 신청 되었습니다. 이제부터 우선 입장 인원 등록이 가능합니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_REGISTER_CANCEL": "인터서버 공성전 참가 신청이 취소 되었습니다. 우선 입장 인원이 모두 초기화 되었습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_COMPLETE": "인터서버 공성전에 참가 신청이 종료되었습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_FAIL_CUTOFF": "인터서버 공성전 매칭이 되지 않았습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_SUCCESS": "인터서버 공성전 매칭이 공개되었습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_FAIL_MIN_FEDERATION_COUNT": "인터서버 공성전에 참가 길드 숫자가 부족하여 매칭에 실패하였습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_START": "인터서버 공성전가 시작되었습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_PRIORITY_GURANTEE_TIME_END": "인터서버 공성전 우선 입장 인원 입장 시간이 종료되었습니다.",
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_INTER_SIEGE": "인터서버 공성전 참가 중에는 우호 관계를 변경할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_DISBAND_FAIL_INTER_SIEGE": "인터서버 공성전 참가 중에는 길드를 해산할 수 없습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER": "인터서버 공성전 우선 입장 인원으로 등록했습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_CANCEL": "인터서버 공성전 우선 입장 인원 등록을 취소 했습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_EXCLUDING": "{0}님이 {1}님을 우선 입장 인원에서 제외했습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_RE_REGISTER": "{0}님이 {1}님을 우선 입장 인원에 다시 포함했습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_FAIL": "인터서버 공성전 우선 입장 인원이 가득찬 상태입니다.",
+        "TEXT_RES_MSG_WARP_INTER_SIEGE_FAIL_MAX_ENTRY_MEMBER_COUNT": "인터서버 공성전 참여 가능 인원이 가득찬 상태입니다.",
+        "TEXT_RES_MSG_INTERSERVER_USE_FAILED_CALLCLAN": "인터서버에서 생성된 길드 소환문은 다른공간에서는 사용할 수 없습니다.",
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_FREECOUNT": "무료 복구 횟수를 사용하여 체력과 마나가 회복된 상태로 부활하였습니다.",
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_COIN": "복구주화 {0}개를 사용하여 체력과 마나가 회복된 상태로 부활하였습니다.",
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_GOLD": "^<c=@04Solant>{0} 솔란트^</c>를 사용하여 체력과 마나가 회복된 상태로 부활하였습니다.",
+        "TEXT_RES_MSG_RESURRECT_FAIL_NOT_ENOUGH_GOLD": "솔란트가 부족하여 회복 부활을 할 수 없습니다.",
+        "TEXT_RES_MSG_BOOKMARK_FAIL_LIMIT": "더 이상 등록할 수 없습니다.",
+        "TEXT_RES_MSG_CONTENTOPEN_INTERSERVER_SIEGE": "인터서버 공성전을 이용할 수 있습니다.",
+        "TEXT_RES_MSG_ERROR_GUILD_RELATION_CANGE_OTHER_SERVER": "인터서버콘텐츠 참여 중에는 길드 관계를 변경할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_GUILD_DISBAND_OTHER_SERVER": "인터서버콘텐츠 참여 중에는 길드를 해산할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGETING_FAILED_BY_INVALID_PLAYER": "선택한 대상이 유효하지 않아 슬롯이 초기화됩니다.",
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGETING_FAILED_BY_UNKNOWN": "대상을 선택할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_CAMERA_MOVING_FAILED_BY_UNKNOWN": "지정된 카메라 위치로 이동할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGET_SAVE_FAILED_BY_NO_TARGET": "플레이어 캐릭터를 선택해야 합니다.",
+        "TEXT_MSG_EMOJI_ACQUIRE": "이모티콘을 획득하였습니다. ({0})",
+        "TEXT_MSG_EMOJI_SEND_REJECT": "사용할 수 없는 이모티콘이 포함되어 전송을 할 수 없습니다. ({0})",
+        "TEXT_MSG_PERK_FAIL_DECOMPOSE": "장비에 장착된 스킬 코어는 용해할 수 없습니다.",
+        "TEXT_MSG_PERK_FAIL_DESTRUCT": "장비에 장착된 스킬 코어는 파괴할 수 없습니다.",
+        "TEXT_MSG_PERK_FAIL_SELL": "장비에 장착된 스킬 코어는 판매할 수 없습니다.",
+        "TEXT_MSG_PERK_FAIL_STORAGE": "장비에 장착된 스킬 코어는 창고에 보관할 수 없습니다.",
+        "TEXT_MSG_PERK_FAIL_TRAIT_EXTRACT": "장비에 장착된 스킬 코어는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_PERK_UNAVAILABLE": "선택한 무기와 스킬 코어의 타입이 동일하지 않아 장착할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_PERK_NEED_MONEY": "솔란트가 부족하여 스킬 코어를 장착할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_PERK_NEED_ITEM": "재료 아이템이 부족하여 스킬 코어를 장착할 수 없습니다.",
+        "TEXT_MSG_INSERTITEM_RECOVERY_REJECT": "가방이 가득차서 아이템을 회수할 수 없습니다.",
+        "TEXT_MSG_MAP_MAXCOUNT": "많은 인원이 이미 입장하여, 더 이상 입장할 수 없습니다.",
+        "TEXT_MSG_MAP_BLOCK_PLAYER": "차단한 캐릭터의 주택으로 입장할 수 없습니다.",
+        "TEXT_MSG_HOUSING_REPRESENTATIVE_CHANGE": "{0}를 대표 주택으로 변경하였습니다.",
+        "TEXT_RES_HOUSING_CHANGE_NAME": "주택 이름을 {0}으로 변경하였습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_NOT_ENOUGH_FEE": "참가비가 부족한 길드가 있습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_NOT_REGISTER": "우선 참가 등록 하지 않은 길드원입니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_UNAUTHORIZED": "군단 길드장 또는 참모관만 신청할 수 있습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_CANCEL_FAIL_UNAUTHORIZED": "군단 길드장 또는 참모관만 취소할 수 있습니다.",
+        "TEXT_MSG_MAP_NOHOUSE": "방문 가능한 주택이 없습니다.",
+        "TEXT_MSG_HOUSING_SETTINGINVITE_ALREADYINVITE": "이미 추가한 친구입니다.",
+        "TEXT_MSG_CUSTOMGAME_ENTER_FAILED_BY_DEAD_STATE": "사망 상태에서는 모의 전장에 입장할 수 없습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_CANCEL_NOT_PERIOD": "참가 신청 취소 기간이 아닙니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_NOT_PERIOD": "참가 신청 기간이 아닙니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_NOT_FEE": "길드에 참가비가 부족합니다.",
+        "TEXT_RES_MSG_MATCHING_REQUEST_FAIL_OTHER_SERVER": "인터서버 콘텐츠 참여 중에는 매칭 신청을 할 수 없습니다.",
+        "TEXT_RES_MSG_MATCHING_CANCEL_REQUEST_FAIL_OTHER_SERVER": "인터서버 콘텐츠 참여 중에는 매칭 신청을 취소할 수 없습니다.",
+        "TEXT_RES_MSG_ERROR_REPEATED_REQUEST": "잦은 반복 요청으로 지금 사용할 수 없습니다. 잠시 후 시도해주세요.",
+        "TEXT_MSG_PERK_FAIL_EQUIP_LIMITS": "이미 동일 종류의 유니크 장비를 착용하고 있으므로 장착할 수 없습니다. 유니크 장비는 각 종류마다 한 부위만 장착할 수 있습니다.",
+        "TEXT_RES_WARRING_ALREADY_EQUIPED_PERK": "이미 스킬 코어가 각인된 유니크 장비입니다. 각인된 스킬 코어를 해제한 후에 다른 스킬 코어를 각인할 수 있습니다.",
+        "TEXT_RES_MSG_GUILD_INVITE_IN_FAIL_IN_SIEGE": "공성전을 진행 하고 있는 동안에는 초대할 수 없습니다.",
+        "TEXT_RES_MSG_GUILD_LEAVE_IN_FAIL_IN_SIEGE": "공성전 진행 중에는 길드를 탈퇴 할 수 없습니다.",
+        "TEXT_RES_MSG_WARP_RETURN_USE_FAIL_COMBAT": "전투 중에는 이용할 수 없습니다.",
+        "TEXT_RES_MSG_ARKEUMINVASION_LASLAN_BOSS_READY": "라슬란 상공에 ^<c=@Hint_HighLight>아키움 침공부대의 포탈^</c>이 열립니다!",
+        "TEXT_RES_MSG_ARKEUMINVASION_STONGARD_BOSS_READY": "스톤가드 상공에 ^<c=@Hint_HighLight>아키움 침공부대의 포탈^</c>이 열립니다!",
+        "TEXT_RES_MSG_ARKEUMINVASION_TALANDRE_BOSS_READY": "톨랜드 상공에 ^<c=@Hint_HighLight>아키움 침공부대의 포탈^</c>이 열립니다!",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_001": "금빛호밀 농장 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_002": "바람언덕 해안 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_003": "검은 울음 평원 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_004": "흰곰자리 들판 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_005": "검붉은 숲 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_006": "둥지 초원 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_007": "포노스 분지 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_008": "투라네 폐허 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_009": "정화의 언덕 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_010": "파괴된 신전 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_001": "쐐기 사막 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_002": "버려진 석공 마을 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_003": "달빛 사막 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_004": "샌드웜 은신처 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_005": "여명 해안 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_006": "성난 나무 황야 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_007": "마력의 황무지 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_008": "아키두 협곡 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_009": "회색발톱 숲 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_001": "퀴티스 정복지 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_002": "거목의 숲 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_003": "침묵의 습지 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_004": "검은 모루 주둔지 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_005": "베르칸트 장원 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_006": "크림슨 장원 아키움 침공부대의 ^<c=@Hint_HighLight>혼돈의 정기 추출기 해체^</c>에 성공했습니다",
+        "TEXT_RES_MSG_ARKEUMINVASION_LASLAN_BOSS_START": "아키움 병기 ^<c=@Hint_HighLight>카오스골렘-115^</c>이 출현했습니다.",
+        "TEXT_RES_MSG_ARKEUMINVASION_STONGARD_BOSS_START": "아키움 병기 ^<c=@Hint_HighLight>카오스골렘-115^</c>이 출현했습니다.",
+        "TEXT_RES_MSG_ARKEUMINVASION_TALANDRE_BOSS_START": "아키움 병기 ^<c=@Hint_HighLight>카오스골렘-115^</c>이 출현했습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_PC_DIED": "사망 상태에서는 할 수 없습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_INVALID_SOCKET": "유효하지 않은 슬롯입니다.",
+        "TEXT_RES_MSG_PERK_FAILED_INVALID_ITEM": "유효하지 않은 아이템입니다.",
+        "TEXT_RES_MSG_PERK_FAILED_ALREADY_IMPRINT": "이미 스킬 코어가 각인된 상태입니다.",
+        "TEXT_RES_MSG_PERK_FAILED_NO_IMPRINT": "스킬 코어가 각인되지 않은 상태입니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_NO_ITEM": "스킬 코어를 추출하기 위한 재료가 부족합니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_INVALID_ITEM": "유효하지 않은 아이템입니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_LOCK_ITEM": "잠금 상태에서는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_ALREADY_EQUIPED_ITEM": "장착중인 아이템은 추출할 수 없습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_RUNE_EQUIPED": "룬이 장착된 아이템은 추출할 수 없습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_IMPRINT_LOCK_ITEM": "잠금 상태인 장비는 스킬 코어를 각인할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_ACTION_COMMON_FAIL": "해당 기능을 사용할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_INVALID_STATE": "초대할 수 없는 대상입니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_ALREADY_IN": "이미 입장한 상태여서 다시 입장할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_TIMEOUT": "유효하지 않은 관전 초대 입니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_CURRENT_MAP": "현재 위치에서 관전 입장이 불가능합니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_MAX_COUNT": "관전 최대 인원에 도달하여 입장할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_EXPEL_FAILED_BY_CHARACTER_NOT_FOUND": "대상이 유효하지 않습니다.",
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_SYNC_EQUIPED": "연동중인 장비는 추출할 수 없습니다.",
+        "TEXT_RES_MSG_INTER_SIEGE_MATCHING_UNEARNED_WIN": "인터서버 공성전에서 상대가 매칭되지 않아 부전승처리 되었습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPTED": "{0}님이 관전 초대를 수락했습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_REJECTED": "{0}님이 관전 초대를 사양했습니다.",
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXPELLED": "{0}님이 관전자에서 제외되었습니다.",
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_ENTER": "{0}님이 관전자로 입장했습니다.",
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXIT": "{0}님이 관전 모드를 종료했습니다.",
+        "TEXT_MSG_CUSTOMGAME_CANNOT_INVITE_OTHER_TEAM_CHARACTER": "다른 팀 소속 캐릭터를 초대할 수 없습니다.",
+        "TEXT_RES_MSG_EQUIPSYNC_UNAVAILABLE_UNIC": "유니크 등급의 장비는 연동 기능을 이용할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_GRAVE_EQUIP": "무덤 외형을 적용하였습니다.",
+        "TEXT_RES_MSG_COSTUME_GRAVE_UNEQUIP": "무덤 외형을 해제하였습니다.",
+        "TEXT_RES_MSG_COSTUME_GRAVE_FAILED_COMBAT": "전투 중에는 외형 연출을 변경할 수 없습니다.",
+        "TEXT_RES_MSG_COSTUME_GRAVE_FAILED_PC_DIED": "사망 상태에서는 외형 연출을 변경할 수 없습니다.",
+        "TEXT_MSG_COSTUME_GRAVE_ACQUIRE_SUCCESS": "{0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_MSG_COSTUME_GRAVE_ACQUIRE_ALREADY": "이미 보유하고 있는 무덤 외형입니다.",
+        "TEXT_SCREEN_AREA_LEAVE_MINIGAMEEVENT": "{0} 지역에서 벗어났습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_ALREADY_OBSERVER": "관전 중인 대상을 초대할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_PENDING_INVITATION": "관전 초대 대기중인 대상을 초대할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_CONTENTS_PLAYER": "플레이어로 참가중인 대상을 초대할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_KICKED_OBSERVER": "권한자가 관전에서 제외한 대상을 초대할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_NAME_NOT_EXIST": "대상이 존재하지 않아 초대할 수 없습니다.",
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXPELLED_SELF": "관전자에서 제외되었습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_DB_CONNECTION_ERROR": "대상 조회에 실패했습니다.",
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_TARGET_OFFLINE": "접속중이 아닌 대상은 초대할 수 없습니다.",
+        "TEXT_RES_MSG_CARNIVAL_WC49_START": "물놀이 고블린이 솔리시움 전역에 출몰했습니다!",
+        "TEXT_RES_MSG_CARNIVAL_WC49_END": "물놀이 고블린이 모두 도망쳤습니다.",
+        "TEXT_MSG_SPECTATORMODE_CUSTOM_CAMERA_FORBIDDEN": "현재 지역에서는 커스텀 카메라 기능을 사용할 수 없습니다.",
+        "TEXT_RES_MSG_APPEARANCE_NOT_AVAILABLE_IN_LOBBY": "사용할 수 없는 외형 정보는 기본 값으로 대체되었습니다.",
+        "TEXT_RES_MSG_APPEARANCE_ACQUIRE_SUCCESS": "캐릭터 외형 {0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_RES_MSG_APPEARANCE_ACQUIRE_ALREADY": "이미 보유하고 있는 외형입니다.",
+        "TEXT_RES_MSG_EMOJI_ACQUIRE_FAIL_ALREADY": "이미 보유하고 있는 이모티콘입니다. ({0})",
+        "TEXT_RES_MSG_CARNIVAL_WC52_L02_START": "라슬란 어딘가에서 도움을 청하는 오레몽의 목소리가 들립니다.",
+        "TEXT_RES_MSG_CARNIVAL_WC52_L03_START": "스톤가드 어딘가에서 도움을 청하는 오레몽의 목소리가 들립니다.",
+        "TEXT_RES_MSG_CARNIVAL_WC52_L04_START": "톨랜드 어딘가에서 도움을 청하는 오레몽의 목소리가 들립니다.",
+        "TEXT_RES_MSG_CARNIVAL_WC52_END": "오레몽은 인사를 남기고 다시 어딘가로 떠났습니다.",
+        "TEXT_RES_MSG_COSTUME_PURCHASE_FAIL_MAXCOUNT": "동시 구매 가능한 최대 수량을 초과하였습니다. 나누어서 구매를 시도 해주세요.",
+        "TEXT_RES_MSG_STEPMISSION": "세계수의 인도를 이용할 수 있습니다.",
+        "TEXT_RES_MSG_APPEARANCE_NOT_ACQUIRED": "획득하지 않은 외형이 포함되어 있어 외형을 변경할 수 없습니다.",
+        "TEXT_RES_MSG_HOUSINGCRAFT_CONDITION_POSSIBLE": "^<c=@Codex_Highlight>[외전. 즐거운 나의 집 - 나의 집은 어디인가]^</c> 코덱스 완료 필요",
+        "TEXT_RES_MSG_HOUSINGCRAFT_CONDITION_IMPOSSIBLE": "^<c=@Codex_Highlight>[외전. 즐거운 나의 집 - 나의 집은 어디인가]^</c> 코덱스 완료 시 사용 불가",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_BATTLEGROUND": "^<c=@Dynamic_Event>[전장]^</c> {0} 지역에 입장했습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_BATTLEGROUND": "^<c=@Dynamic_Event>[전장]^</c> {0} 지역",
+        "TEXT_RES_MSG_RESISTANCESHOP_CONDITION_POSSIBLE": "^<c=@Codex_Highlight>[1막. 커슬가의 비극 - 클레이의 업적: 순간이동석 ]^</c>을 완료하여 ^<imgf=IMG_Marker_CodexExploration_Normal> 탐사 코덱스 시작 필요",
+        "TEXT_RES_MSG_RESISTANCESHOP_CONDITION_IMPOSSIBLE": "^<c=@Codex_Highlight>[금빛호밀농장 탐사 시작 ]^</c> 코덱스 완료 시 사용 불가",
+        "TEXT_MSG_CUSTOMGAME_ROOM_EXPELLED_BY_WATCH_NOT_ALLOWED": "관전 금지 상태로 게임이 시작되어 게임에서 제외 되었습니다.",
+        "TEXT_RES_MSG_CHATTING_FAIL_MULTI_PARTY_NOTICE_NO_PERMISSION": "공격대장 또는 파티장만 사용할 수 있습니다.",
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_SUCCESS": "가구를 염색했습니다.",
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_NOT_ENOUGH": "가구 염색약이 부족합니다.",
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_LOCKED": "잠금 상태의 가구 염색약이 포함되어 있습니다. 잠금 해제 후 시도해주세요.",
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_FEATURE_LOCKED": "시스템 잠금 상태이므로 염색을 진행할 수 없습니다.",
+        "TEXT_RES_COSTUME_TELEPORTHOME_EQUIP": "순간이동 연출을 적용하였습니다.",
+        "TEXT_RES_COSTUME_FOOTSTEP_EQUIP": "발자국을 적용하였습니다.",
+        "TEXT_RES_COSTUME_TRANSFORM_POLYMOTPH_EQUIP": "야성 변신 연출을 적용하였습니다.",
+        "TEXT_RES_COSTUME_TELEPORTHOME_UNEQUIP": "순간이동 연출을 해제하였습니다.",
+        "TEXT_RES_COSTUME_FOOTSTEP_UNEQUIP": "발자국을 해제하였습니다.",
+        "TEXT_RES_COSTUME_TRANSFORM_POLYMOTPH_UNEQUIP": "야성 변신 연출을 해제하였습니다.",
+        "TEXT_RES_COSTUME_FX_FAIL_NOT_ACQUIRED": "획득하지 않은 외형 연출입니다.",
+        "TEXT_RES_COSTUME_FX_FAIL_INVAILD": "유효하지 않은 외형 연출입니다.",
+        "TEXT_MSG_COSTUME_FX_ACQUIRE_SUCCESS": "{0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_MSG_COSTUME_FX_ACQUIRE_ALREADY": "이미 보유하고 있는 외형 연출입니다.",
+        "TEXT_RES_COSTUME_FX_FAIL_EQUIP_ALREADY": "이미 적용 중인 외형 연출입니다.",
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_DEFAULT": "가구를 염색할 수 없습니다.",
+        "TEXT_MSG_HOUSING_WALL_FLOOR_PAPER_GET_Msg": "{0}|hpp(을,를) 획득하였습니다.",
+        "TEXT_MSG_HOUSING_FURNITURE_MOVE_DELETE_FAIL_PLACING": "협력자가 배치 중이여서 가구 이동 및 파괴가 불가합니다.",
+        "TEXT_MSG_TRANSFER_LOCK_ITEM_SELECT": "잠금 상태인 아이템은 선택할 수 없습니다.",
+        "TEXT_MSG_TRANSFER_LOCK_ITEM_SELECT_PERKED": "스킬 코어가 각인된 장비는 재료로 선택할 수 없습니다.",
+        "TEXT_MSG_ITEM_USE_FAILED_PROHIBITEDITEM_DEDICATEDITEM": "현재 공간에서는 사용할 수 없습니다.",
+        "TEXT_SCREEN_AREA_ENTER_MINIGAMEEVENT": "{0} 지역에 입장하였습니다.",
+        "TEXT_SCREEN_AREA_REWARD_CHECK_MINIGAMEEVENT": "이벤트 대기 시간 중에는 목표 달성 및 결과 보상 획득이 제한됩니다.",
+        "TEXT_RES_MSG_BATTLEGROUNDS_OBSERVER_MODE_FAIL_BY_COOLTIME": "아직 대상을 변경할 수 없습니다. 잠시 후 다시 시도해주세요.",
+        "TEXT_MSG_INHERITANCE_COUNT_EXCEEDED": "이 장비는 더 이상 계승 재료로 사용할 수 없습니다. 단, 봉인 시 계승 가능 상태로 변경됩니다.",
+        "TEXT_SCREEN_AFTER_EVENT_REWARD_CHECK_MINIGAMEEVENT": "이벤트 대기 시간 중에는 목표 달성 및 결과 보상 획득이 제한됩니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_PARTYBATTLE_EVENT": "{0}|hpp(은,는) 다른 플레이어와 전투를 할 수 있는 무법 지역입니다.",
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_PARTYBATTLE": "무법 지역에 들어왔습니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_PARTYBATTLE": "무법 지역에서 적대하던 플레이어와의 관계가 정상으로 돌아옵니다.",
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_PARTYBATTLE": "콘텐츠가 진행 단계 동안 지역 내 같은 파티원이 아닌 플레이어를 모두 적대합니다."
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_SAFETY": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_WAR": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_DYNAMIC_EVENT_FROM_WAR": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FIELDBOSS_EVENT_FROM_WAR": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_FREEDUEL_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_GUILD_DYNAMIC_EVENT_FROM_WAR": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_DYNAMIC_EVENT_FROM_WAR": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_INTERSERVER_FIELDBOSS_EVENT_FROM_WAR": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_DYNAMIC_EVENT_FROM_WAR": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FIELDBOSS_EVENT_FROM_WAR": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PEACE_WORLDBOSS_EVENT_FROM_WAR": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SAFETY_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_COMBAT": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_FREEDUEL": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_PEACE": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_SAFETY": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SIEGE_PROGRESS_FROM_WAR": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_COMBAT": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_FREEDUEL": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_PEACE": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_SAFETY": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TAXDELIVARY_FROM_WAR": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WAR_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_COMBAT": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_FREEDUEL": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_PEACE": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_SAFETY": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_WORLDBOSS_EVENT_FROM_WAR": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT_EE_LOSS": {
+          "MetaInfo": "1 이벤트 이펙트 이름 (ex. 늑대 꼬리)"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_DYNAMIC_EVENT_UNSET_TEAMBATTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_SIEGE_PROGRESS_SIEGEPOLYMORPH": {
+          "MetaInfo": "1 시즈골렘 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_LEAVE_TAXDELIVARY_SIEGEPOLYMORPH": {
+          "MetaInfo": "1 시즈골렘 이름"
+        },
+        "TEXT_RES_MSG_CHAT_VOICE_CAN_USE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_VOICE_CONNECT_NOT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_VOICE_USAGE_GUIDE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHATTING_FAIL_GUILD_NOTICE_NO_PERMISSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COMPLETE_CONTRACT_PASS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_ALREADY_DECLARED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_CANNOT_FIND_MYGUILDINFO": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_NOT_ENOUGH_GUILDRESOURCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_NOT_GUILD_MANAGER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_WRONGGUID": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_APPLICATION_FAILED_WRONREALM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_AREA_APPROACH_WARNNIG": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_AREA_ENTER_NOT_MATCH_PC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_FAILED_ALREADY_OWNED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_FAILED_NOT_DECLAREDSTATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_APPLICATION_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_END_BY_TIMEOVER": {
+          "MetaInfo": "0 차원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_INTERSERVER_START": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_MATCH_FAIL_OWNER_IS_ALLY_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_SCHEDULE_END": {
+          "MetaInfo": "0: 점령길드 엠블렘 + 길드 이름, 1: 차원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_SCHEDULE_END_NO_OWNER": {
+          "MetaInfo": "1: 차원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_USURP_FAIL": {
+          "MetaInfo": "0 길드 엠블렘+길드 이름, 1 차원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_USURP_JOIN": {
+          "MetaInfo": "0: 쟁탈길드 엠블렘 + 길드 이름, 1: 차원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCH_NO_ONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCHUP_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_MATCHUP_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_FAILED_ALREADY_OWNED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_FAILED_NOT_DECLAREDSTATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_APPLICATION_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_INTERSERVER_START": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_MATCH_FAIL_OWNER_IS_ALLY_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_SCHEDULE_END": {
+          "MetaInfo": "0 길드 엠블렘+길드 이름, 1 기원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_SCHEDULE_END_NO_OWNER": {
+          "MetaInfo": "1 기원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_USURP_FAIL": {
+          "MetaInfo": "0 길드 엠블렘+길드 이름, 1 기원석 이름"
+        },
+        "TEXT_RES_MSG_CONQUEST_CORE_OBJECT_WAIVER_FAILED_OWNERSHIP_REASON_STATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_ALCHEMY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_ARENA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_COOKING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_FISHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_MAGICDOLLEXPEDITION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_MEMBERSHIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_NOTOPENCONTENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_RUNE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_TIMEATTACKDUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_WEEKLYREWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_ITEMACQUIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_PARTYMATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_PARTYRECRUIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_06": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_07": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_08": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_10": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_11": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_12": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACT_SHARE_13": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DEATH_PENALTY_DISPEL_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DEATH_PENALTY_NOTICE": {
+          "MetaInfo": "0은 적용된 Effect의 Abnormal UI Name, 1은 적용된 부활 대기 시간"
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_CANCEL_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_FAIL_ALREADYMATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_FAIL_NOT_INTEAM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_DYNAMICEVENTTEAM_PARTYMACHING_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERR_INTERACTION_DISABLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERR_SKILL_DISABLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERR_SKILL_FAIL_NOTALLOWEDINCONTENTEVENT": {
+          "MetaInfo": "0 : 참여 콘텐츠 명"
+        },
+        "TEXT_RES_MSG_ERR_SKILL_TARGET_EXCLUDE_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERR_SKILL_TARGET_OTHER_REGION_TYPE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_GUILD_INVITE_IN_OCCUPATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_GUILD_INVITE_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_RANK_LIST_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EVENTEFFECT_FULLSTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FAIL_CONTRACT_PASS_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FAIL_CONTRACT_PASS_INVENTORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FIELDBOSS_REWARD_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_CROWDCONTROL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_DEATH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_FAILED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_INVALIDITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_EQUIPBAIT_NOTEQUIPROD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_CROWDCONTROL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_DEATH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_FAILED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHING_FAIL_TAKEOUTBAIT_NOTEQUIPROD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FISHINGPUTON_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GET_REWARD_DUNGEON_POINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GET_REWARD_DUNGEON_REWARD_POINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록, 2: 타임 어택 기록"
+        },
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD_BEST_RECORD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록"
+        },
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_CLEAR_REWARD_NOT_PERIOD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록, 2: 타임 어택 기록"
+        },
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_FIRST_CLEAR_REWARD_NOT_PERIOD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록"
+        },
+        "TEXT_RES_MSG_GET_TIMEATTACK_DUNGEON_RANK_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_CANNOTFINDUNIONREWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_MINLIMITDIAMOND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_MINLIMITGOLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_FAIL_NOTLEADGUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY": {
+          "MetaInfo": "0: 아이템 이름"
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY_NOTICE": {
+          "MetaInfo": "0: 아이템 이름, 1: PC 이름"
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_SELL_GUILD_AUCTION_NEW_EXTEND": {
+          "MetaInfo": "0: 아이템 이름, 1: 연장 시간"
+        },
+        "TEXT_RES_MSG_GUILD_DISTRIBUTION_TEMPORARY_MONEY_SIEGE_EXPIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DONATE_FAIL_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_GUILDSETTING_GET_BOSS_ITEM_GUILD_TEMPORARY_DIRECTLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_JOIN_ACCEPT_FAIL_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_JOIN_FAIL_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_JOIN_FAIL_OCCUPATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_MEMBER_KICK_FAIL_DISTRIBUTION_MONEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_MEMBER_KICK_FAIL_SIEGEWARFARE_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_NOTICE_COPY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_CANCEL_ERROR_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OCCUPATION_DECLARE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OCCUPATION_MATCH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVER_MAXIMUM_ALLIANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVERALLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_ERROR_OVERASK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_DISTRIBUTION_MONEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_SIEGEWARFARE_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE_ACCEPT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_RECEIVE_ACCEPT_ERROR_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST_ACCEPT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_SUGGEST_ERROR_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ENEMY_RESISTER_CANCEL_BY_ALLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_REQUEST_ACCEPT_FAIL_IN_OCCUPATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_SIEGE_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_USURPING_BOSS_STONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_DESTROYED_IN_USURPING_REGION_STONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_HP_LOSS_50P": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_HP_LOSS_90P": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RESURRECTION_USE_FAILED_NO_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_SKILL_USE_FAIL_NOT_SUMMON_RESURRECTION_IN_MAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_SKILL_USE_FAILED_CALLCLAN_IN_MAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDHOME_SCROLL_FAILBYNOTUSABLEITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_COMMON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_CONTENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_GUILDMASTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_ITEM": {
+          "MetaInfo": "0: 이름 변경 아이템 이름"
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_NAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_FAIL_TIME": {
+          "MetaInfo": "0: 시간"
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_ITEM_BUY_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_ITEM_USE_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDNAME_CHANGE_SUCCESS": {
+          "MetaInfo": "0: 길드 마크 + 캐릭터 이름, 1: 변경전 길드 이름, 2: 변경 길드 이름"
+        },
+        "TEXT_RES_MSG_INTERACTION_FAIL_GUILD_MAX_USER_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_KICKOUT_WARP_INTERSERVER_GUILD_MATCH_REASON_GUILD_MEMBER_MAX_COUNT_OVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_CANT_JOIN_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_CANT_JOIN_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICDOLLEXPEDITION_GET_EXP": {
+          "MetaInfo": "0: 원정대 경험치"
+        },
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_POINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_REWARD_POINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_CREATE_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_FIND_BOARD_REFRESH_COOLDOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_FIND_BOARD_REFRESH_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_FOLLOW_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_APPROVAL": {
+          "MetaInfo": "0 : 파티 추방 목표 플레이어"
+        },
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_REJECTED": {
+          "MetaInfo": "0 : 파티 추방 목표 플레이어"
+        },
+        "TEXT_RES_MSG_PARTY_KICK_VOTE_SUGGEST": {
+          "MetaInfo": "0 : 파티 추방 목표 플레이어"
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_FIVEMINUTE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_ONEMINUTE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_DELETE_TENSECOND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITEMENT_EXTENSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_ALREADY_CANCLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_ALREADY_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_BOARD_DISABLE_BY_DYNAMICEVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_CANCLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_CHANGES": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_RECRUITMENT_REGISTRATION_NOTLEADER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_CANCLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_SIGNUP_AFTERAPPROVAL_RECEIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTYDUNGEON_WARP_FAIL_DYNAMICEVENT_TEAMBATLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEADD": {
+          "MetaInfo": "0: PC 이름"
+        },
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEADD_FAIL_INVALID": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PCRELATIONSHIP_CHATMUTEREMOVE": {
+          "MetaInfo": "0: PC 이름"
+        },
+        "TEXT_RES_MSG_POLYMORPH_FAIL_QUICKSLOT_MAPTYPE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST_TO": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_PRIVATE_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PRIVACYSETTINGS_RESTRICTED_VOICE_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVER_DEATH_PENALTY_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVERY_FAILED_INVALID_STATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVERY_FAILED_NOT_ENOUGH_COIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVERY_FAILED_NOT_ENOUGH_GOLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVERY_FAILED_RESPAWNTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RECOVERY_FAILED_SYSTEMERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_ECLIPSE_END_PEACE_IN_DUNGEON": {
+          "MetaInfo": "0 지역 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_ECLIPSE_START_CONFLICT_IN_DUNGEON": {
+          "MetaInfo": "0 지역 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_SIEGE": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_TIMEPHASE_CONFLICT_IN_DUNGEON": {
+          "MetaInfo": "0 지역 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_CHANGE_TIMEPHASE_PEACE_IN_DUNGEON": {
+          "MetaInfo": "0 지역 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CONQUESTBATTLE": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_DYNAMIC_EVENT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_FIELDBOSS_EVENT": {
+          "MetaInfo": "0 보스 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_MODE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_MODE_TITLE_BATTLEGROUND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_SIEGE": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_TAXDELIVARY": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_WORLDBOSS_EVENT": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_BATTLEGROUND": {
+          "MetaInfo": "0 모드구분(정복전) 1지역 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_CONQUESTBATTLE": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_DYNAMIC_EVENT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_FIELDBOSS_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_SIEGE": {
+          "MetaInfo": "0 공성전 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_TAXDELIVARY": {
+          "MetaInfo": "0 세금수송 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_WORLDBOSS_EVENT": {
+          "MetaInfo": "0 아크보스 이벤트 이름"
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_EXECUTE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_CLOSED_BY_CONGESTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COMMON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COMMON_CONDITION": {
+          "MetaInfo": "0: 서버 이전이 조건 불만족으로 실패했을 때 출력될 사유 코드"
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_COOLTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_DISABLE_ADMIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_DISABLE_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_EXISTS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_MAX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_MEMORIAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_NO_ITEM": {
+          "MetaInfo": "0: 아이템 이름"
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_NP_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SHARINGFOOD_FAIL_GUILDFO": {
+          "MetaInfo": "0 : FO 이름"
+        },
+        "TEXT_RES_MSG_SIEGE_PLUNDER_PLUNDER_POSSESS": {
+          "MetaInfo": "0 약탈지 이름"
+        },
+        "TEXT_RES_MSG_SUMMON_FAIL_CONTENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CANCEL_UPDATE_RECORD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CHANGE_RANKING": {
+          "MetaInfo": "0 던전 이름, 1 랭킹의 무기조합 1번 이름, 2 랭킹의 무기조합 2번 이름, 3은 랭킹에 등록된 최고 기록.(ms)"
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록, 2: 타임 어택 기록"
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR_BEST_RECORD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록"
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_CLEAR_NOT_PERIOD": {
+          "MetaInfo": "0 던전 타이틀, 1: 타임어택 기록, 2: 타임 어택 기록"
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_INVALID_WEAPON_TYPE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_RETRY": {
+          "MetaInfo": "0 던전 타이틀"
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_ABYSPOINTRESET_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_BLOCK_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_COUNTER_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPICON_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPWEATHER_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MAPWEATHER_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_MODE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_PARTYTARGET_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SELP_FRIENDSHIP_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SELP_SKILL_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_SKILL_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TAPTARGET_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TARGETSCAN_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_UISIZE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_USE_FAILED_CONQUEST_CORE_STONE_WARP_IN_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_USE_ITEM_FAILBYITEMTYPE_RENAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_USE_SKILL_FAILED_GUILDRESURRECTION_INVAILD_SUMMON_POSITION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SUMMON_MEMBERSHIP_NPC_FAIL_INVALIDTERRITORYFORCONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TUTORIAL_SYSTEM_TIP_PARTYSIGN_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TUTORIAL_SYSTEM_TIP_WARP_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_EXPRESTORE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_OVERCHARGE_DUNGEON_REWARD_POINT_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_CHARGE_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_2_CHARGE_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_OVERFLOW_CHARGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SPECIALREWARD_POINT_2_OVERFLOW_CHARGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_WARP_MAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_TRADE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_PARTYMATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_PARTYJOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_PARTYJOIN_REQ": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_PARTYRECRUITMENT_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_FEATURELOCK_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SERVER_TRANSFER_PC_FAIL_INVALID_ITEM_ID": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_TTS_FAIL_INVALID_LANGUAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_RESTRICT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PARTY_KICK_UNRESTRICT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_LIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_FAIL_PARTY_LINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONSOLE_PRIVILEGE_ONLINEPLAYRESTRICTED": {
+          "MetaInfo": "multiplayer gameplay permissions are required."
+        },
+        "TEXT_RES_MSG_CONSOLE_PRIVILEGE_CROSSPLAYRESTRICTED": {
+          "MetaInfo": "Cross-network play permissions are required."
+        },
+        "TEXT_RES_MSG_CHAT_VIEWER_OPEN_FAIL_MAX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_PORTRAITLINE_ACQUIRE_SUCCESS": {
+          "MetaInfo": "0 : 획득 대상 프로필 프레임 이름"
+        },
+        "TEXT_RES_MSG_COSTUME_PORTRAITLINE_ACQUIRE_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WORLDBOSS_REWARD_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_USE_CHAT_PRIVACY_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SIEGE_PLUNDER_PLUNDER_LOSE": {
+          "MetaInfo": "0 점령한 약탈지 이름"
+        },
+        "TEXT_RES_FISHBOOK_NEWREGISTER_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHBOOK_NEWREGISTER_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FISHBOOK_REGISTERCOMPLETE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FISHBOOK_REGISTERCOMPLETE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISH_GET_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHRALLY_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHRALLY_FIRST_CATCH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHRALLY_RENEW_MINSIZE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHRALLY_RENEW_MAXSIZE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FISHRALLY_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_CHARGE_SUCCESS": {
+          "MetaInfo": "0 제한 시간 타이틀 1 충전된 후 현재 시간 값"
+        },
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_CHARGE_FAIL_ALREADY_MAX": {
+          "MetaInfo": "0 제한 시간 타이틀"
+        },
+        "TEXT_RES_MSG_USE_ITEM_TIMELIMIT_DUNGEON_CHARGE_SUCCESS": {
+          "MetaInfo": "0 아이템 이름 1 제한 시간 타이틀 2 충전된 양(분) 3 충전된 후 현재 시간 값"
+        },
+        "TEXT_RES_MSG_TIMELIMIT_DUNGEON_REMAIN_TIME_ALERT": {
+          "MetaInfo": "0 던전 이름"
+        },
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_MAX_USER_COUNT_OVER": {
+          "MetaInfo": "0 TLBattleField의 dungeon_title"
+        },
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_REMAIN_TIME_ZERO": {
+          "MetaInfo": "0 제한 시간 타이틀 1 던전 이름"
+        },
+        "TEXT_RES_MSG_BATTLEFIELD_REMATCHING_SERVER": {
+          "MetaInfo": "0 던전 이름"
+        },
+        "TEXT_RES_MSG_BATTLEFIELD_EVENT_SCHEDULE_ONGOING": {
+          "MetaInfo": "0 이벤트 아이콘 + 이벤트 타이틀"
+        },
+        "TEXT_MSG_GET_WORLDBOSS_COMPLETE_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_REPORT_FAIL_UPLOAD_FILE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_REPORT_FAIL_INVALID_FILE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSMETIC_USE_EXPIRED": {
+          "MetaInfo": "0 : 만료 대상 외형 이름"
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_BATTLEFIELD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_PRESETNAME_MODIFY": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_NOTOPEN_CONTENTS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_PRESET_MODIFY": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_FAIL_OPTION_EXPIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_FAIL_SKILL_COOLTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_FAIL_PRESET_COOLTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_ACHIEVE_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_NOVICE_GRADUATE_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WEEKLYREWARD_GET_REWARD": {
+          "MetaInfo": "0: 아이템 이름"
+        },
+        "TEXT_RES_MSG_WEEKLYREWARD_FIX_SCREEN_GET": {
+          "MetaInfo": "0: 미션 이름"
+        },
+        "TEXT_MSG_TOTALSETTING_OPTION_SAVE_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_CODEX_SPINOFF_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_CUSTOMGAME_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_FISHINGCOLLECTION_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_FISHINGRALLY_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CONSOLE_GAME_INVITATION_ACCEPTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_UNKNOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOTFOUNDUID": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOTENOUGHPOINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_ALREADYRECEIVED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_NOREWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_INVALIDITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FAIL_FISHBOOK_REWARD_OVERINVENTORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_ON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_OFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_NOVICE_ON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_NOVICE_OFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_PRESET_APPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_GUILD_RELATION_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_GAME_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_EXTEND": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_EXTEND_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_SUCCESS_FOR_FORMER_OWNER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FINAL_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURP_FINAL_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_USURPING_POSSIBLE_REMAIN_TIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_REGION_STONE_END_BY_TIMEOVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_GAME_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_JOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_SUCCESS_FOR_FORMER_OWNER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FINAL_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_ALL_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURP_FINAL_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_USURPING_POSSIBLE_REMAIN_TIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_BOSS_STONE_END_BY_TIMEOVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_CAPTAIN_CHANGED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_CAPTAIN_DELLEGATED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_SELF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_SELF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_SELF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_SELF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_TEAM_CHANGED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_TEAM_EXPELLED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_ROOM_EXPELLED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GAME_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GAME_VICRORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GAME_DEFEAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_PRESET_RELEASE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_NO_DUPLICATE_ENTRIES_ALLOWED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTSOPEN_TOTALPRESET_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_GUILD_DISTRIBUTION_OWN_SELECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_NUMBER_EXEED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_INVALID_ROOM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_PLAYER_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_TEAM_MOVE_PARTIAL_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TOTALSETTING_FAIL_WARDEN_APPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_RESTART": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_EXIT_FOR_JOIN_OTHER_CONTENTS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_FISHING_FAIL_CANCEL_SPOT_DESPAWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_LIKE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PARTY_MATCH_PENALTY_APPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PARTY_MATCH_PENALTY_CLEAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_PROMOTED_SELF_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_MANAGER_FIRED_SELF_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_PROMOTED_SELF_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_GUARDIAN_FIRED_SELF_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_QUIT_PARTY_DUNGEON_MATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_QUIT_ARENA_MATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_CANNOT_USE_OTHER_TEAMS_PARTY_LINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_START_COUNTDOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_ACHIEVE_NOTICE_SCREEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_NOVICE_GRADUATE_NOTICE_SCREEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_LEAVE_CUSTOMGAME_CONQUESTBATTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_CUSTOMGAME_CONQUESTBATTLE_NOT_PARTICIATE_TEAM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACTSHOP_CONDITION_POSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTRACTSHOP_CONDITION_IMPOSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARENA_FAIL_BYADMIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BATTLEFIELD_KICK_ONLINE_IN_BATTLFIELD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_NAME_COPY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_REWARD_VICOTRY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_REGION_STONE_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_REWARD_VICOTORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONQUEST_BATTLE_BOSS_STONE_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_PARTICIPATION_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_PROGRESS_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_MAX_USER_COUNT_OVER_PER_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILDLEAGUE_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CODEX_SPINOFF_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE_CONTENTALARM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_GET_CODEX_SPINOFF_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CODEX_SPINOFF_COMPLETE_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_EXIT_CHANNEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SAGE_LIKE_FAIL_COOLDOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_FAIL_PERMISSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_QUIT_PARTY_BY_DIFFERENT_TEAM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_ALL_GET_CODEX_SPINOFF_FINAL_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_GET_CODEX_SPINOFF_FINAL_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_WAITING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_UIPLATFORMPCWITHCONSOLE_NOTFOUND_WAITING_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CUSTOMGAME_ENTRY_FAILED_BY_COMPLETED_ROOM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_JOIN_ERROR_IN_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_PIN_ERROR_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_TARGET_MARKER_ERROR_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_PARTY_MATCHING_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_ENTRUST_ERROR_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_ENTRUST": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_MOVE_USER_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_MOVE_PARTY_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_6": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_7": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MULTI_PARTY_IN_CONTENT_8": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_LIMIT_ARENA": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_LIMIT_CHALLANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_LIMIT_PARTY_DUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MULTIPARTY_LIMIT_CUSTOM_GAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_DUNGEON_WARP_FAIL_SAMEMAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_NOT_HAVE_INSERT_AUTHORITY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_TIMEATTACK_DUNGEON_SAME_WEAPON_TYPE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_SUCCESS": {
+          "MetaInfo": "0: 참가 신청한 이벤트 이름"
+        },
+        "TEXT_RES_MSG_UI_USE_FAILED_AS_BOSS_EVENT_REGISTANT": {
+          "MetaInfo": "0: 참가 신청한 이벤트 이름"
+        },
+        "TEXT_RES_MSG_PARTY_BREAK_REASON_NOT_REGISTER_MEMBER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_PARTY_MATHCING_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCH_COMPLETE": {
+          "MetaInfo": "0: 참가 신청한 이벤트 이름"
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCH_FAIL_MIN_REGISTRANT_COUNT": {
+          "MetaInfo": "0: 참가 신청한 이벤트 이름 1 최소 참가 인원수"
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_WEEKLYMISSONPASS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_GET_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_NOTUSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTERSERVER_SIEGE_ALTERNATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RINGMENU_CUSTOMIZE_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_POINT_DYNAMIC_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_CANNOT_MOVE_TO_OCCUPIED_SLOT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WEEKLYMISSONPASS_PIN_OVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTCURRENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTCOMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_RECIVED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_CONTENTSOPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_INVEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_WEEKLYMISSIONPASS_TASKREWARD_NOTOBJECTIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_FAIL_NOT_PARTY_LEADER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL_WARGAME": {
+          "MetaInfo": "모의 전장"
+        },
+        "TEXT_RES_MSG_CHAT_JOIN_CHANNEL_TEAM": {
+          "MetaInfo": "모의 전장 팀 이름"
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_CHALLENGESINGLEDUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ANTICHEAT_GHUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_LEAVE_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_LEAVE_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_PARTY_LEADER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_UNKNOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_UNKOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_00": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EVENT_UNREGISTER_REASON_CODE_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_REASON_CODE_99": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_NOT_GUILD_MEMBER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_LOW_GUILD_RANKING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_EXCEED_MAX_MEMBER_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_MATCHING_FAILED_ALREADY_PARTY_REGISTERED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESTRICTED_WORLDMAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAP_SPECIALDUNGEON_MYPCLOCATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_JOIN_NOT_REGISTERED_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_REGISTER_CHANGE_JOIN_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_BOMB_ACQUIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_REWARD_CLEAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_TIMEOVER_CLEAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_REGION": {
+          "MetaInfo": "0 입장한 지역 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_DYNAMICEVENT": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_FIELDBOSS": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_WORLDBOSS": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_TAXDELIVARY": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_CONQUESTBATTLE": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_SIEGE": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_CONQUESTBATTLE_CUSTOM": {
+          "MetaInfo": "0 이벤트 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_COMBAT_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_PEACE_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_SAFETY_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_FREEDUEL_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_WAR_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_TEAMBATTLE_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TO_GULDWAR_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_TEAMBATTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_SET_GUILDWAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_DEATH_PENALTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_UNSET_DEATH_PENALTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_COLLISION_BETWEEN_PC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_CAMERA_DISTANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_ENTRY_ORDER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_CUSTOM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_SET_TEAM_MATCHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_TEAMBATTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_PVP_UNSET_GUILDWAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMMON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ANTICHEAT_GHUB_WARNING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOSS_EVENT_UNREGISTER_REASON_CODE_07": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_BOMB_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_LOTTERY_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_TREASURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_POLYMORPH_REGISTER_UNDER_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_CONTENTCURRENCY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIP_COSTUME_APPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIP_COSTUME_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIP_COSTUME_FAIL_BY_COMBAT_APPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIP_COSTUME_FAIL_BY_COMBAT_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_PC_DIED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_NOT_ENOUGH_COST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_INVALID_TARGET_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_FEATURE_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_POST_DELETE_CHECK_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_LEVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_GET_SEASONPASS_MAXLEVEL_POINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_SHOW_GOLDTREASURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC40_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC40_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_TARGET_FOLLOW_CAMERA_FAIL_BY_NO_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MAGICPORTAL_SPEEDUP_ACQUIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_TARGET_FOLLOW_CAMERA_SUCCEED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CHANGE_TO_FREE_CAMERA_SUCCEED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_TRY_FORBIDDEN_ACTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIP_COSTUME_APPLY_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_COMBAT_PRESET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_ENCHANT_SYNCED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_RUNE_EQUIPPED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_EXTRACT_FAILED_BY_ALREADY_ACQUIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_REGISTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_REGISTER_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_FAIL_CUTOFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_MATCH_FAIL_MIN_FEDERATION_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_PRIORITY_GURANTEE_TIME_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_RELATION_ALLY_FAIL_INTER_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_DISBAND_FAIL_INTER_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_EXCLUDING": {
+          "MetaInfo": "0 제외한 권한자 캐릭터 이름;1 제외된 캐릭터 이름"
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_RE_REGISTER": {
+          "MetaInfo": "0 포함시킨 권한자 캐릭터 이름;1 포함된 캐릭터 이름"
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_REGISTER_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WARP_INTER_SIEGE_FAIL_MAX_ENTRY_MEMBER_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTERSERVER_USE_FAILED_CALLCLAN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_FREECOUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_COIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESURRECT_PLAYER_RECOVER_PAID_GOLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESURRECT_FAIL_NOT_ENOUGH_GOLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BOOKMARK_FAIL_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CONTENTOPEN_INTERSERVER_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_GUILD_RELATION_CANGE_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_GUILD_DISBAND_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGETING_FAILED_BY_INVALID_PLAYER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGETING_FAILED_BY_UNKNOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CAMERA_MOVING_FAILED_BY_UNKNOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CAMERA_TARGET_SAVE_FAILED_BY_NO_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_EMOJI_ACQUIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_EMOJI_SEND_REJECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_DECOMPOSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_DESTRUCT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_SELL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_STORAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_TRAIT_EXTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_PERK_UNAVAILABLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_PERK_NEED_MONEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_PERK_NEED_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_INSERTITEM_RECOVERY_REJECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MAP_MAXCOUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MAP_BLOCK_PLAYER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_HOUSING_REPRESENTATIVE_CHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_HOUSING_CHANGE_NAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_NOT_ENOUGH_FEE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FASTTARCK_NOT_REGISTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_UNAUTHORIZED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_CANCEL_FAIL_UNAUTHORIZED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_MAP_NOHOUSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_HOUSING_SETTINGINVITE_ALREADYINVITE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_ENTER_FAILED_BY_DEAD_STATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_CANCEL_NOT_PERIOD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_NOT_PERIOD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_APPLICATION_FAIL_NOT_FEE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MATCHING_REQUEST_FAIL_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_MATCHING_CANCEL_REQUEST_FAIL_OTHER_SERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ERROR_REPEATED_REQUEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PERK_FAIL_EQUIP_LIMITS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_WARRING_ALREADY_EQUIPED_PERK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_INVITE_IN_FAIL_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_GUILD_LEAVE_IN_FAIL_IN_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_WARP_RETURN_USE_FAIL_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_LASLAN_BOSS_READY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_STONGARD_BOSS_READY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_TALANDRE_BOSS_READY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_LASLAN_010": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_STONGARD_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_FO_TALANDRE_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_LASLAN_BOSS_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_STONGARD_BOSS_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARKEUMINVASION_TALANDRE_BOSS_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_PC_DIED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_INVALID_SOCKET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_INVALID_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_ALREADY_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_NO_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_NO_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_INVALID_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_LOCK_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_ALREADY_EQUIPED_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_RUNE_EQUIPED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_IMPRINT_LOCK_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_ACTION_COMMON_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_INVALID_STATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_ALREADY_IN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_TIMEOUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_CURRENT_MAP": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPT_FAILED_BY_MAX_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_EXPEL_FAILED_BY_CHARACTER_NOT_FOUND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_PERK_FAILED_EXTRACT_SYNC_EQUIPED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_INTER_SIEGE_MATCHING_UNEARNED_WIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_ACCEPTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_REJECTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXPELLED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_ENTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_CANNOT_INVITE_OTHER_TEAM_CHARACTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EQUIPSYNC_UNAVAILABLE_UNIC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_GRAVE_EQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_GRAVE_UNEQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_GRAVE_FAILED_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_GRAVE_FAILED_PC_DIED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_COSTUME_GRAVE_ACQUIRE_SUCCESS": {
+          "MetaInfo": "0 : 획득 대상 무덤 외형 이름"
+        },
+        "TEXT_MSG_COSTUME_GRAVE_ACQUIRE_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_SCREEN_AREA_LEAVE_MINIGAMEEVENT": {
+          "MetaInfo": "0 지역 이벤트 이름"
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_ALREADY_OBSERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_PENDING_INVITATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_CONTENTS_PLAYER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_KICKED_OBSERVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_NAME_NOT_EXIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_SPECTATOR_EXPELLED_SELF": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_DB_CONNECTION_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_INVITATION_FAILED_BY_TARGET_OFFLINE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC49_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC49_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_SPECTATORMODE_CUSTOM_CAMERA_FORBIDDEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_APPEARANCE_NOT_AVAILABLE_IN_LOBBY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_APPEARANCE_ACQUIRE_SUCCESS": {
+          "MetaInfo": "0: 획득한 커스터마이징 외형 이름"
+        },
+        "TEXT_RES_MSG_APPEARANCE_ACQUIRE_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_EMOJI_ACQUIRE_FAIL_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC52_L02_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC52_L03_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC52_L04_START": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CARNIVAL_WC52_END": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_COSTUME_PURCHASE_FAIL_MAXCOUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_STEPMISSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_APPEARANCE_NOT_ACQUIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSINGCRAFT_CONDITION_POSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSINGCRAFT_CONDITION_IMPOSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_SCREEN_AREA_ENTER_BATTLEGROUND": {
+          "MetaInfo": "0 모드구분(정복전) 1지역 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_TITLE_BATTLEGROUND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESISTANCESHOP_CONDITION_POSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_RESISTANCESHOP_CONDITION_IMPOSSIBLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CUSTOMGAME_ROOM_EXPELLED_BY_WATCH_NOT_ALLOWED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHATTING_FAIL_MULTI_PARTY_NOTICE_NO_PERMISSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_NOT_ENOUGH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_FEATURE_LOCKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_TELEPORTHOME_EQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_FOOTSTEP_EQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_TRANSFORM_POLYMOTPH_EQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_TELEPORTHOME_UNEQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_FOOTSTEP_UNEQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_TRANSFORM_POLYMOTPH_UNEQUIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_FX_FAIL_NOT_ACQUIRED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_FX_FAIL_INVAILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_COSTUME_FX_ACQUIRE_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_COSTUME_FX_ACQUIRE_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_FX_FAIL_EQUIP_ALREADY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_HOUSING_FURNITUER_DYE_FAIL_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_HOUSING_WALL_FLOOR_PAPER_GET_Msg": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_HOUSING_FURNITURE_MOVE_DELETE_FAIL_PLACING": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TRANSFER_LOCK_ITEM_SELECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_TRANSFER_LOCK_ITEM_SELECT_PERKED": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_ITEM_USE_FAILED_PROHIBITEDITEM_DEDICATEDITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_SCREEN_AREA_ENTER_MINIGAMEEVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_SCREEN_AREA_REWARD_CHECK_MINIGAMEEVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_BATTLEGROUNDS_OBSERVER_MODE_FAIL_BY_COOLTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_INHERITANCE_COUNT_EXCEEDED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_PEACE": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_FREEDUEL": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_CONQUESTBATTLE_FROM_COMBAT": {
+          "MetaInfo": "0 기원석/차원석 이름"
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_WAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_SAFETY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_PEACE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_FREEDUEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_COMBAT_FROM_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_CHANGE_SIEGE_PROGRESS_END_SIEGEPOLYMORPH": {
+          "MetaInfo": "1 시즈골렘 이름"
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_PC_FAIL_COMMON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_TIME": {
+          "MetaInfo": "0: 이름 변경 가능까지 남은 시간"
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_NAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHARACTERNAME_CHANGE_FAIL_CONTENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ARENA_CHANGE_WEAPON_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_ADMIN_LOCK_RESPONSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_GUILD_MEMBER_KICK_FAIL_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_FAIL_CONTRACT_COMPLETE_STATE_CONTRACT_CRITERIA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_EVENTEFFECT_FULLSTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_AGIDLINKING_SUCCESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_AGIDLINKING_FAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_AGIDLINKING_ERROR": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_VOICE_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_PRIVATE_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST_TO": {
+          "MetaInfo": ""
+        },
+        "TEXT_SCREEN_AFTER_EVENT_REWARD_CHECK_MINIGAMEEVENT": {
+          "MetaInfo": "0: 퀘스트 타이틀, 1: 보상 쿨타임 // 실제 사용하지 않음"
+        },
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_FRIEND_REQUEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_PRIVACYSETTINGS_RESTRICTED_CHAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_KILL_MONSTER_INFO": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_GUILD_DISTRIBUTION_GET_GUILD_DIRECTLY_NOTICE": {
+          "MetaInfo": "0: 아이템 이름, 1: PC 이름"
+        },
+        "TEXT_MSG_GET_FIELDBOSS_COMPLETE_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_MSG_CLICKMOVE_CAN_NOT_MOVE": {
+          "MetaInfo": ""
+        },
+        "CONSOLE_TEXT_RES_MSG_TUTORIAL_SYSTEM_TIP_TARGETSCAN_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MSG_CHAT_AREA_ENTER_ELITE_EVENT_FROM_PEACE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

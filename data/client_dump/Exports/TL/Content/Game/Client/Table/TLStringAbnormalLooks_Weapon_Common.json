@@ -1,0 +1,185 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_Weapon_Common",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_Weapon_Common",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_Weapon_Common",
+      "KeysToEntries": {
+        "abn_WM_Common_Indomitable_Shield_UIName": "불굴의 태세",
+        "abn_WM_Common_Indomitable_Shield_RankDescription_ValueIndex0": "입는 피해 보호",
+        "abn_WM_Common_Indomitable_Trigger_UIName": "불굴의 태세",
+        "abn_WM_Common_Indomitable_Trigger_RankDescription_ValueIndex0": "피격 시 보호막 발동",
+        "abn_WM_Common_LightningAttack_UIName": "전광석화",
+        "abn_WM_Common_LightningAttack_RankDescription_ValueIndex0": "유지 시간 동안 효과 발동",
+        "abn_WM_Common_LightningAttack_Trigger_UIName": "전광석화",
+        "abn_WM_Common_LightningAttack_Trigger_RankDescription_ValueIndex0": "공격 시 체인 라이트닝 발동",
+        "abn_WM_Common_ManaMeteor_Buff_UIName": "낙화",
+        "abn_WM_Common_ManaMeteor_Buff_RankDescription_ValueIndex0": "공격 시 낙화 발사 가능",
+        "abn_WM_Common_TimeBomb_Debuff_UIName": "시한폭탄",
+        "abn_WM_Common_TimeBomb_Debuff_RankDescription_ValueIndex0": "1중첩 당 고정 피해. 방어 불가",
+        "abn_WM_Common_Timebomb_Stackbuff_UIName": "시한폭탄",
+        "abn_WM_Common_Timebomb_Stackbuff_RankDescription_ValueIndex0": "제어스킬로 피해를 입히면 발사",
+        "abn_WM_Common_Projectile_Stack_UIName": "파괴창",
+        "abn_WM_Common_Projectile_Stack_RankDescription_ValueIndex0": "공격 스킬 7회 적중 시 효과 발동",
+        "abn_WM_Common_CCAllToleranceUp_AdjustStat_NAME": "저항의 본능",
+        "abn_WM_Common_CCAllToleranceUp_AdjustStat_DESC": "모든 상태 이상 내성 +$[WM_Common_CCAllToleranceUp_ValueUp.tooltip1]",
+        "abn_WM_Common_UnseenThreat_TargetCounter_AdjustStat_NAME": "결투자",
+        "abn_WM_Common_UnseenThreat_TargetCounter_AdjustStat_DESC": "대인 피해 증가 +$[WM_Common_UnseenThreat_Buff.tooltip1]%",
+        "abn_WM_Common_UnseenThreat_TargetCounter_Debuff_NAME": "결투자",
+        "abn_WM_Common_UnseenThreat_TargetCounter_Debuff_DESC": "아군 1명 이상 대인 받는 피해 +$[WM_Common_UnseenThreat_Debuff_1.tooltip1]%\r\n아군 2명 이상 대인 받는 피해 +$[WM_Common_UnseenThreat_Debuff_2.tooltip1]%\r\n아군 3명 이상 대인 받는 피해 +$[WM_Common_UnseenThreat_Debuff_3.tooltip1]%",
+        "abn_WM_Common_GuardianStatUp_AdjustStat_NAME": "수호자의 각성",
+        "abn_WM_Common_GuardianStatUp_AdjustStat_DESC": "투지, 기량, 지혜, 통찰, 불굴 +$[WM_Common_GuardianStatUp_Ability.tooltip1]",
+        "abn_WM_Common_GuardianAllToleranceUp_AdjustStat_NAME": "수호자의 축복",
+        "abn_WM_Common_GuardianAllToleranceUp_AdjustStat_DESC": "모든 상태 이상 내성 +$[WM_Common_GuardianAllToleranceUp_ValueUp.tooltip1]",
+        "abn_WM_Common_FriendlyShieldUp_TargetCounter_AdjustStat_NAME": "결속된 방패",
+        "abn_WM_Common_FriendlyShieldUp_TargetCounter_AdjustStat_DESC": "아군 1명 이상 받는 보호막 생명력 +$[WM_Common_FriendlyShieldUp_Buff_1.tooltip1]%\r\n아군 2명 이상 받는 보호막 생명력 +$[WM_Common_FriendlyShieldUp_Buff_2.tooltip1]%\r\n아군 3명 이상 받는 보호막 생명력 +$[WM_Common_FriendlyShieldUp_Buff_3.tooltip1]%",
+        "abn_WM_Common_BuffGivenUp_Passive_AdjustStat_NAME": "생존 강화",
+        "abn_WM_Common_BuffGivenUp_Passive_AdjustStat_DESC": "강화 지속 시간 +$[WM_Common_BuffGivenUp_Buff.tooltip1]%",
+        "abn_WM_Common_BattleState_Passive_AdjustStat_NAME": "전투 준비",
+        "abn_WM_Common_BattleState_Passive_AdjustStat_DESC": "기본 피해량 +$[WM_Common_BattleState_AttackUp.tooltip1]%\r\n모든 상태 이상 적중 +$[WM_Common_BattleState_CCAccuracy.tooltip1]",
+        "abn_WM_Common_MoveShield_Shield_NAME": "바람의 장막",
+        "abn_WM_Common_MoveShield_Shield_DESC": "입는 피해 보호",
+        "abn_WM_Common_ShieldDebuff_Stack_NAME": "방어 무력화",
+        "abn_WM_Common_ShieldDebuff_Stack_DESC": "제어, 전술 스킬 5회 적중 시 효과 발동",
+        "abn_WM_Common_ShieldDebuff_Debuff_DESC": "방패 방어 확률 감소 -$[WM_Common_ShieldDebuff_Debuff.tooltip1]%",
+        "abn_WM_Common_CDStatUp_AdjustStat_NAME": "고통 분담",
+        "abn_WM_Common_CDStatUp_AdjustStat_DESC": "모든 강타 적중 +$[WM_Common_CDStatUp_Buff.tooltip1]\r\n모든 치명타 +$[WM_Common_CDStatUp_Buff.tooltip1]",
+        "abn_abn_WM_Common_BossDamageUp_AdjustStat_NAME": "피의 욕망",
+        "abn_abn_WM_Common_BossDamageUp_AdjustStat_DESC": "보스 강타 적중 +$[WM_Common_BossDamageUp_DoubleAttackUP.tooltip1]\r\n보스 치명타 +$[WM_Common_BossDamageUp_CriticalAttackUP.tooltip1]",
+        "abn_WM_Common_Projectile_Upgrade_Stack_NAME": "꿰뚫는 창",
+        "abn_WM_Common_Projectile_Upgrade_Stack_DESC": "공격 스킬 10회 적중 시 효과 발동"
+      },
+      "KeysToMetaData": {
+        "abn_WM_Common_Projectile_Upgrade_Stack_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Projectile_Upgrade_Stack_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_abn_WM_Common_BossDamageUp_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_CDStatUp_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_CDStatUp_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_ShieldDebuff_Debuff_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_ShieldDebuff_Stack_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_ShieldDebuff_Stack_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_MoveShield_Shield_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_MoveShield_Shield_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_BattleState_Passive_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_BattleState_Passive_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_BuffGivenUp_Passive_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_BuffGivenUp_Passive_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_FriendlyShieldUp_TargetCounter_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_FriendlyShieldUp_TargetCounter_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_GuardianAllToleranceUp_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_GuardianAllToleranceUp_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_GuardianStatUp_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_GuardianStatUp_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_UnseenThreat_TargetCounter_Debuff_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_UnseenThreat_TargetCounter_Debuff_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_UnseenThreat_TargetCounter_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_UnseenThreat_TargetCounter_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_CCAllToleranceUp_AdjustStat_DESC": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_CCAllToleranceUp_AdjustStat_NAME": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Projectile_Stack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Projectile_Stack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Timebomb_Stackbuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Timebomb_Stackbuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_TimeBomb_Debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_TimeBomb_Debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_ManaMeteor_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_ManaMeteor_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_LightningAttack_Trigger_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_LightningAttack_Trigger_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_LightningAttack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_LightningAttack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Indomitable_Trigger_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Indomitable_Trigger_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Indomitable_Shield_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WM_Common_Indomitable_Shield_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,2436 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Sword",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Sword",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_DESC_SW_S_MainAttack": "기본 피해의 $[SW_MainAttack_DD.tooltip1]% + $[SW_MainAttack_DD.tooltip2] 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW_S_MainAttack_Special": "기본 피해의 $[SW_MainAttack_DD.tooltip1]% + $[SW_MainAttack_DD.tooltip2] 만큼 피해를 주고 <밀어냄> 효과를 줍니다.",
+        "TEXT_SKILL_DESC_SW_S_DebuffAttack": "방패를 빠르게 휘둘러 대상에게 기본 피해의 $[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2] 만큼 피해를 줍니다. 피해를 줄 때 막기 확률 1% 당 강타 적중이 1 증가하여 피해를 줍니다.",
+        "TEXT_SKILL_DESC_SW_S_TauntBuff": "$[SW_TauntBuff_Taunt_Rate.tooltip1]% 확률로 주변 대상을 $[SW_TauntBuff_Taunt_Duration.tooltip1] ~ $[SW_TauntBuff_Taunt_Duration.tooltip2]초 동안 쇠약: 도발하여 나를 강제로 타겟할 수 있도록 합니다. 몬스터에게 사용할 경우 공격 대상이 나로 고정됩니다.",
+        "TEXT_SKILL_DESC_SW_S_MoveSkill": "대상에게 쇠사슬 갈고리를 던진 후 충돌 반발력을 이용해 $[SW_GrabAttack_Rate.tooltip1]% 확률로 충돌: 당겨옴 효과로 당겨올 수 있습니다. 보스 몬스터에 사용 할 경우 해당 위치로 이동합니다.",
+        "TEXT_SKILL_DESC_SW_S_MoveSkill_Special": "대상에게 쇠사슬 갈고리를 던진 후 충돌 반발력을 이용해 $[SW_GrabAttack_Rate.tooltip1]% 확률로 충돌: 당겨옴 효과로 당겨올 수 있습니다. 보스 몬스터에 사용 할 경우 해당 위치로 이동합니다. 대상의 이동 속도를 $[SW_GrabAttack_Special_Slow_Duration.tooltip1]초간 $[SW_GrabAttack_Special_Slow.tooltip1]% 감소시킵니다.",
+        "TEXT_SKILL_DESC_SW_S_HPBuff": "마나를 모두 소모하고, 소모한 마나 1당 생명력 $[SW_HPBuff_HpConversion_Rate.tooltip1] 을 회복합니다.",
+        "TEXT_SKILL_DESC_SW_S_LongBuff_01": "$[SW_LongBuff_01_Duration.tooltip1]분 동안 근거리 명중이 $[SW_LongBuff_01_MeleeAccuracyUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_LongBuff_02": "$[SW_LongBuff_02_Duration.tooltip1]분 동안 생명력 재생이 $[SW_LongBuff_02_HpRegenUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_TheCloserEvasionUP": "대상과의 거리가 가까울수록 원거리 회피와 마법 회피가 최대 $[SW_Passive_01_EvasionUp_by_Distance.tooltip2] 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_UsePotionSpeedUp": "물약 사용 속도가 $[SW_Passive_02_PotionSpeedUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SH_S_BuffAttack": "막기 확률 +$[SH_BuffAttack_BlockRate.tooltip1]% 증가 / 회피하거나 방패 방어에 성공하면 피해량 경감의 $[SH_BuffAttack_DD.tooltip1]% 피해로 반격",
+        "TEXT_SKILL_DESC_SH_S_PushAttack": "방패로 전방의 대상을 강하게 밀치며 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 충돌: 밀어냄 효과를 줍니다. 밀리는 거리는 충돌 적중과 충돌 내성에 영향을 받습니다. 밀려난 대상과 충돌한 다른 대상도 동일한 효과를 받습니다. 밀려나서 벽에 충돌하면 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 간 기절합니다.",
+        "TEXT_SKILL_DESC_SH_S_PushAttack_Special": "방패로 전방의 대상을 강하게 밀치며 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 충돌: 밀어냄 효과를 줍니다. 밀리는 거리는 충돌 적중과 충돌 내성에 영향을 받습니다. 밀려난 대상과 충돌한 다른 대상도 동일한 효과를 받습니다. 밀려나서 벽에 충돌하면 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 간 기절합니다.",
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff": "완벽에 가까운 방어 스킬로 $[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 받는 피해에 대한 피해량 경감이 $[SW_ShieldBuff_DamageReductionUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff_End": "대헌신의 방벽을 해제 합니다.",
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff_Special": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신과 파티원의 피해량 경감을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp.tooltip1]^</c> 증가시키는 반경 10m 영역을 생성합니다.",
+        "TEXT_SKILL_DESC_SH_S_LongBuff_04": "$[SW_LongBuff_04_Duration.tooltip1] 분 동안 방어가 $[SW_LongBuff_04_ArmorUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SH_S_LongBuff_03": "$[SW_LongBuff_03_Duration.tooltip1]분 동안 피해량 경감이 $[SW_LongBuff_03_DamageReductionUp.tooltip1] 증가하고, 모든 속성 저항이 $[SW_LongBuff_03_ElementalResistanceUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SH_S_BlockSucceedRewardMana": "회피 또는 막기에 성공할 경우 정신을 집중해 마나를 $[SW_Passive_03_ManaRecovery.tooltip1] 만큼 회복합니다.",
+        "TEXT_SKILL_DESC_SH_S_CrashSucceedBuff": "적을 충돌시킬 때 마다 현재 적용된 모든 재사용 시간이 $[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]% 감소합니다. 최대 5번의 충돌까지 적용 됩니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_LongBuff_01": "근거리 명중이 $[SW_LongBuff_01_MeleeAccuracyUp.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_LongBuff_02": "생명력 재생이 $[SW_LongBuff_02_HpRegenUp.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SH_S_LongBuff_04": "모든 방어가 $[SW_LongBuff_04_ArmorUp.tooltip1] 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SH_S_LongBuff_03": "피해량 경감이 $[SW_LongBuff_03_DamageReductionUp.tooltip1] 증가하고, 모든 속성 저항이 $[SW_LongBuff_03_ElementalResistanceUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MainAttack": "$[SW_MainAttack_DD.tooltip1]% + $[SW_MainAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MainAttack_Special": "$[SW_MainAttack_DD.tooltip1]% + $[SW_MainAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_DebuffAttack": "$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_TauntBuff": "$[SW_TauntBuff_Taunt_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MoveSkill": "$[SW_GrabAttack_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MoveSkill_Special": "$[SW_GrabAttack_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_HPBuff": "$[SW_HPBuff_HpConversion_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_LongBuff_01": "$[SW_LongBuff_01_MeleeAccuracyUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_LongBuff_02": "$[SW_LongBuff_02_HpRegenUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_TheCloserEvasionUP": "$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SW_S_TheCloserEvasionUP": "$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_UsePotionSpeedUp": "$[SW_Passive_02_PotionSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_BuffAttack": "$[SH_BuffAttack_BlockRate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_PushAttack": "$[SW_PushAttack_Push_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_PushAttack_Special": "$[SW_PushAttack_Push_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_ShieldBuff": "$[SW_ShieldBuff_DamageReductionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_ShieldBuff_Special": "$[SW_ShieldBuff_DamageReductionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_LongBuff_04": "$[SW_LongBuff_04_ArmorUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_LongBuff_03": "$[SW_LongBuff_03_DamageReductionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_SH_S_LongBuff_03": "$[SW_LongBuff_03_ElementalResistanceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_BlockSucceedRewardMana": "$[SW_Passive_03_ManaRecovery.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_CrashSucceedBuff": "$[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_S_DebuffAttack": "근거리, 원거리, 마법 명중 -$[SW_DebuffAttack_Special_AttackRatingDown.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_ShieldBuff": "피해량 경감 +$[SW_ShieldBuff_DamageReductionUp.tooltip1]\r\n전방 피해량 경감 +$[SW_ShieldBuff_DamageReductionUp_Front.tooltip1]",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_DebuffAttack": "방패를 빠르게 휘둘러 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 피해를 줄 때 막기 확률 1% 당 강타 적중이 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DoubleAttackUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION2_SW_S_TauntBuff": "$[SW_TauntBuff_Taunt_Rate.tooltip1]% 확률로 주변 대상을 $[SW_TauntBuff_Taunt_Duration.tooltip1] ~ $[SW_TauntBuff_Taunt_Duration.tooltip2]초 동안 쇠약: 도발^하여 나를 강제로 타겟할 수 있도록 합니다. 몬스터에게 사용할 경우 공격 대상이 나로 고정됩니다.\r\n도발이 걸린 대상의 피해 감소를 $[SW_TauntBuff_Special_DamageReductionDown.tooltip1] 만큼 감소시킵니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_MoveSkill": "대상에게 쇠사슬 갈고리를 던진 후 충돌 반발력을 이용해 $[SW_GrabAttack_Rate.tooltip1]% 확률로 충돌: 당겨옴 효과로 당겨올 수 있습니다. 보스 몬스터에 사용 할 경우 해당 위치로 이동합니다. 대상의 이동 속도를 $[SW_GrabAttack_Special_Slow_Duration.tooltip1]초간 $[SW_GrabAttack_Special_Slow.tooltip1]% 감소시킵니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_TheCloserEvasionUP": "대상과의 거리가 가까울수록 원거리 회피와 마법 회피가 최대 $[SW_Passive_01_EvasionUp_by_Distance.tooltip2] 증가합니다. 도발 대상의 공격에 대해 회피가 $[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION1_SH_S_PushAttack": "방패로 전방의 대상을 강하게 밀치며 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 충돌: 밀어냄 효과를 줍니다. 밀리는 거리는 충돌 적중과 충돌 내성에 영향을 받습니다. 밀려난 대상과 충돌한 다른 대상도 동일한 효과를 받습니다. 대상이 벽에 충돌할 경우 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 간 기절합니다.",
+        "TEXT_SKILL_DESC_OPTION2_SH_S_PushAttack": "방패로 전방의 대상을 강하게 밀치며 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 충돌: 밀어냄 효과를 줍니다. 밀리는 거리는 충돌 적중과 충돌 내성에 영향을 받습니다. 밀려난 대상과 충돌한 다른 대상도 동일한 효과를 받습니다. 대상이 벽에 충돌할 경우 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 간 기절합니다. $[SW_PushAttack_Special_ColideResistanceDown_Duration.tooltip1]초간 대상의 충돌 내성을 $[SW_PushAttack_Special_ColideResistanceDown.tooltip1] 감소시킵니다. 전방 반경 5m 내 대상을 모두 밀어냅니다.",
+        "TEXT_SKILL_DESC_OPTION1_SH_S_ShieldBuff": "완벽에 가까운 방어 스킬로 $[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 받는 피해에 대한 피해량 경감이 $[SW_ShieldBuff_DamageReductionUp.tooltip1] 증가합니다. 내 주변 10m내 파티원에게 동일한 효과를 부여합니다.",
+        "TEXT_SKILL_DESC_OPTION1_SH_S_BlockSucceedRewardMana": "회피 또는 막기에 성공할 경우 정신을 집중해 마나를 $[SW_Passive_03_ManaRecovery.tooltip1] 만큼 회복합니다. $[SW_Passive_03_Special_ColideAmplificationUp_Duration.tooltip1]초간 충돌 적중이 $[SW_Passive_03_Special_ColideAmplificationUp.tooltip1]증가합니다. (최대 5중첩)",
+        "TEXT_SKILL_DESC_OPTION1_SH_S_CrashSucceedBuff": "적을 충돌시킬 때 마다 현재 적용된 모든 재사용 시간이 $[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]% 감소합니다. 최대 5번의 충돌까지 적용 됩니다. 충돌 적중 시 마다 $[SW_Passive_04_Special_ArmorUp_Duration.tooltip1]초간 모든 방어가 $[SW_Passive_04_Special_ArmorUp.tooltip1] 증가합니다. 최대 5중첩됩니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_DebuffAttack": "$[SW_DebuffAttack_Special_Rate.tooltip1]% 확률로 $[SW_DebuffAttack_Special_Duration.tooltip1]초간 대상의 모든 명중을 $[SW_DebuffAttack_Special_AttackRatingDown.tooltip1] 감소시킵니다.",
+        "TEXT_SKILL_AWAKEN_2_SW_S_DebuffAttack": "반격의 방벽을 사용하여 공격을 회피 또는 막기에 성공하면 재사용 시간이 1 초 감소합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_TauntBuff": "도발 시간이 3 초 증가합니다.",
+        "TEXT_SKILL_AWAKEN_2_SW_S_TauntBuff": "도발이 걸린 대상의 피해 감소를 $[SW_TauntBuff_Special_DamageReductionDown.tooltip1] 감소시킵니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_MoveSkill": "대상의 이동 속도를 $[SW_GrabAttack_Special_Slow_Duration.tooltip1]초간 $[SW_GrabAttack_Special_Slow.tooltip1]% 감소시킵니다.",
+        "TEXT_SKILL_AWAKEN_2_SW_S_MoveSkill": "당겨 올 수 있는 거리가 50% 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_TheCloserEvasionUP": "도발 대상의 공격에 대해 회피가 $[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1] 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_SH_S_BuffAttack": "원거리 공격, 마법 공격도 반격할 수 있습니다.",
+        "TEXT_SKILL_AWAKEN_1_SH_S_PushAttack": "$[SW_PushAttack_Special_ColideResistanceDown_Duration.tooltip1]초간 대상의 충돌 내성을 $[SW_PushAttack_Special_ColideResistanceDown.tooltip1] 감소시킵니다.",
+        "TEXT_SKILL_AWAKEN_2_SH_S_PushAttack": "전방 반경 5m 내 대상을 모두 밀어냅니다.",
+        "TEXT_SKILL_AWAKEN_1_SH_S_ShieldBuff": "내 주변 10m내 파티원에게 동일한 효과를 부여합니다.",
+        "TEXT_SKILL_AWAKEN_1_SH_S_BlockSucceedRewardMana": "회피 또는 막기 성공 시 $[SW_Passive_03_Special_ColideAmplificationUp_Duration.tooltip1]초간 충돌 적중이 $[SW_Passive_03_Special_ColideAmplificationUp.tooltip1]증가합니다. (최대 5중첩)",
+        "TEXT_SKILL_AWAKEN_1_SH_S_CrashSucceedBuff": "충돌 적중 시 마다 $[SW_Passive_04_Special_ArmorUp_Duration.tooltip1]초간 모든 방어가 $[SW_Passive_04_Special_ArmorUp.tooltip1] 증가합니다. (최대 5중첩)",
+        "TEXT_SKILL_DESC_OPTION1_SH_S_BuffAttack": "막기 확률 +$[SH_BuffAttack_BlockRate.tooltip1]% / 회피하거나 방패 방어에 성공하면 피해량 경감의 $[SH_BuffAttack_DD.tooltip1]% 피해로 반격",
+        "TEXT_SKILL_DESC_OPTION2_SW_S_DebuffAttack": "방패를 빠르게 휘둘러 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 피해를 줄 때 막기 확률 1% 당 강타 적중이 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DoubleAttackUp.tooltip1]^</c> 증가합니다. ^<c=@SkillTooltipChange>반격의 방벽^</c>으로 반격 시 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 1초 감소합니다.",
+        "TEXT_SKILL_DESC_SW_S_TauntBuff_Attack": "도발된 대상에게 피해를 입힐 때마다 도발된 다른 대상에게도 기본 피해의 $[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD.tooltip2] 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_TauntBuff_Attack": "도발 대상을 공격 성공 시 대상의 도발 시간이 $[SW_TauntBuff_Attack_Add_Duration.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_ArmorUp": "막기 확률에 비례하여 막기 확률 1% 당 $[SW_ArmorUp_ArmorClassUp.tooltip1] 방어가 증가합니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_ArmorUp": "방패 방어 효율이 $[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_BlockSuccecsToleranceUp": "드래곤 슬레이어 게라드의 스킬로 막기에 성공할 때마다 $[SW_BlockSuccecsToleranceUp_Duration.tooltip1]초 동안 상태 이상 저항이 $[SW_BlockSuccecsToleranceUp.tooltip1] 증가합니다. 최대 10중첩됩니다.",
+        "TEXT_SKILL_DESC_OPTION1_SW_S_BlockSuccecsToleranceUp": "모든 속성 저항이 $[SW_BlockSuccecsToleranceUp_ResistanceUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_SW_S_RegenUpFromLowHp": "생명력이 20% 미만일 때 영겁의 생존력을 끌어 올려 $[SW_RegenUpFromLowHp_Duration.tooltip1]초 동안 생명력 재생이 $[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]% 증가합니다. 효과가 발동되면 $[SW_RegenUpFromLowHp_CoolDown.tooltip1]초 동안 다시 발동하지 않습니다.",
+        "TEXT_SKILL_DESC_SW_S_PerfectGuard": "헌신의 성역을 만들어 성역 내 파티원의 피해를 대신 받는 영역을 생성합니다. 파티원이 받는 피해를 내가 받을 때 추가 판정을 합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_TauntBuff_Attack": "도발 대상을 공격 성공 시 대상의 도발 시간이 $[SW_TauntBuff_Attack_Add_Duration.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_ArmorUp": "방패 방어 효율이 $[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_SW_S_BlockSuccecsToleranceUp": "모든 속성 저항이 $[SW_BlockSuccecsToleranceUp_ResistanceUp.tooltip1] 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DebuffAttack": "일격 방패",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BuffAttack": "반격의 방벽",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff": "도발의 포효",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PullSkill": "사슬 갈고리",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PushAttack": "맹렬한 격돌",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff": "철옹성",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PerfectGuard": "대헌신의 방벽",
+        "TEXT_RES_SKILL_NAME_WP_SW_S_TheCloserEvasionUP": "근접 방어술",
+        "TEXT_RES_SKILL_NAME_WP_SH_S_BlockSucceedRewardMana": "재기의 정신",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_Attack": "#고통의 파장",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ArmorUp": "#방벽의 가호",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BlockSuccecsToleranceUp": "#게라드의 인내",
+        "TEXT_RES_SKILL_NAME_WP_SH_S_CrashSucceedBuff": "사기 충전",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_RegenUpFromLowHp": "#영겁의 기사",
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SW_S_DebuffAttack": "일격 방패",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_S_DebuffAttack": "일격 방패",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_S_DebuffAttack": "일격 방패",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_S_DebuffAttack": "일격 방패",
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SH_S_BuffAttack": "반격의 방벽",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SH_S_BuffAttack": "반격의 방벽",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_BuffAttack": "반격의 방벽",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_BuffAttack": "반격의 방벽",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_TauntBuff": "도발의 포효",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_TauntBuff": "도발의 포효",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_TauntBuff": "도발의 포효",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_PullSkill": "사슬 갈고리",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PullSkill": "사슬 갈고리",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PullSkill": "사슬 갈고리",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PushAttack": "맹렬한 격돌",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PushAttack": "맹렬한 격돌",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_ShieldBuff": "철옹성",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_ShieldBuff": "철옹성",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PerfectGuard": "대헌신의 방벽",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PerfectGuard": "대헌신의 방벽",
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SW_S_TheCloserEvasionUP": "노련한 회피",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_S_TheCloserEvasionUP": "노련한 회피",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_S_TheCloserEvasionUP": "노련한 회피",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_S_TheCloserEvasionUP": "노련한 회피",
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SH_S_BlockSucceedRewardMana": "재기의 정신",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SH_S_BlockSucceedRewardMana": "재기의 정신",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_BlockSucceedRewardMana": "재기의 정신",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_BlockSucceedRewardMana": "재기의 정신",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_TauntBuff_Attack": "고통의 파장",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_TauntBuff_Attack": "고통의 파장",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_TauntBuff_Attack": "고통의 파장",
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_ArmorUp": "불패의 철벽",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_ArmorUp": "불패의 철벽",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_ArmorUp": "불패의 철벽",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": "게라드의 인내",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": "게라드의 인내",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_CrashSucceedBuff": "사기 충전",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_CrashSucceedBuff": "사기 충전",
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_RegenUpFromLowHp": "영겁의 기사",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": "영겁의 기사",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 막기 확률이 1% 증가할 때마다 일격 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip1] 증가합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_SH_S_DebuffAttack": "$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_SH_S_DebuffAttack": "#예약",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_DebuffAttack": "반격의 방벽으로 반격에 성공할 때마다 일격 방패의 남은 재사용 시간이 $[SW_DebuffAttack_CoolDownReduction.tooltip1]초 감소",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_SH_S_DebuffAttack": "대상의 근거리, 원거리, 마법 명중을 $[SW_DebuffAttack_Special_Rate.tooltip1]% 확률로 $[SW_DebuffAttack_Special_Duration.tooltip1] 초 동안 $[SW_DebuffAttack_Special_AttackRatingDown.tooltip1] 감소시키는 쇠약 효과 적용",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_SH_S_DebuffAttack": "#막기 확률이 1% 증가할 때매다 일격의 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip2]으로 증가",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_DebuffAttack": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 막기 확률이 1% 증가할 때마다 일격 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip1] 증가합니다. ^<c=@SkillTooltipChange>반격의 방벽^</c>으로 반격에 성공할 때마다 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 $[SW_DebuffAttack_CoolDownReduction.tooltip1]초 감소합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DebuffAttack": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DebuffAttack_Special_Rate.tooltip1]% 확률로 $[SW_DebuffAttack_Special_Duration.tooltip1]초 동안 근거리, 원거리, 마법 명중을 $[SW_DebuffAttack_Special_AttackRatingDown.tooltip1] 감소시키는 쇠약 효과를 적용합니다. 막기 확률이 1% 증가할 때마다 일격 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip1] 증가합니다. ^<c=@SkillTooltipChange>반격의 방벽^</c>으로 반격에 성공할 때마다 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 $[SW_DebuffAttack_CoolDownReduction.tooltip1]초 감소합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_DebuffAttack": "#대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DebuffAttack_Special_Rate.tooltip1]% 확률로 $[SW_DebuffAttack_Special_Duration.tooltip1]초 동안 근거리, 원거리, 마법 명중을 $[SW_DebuffAttack_Special_AttackRatingDown.tooltip1] 감소시키는 쇠약 효과를 적용합니다. 막기 확률이 1% 증가할 때마다 일격 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip1] 증가합니다. ^<c=@SkillTooltipChange>반격의 방벽^</c>으로 반격에 성공할 때마다 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 $[SW_DebuffAttack_CoolDownReduction.tooltip1]초 감소합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack": "^<c=@SkillTooltipChange>$[SH_BuffAttack_Duration.tooltip1]초^</c> 동안 막기 확률이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_BlockRate.tooltip1]%^</c> 증가합니다. 공격 거리의 1.35배 이내에서 근거리 공격을 회피, 방패 방어하거나 방어 스킬로 막으면 공격자에게 피해량 경감의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_DD.tooltip1]%^</c> 만큼 반격 피해를 줍니다. 반격 피해는 치명타와 강타 적중이 적용되지 않습니다. ^<c=@SkillTooltipChange>위협 증폭^</c>, ^<c=@SkillTooltipChange>광월^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_SH_S_BuffAttack": "$[SH_BuffAttack_BlockRate.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_SH_S_BuffAttack": "#예약",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_BuffAttack": "원거리와 마법 공격도 반격 가능",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_SH_S_BuffAttack": "반격 피해가 피해량 경감의 $[SH_BuffAttack_DD.tooltip2]%로 증가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_SH_S_BuffAttack": "#반격 피해가 피해량 경감의 $[SH_BuffAttack_DD.tooltip2]%로 증가",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_BuffAttack": "^<c=@SkillTooltipChange>$[SH_BuffAttack_Duration.tooltip1]초^</c> 동안 막기 확률이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_BlockRate.tooltip1]%^</c> 증가합니다. 공격 거리의 1.35배(원거리 및 마법은 4.5배) 이내에서 공격을 회피, 방패 방어하거나 방어 스킬로 막으면 공격자에게 피해량 경감의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_DD.tooltip1]%^</c> 만큼 반격 피해를 줍니다. 반격 피해는 치명타와 강타 적중이 적용되지 않습니다. ^<c=@SkillTooltipChange>위협 증폭^</c>, ^<c=@SkillTooltipChange>광월^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BuffAttack": "^<c=@SkillTooltipChange>$[SH_BuffAttack_Duration.tooltip1]초^</c> 동안 막기 확률이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_BlockRate.tooltip1]%^</c> 증가합니다. 공격 거리의 1.1배(원거리 및 마법은 3.3배) 이내에서 공격을 회피, 방패 방어하거나 방어 스킬로 막으면 공격자에게 피해량 경감의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_DD.tooltip1]%^</c> 만큼 반격 피해를 줍니다. 반격 피해는 치명타와 강타 적중이 적용되지 않습니다. ^<c=@SkillTooltipChange>위협 증폭^</c>, ^<c=@SkillTooltipChange>광월^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_BuffAttack": "#^<c=@SkillTooltipChange>$[SH_BuffAttack_Duration.tooltip1]초^</c> 동안 막기 확률이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_BlockRate.tooltip1]%^</c> 증가합니다. 공격 거리의 1.35배(원거리 및 마법은 4.5배) 이내에서 공격을 회피, 방패 방어하거나 방어 스킬로 막으면 공격자에게 피해량 경감의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_DD.tooltip1]%^</c> 만큼 반격 피해를 줍니다. 반격 피해는 치명타와 강타 적중이 적용되지 않습니다. ^<c=@SkillTooltipChange>위협 증폭^</c>, ^<c=@SkillTooltipChange>광월^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff": "반경 3m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 ^<c=@SkillTooltipAbnormal>쇠약: 도발^</c> 효과를 줍니다. 도발 당한 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_TauntBuff": "$[SW_TauntBuff_Taunt_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_TauntBuff": "#예약",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_TauntBuff": "도발의 지속 시간이 $[SW_TauntBuff_Taunt_Duration.tooltip2]초 추가 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_TauntBuff": "#도발에 대상의 피해량 경감을 $[SW_TauntBuff_Special_DamageReductionDown.tooltip1] 감소시키는 쇠약 효과 추가",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_TauntBuff": "반경 3m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 ^<c=@SkillTooltipAbnormal>쇠약: 도발^</c> 효과를 줍니다. 도발 당한 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_TauntBuff": "#반경 3m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 ^<c=@SkillTooltipAbnormal>쇠약: 도발^</c> 효과를 줍니다. 도발된 대상은 피해량 경감이 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Special_DamageReductionDown.tooltip1]^</c> 감소하고, 공격이나 스킬을 사용할 때 나를 향해 사용합니다.\r\n",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 $[SW_GrabAttack_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Special_Slow_Duration.tooltip1]초 동안 이동 속도를 $[SW_GrabAttack_Special_Slow.tooltip1]% 감소시킵니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_PullSkill": "$[SW_GrabAttack_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_PullSkill": "#예약",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_PullSkill": "이동 속도 감소가 속박 효과로 변경",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_PullSkill": "#사거리가 50% 증가",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 $[SW_GrabAttack_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PullSkill": "#대상에게 ^<c=@SkillTooltipChange>$[SW_GrabAttack_Rate.tooltip1]%(몬스터에게는 $[SW_GrabAttack_Rate_PVE.tooltip1]%)^</c> 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. ",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack": "대상에게 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 대상과 충돌한 다른 대상에게도 같은 확률의 밀어냄 효과를 주고, 보다 약한 피해를 줍니다. 밀어낸 대상이 벽에 충돌하면 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 동안 기절합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_PushAttack": "$[SW_PushAttack_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_PushAttack": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_PushAttack": "#대상 방향으로 공격 거리 내의 모든 적에게 같은 확률로 밀어냄 효과 적용",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PushAttack": "#대상 방향으로 공격 거리 내의 모든 적에게 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 대상과 충돌한 다른 대상에게도 같은 확률의 밀어냄 효과와 감소한 피해를 줍니다. 밀어낸 대상이 벽에 충돌하면 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 동안 기절합니다. ",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신과 파티원의 피해량 경감 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp.tooltip1]^</c>, 전방 피해량 경감을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp_Front.tooltip1]^</c> 증가시키는 반경 10m 영역을 생성합니다. 영역은 2초 동안 유지됩니다. 효과를 받은 대상은 45초 동안 다른 시전자의 철옹성 효과를 받을 수 없습니다. ^<c=@SkillTooltipChange>불굴의 갑각^</c>, ^<c=@SkillTooltipChange>증발^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ShieldBuff": "$[SW_ShieldBuff_DamageReductionUp.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_ShieldBuff": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_ShieldBuff": "#반경 10m 내의 모든 파티원에게 동일한 효과 적용",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_ShieldBuff": "#$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 피해량 경감이 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp.tooltip1]^</c> 증가하고 반경 ^<c=@SkillTooltipChange>10m^</c>내의 모든 파티원에게도 같은 효과를 적용합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard": "헌신의 성역을 만들어 $[SW_PerfectGuard_PartyShield_Duration.tooltip1]초 동안 성역 내 파티원의 피해를 35% 만큼 대신 받습니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_PerfectGuard": "$[SW_PerfectGuard_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_PerfectGuard": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_PerfectGuard": "#스킬이 종료될 때 받은 피해의 100% 만큼 생명력 회복",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PerfectGuard": "#헌신의 성역을 만들어 $[SW_PerfectGuard_PartyShield_Duration.tooltip1]초 동안 성역 내 파티원의 피해를 35% 만큼 대신 받습니다. 스킬이 종료될 때 받은 피해의 100% 만큼 생명력을 회복합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP": "반경 10m 내에서 나를 공격하는 대상과 거리가 가까울수록 1m 당 원거리, 마법 회피가 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip1]^</c> 증가해 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]^</c>까지 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_S_TheCloserEvasionUP": "$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_S_TheCloserEvasionUP": "$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_S_TheCloserEvasionUP": "내가 도발한 대상의 공격에 대해 근거리, 원거리, 마법 회피가 최대 $[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1]까지 추가 증가",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_S_TheCloserEvasionUP": "내가 도발한 대상의 공격에 대해 근거리, 원거리, 마법 회피가 최대 $[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1]까지 추가 증가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_S_TheCloserEvasionUP": "#대상과 거리가 가까울수록 근거리 회피도 증가",
+        "TEXT_SKILL_DESC_RARE_WP_SW_S_TheCloserEvasionUP": "반경 10m 내에서 나를 공격하는 대상과 거리가 가까울수록 1m 당 원거리, 마법 회피가 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip1]^</c> 증가해 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]^</c>까지 증가합니다. 내가 도발한 대상의 공격에 대해 근거리, 원거리, 마법회피가 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1]^</c>까지 추가 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_S_TheCloserEvasionUP": "반경 10m 내에서 나를 공격하는 대상과 거리가 가까울수록 1m 당 원거리, 마법 회피가 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip1]^</c> 증가해 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]^</c>까지 증가합니다. 내가 도발한 대상의 공격에 대해 근거리, 원거리, 마법회피가 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1]^</c>까지 추가 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_S_TheCloserEvasionUP": "#반경 10m 내에서 나를 공격하는 대상과 거리가 가까울수록 1m 당 근거리, 원거리, 마법 회피가 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip1]^</c> 증가해 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_EvasionUp_by_Distance.tooltip2]^</c>까지 증가합니다. 내가 도발한 대상의 공격에 대해 근거리, 원거리, 마법회피가 최대 ^<c=@SkillTooltipChange>$[SW_Passive_01_Special_EvasionUp_to_Tount.tooltip1]^</c>까지 추가 증가합니다. ",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana": "공격을 회피하면 마나를 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery.tooltip1]^</c> 만큼 회복하고, 방패 방어하거나 방어 스킬로 막을 때마다 막은 피해의 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_FromDefense.tooltip1]%^</c> 만큼 마나를 회복합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SH_S_BlockSucceedRewardMana": "$[SW_Passive_03_ManaRecovery.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SH_S_BlockSucceedRewardMana": "$[SW_Passive_03_ManaRecovery_FromDefense.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SH_S_BlockSucceedRewardMana": "회피, 방패 방어하거나 방어 스킬로 막을 때마다 생명력 $[SW_Passive_03_ManaRecovery_HpRecovery.tooltip1] 회복 추가",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SH_S_BlockSucceedRewardMana": "회피, 방패 방어하거나 방어 스킬로 막을 때마다 생명력 $[SW_Passive_03_ManaRecovery_HpRecovery.tooltip2] 회복 추가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SH_S_BlockSucceedRewardMana": "#회피하거나 방패 방어에 성공할 때마다 $[SW_Passive_03_Special_ColideAmplificationUp_Duration.tooltip1]초 동안 충돌 적중 $[SW_Passive_03_Special_ColideAmplificationUp.tooltip1] 증가. 최대 5회까지 중첩",
+        "TEXT_SKILL_DESC_RARE_WP_SH_S_BlockSucceedRewardMana": "공격을 회피하면 마나를 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery.tooltip1]^</c> 생명력을 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_HpRecovery.tooltip1]^</c> 만큼 회복하고, 방패 방어하거나 방어 스킬로 막을 때마다 막은 피해의 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_FromDefense.tooltip1]%^</c> 만큼 마나를 회복하고 생명력을 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_HpRecovery.tooltip1]^</c> 추가로 회복합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_BlockSucceedRewardMana": "공격을 회피하거나 방패 방어, 방패 생존술로 막으면 생명력을 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_HpRecovery.tooltip1]^</c>만큼 회복합니다. 공격을 회피하면 마나를 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery.tooltip1]^</c> 회복하고, 방패 방어, 방패 생존술로 막을 때마다 막은 피해의 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_FromDefense.tooltip1]%^</c> (몬스터에게는 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_FromDefense_NPC.tooltip1]%^</c>) 만큼 마나를 회복합니다. 방패 생존술 1회 당 최대 30회까지만 생명력, 마나 회복이 적용됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SH_S_BlockSucceedRewardMana": "#공격을 회피하면 마나를 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery.tooltip1]^</c> 만큼 회복하고, 생명력을 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_HpRecovery.tooltip2]^</c> 만큼 회복합니다. 공격을 방패 방어하거나 방어 스킬로 막을 때마다 막은 피해의 ^<c=@SkillTooltipChange>$[SW_Passive_03_ManaRecovery_FromDefense.tooltip1]%^</c> 만큼 마나를 회복합니다. 동시에 $[SW_Passive_03_Special_ColideAmplificationUp_Duration.tooltip1]초 동안 충돌 적중이 ^<c=@SkillTooltipChange>$[SW_Passive_03_Special_ColideAmplificationUp.tooltip1]^</c>증가하며, 최대 5회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack": "내가 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효를 적용^</c>한 대상에게 공격으로 피해를 입힐 때마다 반경 3m 내의 모든 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효^</c> 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD.tooltip2]^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_TauntBuff_Attack": "$[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD_Add.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_TauntBuff_Attack": "#예약",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_TauntBuff_Attack": "내가 도발한 대상에게 피해를 입힐 때마다 대상의 남은 도발 시간이 $[SW_TauntBuff_Attack_Add_Duration.tooltip1]초 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_TauntBuff_Attack": "#피해가 기본 피해의 $[SW_TauntBuff_Attack_DD_ToolTip.tooltip1]% + $[SW_TauntBuff_Attack_DD_ToolTip.tooltip1] 추가 증가",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_TauntBuff_Attack": "내가 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효를 적용^</c>한 대상에게 공격으로 피해를 입힐 때마다 남은 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효^</c> 시간이 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Attack_Add_Duration.tooltip1]^</c>초 증가합니다. 도발 지속 시간 증가 효과는 1초에 최대 3회만 적용됩니다. 반경 3m 내의 모든 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효^</c> 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD_Add.tooltip1]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_TauntBuff_Attack": "#내가 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효를 적용^</c>한 대상에게 공격으로 피해를 입힐 때마다 남은 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효^</c> 시간이 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Attack_Add_Duration.tooltip1]^</c>초 증가하고, 반경 3m 내의 다른 ^<c=@SkillTooltipAbnormal>도발, 절개의 포효^</c> 대상에게도 기본 피해의 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD_Add.tooltip1]^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp": "막기 확률 ^<c=@SkillTooltipChange>1%^</c> 당 근거리, 원거리 방어가 ^<c=@SkillTooltipChange>$[SW_ArmorUp_ArmorClassUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_ArmorUp": "1% 당 $[SW_ArmorUp_ArmorClassUp.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_ArmorUp": "#예약",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_ArmorUp": "방패 피해 감소율 $[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]% 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_ArmorUp": "#방패 피해 감소율이 $[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]%로 증가",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ArmorUp": "막기 확률 ^<c=@SkillTooltipChange>1%^</c> 당 근거리, 원거리 방어가 ^<c=@SkillTooltipChange>$[SW_ArmorUp_ArmorClassUp.tooltip1]^</c> 증가합니다. 막기 피해 감소율이 항상 ^<c=@SkillTooltipChange>$[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_ArmorUp": "막기 확률 ^<c=@SkillTooltipChange>1%^</c> 당 근거리, 원거리, 마법 방어가 ^<c=@SkillTooltipChange>$[SW_ArmorUp_ArmorClassUp.tooltip1]^</c> 증가합니다. 막기 피해 감소율이 항상 ^<c=@SkillTooltipChange>$[SW_ArmorUp_ShieldBlockChanceUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": "공격을 회피, 방패 방어하거나 방어 스킬로 막을 때마다 $[SW_BlockSuccecsToleranceUp_Duration.tooltip1]초 동안 모든 상태 이상 내성이 ^<c=@SkillTooltipChange>$[SW_BlockSuccecsToleranceUp.tooltip1]^</c> 증가하고, 전방에서 공격을 회피, 방패 방어 시 모든 상태 이상 내성이 ^<c=@SkillTooltipChange>$[SW_BlockSuccecsToleranceUp_Front.tooltip1]^</c> 추가 증가합니다. 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": "$[SW_BlockSuccecsToleranceUp.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": "#모든 인내력 $[SW_BlockSuccecsToleranceUp_CriticalDefenseUp.tooltip1] 증가",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": "#공격을 회피, 방패 방어하거나 방어 스킬로 막을 때마다 $[SW_BlockSuccecsToleranceUp_Duration.tooltip1]초 동안 모든 상태 이상 내성이 ^<c=@SkillTooltipChange>$[SW_BlockSuccecsToleranceUp.tooltip1]^</c> 증가하고, 근거리, 원거리, 마법 인내력이 ^<c=@SkillTooltipChange>$[SW_BlockSuccecsToleranceUp_CriticalDefenseUp.tooltip1]^</c> 증가합니다. 최대 10회까지 중첩됩니다. ",
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff": "대상을 ^<c=@SkillTooltipAbnormal>충돌^</c>시키면 공격, 제어, 기동 스킬의 남은 재사용 시간이 $[SW_Passive_04_CoolDownReduction_Base_by_Crash.tooltip1]% 감소합니다. 이후 추가 ^<c=@SkillTooltipAbnormal>충돌^</c> 시킨 대상 1명 당 공격, 제어, 기동 스킬의 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]%^</c>씩 최대 3회 감소합니다. ",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SH_S_CrashSucceedBuff": "$[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SH_S_CrashSucceedBuff": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SH_S_CrashSucceedBuff": "#충돌 적중 시 마다 $[SW_Passive_04_Special_ArmorUp_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어가 $[SW_Passive_04_Special_ArmorUp.tooltip1] 증가. 최대 5회까지 중첩",
+        "TEXT_SKILL_DESC_LEGEND_WP_SH_S_CrashSucceedBuff": "#대상을 ^<c=@SkillTooltipAbnormal>충돌^</c>시키면 모든 스킬의 남은 재사용 시간이 $[SW_Passive_04_CoolDownReduction_Base_by_Crash.tooltip1]% 감소합니다. 이후 연쇄 ^<c=@SkillTooltipAbnormal>충돌^</c>이 발생할 때마다 모든 스킬의 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[SW_Passive_04_CoolDownReduction_by_Crash.tooltip1]%^</c> 감소합니다. ^<c=@SkillTooltipChange>충돌^</c>마다 $[SW_Passive_04_Special_ArmorUp_Duration.tooltip1]초 동안 근거리, 원거리, 마법 방어가 ^<c=@SkillTooltipChange>$[SW_Passive_04_Special_ArmorUp.tooltip1]^</c> 증가하고, 최대 5회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp": "생명력이 20% 미만일 때 영겁의 생존력을 끌어 올려 $[SW_RegenUpFromLowHp_Duration.tooltip1]초 동안 생명력 재생이 ^<c=@SkillTooltipChange>$[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]%^</c> 증가합니다. 효과가 발동되면 $[SW_RegenUpFromLowHp_CoolDown.tooltip1]초 동안 다시 발동하지 않습니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_RegenUpFromLowHp": "$[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_RegenUpFromLowHp": "#예약",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": "#재사용 시간 50% 감소",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": "#생명력이 20% 미만일 때 영겁의 생존력을 끌어 올려 $[SW_RegenUpFromLowHp_Duration.tooltip1]초 동안 생명력 재생이 ^<c=@SkillTooltipChange>$[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]%^</c> 증가합니다. 효과가 발동되면 $[SW_RegenUpFromLowHp_CoolDown.tooltip1]초 동안 다시 발동하지 않습니다.",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_BasicAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[SW_PrimeAttack_DD.tooltip1]%^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack_Item": "기본 피해에 비례한 피해를 줍니다. 피해를 줄 때 막기 확률에 비례하여 강타 적중이 증가하여 피해를 줍니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack_Item_BD": "기본 피해에 비례한 피해를 줍니다. 피해를 줄 때 막기 확률에 비례하여 강타 적중이 증가하여 피해를 줍니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack_Item": "일정 시간 동안 막기 확률을 높입니다. 근거리 공격을 회피하거나 방패 방어에 성공하면 피해량 경감 만큼의 피해로 반격합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack_Item_BD": "일정 시간 동안 막기 확률을 높입니다. 근거리 공격을 회피하거나 방패 방어에 성공하면 피해량 경감 만큼의 피해로 반격합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Item": "반경 3m 내의 모든 적에게 ^<c=@SkillTooltipChange>쇠약: 도발^</c> 효과를 줍니다. 도발된 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Item_BD": "반경 3m 내의 모든 적에게 ^<c=@SkillTooltipChange>쇠약: 도발^</c> 효과를 줍니다. 도발된 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill_Item": "대상에게 ^<c=@SkillTooltipChange>충돌: 당겨옴^</c> 효과를 주고 이동 속도를 감소시킵니다. 보스 몬스터에 사용 할 경우 해당 위치로 이동합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill_Item_BD": "대상에게 ^<c=@SkillTooltipChange>충돌: 당겨옴^</c> 효과를 주고 이동 속도를 감소시킵니다. 보스 몬스터에 사용 할 경우 해당 위치로 이동합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack_Item": "기본 피해에 비례한 피해를 주고 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 대상과 충돌한 다른 대상에게도 같은 확률로 밀어냄 효과를 주고, 보다 약한 피해를 줍니다. 밀어낸 대상이 벽에 충돌하면 기절합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack_Item_BD": "기본 피해에 비례한 피해를 주고 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 대상과 충돌한 다른 대상에게도 같은 확률로 밀어냄 효과를 주고, 보다 약한 피해를 줍니다. 밀어낸 대상이 벽에 충돌하면 기절합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff_Item": "일정 시간 동안 피해량 경감이 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff_Item_BD": "일정 시간 동안 피해량 경감이 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard_Item": "10m 내 파티원의 피해를 대신 받는 영역을 생성합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard_Item_BD": "10m 내 파티원의 피해를 대신 받는 영역을 생성합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP_Item": "10m 내에 나를 공격한 대상과 거리가 가까울수록 원거리, 마법 회피가 증가합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP_Item_BD": "10m 내에 나를 공격한 대상과 거리가 가까울수록 원거리, 마법 회피가 증가합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana_Item": "회피하거나 방패 방어, 공격을 방어 성공할 때마다 마나를 회복합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana_Item_BD": "회피하거나 방패 방어, 공격을 방어 성공할 때마다 마나를 회복합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack_Item": "내가 도발한 대상에게 공격으로 피해를 입할 때마다 반경 3m 내의 다른 도발 대상에게도 기본 피해에 비례한 피해를 줍니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack_Item_BD": "내가 도발한 대상에게 공격으로 피해를 입할 때마다 반경 3m 내의 다른 도발 대상에게도 기본 피해에 비례한 피해를 줍니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp_Item": "막기 확률에 비례하여 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp_Item_BD": "막기 확률에 비례하여 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp_Item": "공격을 회피, 방패 방어하거나 방어 스킬로 막을 때마다 일정 시간 동안 모든 상태 이상 내성이 증가합니다. 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp_Item_BD": "공격을 회피, 방패 방어하거나 방어 스킬로 막을 때마다 일정 시간 동안 모든 상태 이상 내성이 증가합니다. 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff_Item": "대상을 충돌시키면 모든 스킬의 남은 재사용 시간이 감소합니다. 이후 연쇄 충돌이 발생할 때마다 모든 스킬의 남은 재사용 시간이 추가로 감소합니다. ",
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff_Item_BD": "대상을 충돌시키면 모든 스킬의 남은 재사용 시간이 감소합니다. 이후 연쇄 충돌이 발생할 때마다 모든 스킬의 남은 재사용 시간이 추가로 감소합니다. ",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp_Item": "생명력이 낮으면 일정 시간 동안 생명력 재생이 증가합니다. 효과가 발동되면 일정 시간 동안 다시 발동하지 않습니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp_Item_BD": "생명력이 낮으면 일정 시간 동안 생명력 재생이 증가합니다. 효과가 발동되면 일정 시간 동안 다시 발동하지 않습니다.",
+        "TEXT_SKILL_DESC_CM_SW_CounterMove_ActionSkill_Item": "공격을 방어합니다. 격노 공격을 방어하면 생명력을 회복합니다.",
+        "TEXT_SKILL_DESC_CM_SW_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 생명력을 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_HpRecovery.tooltip1]^</c> 만큼 회복하고, ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다. 0.5초 이내에 격노 공격을 방어하면 6초 동안 피해량 경감이 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageReduction.tooltip1]^</c> 만큼 증가합니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다.\r\n\r\n^<c=@SkillTooltipChange>응수 타격^</c>\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_ContextSkill_DD_1.tooltip1]% + $[CM_SW_CounterMove_ContextSkill_DD_1.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>응수 타격^</c> 사용 전 ^<c=@SkillTooltipChange>방패 생존술^</c>로 격노 공격을 방어할 때마다 ^<c=@SkillTooltipChange>응수 타격^</c>의 피해가 65%씩 최대 3회까지 추가 증가합니다. 방향키 입력으로 ^<c=@SkillTooltipChange>방패 생존술^</c>을 사용하여 전환된 ^<c=@SkillTooltipChange>응수 타격^</c>은 피해가 최대 증가한 상태로 사용할 수 있습니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Hero": "이동 속도 $[SW_GrabAttack_Special_Slow.tooltip1]% 감소",
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Legend": "#모든 상태 이상 내성이 $[SW_GrabAttack_ResistDown.tooltip1] 감소합니다.",
+        "TEXT_SKILL_DESC_RARE_CM_SW_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 생명력을 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_HpRecovery.tooltip1]^</c> 만큼 회복하고, ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다. 0.5초 이내에 격노 공격을 방어하면 6초 동안 피해량 경감이 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageReduction.tooltip1]^</c> 만큼 증가합니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다.\r\n\r\n^<c=@SkillTooltipChange>응수 타격^</c>\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_ContextSkill_DD_1.tooltip1]% + $[CM_SW_CounterMove_ContextSkill_DD_1.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>응수 타격^</c> 사용 전 ^<c=@SkillTooltipChange>방패 생존술^</c>로 격노 공격을 방어할 때마다 ^<c=@SkillTooltipChange>응수 타격^</c>의 피해가 65%씩 최대 3회까지 추가 증가합니다. 방향키 입력으로 ^<c=@SkillTooltipChange>방패 생존술^</c>을 사용하여 전환된 ^<c=@SkillTooltipChange>응수 타격^</c>은 피해가 최대 증가한 상태로 사용할 수 있습니다.",
+        "TEXT_SKILL_DESC_HERO_CM_SW_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 생명력을 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_HpRecovery.tooltip1]^</c> 만큼 회복하고, ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다.\r\n\r\n^<c=@SkillTooltipChange>노련한 대처^</c>\r\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\r\n재사용 대기 시간 30초",
+        "TEXT_SKILL_DESC_LEGEND_CM_SW_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 생명력을 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_HpRecovery.tooltip1]^</c> 만큼 회복하고, ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다. 0.5초 이내에 격노 공격을 방어하면 6초 동안 피해량 경감이 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageReduction.tooltip1]^</c> 만큼 증가합니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%^</c>에 해당하는 보호막을 생성하며, 1.5초 동안 ^<c=@SkillTooltipChange>방패 생존술^</c>이 ^<c=@SkillTooltipChange>응수 타격^</c>으로 전환됩니다.\r\n\r\n^<c=@SkillTooltipChange>응수 타격^</c>\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_ContextSkill_DD_1.tooltip1]% + $[CM_SW_CounterMove_ContextSkill_DD_1.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>응수 타격^</c> 사용 전 ^<c=@SkillTooltipChange>방패 생존술^</c>로 격노 공격을 방어할 때마다 ^<c=@SkillTooltipChange>응수 타격^</c>의 피해가 65%씩 최대 3회까지 추가 증가합니다. 방향키 입력으로 ^<c=@SkillTooltipChange>방패 생존술^</c>을 사용하여 전환된 ^<c=@SkillTooltipChange>응수 타격^</c>은 피해가 최대 증가한 상태로 사용할 수 있습니다.",
+        "TEXT_SKILL_AWAKEN_01_RARE_CM_SW_CounterMove_ActionSkill": "스킬 사용 시 소모 스태미나가 $[CM_SW_CounterMove_Stamina_Cost.tooltip2]로 감소",
+        "TEXT_SKILL_AWAKEN_01_HERO_CM_SW_CounterMove_ActionSkill": "격노 공격을 방어하면 $[CM_SW_CounterMove_DamageShield_Duration.tooltip1]초 동안 최대 생명력의 $[CM_SW_CounterMove_DamageShield.tooltip1]%에 해당하는 보호막을 생성",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_CM_SW_CounterMove_ActionSkill": "#보호막이 존재하는 동안 근거리, 원거리, 마법 방어가 $[CM_SW_CounterMove_ArmorClassUp.tooltip1]% 증가",
+        "TEXT_ABNORMAL_DEC_CM_SW_CounterMove_ActionSkill_DamageShield": "최대 생명력 $[CM_SW_CounterMove_DamageShield.tooltip1]% 보호막 생성",
+        "TEXT_ABNORMAL_DEC_CM_SW_CounterMove_ActionSkill_AdjustStat": "최대 생명력 $[CM_SW_CounterMove_DamageShield.tooltip1]% 보호막 생성 / 모든 방어 $[CM_SW_CounterMove_ArmorClassUp.tooltip1]% 증가",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_TauntBuff": "목표가 고정됩니다.",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_TauntBuff_FX": "목표가 고정됩니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill": "당겨집니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_CrashSucceedBuff": "1중첩 당 모든 방어 $[SW_Passive_04_Special_ArmorUp.tooltip1] 증가",
+        "TEXT_ABNORMAL_DEC_SW_S_PushAttack": "밀려납니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff": "파티원이 받는 피해의 일부를 대신 받습니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_Legend": "#파티원이 받는 피해의 일부를 대신 받습니다.",
+        "TEXT_ABNORMAL_DEC_SW_RegenUpFromLowHp": "생명력 재생 +$[SW_RegenUpFromLowHp_HpRegenUp.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_ADVANCE_CM_SW_CounterMove_ActionSkill_slot": "방패 생존술",
+        "TEXT_RES_SKILL_NAME_RARE_CM_SW_CounterMove_ActionSkill_slot": "방패 생존술",
+        "TEXT_RES_SKILL_NAME_HERO_CM_SW_CounterMove_ActionSkill_slot": "방패 생존술",
+        "TEXT_RES_SKILL_NAME_LEGEND_CM_SW_CounterMove_ActionSkill_slot": "방패 생존술",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_BasicAttack": "베기",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_PerfectGuard": "대헌신의 방벽 시전자와 피해를 나누어 받습니다.",
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_BlockSuccecsToleranceUp": "모든 상태 이상 저항 +$[SW_BlockSuccecsToleranceUp.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Bind": "$[SW_GrabAttack_Bind_Duration.tooltip1] 초 간 이동 불가",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DashAttack": "단호한 돌격",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DashAttack_Stun": "행동이 불가능합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DashAttack": "지정한 방향으로 공격 거리의 3.3배 만큼 돌진하며 최대 5명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려난 대상이 벽에 충돌하면 2초 동안 기절합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_DashAttack": "지정한 방향으로 공격 거리의 3.3배 만큼 돌진하며 최대 5명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DashAttack": "지정한 방향으로 공격 거리의 3.3배 만큼 돌진하며 최대 5명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_DashAttack": "#지정한 방향으로 공격 거리의 3.3배 만큼 돌진하며 최대 10명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 적용합니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_DashAttack": "충돌 면역인 대상에게 사용 후 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_DashAttack": "재사용 시간이 $[SW_DashAttack_CoolDown.tooltip2]초로 감소",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_DashAttack": "밀어낼 수 있는 최대 대상이 10명으로 증가",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_DashAttack": "$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_AroundCountBuff": "난공불락",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff": "근거리, 원거리, 마법 방어 증가\r\n2명 이하 +$[SW_AroundCountBuff_AllArmorModifier_1.tooltip1]\r\n3 ~ 6명 +$[SW_AroundCountBuff_AllArmorModifier_2.tooltip1]\r\n7명 이상 +$[SW_AroundCountBuff_AllArmorModifier_3.tooltip1]",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_Legend": "근거리, 원거리, 마법 방어 증가 / 공격 속도 +$[SW_AroundCountBuff_AttackSpeedUp.tooltip1]% \r\n2명 이하 +$[SW_AroundCountBuff_AllArmorModifier_1.tooltip1]\r\n3 ~ 6명 +$[SW_AroundCountBuff_AllArmorModifier_2.tooltip1]\r\n7명 이상 +$[SW_AroundCountBuff_AllArmorModifier_3.tooltip1]",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_AroundCountBuff": "반경 ^<c=@SkillTooltipChange>$[WP_SW_SH_S_AroundCountBuff_Range.tooltip1]m^</c> 내에 존재하는 적의 수에 따라 근거리, 원거리, 마법 방어가 증가합니다. 범위 내에 대상이 2명 이하이면 $[SW_AroundCountBuff_AllArmorModifier_1.tooltip1] 만큼, 대상이 3 ~ 6명이면 $[SW_AroundCountBuff_AllArmorModifier_2.tooltip1] 만큼, 대상이 7명 이상이면 $[SW_AroundCountBuff_AllArmorModifier_3.tooltip1] 만큼 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_AroundCountBuff": "반경 ^<c=@SkillTooltipChange>$[WP_SW_SH_S_AroundCountBuff_Range.tooltip1]m^</c> 내에 존재하는 적의 수에 따라 근거리, 원거리, 마법 방어가 증가합니다. 범위 내에 대상이 2명 이하이면 ^<c=@SkillTooltipChange>$[SW_AroundCountBuff_AllArmorModifier_1.tooltip1]^</c> 만큼, 대상이 3 ~ 6명이면 ^<c=@SkillTooltipChange>$[SW_AroundCountBuff_AllArmorModifier_2.tooltip1]^</c> 만큼, 대상이 7명 이상이면 ^<c=@SkillTooltipChange>$[SW_AroundCountBuff_AllArmorModifier_3.tooltip1]^</c> 만큼 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_AroundCountBuff": "모든 인원 조건에서 근거리, 원거리, 마법 방어가 $[SW_AroundCountBuff_AllArmorModifier_1.tooltip2] 증가",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_AroundCountBuff": "$[WP_SW_SH_S_AroundCountBuff_Range.tooltip1]m",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_1": "모든 방어가 $[SW_AroundCountBuff_AllArmorModifier_1.tooltip1] 증가",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_2": "모든 방어가 $[SW_AroundCountBuff_AllArmorModifier_2.tooltip1] 증가",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_3": "모든 방어가 $[SW_AroundCountBuff_AllArmorModifier_3.tooltip1] 증가",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_4": "모든 방어가 $[SW_AroundCountBuff_AllArmorModifier_4.tooltip1] 증가",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_AroundCountBuff_Item": "반경 3m 내의 적대 대상 수에 따라 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DoubleChanceAttack": "필승의 기회",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_WhirlwindSlash": "전멸 베기",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldThrow": "방패 투척",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_CounterAttack": "응수 타격",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_CounterMove_ContextSkill": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SW_CounterMove_ContextSkill_DD_1.tooltip1]% + $[CM_SW_CounterMove_ContextSkill_DD_1.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>응수 타격^</c> 사용 전 ^<c=@SkillTooltipChange>방패 생존술^</c>로 격노 공격을 방어할 때마다 응수 타격의 피해가 65%씩 최대 3회까지 추가 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_WhirlwindSlash": "공격 거리 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_WhirlwindSlash_DD.tooltip1]% + $[SW_WhirlwindSlash_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 적용한 쇠약 대상일 경우 기본 피해의 ^<c=@SkillTooltipChange>$[SW_WhirlwindSlash_Weaken_DD.tooltip1]% + $[SW_WhirlwindSlash_Weaken_DD.tooltip2]^</c> 만큼 피해를 줍니다. 피해를 입힌 대상 1명 당 ^<c=@SkillTooltipChange>전멸 베기^</c>의 남은 재사용 시간이 $[SW_WhirlwindSlash_CoolDownReduction.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldThrow": "지정한 방향으로 공격 거리의 3.3배 만큼 방패를 던지고 방패가 지나가는 경로의 모든 대상에게 기본 피해의 ^<c=@SkillTooltipAbnormal>$[SW_ShieldThrow_DD.tooltip1]%^</c> 만큼 피해를 주고 돌아옵니다. 피해를 입히면 $[SW_ShieldThrow_AdjustStat_Duration.tooltip1]초 동안 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_DoubleAttackADD.tooltip1]^</c> 증가합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DoubleChanceAttack": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_SH_S_DoubleChanceAttack_DD.tooltip1]% + $[SW_SH_S_DoubleChanceAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_DoubleChanceAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_DoubleChanceAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다. $[SW_SH_S_DoubleChanceAttack_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>필승의 기회^</c>를 한 번 더 사용할 수 있습니다. 반경 10m 내에 내가 적용한 쇠약 대상이 있다면 한 번 더 사용할 수 있는 확률이 $[SW_SH_S_DoubleChanceAttack_Add_Rate.tooltip1]%씩 증가합니다. 격노 공격을 방어하고 $[SW_SH_S_DoubleChanceAttack_Defense_Add_Duration.tooltip1]초 이내에 사용 시 한 번 더 사용할 수 있는 확률이 추가로 $[SW_SH_S_DoubleChanceAttack_Defense_Add_Rate.tooltip1]% 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ContinuousAnger": "백전노장",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ContinuousAnger": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n스킬로 공격 성공할 때마다 $[SW_ContinuousAnger_Duration.tooltip1]초 동안 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[SW_ContinuousAnger_SkillPowerAmplificationUP.tooltip1]^</c> 증가하며 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ContinuousAnger": "$[SW_ContinuousAnger_SkillPowerAmplificationUP.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_CounterMove_ContextSkill": "$[CM_SW_CounterMove_ContextSkill_DD_1.tooltip1]% + $[CM_SW_CounterMove_ContextSkill_DD_1.tooltip2]",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ShieldThrow": "$[SW_ShieldThrow_DD.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_WhirlwindSlash": "$[SW_WhirlwindSlash_DD.tooltip1]% + $[SW_WhirlwindSlash_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_WhirlwindSlash": "$[SW_WhirlwindSlash_Weaken_DD.tooltip1]% + $[SW_WhirlwindSlash_Weaken_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_DoubleChanceAttack": "$[SW_SH_S_DoubleChanceAttack_DD.tooltip1]% + $[SW_SH_S_DoubleChanceAttack_DD.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DoubleChanceAttack_item": "필승의 기회",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DoubleChanceAttack_item": "대상에게 기본 피해를 주고 일정 확률로 필승의 기회를 한 번 더 사용할 수 있습니다. 내 주변에 내가 적용한 쇠약 대상이 있다면 한 번 더 사용할 수 있는 확률이 증가합니다. 격노 공격을 방어 성공하면 한 번 더 사용할 수 있는 확률이 추가됩니다.",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ContinuousAnger_item": "백전노장",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ContinuousAnger_item": "스킬로 공격 성공할 때마다 스킬 피해 증폭이 증가합니다. 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_CM_SW_CounterMove_ActionSkill": "$[CM_SW_CounterMove_HpRecovery.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_CM_SW_CounterMove_ActionSkill": "$[CM_SW_CounterMove_DamageReduction.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DoubleChanceAttack_DynamicStat": "장검 사용 스킬의 피해 +$[SW_SH_S_DoubleChanceAttack_Add_AttackPower.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DashAttack_Rare_Buff": "기본 피해 +$[SW_DashAttack_AttackPower_Add.tooltip1]",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_ShieldThrow": "1중첩 당 근거리, 원거리, 마법 강타 적중 +$[SW_ShieldThrow_DoubleAttackADD.tooltip1] 증가",
+        "TEXT_RES_SKILL_NAME_WP_SW_S_MaxHealthUp": "불사의 긍지",
+        "TEXT_SKILL_DESC_WP_SW_S_MaxHealthUp": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n$[WP_SW_S_MaxHealthUp_Duration.tooltip1]초 동안 최대 생명력과 현재 생명력이 ^<c=@SkillTooltipChange>$[WP_SW_S_MaxHealthUp_HPUp.tooltip1]%^</c> 만큼 증가하고, 증가한 최대 생명력 만큼 현재 생명력이 증가합니다.",
+        "TEXT_ABNORMAL_DEC_WP_SW_S_MaxHealthUp": "최대 생명력 +$[WP_SW_S_MaxHealthUp_HPUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_MaxHealthUp": "$[WP_SW_S_MaxHealthUp_HPUp.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_VictoryAttack": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_SH_S_VictoryAttack_DD.tooltip1]% + $[SW_SH_S_VictoryAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_VictoryAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_VictoryAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다.",
+        "TEXT_SKILL_NAME_WP_SW_SH_S_VictoryAttack": "필승의 기회",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack": "$[SW_SH_S_VictoryAttack_DD.tooltip1]% + $[SW_SH_S_VictoryAttack_DD.tooltip2]",
+        "TEXT_SKILL_NAME_WP_SW_SH_S_ManaAttack": "재기의 일격",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ManaAttack": "대상을 향해 공격 거리의 100%, 120도 부채꼴 범위 내 최대 3명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_SH_S_ManaAttack_DD.tooltip1]% + $[SW_SH_S_ManaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 마나를 대상 당 ^<c=@SkillTooltipChange>$[SW_SH_S_ManaAttack_CostUp.tooltip1]^</c> 만큼 회복합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_ManaAttack": "$[SW_SH_S_ManaAttack_DD.tooltip1]% + $[SW_SH_S_ManaAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW_S_ManaAttack": "$[SW_SH_S_ManaAttack_CostUp.tooltip1]",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": "응축의 방벽",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": "피해 증폭 추가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_1": "범위 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_2": "효과 대상 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_3": "이동 속도 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": "관통의 일격",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": "적개심 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": "치명타 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": "스태미나 회복",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": "연속 사용",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": "불사의 가호",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": "소모 자원 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": "생명력 재생",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_1": "장악의 갈퀴",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_2": "거리 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_3": "진노 공격",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_4": "후방 갈고리",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_1": "필살의 격돌",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_2": "피해 증폭",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_3": "효과 확률 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": "대격분",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": "이동 속도 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": "효과 대상 집중",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": "회오리 방패",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": "적개심 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": "연속 사용",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": "절개의 포효",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": "효과 시간 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": "추가 피해",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": "섬멸의 칼날",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": "효과 증폭",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": "효과 시간 증가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": "이동 속도 감소",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": "연속 사용",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": "범위 증가",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": "$[SH_BuffAttack_Duration.tooltip1]초 동안 공격 거리의 1.35배(원거리 및 마법은 3.3배) 이내에서 공격을 회피, 방패 방어하거나 방어 스킬로 막으면 공격자에게 피해량 경감의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_DD.tooltip1]%^</c> 만큼 반격 피해를 줍니다. 반격 피해는 치명타와 강타 적중이 적용되지 않습니다. \r\n반격 피해 적중 시 $[SW_BuffAttack_DamageDown_Duration.tooltip1]초 동안 추가 피해량이 $[SW_BuffAttack_DamageDown.tooltip1] 감소합니다. 최대 20중첩\r\n피격 시 받은 피해를 최대 체력의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_trait1_DamageAccumulation.tooltip1]%^</c> 만큼 축적하고, 6초 이내에 재사용 시, 공격 거리 내의 모든 적에게 축적된 피해의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_trait1_DamageAccumulation_DD_Ratio.tooltip1]%^</c> + 기본 피해의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_trait1_DD.tooltip1]%^</c> 만큼 피해를 주고 효과가 사라집니다.\r\n효과가 사라진 이후 3초 동안 막기 확률이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_BlockRate.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": "반격 성공 시, ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 ^<c=@SkillTooltipChange>$[SH_BuffAttack_CoolDownRedcution_trait2.tooltip1]초^</c> 만큼 추가로 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": "반격의 방벽 지속 시간 동안, 기본 피해가 ^<c=@SkillTooltipChange>$[SH_BuffAttack_AttackBuff_trait3.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_1": "단호한 돌격의 폭이 150% 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_2": "단호한 돌격의 최대 대상이 8명으로 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_3": "대상 적중 시, ^<c=@SkillTooltipChange>$[SW_DashAttack_trait3_Speeddown_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW_DashAttack_trait3_Speeddown_Duration.tooltip1]초^</c> 동안 이동 속도 ^<c=@SkillTooltipChange>$[SW_DashAttack_trait3_Speeddown.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": "대상 및 60도 부채꼴 범위 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_DD.tooltip1]% + $[SW_DebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DebuffAttack_Special_Rate.tooltip1]% 확률로 $[SW_DebuffAttack_Special_Duration.tooltip1]초 동안 근거리, 원거리, 마법 명중을 $[SW_DebuffAttack_Special_AttackRatingDown.tooltip1] 감소시키는 쇠약 효과를 적용합니다. 막기 확률이 1% 증가할 때마다 일격 방패의 근거리 강타 적중이 $[SW_DebuffAttack_DoubleAttackUp.tooltip1] 증가합니다. ^<c=@SkillTooltipChange>반격의 방벽^</c>으로 반격에 성공할 때마다 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 대기 시간이 $[SW_DebuffAttack_CoolDownReduction.tooltip1]초 감소합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": "피해를 입은 대상의 적개심이 추가로 크게 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": "대상에게 쇠약 효과 적용 시, ^<c=@SkillTooltipChange>$[SW_DebuffAttack_Special_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_Special_Duration.tooltip1]초^</c> 동안 치명타 ^<c=@SkillTooltipChange>$[SW_DebuffAttack_trait3_CriticalDown.tooltip1]^</c> 감소 효과가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": "대상 당 스태미나를 ^<c=@SkillTooltipChange>$[SW_SH_S_ManaAttack_trait1_StaminaUp.tooltip1]^</c> 추가 회복합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": "재기의 일격을 2회 사용할 수 있습니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": "$[WP_SW_S_MaxHealthUp_Duration.tooltip1]초 동안 자신의 최대 생명력의 ^<c=@SkillTooltipAbnormal>$[SW_MaxHealthUp_Trait1.tooltip1]%^</c> 만큼의 보호막을 우호 대상과 자신에게 적용합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": "스킬의 마나 소모량이 ^<c=@SkillTooltipChange>$[SW_MaxHealthUp_Trait2.tooltip1]%^</c> 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": "스킬 지속 시간 동안 생명력 재생이 ^<c=@SkillTooltipChange>$[SW_MaxHealthUp_Trait3_HpregenModifier.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_1": "지정한 방향으로 공격 거리의 3.3배 내의 최대 10명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>$[SW_GrabAttack_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipAbnormal>충돌:당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 후방에서 피격 시 $[SW_PullSkill_trait1_Rate.tooltip1]% 확률로 $[SW_PullSkill_trait1_Duration.tooltip1]초 동안 피해량 경감이 $[SW_PullSkill_trait1_DamageReductionDown.tooltip1] 추가 감소합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_2": "공격 거리가 ^<c=@SkillTooltipChange>$[SW_PullSkill_Trait2.tooltip1]m^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_3": "진노 공격 스킬로 변경됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_4": "대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>$[SW_GrabAttack_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipAbnormal>스킬 사용 후방 위치^</c>로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_1": "대상에게 기본 피해의 $[SW_PushAttack_DD.tooltip1]% 만큼 피해를 주고, $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 $[SW_PushAttack_Trait1_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 효과를 줍니다. 반경 3m 내의 대상을 제외한 적에게는 $[SW_PushAttack_Push_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 대상과 충돌한 다른 대상에게도 같은 확률의 밀어냄 효과를 주고, 보다 약한 피해를 줍니다. 밀어낸 대상이 벽에 충돌하면 $[SW_PushAttack_Push_Stun_Duration.tooltip1]초 동안 기절합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_2": "피해량이 ^<c=@SkillTooltipAbnormal>$[SW_PushAttack_Trait2.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_3": "충돌 확률이 ^<c=@SkillTooltipAbnormal>$[SW_PushAttack_Trait3.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신과 파티원의 스킬 피해 증폭을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_SkillPowerAmplification_trait1.tooltip1]^</c> 증가시키는 반경 10m 영역을 생성합니다. 영역은 2초 동안 유지됩니다. ",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": "이동 속도가 ^<c=@SkillTooltipAbnormal>$[SW_ShieldBuff_Speedup_trait2.tooltip1]%^</c> 추가 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": "자신에게 사용하는 스킬로 변경되며, 스킬의 효과가 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": "대상에게 방패를 던져 기본 피해의 ^<c=@SkillTooltipAbnormal>$[SW_ShieldThrow_DD.tooltip1]%^</c> 만큼 피해를 줍니다. 대상 반경 5m 내의 다른 적들에게 최대 4회까지 방패가 튕겨져 나가 동일한 피해를 줍니다. 피해를 입히면 $[SW_ShieldThrow_AdjustStat_Duration.tooltip1]초 동안 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_DoubleAttackADD.tooltip1]^</c> 증가합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": "피해를 입은 대상의 적개심이 추가로 크게 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": "35% 확률로 2회까지 사용할 수 있습니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": "반경 3m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 근거리, 원거리, 마법 인내력을 ^<c=@SkillTooltipAbnormal>$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 적용합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": "지속 시간이 $[SW_TauntBuff_Trait2.tooltip1]초(몬스터에게는 $[SW_TauntBuff_Trait2_NPC.tooltip1]초) 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": "재사용 시간이 $[SW_TauntBuff_Trait3.tooltip1]초 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": "기본 피해의 ^<c=@SkillTooltipAbnormal>$[SW_TauntBuff_DD_Trait4.tooltip1]%^</c> 만큼 피해가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": "지정한 방향으로 섬멸의 칼날을 사용하여 공격 거리의 6배 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipAbnormal>$[SW_SH_S_VictoryAttack_trait1_DD.tooltip1]% + $[SW_SH_S_VictoryAttack_trait1_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_VictoryAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_VictoryAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": "장검 사용 스킬의 피해 증가 효과가 ^<c=@SkillTooltipAbnormal>$[SW_VictoryAttack_Trait2.tooltip1]%^</c>로 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": "장검 사용 스킬의 피해 증가 효과 시간이 ^<c=@SkillTooltipAbnormal>$[SW_VictoryAttack_Trait3.tooltip1]초^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": "$[SW_WhirlwindSlash_Trait1_Rate.tooltip1]% 확률로 전방에서 피해를 입는 경우 $[SW_WhirlwindSlash_Trait1_Duration.tooltip1]초 동안 이동 속도가 $[SW_WhirlwindSlash_Trait1_MoveDown_Front.tooltip1]% 만큼 감소하고, 측방, 후방에서 피해를 입는 경우 이동 속도가 $[SW_WhirlwindSlash_Trait1_MoveDown_SideRear.tooltip1]% 만큼 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": "전멸 베기를 2회 사용할 수 있습니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": "범위 $[SW_WhirlwindSlash_Trait3.tooltip1]m 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": "응축의 방벽 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": "일격 방패 재사용 대기 시간 추가 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": "기본 피해 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_1": "폭 150% 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_2": "최대 대상 8명으로 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_3": "이동 속도 감소 추가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": "관통의 일격 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": "적개심 추가 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": "쇠약 효과 적용 시, 치명타 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": "스태미나 회복 추가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": "스킬 사용 횟수 1회 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": "불사의 가호 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": "마나 소모량 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": "생명력 재생 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_1": "장악의 갈퀴 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_2": "공격 거리 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_3": "진노 공격 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_4": "후방 갈고리 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_1": "필살의 격돌 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_2": "피해량 증폭",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_3": "충돌 확률 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": "대격분 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": "이동 속도 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": "능력 증가, 자신에게만 사용",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": "회오리 방패 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": "적개심 추가 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": "35% 확률로 추가 사용",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": "절개의 포효 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": "쇠약:도발 지속 시간 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": "재사용 시간 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": "대상 적중 시, 피해 추가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": "섬멸의 칼날 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": "장검 스킬 피해 증가 효과 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": "장검 스킬 피해 증가 효과 시간 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": "이동 속도 감소 추가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": "스킬 사용 횟수 1회 증가",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": "스킬 범위 증가",
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait1": "지정한 방향으로 공격 거리의 4.5배, 폭 2배 만큼 돌진하며 최대 5명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ",
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait1_2": "지정한 방향으로 공격 거리의 4.5배, 폭 2배 만큼 돌진하며 최대 8명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ",
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait2": "지정한 방향으로 공격 거리의 4.5배 만큼 돌진하며 최대 8명의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_DashAttack_DD.tooltip1]% + $[SW_DashAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_DashAttack_Collider_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀려나서 벽에 충돌하면 2초 간 기절합니다. ^<c=@SkillTooltipChange>충돌^</c> 면역 대상에게 사용하면 $[SW_DashAttack_Rare_Buff_Duration.tooltip1]초 동안 기본 피해가 $[SW_DashAttack_AttackPower_Add.tooltip1] 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait1": "경로 내 모든 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 $[SW_GrabAttack_Bind_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다.",
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait1_3": "^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n경로 내 모든 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 $[SW_GrabAttack_Bind_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 후방에서 피격 시 $[SW_PullSkill_trait1_Rate.tooltip1]% 확률로 $[SW_PullSkill_trait1_Duration.tooltip1]초 동안 피해량 경감이 $[SW_PullSkill_trait1_DamageReductionDown.tooltip1] 추가 감소합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다.",
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait3": "^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 $[SW_GrabAttack_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait1": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신과 파티원의 스킬 피해 증폭을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_SkillPowerAmplification_trait1.tooltip1]^</c> 증가시키는 반경 10m 영역을 생성합니다. 영역은 2초 동안 유지됩니다. ",
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait3": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신의 피해량 경감 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp_trait3.tooltip1]^</c>, 전방 피해량 경감을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_DamageReductionUp_trait3_Front.tooltip1]^</c> 증가시킵니다. 효과를 받은 대상은 45초 동안 다른 시전자의 철옹성 효과를 받을 수 없습니다.",
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait3_1": "$[SW_ShieldBuff_DamageReductionUp_Duration.tooltip1]초 동안 자신의 스킬 피해 증폭을 ^<c=@SkillTooltipChange>$[SW_ShieldBuff_SkillPowerAmplification_trait3.tooltip1]^</c> 증가시킵니다.",
+        "TEXT_DESC_WP_SW_SH_S_WhirlwindSlash_trait3": "공격 거리 + $[SW_WhirlwindSlash_Trait3.tooltip1]m 내의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_WhirlwindSlash_DD.tooltip1]% + $[SW_WhirlwindSlash_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 적용한 쇠약 대상일 경우 기본 피해의 ^<c=@SkillTooltipChange>$[SW_WhirlwindSlash_Weaken_DD.tooltip1]% + $[SW_WhirlwindSlash_Weaken_DD.tooltip2]^</c> 만큼 피해를 줍니다. 피해를 입힌 대상 1명 당 ^<c=@SkillTooltipChange>전멸 베기^</c>의 남은 재사용 시간이 $[SW_WhirlwindSlash_CoolDownReduction.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_MaxHealthUp_trait1": "$[SW_MaxHealthUp_Trait1.tooltip1]%",
+        "TEXT_DESC_WP_SW_S_MaxHealthUp_trait1": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n$[WP_SW_S_MaxHealthUp_Duration.tooltip1]초 동안 자신의 최대 생명력 $[SW_MaxHealthUp_Trait1.tooltip1]% 만큼의 보호막을 우호 대상과 자신에게 적용합니다.",
+        "TEXT_DESC_WP_SW_S_ShieldThrow_trait1": "지정한 방향으로 공격 거리의 4.5배 만큼 방패를 던지고 방패가 지나가는 경로의 모든 대상에게 기본 피해의 $[SW_ShieldThrow_DD.tooltip1]% 만큼 피해를 주고 돌아옵니다. 피해를 입히면 $[SW_ShieldThrow_AdjustStat_Duration.tooltip1]초 동안 대상 1명 당 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_DoubleAttackADD.tooltip1]^</c> 증가합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_DESC_WP_SW_S_ShieldThrow_trait1_2": "지정한 방향으로 공격 거리의 4.5배 만큼 방패를 던지고 방패가 지나가는 경로의 모든 대상에게 기본 피해의 $[SW_ShieldThrow_DD.tooltip1]% 만큼 피해를 주고 돌아옵니다. 피해를 입히면 $[SW_ShieldThrow_AdjustStat_Duration.tooltip1]초 동안 대상 1명 당 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_DoubleAttackADD.tooltip1]^</c> 증가합니다. 피해를 입은 대상의 적개심이 크게 증가합니다.",
+        "TEXT_ABNORMAL_DEC_SW_S_DashAttack_trait3_SpeedDown": "이동 속도 $[SW_DashAttack_trait3_Speeddown.tooltip1]% 감소",
+        "TEXT_ABNORMAL_DEC_SW_S_DebuffAttack_trait3_CriticalDown": "근거리, 원거리, 마법 명중 -$[SW_DebuffAttack_Special_AttackRatingDown.tooltip1]\r\n\r\n근거리, 원거리, 마법 치명타 -$[SW_DebuffAttack_trait3_CriticalDown.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait3_AttackPower": "기본 피해량 +$[SH_BuffAttack_AttackBuff_trait3.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1_BlockRate": "막기 확률 +$[SH_BuffAttack_BlockRate.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_S_TauntBuff_trait1_CriticalDefense": "근거리, 원거리, 마법 인내력 -$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait1_SkillPowerAmplification": "스킬 피해 증폭 +$[SW_ShieldBuff_SkillPowerAmplification_trait1.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait2_SpeedUp": "이동 속도 +$[SW_ShieldBuff_Speedup_trait2.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait3": "피해량 경감 +$[SW_ShieldBuff_DamageReductionUp_trait3.tooltip1]\r\n전방 피해량 경감 +$[SW_ShieldBuff_DamageReductionUp_trait3_Front.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait3_1_SkillPowerAmplification": "스킬 피해 증폭 +$[SW_ShieldBuff_SkillPowerAmplification_trait3.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_WhirlwindSlash_trait1_SpeedDown": "이동 속도 -60%",
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait1_Shield": "생명력 $[SW_MaxHealthUp_Trait1.tooltip1]% 보호막",
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait3_Shield": "생명력 재생 +$[SW_MaxHealthUp_Trait3_HpregenModifier.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_TauntBuff_trait1": "$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait1": "$[SW_ShieldBuff_SkillPowerAmplification_trait1.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait3": "$[SW_ShieldBuff_DamageReductionUp_trait3.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait3_1": "$[SW_ShieldBuff_SkillPowerAmplification_trait3.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack_trait1": "$[SW_SH_S_VictoryAttack_trait1_DD.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_ShieldThrow": "$[SW_ShieldThrow_DoubleAttackADD.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_trait1": "절개의 포효",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BuffAttack_trait_1": "응축의 방벽",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_4_3": "^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>$[SW_GrabAttack_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipAbnormal>스킬 사용 후방 위치^</c>로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 보스 몬스터에게 사용하면 보스 위치로 이동합니다. 몬스터에게 적중하면 적개심이 최고로 증가합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_WP_SW_SH_S_VictoryAttack_trait1": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n지정한 방향으로 섬멸의 칼날을 사용하여 공격 거리의 6배 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipAbnormal>$[SW_SH_S_VictoryAttack_trait1_DD.tooltip1]% + $[SW_SH_S_VictoryAttack_trait1_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_VictoryAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_VictoryAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다.\r\n",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": "모든 방어 증가",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": "불사의 긍지 지속 시간 동안 근거리, 원거리, 마법 방어가 최대 생명력의 $[SW_MaxHealthUp_Trait4.tooltip1]% 만큼 추가 증가합니다.(최대 1500까지 증가)",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": "근거리, 원거리, 마법 방어 증가",
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait4": "근거리, 원거리, 마법 방어 최대 생명력의 $[SW_MaxHealthUp_Trait4.tooltip1]% 만큼 증가",
+        "TEXT_ABNORMAL_DEC_SW_SH_S_VictoryAttack_trait2": "장검 사용 스킬의 피해 +$[SW_VictoryAttack_Trait2.tooltip1]%",
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1": "피격 시 받은 피해를 최대 체력의 ^<c=@SkillTooltipChange>$[SH_BuffAttack_trait1_DamageAccumulation.tooltip1]%^</c> 만큼 축적",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": "재사용 시간 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": "재사용 시간 감소",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": "재사용 시간이 $[SW_ShieldBuff_Trait4.tooltip1]초 감소합니다.",
+        "TEXT_RES_SKILL_NAME_WM_SW_Normal_SUB_Buff": "게라드의 의지",
+        "TEXT_ABNORMAL_DESC_WM_SW_Normal_SUB_Buff": "약화 지속 시간 $[WM_SW_Normal_SUB_Buff.tooltip1]% 감소",
+        "TEXT_RES_SKILL_NAME_WM_SW_Normal_TAC_Buff": "게라드의 용맹",
+        "TEXT_ABNORMAL_DESC_WM_SW_Normal_TAC_Buff": "모든 상태 이상 적중 +$[WM_SW_Normal_TAC_Buff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WM_SW_High_TAC_Buff": "금강불괴",
+        "TEXT_ABNORMAL_DESC_WM_SW_High_TAC_Buff": "근거리, 원거리, 마법 방어 증가\r\n2명 이하 +$[SW_AroundCountBuff_AllArmorModifier_1.tooltip1]\r\n3 ~ 6명 +$[SW_AroundCountBuff_AllArmorModifier_2.tooltip1]\r\n7 ~ 9명 +$[SW_AroundCountBuff_AllArmorModifier_3.tooltip1]\r\n10명 이상 +$[WM_SW_High_TAC_Buff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WM_SW_High_DEF_Buff": "무패의 철벽",
+        "TEXT_ABNORMAL_DESC_WM_SW_High_DEF_Buff": "스킬 피해 저항 +$[WM_SW_High_DEF_Buff.tooltip1]\r\n근거리 강타 적중 -$[WM_SW_High_DEF_Debuff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WM_SW_High_ATK_Buff": "가혹한 일격",
+        "TEXT_ABNORMAL_DESC_WM_SW_High_ATK_Buff": "스킬 피해 증폭 +$[WM_SW_High_ATK_Buff.tooltip1]\r\n모든 방어력 -$[WM_SW_High_ATK_Debuff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WM_SW_Hero_ATK_Buff": "격퇴",
+        "TEXT_ABNORMAL_DESC_WM_SW_Hero_ATK_Buff": "장검 사용 스킬의 피해량 +$[WM_SW_Hero_ATK_Buff.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WM_SW_Hero_ATK_Debuff": "모든 방어력 -$[WM_SW_Hero_ATK_Debuff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_DEF_Buff": "방벽 집중",
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_DEF_Buff": "모든 상태 이상 내성 +$[WM_SW_Rare_DEF_Buff.tooltip1]\r\n피해량 경감 +$[WM_SW_Rare_DEF_Buff1.tooltip1]\r\n기본 피해 -$[WM_SW_Rare_DEF_Debuff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_TAC_Debuff": "돌격대장",
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_TAC_Debuff": "모든 방어력 -$[WM_SW_Rare_TAC_Debuff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_ATK_Buff": "분쇄의 일격",
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_ATK_Buff": "장검 사용 스킬의 피해량 +$[WM_SW_Rare_ATK_Buff.tooltip1]%",
+        "TEXT_NAME_WM_SW_Normal_ATK": "전멸의 파장",
+        "TEXT_DESC_WM_SW_Normal_ATK": "고통의 파장을 활성화한 경우 내 모든 방어력이 $[WM_SW_Normal_ATK_Debuff.tooltip1]% 감소하고, 내가 도발, 절개의 포효를 적용한 대상에게 공격으로 피해를 입힐 때마다 남은 도발, 절개의 포효 시간이 $[SW_TauntBuff_Attack_Add_Duration.tooltip1]초 증가합니다. 도발 지속 시간 증가 효과는 1초에 최대 3회만 적용됩니다.\r\n도발, 절개의 포효 적용과 상관없이 근거리 공격 피해를 입힐 때 마다 반경 3m 내의 모든 대상에게 기본 피해의 $[SW_TauntBuff_Attack_DD.tooltip1]% + $[SW_TauntBuff_Attack_DD_Add.tooltip1] 만큼 피해를 주는 효과로 변경됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_NAME_WM_SW_Normal_SUB": "게라드의 의지",
+        "TEXT_DESC_WM_SW_Normal_SUB": "게라드의 인내를 활성화한 경우 추가로 공격을 회피, 방패 방어하거나 방어 스킬로 막을 때마다 $[SW_BlockSuccecsToleranceUp_Duration.tooltip1]초 동안 약화 지속 시간이 $[WM_SW_Normal_SUB_Buff.tooltip1]% 감소하며, 최대 10회까지 중첩됩니다.",
+        "TEXT_NAME_WM_SW_Normal_DEF": "노련한 후퇴",
+        "TEXT_DESC_WM_SW_Normal_DEF": "노련한 회피를 활성화한 경우 노련한 회피 성장 단계에 비례하여 반경 10m 내에서 나를 공격하는 대상과 거리가 멀수록 1m 당 원거리, 마법 회피가 $[WM_SW_Normal_DEF_Buff_Tooltip.tooltip1] 증가하고 최대 $[WM_SW_Normal_DEF_Buff_Tooltip.tooltip2]까지 증가하는 효과로 변경됩니다.",
+        "TEXT_NAME_WM_SW_Normal_TAC": "게라드의 용맹",
+        "TEXT_DESC_WM_SW_Normal_TAC": "게라드의 인내를 활성화한 경우 게라드의 인내 성장 단계에 비례하여 대상을 공격할 때 마다 $[WM_SW_Normal_TAC_Duration.tooltip1]초 동안 모든 상태 이상 적중이 $[WM_SW_Normal_TAC_Buff_Tooltip.tooltip1] 증가하고 최대 10회까지 중첩되는 효과로 변경됩니다.",
+        "TEXT_NAME_WM_SW_High_ATK": "가혹한 일격",
+        "TEXT_DESC_WM_SW_High_ATK": "일격 방패, 관통의 일격, 재기의 일격, 필승의 기회, 섬멸의 칼날 스킬 사용 시 $[WM_SW_High_ATK_Duration.tooltip1]초 이내에 사용하는 다음 스킬의 스킬 피해 증폭이 $[WM_SW_High_ATK_Buff.tooltip1] 만큼 증가하고 내 모든 방어력이 $[WM_SW_High_ATK_Debuff.tooltip1]% 감소합니다.",
+        "TEXT_NAME_WM_SW_High_SUB": "재기의 열망",
+        "TEXT_DESC_WM_SW_High_SUB": "재기의 정신을 활성화한 경우 추가로 회피 시 $[WM_SW_High_SUB_Rate.tooltip1]% 확률로 스태미나를 $[WM_SW_High_SUB_StaminaUp.tooltip1] 회복합니다. 25초의 재발동 제한 시간이 적용됩니다.",
+        "TEXT_NAME_WM_SW_High_DEF": "무패의 철벽",
+        "TEXT_DESC_WM_SW_High_DEF": "불패의 철벽을 활성화한 경우 추가로 스킬 피해 저항이 $[WM_SW_High_DEF_Buff.tooltip1] 증가하고 근거리 강타 적중이 $[WM_SW_High_DEF_Debuff.tooltip1] 감소합니다.",
+        "TEXT_NAME_WM_SW_High_TAC": "금강불괴",
+        "TEXT_DESC_WM_SW_High_TAC": "난공불락을 활성화한 경우 추가로 대상이 10명 이상이면 $[WM_SW_High_TAC_Buff.tooltip1] 만큼 근거리, 원거리, 마법 방어가 증가합니다.",
+        "TEXT_NAME_WM_SW_Rare_ATK": "분쇄의 일격",
+        "TEXT_DESC_WM_SW_Rare_ATK": "내 모든 방어력이 $[WM_SW_Rare_ATK_Debuff.tooltip1]% 감소하고 충돌 적중 시 $[WM_SW_Rare_ATK_Duration.tooltip1]초간 장검 사용 스킬의 피해량이 $[WM_SW_Rare_ATK_Buff.tooltip1]% 증가합니다.",
+        "TEXT_NAME_WM_SW_Rare_SUB": "극한 생존술",
+        "TEXT_DESC_WM_SW_Rare_SUB": "반격의 방벽, 응축의 방벽, 불사의 긍지, 철옹성 스킬 사용 시 스태미나를 $[WM_SW_Rare_SUB_Buff.tooltip1] 회복합니다. (자신이 사용한 스킬에 한해서 효과가 적용됩니다.)",
+        "TEXT_NAME_WM_SW_Rare_DEF": "방벽 집중",
+        "TEXT_DESC_WM_SW_Rare_DEF": "반격의 방벽, 응축의 방벽, 철옹성 스킬 사용 시 모든 상태이상 내성이 $[WM_SW_Rare_DEF_Buff.tooltip1], 피해량 경감이 $[WM_SW_Rare_DEF_Buff1.tooltip1] 증가하고 기본 피해가 $[WM_SW_Rare_DEF_Debuff.tooltip1]% 감소합니다.",
+        "TEXT_NAME_WM_SW_Rare_TAC": "돌격대장",
+        "TEXT_DESC_WM_SW_Rare_TAC": "단호한 돌격, 맹렬한 격돌, 필살의 격돌 스킬 사용 시 마나 소모량이 $[WM_SW_Rare_TAC_Mana.tooltip1]% 증가하고 충돌 적중 시 $[WM_SW_Rare_TAC_Rate.tooltip1]% 확률로 $[WM_SW_Rare_TAC_Duration.tooltip1]초간 모든 방어력 $[WM_SW_Rare_TAC_Debuff.tooltip1] 감소 효과를 부여합니다.",
+        "TEXT_NAME_WM_SW_Hero_ATK": "격퇴",
+        "TEXT_DESC_WM_SW_Hero_ATK": "방패 투척, 회오리 방패, 전멸 베기 스킬 사용 시 $[WM_SW_Hero_ATK_Duration.tooltip1]초간 장검 사용 스킬의 피해량이 ^<c=@SkillTooltipChange>$[WM_SW_Hero_ATK_Buff.tooltip1]%^</c>만큼 증가하고 내 모든 방어력이 $[WM_SW_Hero_ATK_Debuff.tooltip1]% 감소합니다.",
+        "TEXT_NAME_WM_SW_Hero_SUB": "결사대",
+        "TEXT_DESC_WM_SW_Hero_SUB": "최대 생명력 20,000까지 100 당 치명타 피해 저항이 ^<c=@SkillTooltipAbnormal>$[WM_SW_Hero_SUB_Buff.tooltip1]%^</c> 증가합니다. ",
+        "TEXT_NAME_WM_SW_Hero_DEF": "불사신",
+        "TEXT_DESC_WM_SW_Hero_DEF": "최대 생명력 40,000까지 100 당 근거리, 원거리 인내력이 ^<c=@SkillTooltipAbnormal>$[WM_SW_Hero_DEF_Buff.tooltip1]^</c> 증가하고 기본 피해가 $[WM_SW_Hero_DEF_Debuff.tooltip1]% 감소합니다.",
+        "TEXT_NAME_WM_SW_Hero_TAC": "성전사",
+        "TEXT_DESC_WM_SW_Hero_TAC": "지혜가 60 이상인 경우 스킬 회복량, 받는 스킬 회복량이 ^<c=@SkillTooltipChange>$[WM_SW_Hero_TAC_Buff.tooltip1]%^</c> 증가합니다.\r\n지혜가 60 미만인 경우 최대 마나가 ^<c=@SkillTooltipChange>$[WM_SW_Hero_TAC_Buff1.tooltip1]^</c> 증가합니다.",
+        "TEXT_NAME_ArchBoss_T2_SW_01": "델루즈 노아의 손길",
+        "TEXT_DESC_ArchBoss_T2_SW_01": "피해량 경감 +$[WP_Item_ArchBoss_T2_SW_01_Buff.tooltip1]",
+        "TEXT_ABNORMAL_DEC_SW_S_DashAttack_trait4_ShieldBlockDown": "막기 확률 $[SW_DashAttack_trait4_ShieldBlockDown.tooltip1]% 감소",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_4": "막기 확률 감소 추가",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_4": "방어 확률 감소",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_4": "전방에서 대상 적중 시, ^<c=@SkillTooltipChange>$[SW_DashAttack_trait4_ShieldBlockDown_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW_DashAttack_trait4_ShieldBlockDown_Duration.tooltip1]초^</c> 동안 막기 확률을 ^<c=@SkillTooltipChange>$[SW_DashAttack_trait4_ShieldBlockDown.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": "인내력 감소",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": "측방, 후방에서 피격 시 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_trait4_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_trait4_Duration.tooltip1]초^</c> 동안 근거리, 원거리, 마법 인내력을 ^<c=@SkillTooltipChange>$[SW_ShieldThrow_trait4_DefenceDown.tooltip1]^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": "근거리, 원거리, 마법 인내력 감소",
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_ShieldThrow_trait4": "근거리, 원거리, 마법 인내력 $[SW_ShieldThrow_trait4_DefenceDown.tooltip1] 감소",
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_BlockSuccecsToleranceUp_Front": "모든 상태 이상 저항 +$[SW_BlockSuccecsToleranceUp_Front.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PullSkill_trait1": "장악의 갈퀴",
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_trait1": "피해량 경감 $[SW_PullSkill_trait1_DamageReductionDown.tooltip1] 감소",
+        "TEXT_ABNORMAL_DEC_SW_S_WhirlwindSlash_trait1_SpeedDown_SideRear": "이동 속도 -80%",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill_trait1_3": "^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n지정한 방향으로 공격 거리의 3.3배 내의 최대 10명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>$[SW_GrabAttack_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipAbnormal>충돌:당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 후방에서 피격 시 $[SW_PullSkill_trait1_Rate.tooltip1]% 확률로 $[SW_PullSkill_trait1_Duration.tooltip1]초 동안 피해량 경감이 $[SW_PullSkill_trait1_DamageReductionDown.tooltip1] 추가 감소합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill_trait1": "지정한 방향으로 공격 거리의 3.3배 내의 최대 10명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SW_GrabAttack_DD.tooltip1]%^</c>만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>$[SW_GrabAttack_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipAbnormal>충돌:당겨옴^</c> 효과를 주고 $[SW_GrabAttack_Bind_Duration.tooltip1]초 동안 속박합니다. 후방에서 피격 시 $[SW_PullSkill_trait1_Rate.tooltip1]% 확률로 $[SW_PullSkill_trait1_Duration.tooltip1]초 동안 피해량 경감이 $[SW_PullSkill_trait1_DamageReductionDown.tooltip1] 추가 감소합니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_ABNORMAL_DESC_abn_SW_SH_S_ShieldBuff_Flag": "지속 시간 동안 철옹성 효과를 받을 수 없습니다.",
+        "TEXT_NAME_ArchBoss_T2_SW_02": "분노한 델루즈 노아의 손길",
+        "TEXT_DESC_ArchBoss_T2_SW_02": "모든 방어 $[WP_Item_ArchBoss_T2_SW_02_Debuff.tooltip1] 감소",
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1_Debuff": "추가 피해량 -$[SW_BuffAttack_DamageDown.tooltip1]",
+        "TEXT_NAME_WP_SW_S_ShieldAttack": "투지의 방벽",
+        "TEXT_DESC_WP_SW_S_ShieldAttack": "^<c=@SkillTooltipChange>$[WP_Item_Gear_SW_01_Duration.tooltip1]초^</c> 동안 반경 3m 범위 내 모든 적에게 0.5초당 기본 피해의 $[WP_Item_Gear_SW_01_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>투지의 방벽^</c>으로 공격에 성공할 때마다 ^<c=@SkillTooltipChange>일격 방패^</c>의 재사용 시간이 $[WP_Item_Gear_SW_01_CoolDownReduction.tooltip1]초 감소합니다.",
+        "TEXT_DESC_WP_SW_S_ShieldAttack_Aura_Buff": "투지의 방벽으로 공격에 성공할 때마다 일격 방패의 재사용 시간 감소",
+        "TEXT_ABNORMAL_DESC_abn_VictoryAttack_Gear_Debuff": "보호막 생명력 -$[WP_Item_Gear_SW_07_ShieldTakenModifier.tooltip1]%",
+        "TEXT_NAME_WP_SW_S_VictoryAttack_Gear": "대지의 일격",
+        "TEXT_DESC_WP_SW_S_VictoryAttack_Gear": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n반경 3m 내의 모든 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SW_05_DD.tooltip1]% + $[WP_Item_Gear_SW_05_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_VictoryAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_VictoryAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다.",
+        "TEXT_DESC_WP_SW_S_VictoryAttack_Gear_Upgrade": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n반경 6m 내의 모든 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SW_05_DD.tooltip1]% + $[WP_Item_Gear_SW_05_DD.tooltip2]^</c> 만큼 피해를 주고 $[SW_SH_S_VictoryAttack_Time.tooltip1]초 동안 장검 사용 스킬의 피해가 $[SW_SH_S_VictoryAttack_Add_AttackPower.tooltip1]% 만큼 증가합니다.",
+        "TEXT_NAME_WP_Item_Gear_SW_09": "포효의 방패",
+        "TEXT_DESC_WP_Item_Gear_SW_09": "생명력 $[WP_Item_Gear_SW_09_Shield.tooltip1] 보호막",
+        "TEXT_NAME_WP_Item_Gear_SW_10": "포효의 족쇄",
+        "TEXT_DESC_WP_Item_Gear_SW_10": "이동 속도 -$[WP_Item_Gear_SW_10_MoveSpeedDown.tooltip1]%",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_1_Gear": "반경 10m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 근거리, 원거리, 마법 인내력이 ^<c=@SkillTooltipAbnormal>$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]^</c> 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_Gear": "반경 10m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 모든 인내력 ^<c=@SkillTooltipAbnormal>$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]^</c>, 모든 강타 회피가 ^<c=@SkillTooltipAbnormal>$[WP_Item_Gear_SW_08_Debuff.tooltip1]^</c> 감소하는 ^<c=@SkillTooltipAbnormal>쇠약: 도발^</c> 효과를 줍니다. 도발 당한 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_Gear": "격노의 포효",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack_Gear": "$[WP_Item_Gear_SW_05_DD.tooltip1]% + $[WP_Item_Gear_SW_05_DD.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_Gear": "격노의 포효",
+        "TEXT_ABNORMAL_DEC_SW_S_TauntBuff_Gear": "모든 인내력 -$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]\r\n모든 강타 회피 -$[WP_Item_Gear_SW_08_Debuff.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DefenceSucceedBuff": "게라드의 방패",
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Melee": "모든 강타 적중 +$[SW_SH_S_DefenceSucceedBuff_DoubleAttackUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Range": "충돌 적중 +$[SW_SH_S_DefenceSucceedBuff_CollideUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Magic": "모든 방어 +$[SW_SH_S_DefenceSucceedBuff_DefenceUp.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_DefenceSucceedBuff": "$[SW_SH_S_DefenceSucceedBuff_DoubleAttackUp.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_WP_SW_SH_S_DefenceSucceedBuff": "$[SW_SH_S_DefenceSucceedBuff_CollideUp.tooltip1]",
+        "TEXT_SKILL_LEVELUP_03_WP_SW_SH_S_DefenceSucceedBuff": "$[SW_SH_S_DefenceSucceedBuff_DefenceUp.tooltip1]%",
+        "TEXT_SKILL_DESC__WP_SW_SH_S_DefenceSucceedBuff": "방어 스킬로 ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 반경 15m 내 모든 파티원에게 ^<c=@SkillTooltipChange>$[SW_SH_S_DefenceSucceedBuff_Duration.tooltip1]초^</c> 동안 이로운 효과를 줍니다. 각 효과 별 6초의 재발동 제한 시간이 적용됩니다. \r\n\r\n근거리 공격 \r\n- 모든 강타 적중 ^<c=@SkillTooltipChange>$[SW_SH_S_DefenceSucceedBuff_DoubleAttackUp.tooltip1]^</c> 증가\r\n\r\n원거리 공격 \r\n- 충돌 적중 ^<c=@SkillTooltipChange>$[SW_SH_S_DefenceSucceedBuff_CollideUp.tooltip1]^</c> 증가\r\n\r\n마법 공격 \r\n- 모든 방어 ^<c=@SkillTooltipChange>$[SW_SH_S_DefenceSucceedBuff_DefenceUp.tooltip1]%^</c> 증가\r\n\r\n^<c=@UI_TXT_Red_Disable>이로운 효과의 경우 강화 지속 시간 스탯의 영향을 받지 않습니다.^</c>",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01": "혹한의 성벽",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01_Debuff": "서리",
+        "TEXT_RES_DESC_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01_Debuff": "이동 속도 -$[WP_Item_Nix_ArchBoss_SW_01_SpeedDown.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldThrow_Nix_FieldBoss_SW_01": "암석 방패 투척",
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_Gear_1": "반경 10m 내에 있는 6명의 적에게 ^<c=@SkillTooltipChange>$[SW_TauntBuff_Taunt_Rate.tooltip1]%^</c> 확률로 $[SW_TauntBuff_Taunt_Duration.tooltip1]초(몬스터에게는 항상 적중하며 $[SW_TauntBuff_Taunt_Duration_NPC.tooltip1]초) 동안 모든 인내력 ^<c=@SkillTooltipAbnormal>$[SW_TauntBuff_Trait1_CriticalDefense.tooltip1]^</c>, 모든 강타 회피가 ^<c=@SkillTooltipAbnormal>$[WP_Item_Gear_SW_08_Debuff.tooltip1]^</c> 감소하는 ^<c=@SkillTooltipAbnormal>쇠약: 도발^</c> 효과를 주며 대인에게 효과 적중 시 $[WP_Item_Gear_SW_10_Duration.tooltip1]초 동안 이동 속도가 $[WP_Item_Gear_SW_10_MoveSpeedDown.tooltip1]% 감소합니다. 도발 당한 대상은 공격이나 스킬을 사용할 때 나를 향해 사용합니다.",
+        "TEXT_ABNORMAL_NAME_abn_VictoryAttack_Gear_Debuff": "장막 분쇄자"
+      },
+      "KeysToMetaData": {
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SH_S_LongBuff_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SH_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff_Attack_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_ArmorUp_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_CrashSucceedBuff_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_RegenUpFromLowHp_Item_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW_CounterMove_ActionSkill_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_CM_SW_CounterMove_ActionSkill_DamageShield": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_CM_SW_CounterMove_ActionSkill_AdjustStat": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_TauntBuff_FX": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_ADVANCE_CM_SW_CounterMove_ActionSkill_slot": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_CM_SW_CounterMove_ActionSkill_slot": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_CM_SW_CounterMove_ActionSkill_slot": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_CM_SW_CounterMove_ActionSkill_slot": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_Bind": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DashAttack_Stun": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_AroundCountBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_AroundCountBuff_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_AroundCountBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DoubleChanceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_WhirlwindSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldThrow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_CounterAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_CounterMove_ContextSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_WhirlwindSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldThrow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DoubleChanceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ContinuousAnger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ContinuousAnger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ContinuousAnger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_CounterMove_ContextSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ShieldThrow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_WhirlwindSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_WhirlwindSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_DoubleChanceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DoubleChanceAttack_item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DoubleChanceAttack_item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ContinuousAnger_item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ContinuousAnger_item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_CM_SW_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DoubleChanceAttack_DynamicStat": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_DashAttack_Rare_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_ShieldThrow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_S_MaxHealthUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_S_MaxHealthUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_S_MaxHealthUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_MaxHealthUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_VictoryAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW_SH_S_VictoryAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SW_SH_S_ManaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_ManaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_ManaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SW_S_ManaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PullSkill_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_PushAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PushAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_BuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ManaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ManaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PullSkill_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_PushAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_TauntBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_VictoryAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_WhirlwindSlash_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait1_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_DashAttack_trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait1_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_PullSkill_Hero_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_ShieldBuff_trait3_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_SH_S_WhirlwindSlash_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_MaxHealthUp_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_MaxHealthUp_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_ShieldThrow_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_ShieldThrow_trait1_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_DashAttack_trait3_SpeedDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_DebuffAttack_trait3_CriticalDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait3_AttackPower": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1_BlockRate": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_TauntBuff_trait1_CriticalDefense": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait1_SkillPowerAmplification": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait2_SpeedUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_ShieldBuff_trait3_1_SkillPowerAmplification": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_WhirlwindSlash_trait1_SpeedDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait1_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait3_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_TauntBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_ShieldBuff_trait3_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_ShieldThrow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_PullSkill_trait_4_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SW_SH_S_VictoryAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_MaxHealthUp_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_MaxHealthUp_trait4": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_VictoryAttack_trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldBuff_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Normal_SUB_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Normal_SUB_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Normal_TAC_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Normal_TAC_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_High_TAC_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_High_TAC_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_High_DEF_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_High_DEF_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_High_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_High_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Hero_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Hero_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Hero_ATK_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_DEF_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_DEF_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_TAC_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_TAC_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WM_SW_Rare_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_SW_Rare_ATK_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_High_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_High_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_High_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_High_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_High_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_High_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_High_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_High_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Rare_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Rare_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Rare_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Rare_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Rare_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Rare_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Rare_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Rare_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Hero_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Hero_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Hero_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Hero_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Hero_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Hero_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SW_Hero_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_SW_Hero_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_ArchBoss_T2_SW_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_ArchBoss_T2_SW_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_DashAttack_trait4_ShieldBlockDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_DashAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_DashAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_DashAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_SW_SH_S_ShieldThrow_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_WP_SW_SH_S_ShieldThrow_trait4": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_BlockSuccecsToleranceUp_Front": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PullSkill_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_PullSkill_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_WhirlwindSlash_trait1_SpeedDown_SideRear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill_trait1_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_SW_SH_S_ShieldBuff_Flag": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_ArchBoss_T2_SW_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_ArchBoss_T2_SW_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_BuffAttack_trait1_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WP_SW_S_ShieldAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_ShieldAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_ShieldAttack_Aura_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_VictoryAttack_Gear_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WP_SW_S_VictoryAttack_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_VictoryAttack_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_SW_S_VictoryAttack_Gear_Upgrade": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WP_Item_Gear_SW_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_Item_Gear_SW_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WP_Item_Gear_SW_10": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WP_Item_Gear_SW_10": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_trait_1_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_SW_SH_S_TauntBuff_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SW_S_VictoryAttack_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_TauntBuff_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DefenceSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Melee": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Range": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SW_SH_S_DefenceSucceedBuff_Magic": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_SW_SH_S_DefenceSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_WP_SW_SH_S_DefenceSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_03_WP_SW_SH_S_DefenceSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC__WP_SW_SH_S_DefenceSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_DESC_NAME_WP_SW_SH_S_ShieldBuff_Nix_ArchBoss_SW_01_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldThrow_Nix_FieldBoss_SW_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_SW_SH_S_TauntBuff_Gear_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_abn_VictoryAttack_Gear_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_LongBuff_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff_End": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_ADVANCE_WP_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_PullSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_SW_SH_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_PerfectGuard": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_RegenUpFromLowHp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_BlockSuccecsToleranceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_ArmorUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_TauntBuff_Attack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW_S_MoveSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_MoveSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_SW_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION1_SW_S_MoveSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_OPTION2_SW_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DEC_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_CrashSucceedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_BlockSucceedRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SH_S_LongBuff_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_LongBuff_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_ShieldBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_PushAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_UsePotionSpeedUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_HPBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MoveSkill_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MoveSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_SW_S_MainAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_PushAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SH_S_BuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_UsePotionSpeedUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_TheCloserEvasionUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_LongBuff_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_LongBuff_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_HPBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_MoveSkill_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_MoveSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_TauntBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_DebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_MainAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_SW_S_MainAttack": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

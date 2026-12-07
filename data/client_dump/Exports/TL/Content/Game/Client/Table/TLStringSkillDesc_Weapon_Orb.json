@@ -1,0 +1,1749 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Orb",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Orb",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_Name_WP_ORB_BasicAttack": "차원탄",
+        "TEXT_SKILL_DESC_WP_ORB_BasicAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ORB_PrimeAttack_DD.tooltip1]%^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_Name_WP_ORB_DefenseActionSkill": "차단막",
+        "TEXT_SKILL_DESC_WP_ORB_DefenseActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>별부름^</c>의 재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_DefenseActionSkill_OrbSummon_CooldownReduction.tooltip1]%^</c> 만큼 감소합니다. 0.5초 이내에 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[ORB_DefenseActionSkill_Buff_Duration.tooltip1]초^</c> 동안 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[ORB_DefenseActionSkill_Buff_SkillPowerAmp.tooltip1]^</c> 증가합니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 공격 거리 이내의 대상인 경우 발사체를 날려 반경 5m의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_DefenseActionSkill_Tumbling_DD.tooltip1]% + $[ORB_DefenseActionSkill_Tumbling_DD.tooltip2]^</c> 만큼의 피해를 줍니다. 발사체는 한 번만 발동됩니다. 또한 3초 동안 ^<c=@SkillTooltipChange>차단막^</c>이 ^<c=@SkillTooltipChange>잔영^</c>으로 전환됩니다.\n\n^<c=@SkillTooltipChange>노련한 대처^</c>\n몬스터의 공격으로 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c> 상태가 되었을 때 사용하면, ^<c=@SkillTooltipChange>충돌: 넘어짐^</c> 상태를 즉시 해제하고 구르기를 사용합니다.\n재사용 대기 시간 30초",
+        "TEXT_ABNORMAL_DESC_WP_ORB_DefenseActionSkill": "스킬 피해 증폭 +$[ORB_DefenseActionSkill_Buff_SkillPowerAmp.tooltip1]",
+        "TEXT_SKILL_Name_WP_ORB_Context_Comet": "미사용",
+        "TEXT_SKILL_DESC_WP_ORB_Context_Comet": "미사용",
+        "TEXT_SKILL_Name_WP_ORB_Context_Decoy": "잔영",
+        "TEXT_SKILL_DESC_WP_ORB_Context_Decoy": "제자리에 ^<c=@SkillTooltipChange>잔영^</c>을 남기며 지정한 방향으로 4m 이동합니다. 3초 내에 다시 사용하면 ^<c=@SkillTooltipChange>잔영^</c>이 폭발하여 반경 5m 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Context_Decoy_DD.tooltip1]% + $[ORB_Context_Decoy_DD.tooltip2]^</c> 만큼 피해를 줍니다. 3초 내에 다시 사용하지 않으면 ^<c=@SkillTooltipChange>잔영^</c> 위치로 되돌아갑니다. ^<c=@SkillTooltipChange>마력구^</c> 스킬은 사용하는 도중에도 ^<c=@SkillTooltipChange>잔영^</c>을 폭발시킬 수 있습니다.\n\n^<c=@SkillTooltipChange>그림자 탈주^</c> 스킬과 같이 사용할 경우 하나의 위치로만 되돌아갈 수 있습니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_DefenseActionSkill": "$[ORB_DefenseActionSkill_OrbSummon_CooldownReduction.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_DefenseActionSkill": "$[ORB_DefenseActionSkill_Tumbling_DD.tooltip1]% + $[ORB_DefenseActionSkill_Tumbling_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_DefenseActionSkill": "$[ORB_Context_Decoy_DD.tooltip1]% + $[ORB_Context_Decoy_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbSummon": "별부름",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbSummon": "지정한 위치에 잠시 후 ^<c=@SkillTooltipChange>구체^</c>를 소환하면서 반경 3m 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbSummon_DD.tooltip1]% + $[ORB_Active_OrbSummon_DD.tooltip2]^</c> 만큼 피해를 줍니다. 소환된 ^<c=@SkillTooltipChange>구체^</c>는 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Duration.tooltip1]초^</c> 동안 유지됩니다. ^<c=@SkillTooltipChange>구체^</c>가 유지되는 동안 ^<c=@SkillTooltipChange>구체^</c> 하나 당 현재 마나를 초당 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Cost.tooltip1]%^</c>씩 소모합니다. ^<c=@SkillTooltipChange>구체^</c>는 동시에 최대 3개까지 유지할 수 있습니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbSummon": "$[ORB_Active_OrbSummon_DD.tooltip1]% + $[ORB_Active_OrbSummon_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_Laser": "별빛 쇄도",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser": "지정한 방향으로 폭 1.5m의 발사체를 날려 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_DD.tooltip1]% + $[ORB_Active_Laser_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>별빛 쇄도^</c>로 적을 처치하거나 같은 대상을 한 번에 3회 이상 공격하면 3초 동안 추가 사용 기회가 1회 부여됩니다. 추가 사용 기회는 한 번만 부여됩니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_DD_NPC.tooltip1]%^</c> 증폭됩니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n반경 30m 내 ^<c=@SkillTooltipChange>구체^</c>에서 같은 지점을 향해 폭 1.5m의 추가 발사체를 날립니다. 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_AoeOrb_DD.tooltip1]% + $[ORB_Active_Laser_AoeOrb_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>추가 발사체로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser_Trait3": "지정한 방향으로 폭 1.5m의 발사체를 날려 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_DD.tooltip1]% + $[ORB_Active_Laser_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>별빛 쇄도^</c>로 적을 처치하거나 같은 대상을 한 번에 3회 이상 공격하면 3초 동안 추가 사용 기회가 1회 부여됩니다. 추가 사용 기회는 최대 두 번까지 부여될 수 있습니다.\n\n^<c=@SkillTooltipChange>구체 효과^</c>\n반경 30m 내 ^<c=@SkillTooltipChange>구체^</c>에서 같은 지점을 향해 폭 1.5m의 추가 발사체를 날립니다. 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_AoeOrb_DD.tooltip1]% + $[ORB_Active_Laser_AoeOrb_DD.tooltip2]^</c> 만큼 피해를 줍니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Laser_Trait2": "이동 속도 $[ORB_Active_Laser_Trait2_SpeedDown.tooltip1]% 감소\n중첩 당 피해량 경감 -$[ORB_Active_Laser_Trait2_DamageReductionDown.tooltip1]\n최대 5중첩",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Laser": "$[ORB_Active_Laser_DD.tooltip1]% + $[ORB_Active_Laser_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_Laser": "$[ORB_Active_Laser_AoeOrb_DD.tooltip1]% + $[ORB_Active_Laser_AoeOrb_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbExplosion": "성간 폭발",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbExplosion": "지정한 위치에 천체 회전을 일으켜 1.5초 후 폭발시킵니다. 반경 5m 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbExplosion_DD.tooltip1]% + $[ORB_Active_OrbExplosion_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n폭발 범위 안의 ^<c=@SkillTooltipChange>구체^</c>가 소멸하며 추가 폭발을 일으킵니다. 반경 3m 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbExplosion_AoeOrb_DD.tooltip1]% + $[ORB_Active_OrbExplosion_AoeOrb_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_OrbitSlash_DD_to_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbExplosion": "$[ORB_Active_OrbExplosion_DD.tooltip1]% + $[ORB_Active_OrbExplosion_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbExplosion": "$[ORB_Active_OrbExplosion_AoeOrb_DD.tooltip1]% + $[ORB_Active_OrbExplosion_AoeOrb_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbitSlash": "공허 참격",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbitSlash": "지정한 방향을 공허의 힘으로 내려쳐 길이 12m, 폭 6m 영역 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbitSlash_DD.tooltip1]% + $[ORB_Active_OrbitSlash_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n참격 범위 안의 ^<c=@SkillTooltipChange>구체^</c>가 공명 현상을 일으켜 잠시 후 반경 3m 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbitSlash_AoeOrb_DD.tooltip1]% + $[ORB_Active_OrbitSlash_AoeOrb_DD.tooltip2]^</c> 만큼 피해를 줍니다. 공명이 발생한 ^<c=@SkillTooltipChange>구체^</c>의 유지 시간이 초기화됩니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_OrbExplosion_DD_to_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbitSlash": "$[ORB_Active_OrbitSlash_DD.tooltip1]% + $[ORB_Active_OrbitSlash_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbitSlash": "$[ORB_Active_OrbitSlash_AoeOrb_DD.tooltip1]% + $[ORB_Active_OrbitSlash_AoeOrb_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbitSlashHeal": "치유 파동",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbitSlashHeal": "지정한 방향으로 파동을 일으켜 길이 12m, 폭 6m 영역 내 파티원의 생명력을 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbitSlashHeal_Heal.tooltip1]% + $[ORB_Active_OrbitSlashHeal_Heal.tooltip2]^</c> 만큼 회복합니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n파동 범위 안의 ^<c=@SkillTooltipChange>구체^</c>가 공명 현상을 일으켜 잠시 후 반경 3m 내 파티원의 생명력을 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbitSlashHeal_AoeOrb_Heal.tooltip1]% + $[ORB_Active_OrbitSlashHeal_AoeOrb_Heal.tooltip2]^</c> 만큼 회복합니다. 공명이 발생한 ^<c=@SkillTooltipChange>구체^</c>의 유지 시간이 초기화됩니다.\r\n\r\n^<c=@SkillTooltipChange>구체: 치유의 별 효과^</c>\r\n공명 현상을 일으킨 즉시 반경 4m 내 파티원의 생명력을 회복합니다. 공명 생명력 회복량이 ^<c=@SkillTooltipChange>2배^</c>로 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbitSlashHeal": "$[ORB_Active_OrbitSlashHeal_Heal.tooltip1]% + $[ORB_Active_OrbitSlashHeal_Heal.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbitSlashHeal": "$[ORB_Active_OrbitSlashHeal_AoeOrb_Heal.tooltip1]% + $[ORB_Active_OrbitSlashHeal_AoeOrb_Heal.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_Phasing": "시공 도약",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Phasing": "지정한 방향으로 6m 이동하면서 ^<c=@SkillTooltipChange>$[ORB_Active_Phasing_Buff_Duration.tooltip1]초^</c> 동안 다른 시공간에 몸을 숨깁니다. 효과가 유지되는 동안 ^<c=@SkillTooltipChange>은신^</c> 상태가 되고 공격, 제어 스킬의 재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_Phasing_Buff_CooldownReduction.tooltip1]배^</c> 빠르게 감소합니다. 적을 공격하거나 변신하거나 ^<c=@SkillTooltipChange>충돌^</c>, ^<c=@SkillTooltipChange>수면^</c>, ^<c=@SkillTooltipChange>기절^</c>에 적중당하면 효과가 해제됩니다. ^<c=@SkillTooltipChange>은신의 망토^</c>와 재사용 시간을 공유합니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing": "은신 상태\r\n[스킬, 변신 시 효과 해제]\r\n[충돌, 수면, 기절 시 효과 해제]\r\n\r\n공격, 제어 스킬 재사용 시간 $[ORB_Active_Phasing_Buff_CooldownReduction.tooltip1]배 빠르게 감소",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing_Trait2": "은신 상태\r\n[스킬, 변신 시 효과 해제]\r\n[충돌, 수면, 기절 시 효과 해제]\r\n\r\n공격, 제어 스킬 재사용 시간 $[ORB_Active_Phasing_Buff_CooldownReduction.tooltip1]배 빠르게 감소\r\n받는 피해 -$[ORB_Active_Phasing_Buff_DamageTakenMod.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Phasing": "$[ORB_Active_Phasing_Cooldown.tooltip1]초",
+        "TEXT_SKILL_Name_WP_ORB_Active_Phasing_Trait1": "공간 전이",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Phasing_Trait1": "지정한 위치의 ^<c=@SkillTooltipChange>구체^</c>로 이동합니다. 3초 내 최대 2회 추가 사용할 수 있습니다. 이동에 사용된 ^<c=@SkillTooltipChange>구체^</c>는 소멸됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing_Trait1_Trait2": "받는 피해 -$[ORB_Active_Phasing_Trait1_Trait2_Buff_DamageTakenMod.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Phasing_Trait1": "$[ORB_Active_Phasing_Trait1_Cooldown.tooltip1]초",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbShoot": "별자리 소환",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbShoot": "^<c=@SkillTooltipChange>구체^</c> 3개를 생성한 후 대상에게 날려 1개 당 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShoot_DD.tooltip1]% + $[ORB_Active_OrbShoot_DD.tooltip2]^</c> 만큼 피해를 줍니다. 이 공격은 ^<c=@SkillTooltipChange>구체 효과^</c>로 판정됩니다. ^<c=@SkillTooltipChange>구체^</c> 3개는 대상을 공격한 후 대상 주변에 다시 소환됩니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n반경 30m 내 ^<c=@SkillTooltipChange>구체^</c>를 발사체로 전환해 대상에게 날립니다. 기본 효과와 동일한 피해를 줍니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShoot_DD_to_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbShoot": "$[ORB_Active_OrbShoot_DD.tooltip1]% + $[ORB_Active_OrbShoot_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbShootPos": "미리내",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbShootPos": "^<c=@SkillTooltipChange>구체 효과^</c>\r\n반경 30m 내 ^<c=@SkillTooltipChange>구체^</c>를 지정한 위치로 이동시킵니다. ^<c=@SkillTooltipChange>구체^</c>는 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_DD.tooltip1]% + $[ORB_Active_OrbShootPos_DD.tooltip2]^</c> 만큼 피해를 줍니다. 지정한 위치에 도착하면 반경 3m 내 적에게 다시 동일한 피해를 줍니다. 이동한 ^<c=@SkillTooltipChange>구체^</c>의 유지 시간이 초기화됩니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_DD_to_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbShootPos": "$[ORB_Active_OrbShootPos_DD.tooltip1]% + $[ORB_Active_OrbShootPos_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_Shield": "왜곡 장막",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Shield": "우호 대상에게 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Duration.tooltip1]초^</c> 동안 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_ShieldHp.tooltip1]% + $[ORB_Active_Shield_ShieldHp.tooltip2]^</c> 만큼의 생명력을 가지는 보호막 효과를 줍니다. 보호막 생명력이 모두 소진되어 효과가 종료될 경우 사용한 마나의 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Cost_Return_Ratio.tooltip1]%^</c> 만큼 돌려받습니다. ^<c=@SkillTooltipChange>치유의 손길, 신속한 치유와 재사용 시간을 공유합니다.^</c>",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Shield": "$[ORB_Active_Shield_ShieldHp.tooltip1]% + $[ORB_Active_Shield_ShieldHp.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_ShieldSelf": "증폭 장막",
+        "TEXT_SKILL_DESC_WP_ORB_Active_ShieldSelf": "자신에게 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_Duration.tooltip1]초^</c> 동안 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_ShieldHp.tooltip1]% + $[ORB_Active_Shield_Trait1_ShieldHp.tooltip2]^</c> 만큼의 생명력을 가지는 보호막을 생성합니다. 보호막이 유지되는 동안 기본 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_Buff_AttackPowerMod.tooltip1]%^</c> 증폭됩니다. 보호막 생명력이 모두 소진되어 효과가 종료될 경우 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_Debuff_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>증폭 장막^</c>을 다시 사용하지 못하며 기본 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_Debuff_AttackPowerMod.tooltip1]%^</c> 감소됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield": "보호막 상태",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait2": "이동 속도 $[ORB_Active_Shield_Trait2_Buff_MoveSpeedMod1.tooltip1]% 증폭\n2초에 걸쳐 서서히 효과가 감소하다가 종료",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait3": "중첩 당 왜곡 장막 마나 소모량 $[ORB_Active_Shield_Trait3_Shield_Cost_DynamicStat.tooltip1]% 증폭\n최대 5중첩",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait1_Trait3": "중첩 당 증폭 장막 마나 소모량 $[ORB_Active_Shield_Trait3_Shield_Cost_DynamicStat.tooltip1]% 증폭\n최대 5중첩",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_ShieldSelf": "$[ORB_Active_Shield_Trait1_ShieldHp.tooltip1]% + $[ORB_Active_Shield_Trait1_ShieldHp.tooltip2]",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_ShieldSelf_Shield": "보호막 상태\n기본 피해 $[ORB_Active_Shield_Trait1_Buff_AttackPowerMod.tooltip1]% 증폭\n\n보호막 생명력이 모두 소진되어 효과가 종료될 경우 $[ORB_Active_Shield_Trait1_Debuff_Duration.tooltip1]초 동안 증폭 장막을 다시 사용하지 못하며 기본 피해가 $[ORB_Active_Shield_Trait1_Debuff_AttackPowerMod.tooltip1]% 감소",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_ShieldSelf_Debuff": "증폭 장막 사용 불가\n기본 피해 $[ORB_Active_Shield_Trait1_Debuff_AttackPowerMod.tooltip1]% 감소",
+        "TEXT_SKILL_Name_WP_ORB_Active_RollingBall": "멸성탄",
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall": "반경 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Width.tooltip1]m^</c>의 차원구를 만들어 전방으로 굴려 보냅니다. 차원구는 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_DD.tooltip1]% + $[ORB_Active_RollingBall_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_Duration.tooltip1]초^</c> 동안 이동 속도가 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_SpeedDown.tooltip1]%^</c> 감소하는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 줍니다. 모으기 시간에 비례하여 공격 거리 최대 1.5배, 피해량 최대 2배, 이동 속도 감소 효과가 최대 2배까지 증가합니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_RollingBall": "이동 속도 -$[ORB_Active_RollingBall_Debuff_SpeedDown.tooltip1]%\n모으기 시간에 비례하여 최대 2배까지 효과 증가",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_RollingBall_Trait4": "받는 회복량 -$[ORB_Active_RollingBall_Trait4_HealTakenModifier.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Active_RollingBall_Trait1": "중력 멸성탄",
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall_Trait1": "반경 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Width.tooltip1]m^</c>의 차원구를 만들어 전방으로 굴려 보냅니다. 차원구는 경로상의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_DD.tooltip1]% + $[ORB_Active_RollingBall_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_Duration.tooltip1]초^</c> 동안 이동 속도가 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Debuff_SpeedDown.tooltip1]%^</c> 감소하는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 줍니다. 모으기 시간에 비례하여 공격 거리 최대 1.5배, 피해량 최대 2배, 이동 속도 감소 효과가 최대 2배까지 증가합니다.\n\n^<c=@SkillTooltipChange>구체 효과^</c>\n차원구가 주변 6m 내의 ^<c=@SkillTooltipChange>구체^</c>를 끌어당긴 후 소멸시킵니다. ^<c=@SkillTooltipChange>구체^</c>는 당겨지면서 경로 상의 적에게 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Trait1_Collide_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>충돌: 당겨옴^</c> 효과를 주며 같이 끌어당깁니다. 모으기 최대치에 도달한 차원구일 경우, 끌어당겨진 적을 경로의 끝까지 끌고갑니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_RollingBall": "$[ORB_Active_RollingBall_DD.tooltip1]% + $[ORB_Active_RollingBall_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_Satellite": "위성 소환",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Satellite": "위성",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Satellite": "기본 공격 시 차원탄 발사체 발동\r\n\r\n시전자의 별빛 쇄도 스킬을 따라서 사용",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Satellite": "파티원에게 ^<c=@SkillTooltipChange>$[ORB_Active_Satellite_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>위성^</c> 효과를 줍니다. ^<c=@SkillTooltipChange>위성^</c> 효과를 가진 파티원이 있으면 나와 파티원의 일부 스킬이 강화됩니다. \r\n대상에게는 동시에 하나의 ^<c=@SkillTooltipChange>위성^</c>만 적용됩니다.\r\n\r\n^<c=@SkillTooltipChange>위성 복제^</c>\r\n^<c=@SkillTooltipChange>위성^</c> 효과를 가진 파티원에게만 사용할 수 있습니다. 해당 파티원 위치에서 시전자 공격 거리 이내에 있는 모든 파티원에게 ^<c=@SkillTooltipChange>$[ORB_Active_SatelliteCopy_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>위성^</c> 효과를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>기본 공격^</c>\r\n효과 중 ^<c=@SkillTooltipChange>기본 공격^</c> 시 ^<c=@SkillTooltipChange>위성^</c>에서 추가 발사체가 날아가 ^<c=@SkillTooltipChange>차원탄^</c>과 동일한 피해를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>별빛 쇄도^</c>\r\n시전자가 ^<c=@SkillTooltipChange>별빛 쇄도^</c> 사용 시 지정한 위치 30m 내 ^<c=@SkillTooltipChange>위성^</c>에서 추가 발사체가 날아가 $[ORB_Active_Laser_DD_Satellite_PC.tooltip1]% + $[ORB_Active_Laser_DD_Satellite_PC.tooltip2] 만큼 피해를 줍니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_DD_Satellite_NPC.tooltip1]%^</c> 만큼 증폭됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>추가 발사체로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Satellite_Trait1": "파티원에게 ^<c=@SkillTooltipChange>$[ORB_Active_Satellite_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>보호 위성^</c> 효과를 줍니다. ^<c=@SkillTooltipChange>보호 위성^</c> 효과를 가진 파티원이 있으면 나와 파티원의 일부 스킬이 강화됩니다. \r\n대상에게는 동시에 하나의 ^<c=@SkillTooltipChange>보호 위성^</c>만 적용됩니다.\r\n\r\n^<c=@SkillTooltipChange>보호 위성 복제^</c>\r\n^<c=@SkillTooltipChange>보호 위성^</c> 효과를 가진 파티원에게만 사용할 수 있습니다. 해당 파티원 위치에서 시전자 공격 거리 이내에 있는 모든 파티원에게 ^<c=@SkillTooltipChange>$[ORB_Active_SatelliteCopy_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>보호 위성^</c> 효과를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>왜곡 장막^</c>\r\n시전자가 ^<c=@SkillTooltipChange>왜곡 장막^</c> 사용 시 대상 반경 30m 내 ^<c=@SkillTooltipChange>보호 위성^</c> 효과를 가진 파티원에게도 동일한 ^<c=@SkillTooltipChange>왜곡 장막^</c> 효과를 줍니다.\r\n효과를 받은 대상은 ^<c=@SkillTooltipChange>보호 위성^</c> 효과가 제거되고, $[ORB_Active_Shield_Trait1_CoolCheck.tooltip1]초 동안 다른 시전자의 왜곡 장막 효과를 받을 수 없습니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n^<c=@SkillTooltipChange>왜곡 장막^</c> 사용 시 반경 30m 범위 안에 있는 ^<c=@SkillTooltipChange>구체^</c> 1개 당 ^<c=@SkillTooltipChange>왜곡 장막^</c> 생명력을 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_ShieldHp_Trait1.tooltip1]%^</c> 증폭시킵니다. 구체 효과의 경우 스킬 사용 시 1번만 적용됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Satellite": "$[ORB_Active_Satellite_Cooldown.tooltip1]초",
+        "TEXT_SKILL_Name_WP_ORB_Active_SatelliteCopy": "위성 복제",
+        "TEXT_SKILL_DESC_WP_ORB_Active_SatelliteCopy": "^<c=@SkillTooltipChange>위성^</c> 효과를 가진 파티원에게만 사용할 수 있습니다. 해당 파티원 위치에서 시전자 공격 거리 이내에 있는 모든 파티원에게 ^<c=@SkillTooltipChange>$[ORB_Active_SatelliteCopy_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>위성^</c> 효과를 줍니다.",
+        "TEXT_SKILL_Name_WP_ORB_Active_Restoration": "복원의 성좌",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n우호 대상에게 ^<c=@SkillTooltipChange>$[ORB_Active_Restoration_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>복원^</c> 효과 5중첩을 부여합니다. ^<c=@SkillTooltipChange>복원^</c> 효과 중 공격 받으면 생명력이 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_Restoration_Heal.tooltip1]% + $[ORB_Active_Restoration_Heal.tooltip2]^</c> 만큼 회복됩니다. 방어 기술로 ^<c=@SkillTooltipChange>격노, 진노^</c> 공격을 방어하면 중첩을 소모하지 않고 생명력을 회복합니다. 생명력 회복량은 현재 생명력이 50% 이하일 경우 ^<c=@SkillTooltipChange>$[ORB_Active_Restoration_Heal_Lv2.tooltip1]배^</c>, 25% 이하일 경우 ^<c=@SkillTooltipChange>$[ORB_Active_Restoration_Heal_Lv3.tooltip1]배^</c>까지 증폭됩니다. 한 대상에게는 동시에 하나의 ^<c=@SkillTooltipChange>복원^</c> 효과만 적용되며, 생명력 회복 효과는 1초에 최대 1회만 발동합니다.",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration": "복원",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration": "공격 받으면 생명력 회복\n방어 기술로 격노, 진노 공격을 방어 시 중첩을 소모하지 않고 생명력 회복\n현재 생명력이 낮을수록 치유량 증가\n\n생명력 회복 효과 1초에 최대 1회 발동",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Restoration": "$[ORB_Active_Restoration_Heal.tooltip1]% + $[ORB_Active_Restoration_Heal.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_ChasingOrb": "치유의 별",
+        "TEXT_SKILL_DESC_WP_ORB_Active_ChasingOrb": "^<c=@SkillTooltipChange>$[ORB_Active_ChasingOrb_Duration.tooltip1]초^</c> 동안 지정한 파티원을 따라다니는 ^<c=@SkillTooltipChange>구체: 치유의 별^</c>을 소환합니다. ^<c=@SkillTooltipChange>치유의 별^</c>은 반경 4m 내 파티원의 생명력을 초당 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_ChasingOrb_Continuous_Heal.tooltip1]% + $[ORB_Active_ChasingOrb_Continuous_Heal.tooltip2]^</c> 만큼 회복하는 지속 회복 효과를 줍니다. ^<c=@SkillTooltipChange>치유의 별^</c>이 유지되는 동안 현재 마나를 초당 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Cost.tooltip1]%^</c>씩 소모합니다. 동시에 하나의 ^<c=@SkillTooltipChange>치유의 별^</c>만 유지할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>치유의 별^</c>은 ^<c=@SkillTooltipChange>치유 파동^</c>, ^<c=@SkillTooltipChange>공간 전이^</c>, ^<c=@SkillTooltipChange>초신성 붕괴^</c>의 ^<c=@SkillTooltipChange>구체 효과^</c>만 받을 수 있습니다.",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_ChasingOrb": "영역 내 파티원 생명력 지속 회복",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_ChasingOrb": "$[ORB_Active_ChasingOrb_Continuous_Heal.tooltip1]% + $[ORB_Active_ChasingOrb_Continuous_Heal.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_GravityCollapse": "초신성 붕괴",
+        "TEXT_SKILL_DESC_WP_ORB_Active_GravityCollapse": "공격 거리 내 모든 ^<c=@SkillTooltipChange>구체^</c>가 1.5초 동안 붕괴된 후 소멸합니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n소멸된 ^<c=@SkillTooltipChange>구체^</c> 위치에는 5초 동안 유지되는 반경 4m의 ^<c=@SkillTooltipChange>초신성 붕괴^</c> 영역이 생성됩니다. 종료 시 폭발하여 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Explosion_DD.tooltip1]% + $[ORB_Active_GravityCollapse_Explosion_DD.tooltip2]^</c> 만큼 피해를 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n^<c=@SkillTooltipChange>연결 효과^</c>\r\n각 ^<c=@SkillTooltipChange>구체^</c>는 다른 ^<c=@SkillTooltipChange>구체^</c>가 6m 이내에 있을 경우 ^<c=@SkillTooltipChange>연결 효과^</c>를 받아 ^<c=@SkillTooltipChange>초신성 붕괴^</c> 영역이 강화됩니다.\r\n1개 연결 시, 효과 범위가 5m로 증가하고 영역 내에 0.5초마다 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_DD_PowerUp1.tooltip1]% + $[ORB_Active_GravityCollapse_DD_PowerUp1.tooltip2]^</c> 만큼 피해를 줍니다.\r\n2개 연결 시, 효과 범위가 6m로 증가하고 영역이 생성될 때 영역 내 모든 적에게 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Collide_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>충돌: 당겨옴^</c> 효과를 주며 중심으로 당겨옵니다.\r\n\r\n만약 시전이 완료되었을 때 범위 안에 ^<c=@SkillTooltipChange>구체^</c>가 없었다면 재사용 시간이 ^<c=@SkillTooltipChange>95%^</c> 감소합니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_GravityCollapse": "이동 속도 -$[ORB_Active_GravityCollapse_Debuff.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_GravityCollapse_Trait3": "스태미나 재생 -$[ORB_Active_GravityCollapse_Trait3_Debuff_StaminaRegenMod.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_GravityCollapse": "$[ORB_Active_GravityCollapse_DD_PowerUp1.tooltip1]% + $[ORB_Active_GravityCollapse_DD_PowerUp1.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_GravityCollapse": "$[ORB_Active_GravityCollapse_Explosion_DD.tooltip1]% + $[ORB_Active_GravityCollapse_Explosion_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_TimeDelay": "시간 왜곡",
+        "TEXT_SKILL_DESC_WP_ORB_Active_TimeDelay": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n우호 대상에게 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>시간 왜곡^</c> 효과를 부여하여 받는 피해를 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_DamageTakenMod.tooltip1]%^</c> 감소시킵니다. 효과가 종료된 후 감소했던 피해는 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초^</c> 동안 지속되는 지속 피해 효과로 전환됩니다. ^<c=@SkillTooltipChange>시간 왜곡^</c>은 강화 지속 시간과 스킬 재사용 속도, 스킬 재사용 시간 감소에 영향을 받지 않습니다. 이미 ^<c=@SkillTooltipChange>시간 왜곡^</c> 효과를 가진 대상에게는 사용할 수 없습니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay": "받는 피해 -$[ORB_Active_TimeDelay_DamageTakenMod.tooltip1]%\n효과 종료 후 감소했던 피해는 $[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초 동안 지속되는 지속 피해 효과로 전환",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait2": "받는 피해 -$[ORB_Active_TimeDelay_DamageTakenMod.tooltip1]%\n약화 지속 시간 -$[ORB_Active_TimeDelay_Trait2_DebuffTakenDuration.tooltip1]%\n효과 종료 후 감소했던 피해는 $[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초 동안 지속되는 지속 피해 효과로 전환",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Debuff": "지속 피해",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_TimeDelay": "$[ORB_Active_TimeDelay_DamageTakenMod.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Active_TimeDelay_Trait1": "왜곡 반향",
+        "TEXT_SKILL_DESC_WP_ORB_Active_TimeDelay_Trait1": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n적대 ^<c=@SkillTooltipChange>플레이어^</c>에게 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>왜곡 반향^</c> 효과를 부여합니다. 지속 시간 동안 대상이 받는 모든 피해를 시전자 최대 생명력의 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Limit.tooltip1]배^</c>까지 축적합니다. 효과가 종료된 후 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초^</c>에 걸쳐 축적된 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Rate.tooltip1]%^</c> 만큼 지속 피해를 줍니다. ^<c=@SkillTooltipChange>왜곡 반향^</c>은 약화 지속 시간과 스킬 재사용 속도, 스킬 재사용 시간 감소에 영향을 받지 않습니다. 이미 ^<c=@SkillTooltipChange>왜곡 반향^</c> 효과를 가진 대상에게는 사용할 수 없습니다.\n\n이 스킬은 방어하거나 회피할 수 없습니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1": "받는 모든 피해를 시전자 최대 생명력의 $[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Limit.tooltip1]배까지 축적\n효과 종료 후 축적된 피해의 $[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Rate.tooltip1]% 만큼 $[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초 동안 지속되는 지속 피해 효과로 전환",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1_Trait2": "강화 지속 시간 -$[ORB_Active_TimeDelay_Trait1_Trait2_BuffGivenDuration.tooltip1]%\n받는 모든 피해를 시전자 최대 생명력의 $[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Limit.tooltip1]배까지 축적\n효과 종료 후 축적된 피해의 $[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Rate.tooltip1]% 만큼 $[ORB_Active_TimeDelay_Damage_Duration.tooltip1]초 동안 지속되는 지속 피해 효과로 전환",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1_Debuff": "지속 피해",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_TimeDelay_Trait1": "$[ORB_Active_TimeDelay_Trait1_DamageAccumulation_Rate.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Active_PartyBarrier": "수호 방벽",
+        "TEXT_SKILL_DESC_WP_ORB_Active_PartyBarrier": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n지정한 위치에 반경 5m의 ^<c=@SkillTooltipChange>수호 방벽^</c> 영역을 생성하여 영역 내 파티원이 받는 피해의 ^<c=@SkillTooltipChange>40%^</c>를 대신 흡수합니다. ^<c=@SkillTooltipChange>$[ORB_Active_PartyBarrier_Duration.tooltip1]초^</c> 동안 지속 되며 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_PartyBarrier_ShieldHp.tooltip1]% + $[ORB_Active_PartyBarrier_ShieldHp.tooltip2]^</c> 만큼의 생명력을 가집니다. 효과를 받은 대상은 45초 동안 새로운 ^<c=@SkillTooltipChange>수호 방벽^</c> 효과를 받을 수 없습니다.\n\n^<c=@SkillTooltipChange>구체 효과^</c>\n^<c=@SkillTooltipChange>수호 방벽^</c> 생성 시 범위 안에 있는 ^<c=@SkillTooltipChange>구체^</c>가 소멸하면서 1개 당 ^<c=@SkillTooltipChange>수호 방벽^</c> 생명력을 ^<c=@SkillTooltipChange>$[ORB_Active_PartyBarrier_ShieldHp_PowerUp1.tooltip1]%^</c> 증폭시킵니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier": "받는 피해의 40%를 수호 방벽이 대신 흡수",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Disable": "새로운 수호 방벽 효과를 받지 못함",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_PartyBarrier": "$[ORB_Active_PartyBarrier_ShieldHp.tooltip1]% + $[ORB_Active_PartyBarrier_ShieldHp.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Passive_SubProjectile": "별의 메아리",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_SubProjectile": "방어, 사용 스킬 6회 사용 시 $[ORB_Passive_SubProjectile_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>별의 메아리^</c> 효과를 얻습니다. ^<c=@SkillTooltipChange>별의 메아리^</c> 효과 중 ^<c=@SkillTooltipChange>기본 공격^</c> 시 6개의 발사체를 날려 1개 당 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Passive_SubProjectile_DD.tooltip1]% + $[ORB_Passive_SubProjectile_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n^<c=@SkillTooltipChange>기본 공격^</c> 시 반경 30m 내 ^<c=@SkillTooltipChange>구체^</c>에서 ^<c=@SkillTooltipChange>$[ORB_Passive_SubProjectile_AoeOrb_Rate.tooltip1]%^</c> 확률로 추가 발사체를 날려  피해의 ^<c=@SkillTooltipChange>$[ORB_Passive_SubProjectile_AoeOrb_DD.tooltip1]% + $[ORB_Passive_SubProjectile_AoeOrb_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>추가 발사체로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_ABNORMAL_Name_WP_ORB_Passive_SubProjectile": "작은 메아리",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SubProjectile": "6중첩 시 별의 메아리 효과로 전환",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SubProjectile_FullStack": "기본 공격 시 추가 발사체 발동",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_SubProjectile": "$[ORB_Passive_SubProjectile_DD.tooltip1]% + $[ORB_Passive_SubProjectile_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Passive_OrbControl": "천체 관리자",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_OrbControl": "사용 스킬로 ^<c=@SkillTooltipChange>구체 효과^</c>를 발동시킬 때마다 치명타가 ^<c=@SkillTooltipChange>$[ORB_Passive_OrbControl_CriticalUp.tooltip1]^</c> 증가합니다. 최대 10회까지 중첩됩니다. ^<c=@SkillTooltipChange>천체 관리자^</c> 효과가 활성화된 상태에서 내가 공격한 적이 3초 내에 사망하면 ^<c=@SkillTooltipChange>별부름^</c>의 재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_Passive_OrbControl_OrbSummon_CooldownReduction.tooltip1]%^</c> 감소합니다. 재사용 시간 감소 효과는 6초에 최대 1회만 발동됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_OrbControl": "중첩 당 치명타 +$[ORB_Passive_OrbControl_CriticalUp.tooltip1]\r\n최대 10중첩\r\n\r\n내가 공격한 적이 3초 내에 사망하면 별부름 스킬 재사용 시간 $[ORB_Passive_OrbControl_OrbSummon_CooldownReduction.tooltip1]% 감소\r\n재사용 시간 감소 효과 6초에 최대 1회 발동",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_OrbControl_WM": "중첩 당 보호막 생명력 +$[ORB_WM_OrbControl_ShieldHpUp.tooltip1]%\n최대 10중첩\n\n내가 공격한 적이 3초 내에 사망하면 별부름 스킬 재사용 시간 $[ORB_Passive_OrbControl_OrbSummon_CooldownReduction.tooltip1]% 감소\n재사용 시간 감소 효과 6초에 최대 1회 발동",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_OrbControl": "$[ORB_Passive_OrbControl_CriticalUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Passive_OrbControl": "$[ORB_Passive_OrbControl_OrbSummon_CooldownReduction.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Passive_ExpandRift": "공진 균열",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_ExpandRift": "1초 내에 ^<c=@SkillTooltipChange>구체^</c> 또는 ^<c=@SkillTooltipChange>위성^</c> 효과로 같은 대상에게 피해를 3회 입히면 대상에게 ^<c=@SkillTooltipChange>쇠약: 균열^</c> 효과가 적용됩니다. ^<c=@SkillTooltipChange>균열^</c> 상태인 대상에게 사용 스킬로 치명타 공격 시 ^<c=@SkillTooltipChange>균열^</c>이 갈라지며 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Passive_ExpandRift_DD.tooltip1]% + $[ORB_Passive_ExpandRift_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_ExpandRift": "시전자의 사용 스킬에 의해 치명타 공격을 받으면 갈라지며 추가 피해",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_ExpandRift": "$[ORB_Passive_ExpandRift_DD.tooltip1]% + $[ORB_Passive_ExpandRift_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Passive_Circulation": "별의 순환",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_Circulation": "^<c=@SkillTooltipChange>구체^</c>가 다른 스킬에 의해 소멸되면 마나를 ^<c=@SkillTooltipChange>$[ORB_Passive_Circulation_AddCost.tooltip1]^</c> 회복합니다. 현재 마나가 50% 이하인 경우 마나 회복량이 ^<c=@SkillTooltipChange>$[ORB_Passive_Circulation_AddCost_Lv2.tooltip1]배^</c>로 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_Circulation": "$[ORB_Passive_Circulation_AddCost.tooltip1]",
+        "TEXT_SKILL_Name_WP_ORB_Passive_ShieldUp": "영원의 장막",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_ShieldUp": "보호막 생명력이 ^<c=@SkillTooltipChange>$[ORB_Passive_ShieldUp_ShieldModUp.tooltip1]%^</c> 증가합니다. 최대 마나 30,000까지 ^<c=@SkillTooltipChange>1000^</c> 당 ^<c=@SkillTooltipChange>$[ORB_Passive_ShieldUp_ShieldModUp_By_MaxCost.tooltip1]%^</c> 만큼 추가로 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_ShieldUp": "$[ORB_Passive_ShieldUp_ShieldModUp.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Passive_CastingMastery": "은하의 맥동",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_CastingMastery": "^<c=@SkillTooltipChange>마력구^</c>, ^<c=@SkillTooltipChange>지팡이^</c>, ^<c=@SkillTooltipChange>마법봉^</c> 사용 스킬로 공격 시, ^<c=@SkillTooltipChange>$[ORB_Passive_CastingMastery_Buff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Passive_CastingMastery_Buff_Duration.tooltip1]초^</c> 동안 마법 피해가 ^<c=@SkillTooltipChange>$[ORB_Passive_CastingMastery_Buff_MagicDamageDealtMod.tooltip1]%^</c> 증가합니다. 최대 5회까지 중첩됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_CastingMastery": "마법 피해 +$[ORB_Passive_CastingMastery_Buff_MagicDamageDealtMod.tooltip1]%\n최대 5중첩",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_CastingMastery_WM": "공격 속도 +$[ORB_WM_CastingMastery_FullStack_Buff.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_CastingMastery": "$[ORB_Passive_CastingMastery_Buff_Rate.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Passive_SoulLink": "별무리의 공조",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_SoulLink": "우호 대상에게 ^<c=@SkillTooltipChange>보호막^</c> 또는 ^<c=@SkillTooltipChange>수호 방벽^</c> 효과 적용 시 ^<c=@SkillTooltipChange>$[ORB_Passive_SoulLink_Buff_Duration.tooltip1]초^</c> 동안 내가 보호막 상태에서 받는 피해가 ^<c=@SkillTooltipChange>$[ORB_Passive_SoulLink_Buff_ShieldDamageTakenMod.tooltip1]%^</c> 감소합니다. 최대 6회까지 중첩됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SoulLink": "보호막 상태 받는 피해 -$[ORB_Passive_SoulLink_Buff_ShieldDamageTakenMod.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_SoulLink": "$[ORB_Passive_SoulLink_Buff_ShieldDamageTakenMod.tooltip1]%",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbSummon": "효과 시간 증가",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbSummon": "^<c=@SkillTooltipChange>구체^</c> 지속 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_OrbSummon_Trait1_AoeOrb_Duration_DynamicStat.tooltip1]초^</c> 증가합니다.",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbSummon": "구체 지속 시간 증가",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbSummon": "재사용 시간 감소",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbSummon": "^<c=@SkillTooltipChange>구체^</c>가 다른 스킬에 의해 소멸될 때마다 ^<c=@SkillTooltipChange>별부름^</c>의 스킬 재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_OrbSummon_Trait2_CooldownReduction.tooltip1]%^</c> 감소합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbSummon": "구체 소모 시 재사용 시간 감소",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbSummon": "소모 자원 감소",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbSummon": "모든 ^<c=@SkillTooltipChange>구체^</c>의 유지 마나 소모량이 ^<c=@SkillTooltipChange>$[ORB_Active_OrbSummon_Trait3_AoeOrb_Cost_DynamicStat.tooltip1]%^</c> 감소합니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbSummon": "구체 유지 마나 소모 감소",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbSummon": "별부름 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbSummon": "별부름 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbSummon": "별부름 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbSummon": "별부름 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbSummon": "별부름 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbSummon": "별부름 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Laser": "피해 증폭",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Laser": "같은 대상을 1초 내에 다시 공격할 때마다 피해량이 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_Trait1_DamageUp.tooltip1]%^</c> 씩 최대 10회까지 증폭됩니다.",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Laser": "같은 대상 공격 시 피해 증폭",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Laser": "관통상",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Laser": "공격 시 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_Trait2_Debuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_Trait2_Debuff_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>쇠약: 관통상^</c> 효과를 줍니다. 효과 중 이동 속도가 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_Trait2_SpeedDown.tooltip1]%^</c> 감소하고 중첩 당 피해량 경감이 ^<c=@SkillTooltipChange>$[ORB_Active_Laser_Trait2_DamageReductionDown.tooltip1]^</c> 씩 감소합니다. 최대 5회까지 중첩됩니다.\n\n한 대상에게 여러 명이 ^<c=@SkillTooltipChange>관통상^</c> 효과를 적용할 경우 피해량 경감은 최대 ^<c=@SkillTooltipChange>200^</c>까지 감소합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Laser": "쇠약: 관통상 효과 추가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Laser": "추가 사용",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Laser": "추가 사용 시에도 같은 대상을 한 번에 3회 이상 공격하면 추가 사용 기회가 1회에 한해 다시 부여됩니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Laser": "추가 사용 기회 증가",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Laser": "별빛 쇄도 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Laser": "별빛 쇄도 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Laser": "별빛 쇄도 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Laser": "별빛 쇄도 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Laser": "별빛 쇄도 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Laser": "별빛 쇄도 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbExplosion": "기절",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbExplosion": "같은 대상을 1초 내에 ^<c=@SkillTooltipChange>구체^</c> 폭발로 3회 적중 시 ^<c=@SkillTooltipChange>$[ORB_Active_OrbExplosion_Trait1_Debuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_OrbExplosion_Trait1_Debuff_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>기절^</c> 효과를 줍니다.",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbExplosion": "구체 폭발 3회 적중 시 기절",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbExplosion": "구체 폭발 영역",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbExplosion": "발동 위치에 3초 동안 ^<c=@SkillTooltipChange>구체^</c> 폭발 영역이 유지됩니다. 영역 내 ^<c=@SkillTooltipChange>구체^</c>는 자동으로 소멸되며 폭발합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbExplosion": "발동 위치에 구체 폭발 영역 생성",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbExplosion": "성간 폭발 특화3",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbExplosion": "성간 폭발 특화3",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbExplosion": "성간 폭발 특화3",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbExplosion": "성간 폭발 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbExplosion": "성간 폭발 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbExplosion": "성간 폭발 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbExplosion": "성간 폭발 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbExplosion": "성간 폭발 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbExplosion": "성간 폭발 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Phasing": "공간 전이",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Phasing": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Phasing": "공간 전이 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Phasing": "받는 피해 감소",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Phasing": "^<c=@SkillTooltipChange>시공 도약^</c>\n효과 유지 중 받는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Phasing_Buff_DamageTakenMod.tooltip1]%^</c> 감소합니다.\n\n^<c=@SkillTooltipChange>공간 전이^</c>\n스킬 사용 시 ^<c=@SkillTooltipChange>$[ORB_Active_Phasing_Trait1_Trait2_Buff_Duration.tooltip1]초^</c> 동안 받는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_Phasing_Trait1_Trait2_Buff_DamageTakenMod.tooltip1]%^</c> 감소합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Phasing": "시공 도약, 공간 전이 신규 효과 추가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Phasing": "시공 도약 특화3",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Phasing": "시공 도약 특화3",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Phasing": "시공 도약 특화3",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Phasing": "시공 도약 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Phasing": "시공 도약 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Phasing": "시공 도약 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Phasing": "시공 도약 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Phasing": "시공 도약 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Phasing": "시공 도약 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbShoot": "미리내",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbShoot": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbShoot": "미리내 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbShoot": "피해 증폭",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbShoot": "^<c=@SkillTooltipChange>별자리 소환^</c>, ^<c=@SkillTooltipChange>미리내^</c>로 같은 대상을 1초 내에 다시 공격할 때마다 피해량이 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_Trait2_DamageUp.tooltip1]%^</c> 씩 최대 5회까지 증폭됩니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbShoot": "같은 대상 공격 시 피해 증폭",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbShoot": "방어 확률 감소",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbShoot": "대상 적중 시, ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_Trait3_ShieldBlockDown_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_Trait3_ShieldBlockDown_Duration.tooltip1]초^</c> 동안 막기 확률을 ^<c=@SkillTooltipChange>$[ORB_Active_OrbShootPos_Trait3_ShieldBlockDown.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbShoot": "방패 방어 확률 감소 추가",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbShoot": "별자리 소환 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbShoot": "별자리 소환 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbShoot": "별자리 소환 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbShoot": "별자리 소환 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbShoot": "별자리 소환 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbShoot": "별자리 소환 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Shield": "증폭 장막",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Shield": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Shield": "증폭 장막 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Shield": "이동 속도 증가",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Shield": "효과 적용 시 이동 속도가 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait2_Buff_MoveSpeedMod1.tooltip1]%^</c> 증가합니다. 이후 2초에 걸쳐 점차 감소하다가 종료됩니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Shield": "효과 적용 시 이동 속도 증가 효과 추가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Shield": "빠른 재사용",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Shield": "재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait3_Shield_Cooldown_DynamicStat.tooltip1]%^</c> 감소합니다.\n\n^<c=@SkillTooltipChange>왜곡 장막^</c>\n^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait3_Shield_Limit_Duration.tooltip1]초^</c> 내에 재사용 시 마나 소모량이 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait3_Shield_Cost_DynamicStat.tooltip1]%^</c> 증폭됩니다. 최대 5회까지 중폭됩니다.\n\n^<c=@SkillTooltipChange>증폭 장막^</c>\n^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait1_Trait3_Shield_Limit_Duration.tooltip1]초^</c> 내에 재사용 시 마나 소모량이 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait3_Shield_Cost_DynamicStat.tooltip1]%^</c> 증폭됩니다. 최대 5회까지 중폭됩니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Shield": "재사용 시간 감소",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Shield": "마나 회수",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Shield": "^<c=@SkillTooltipChange>왜곡 장막^</c>의 지속 시간이 종료될 때도 마나를 돌려받습니다. 돌려받는 마나가 사용한 마나의 ^<c=@SkillTooltipChange>$[ORB_Active_Shield_Trait4_Cost_Return_Ratio.tooltip1]%^</c>로 증가합니다.",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Shield": "돌려받는 마나 증가",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Shield": "왜곡 장막 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Shield": "왜곡 장막 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Shield": "왜곡 장막 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbitSlash": "치유 파동",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbitSlash": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbitSlash": "치유 파동 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbitSlash": "재발동",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbitSlash": "^<c=@SkillTooltipChange>공허 참격^</c>\n^<c=@SkillTooltipChange>구체 효과^</c> 발동 시 1회에 한해 ^<c=@SkillTooltipChange>구체 효과^</c>가 발동한 가장 먼 ^<c=@SkillTooltipChange>구체^</c>에서 ^<c=@SkillTooltipChange>공허 참격^</c>이 재발동됩니다.\n\n^<c=@SkillTooltipChange>치유 파동^</c>\n^<c=@SkillTooltipChange>구체 효과^</c> 발동 시 1회에 한해 ^<c=@SkillTooltipChange>치유 파동^</c>이 재발동됩니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbitSlash": "공허 참격, 치유 파동 재발동 가능",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbitSlash": "공허 참격 특화3",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbitSlash": "공허 참격 특화3",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbitSlash": "공허 참격 특화3",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbitSlash": "공허 참격 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbitSlash": "공허 참격 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbitSlash": "공허 참격 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbitSlash": "공허 참격 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbitSlash": "공허 참격 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbitSlash": "공허 참격 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_RollingBall": "중력 멸성탄",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_RollingBall": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_RollingBall": "중력 멸성탄 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_RollingBall": "범위, 시간 증가",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_RollingBall": "^<c=@SkillTooltipChange>멸성탄^</c>\n폭이 ^<c=@SkillTooltipChange>2m^</c> 증가합니다.\n\n^<c=@SkillTooltipChange>치유의 별^</c>\n유지 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_ChasingOrb_Trait2_Duration_DynamicStat.tooltip1]초^</c> 증가합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_RollingBall": "멸성탄 폭, 치유의 별 지속 시간 증가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_RollingBall": "치유의 별",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_RollingBall": "스킬 툴팁 사용",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_RollingBall": "치유의 별 스킬로 변경",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_RollingBall": "추가 효과",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_RollingBall": "^<c=@SkillTooltipChange>멸성탄^</c>\n^<c=@SkillTooltipChange>쇠약^</c> 효과에 받는 회복량 ^<c=@SkillTooltipChange>$[ORB_Active_RollingBall_Trait4_HealTakenModifier.tooltip1]%^</c> 감소 효과가 추가됩니다.\n\n^<c=@SkillTooltipChange>치유의 별^</c>\n효과 유지 중 보호막 상태일 때 받는 피해가 ^<c=@SkillTooltipChange>$[ORB_Active_ChasingOrb_Trait4_Buff_ShieldDamageTakenMod.tooltip1]%^</c> 감소합니다.",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_RollingBall": "멸성탄, 치유의 별 신규 효과 추가",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_RollingBall": "멸성탄 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_RollingBall": "멸성탄 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_RollingBall": "멸성탄 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Satellite": "보호 위성 소환",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Satellite": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Satellite": "보호 위성 소환으로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Satellite": "효과 시간 증가",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Satellite": "^<c=@SkillTooltipChange>위성^</c>의 지속 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_Satellite_Trait2_Duration_DynamicStat.tooltip1]초^</c> 증가합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Satellite": "위성 지속 시간 증가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Satellite": "위성 특화3",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Satellite": "위성 특화3",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Satellite": "위성 특화3",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Satellite": "위성 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Satellite": "위성 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Satellite": "위성 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Satellite": "위성 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Satellite": "위성 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Satellite": "위성 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Restoration": "시간 왜곡",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Restoration": "스킬 툴팁 사용",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Restoration": "시간 왜곡 스킬로 변경",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Restoration": "추가 효과",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Restoration": "^<c=@SkillTooltipChange>복원^</c>\n효과 발동 시 ^<c=@SkillTooltipChange>복원^</c> 효과를 가진 대상의 모든 스킬 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_Restoration_Trait2_CooldownReduction.tooltip1]%^</c> 감소합니다.\n\n^<c=@SkillTooltipChange>시간 왜곡^</c>\n지속 시간 동안 우호 대상의 약화 지속 시간 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Trait2_DebuffTakenDuration.tooltip1]%^</c> 감소 효과가 추가됩니다.\n\n^<c=@SkillTooltipChange>왜곡 반향^</c>\n지속 시간 동안 적 대상의 강화 지속 시간 ^<c=@SkillTooltipChange>$[ORB_Active_TimeDelay_Trait1_Trait2_BuffGivenDuration.tooltip1]%^</c> 감소 효과가 추가됩니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Restoration": "스킬 별 신규 효과 추가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Restoration": "왜곡 반향",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Restoration": "스킬 툴팁 사용",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Restoration": "왜곡 반향 스킬로 변경",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Restoration": "복원의 성좌 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Restoration": "복원의 성좌 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Restoration": "복원의 성좌 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Restoration": "복원의 성좌 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Restoration": "복원의 성좌 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Restoration": "복원의 성좌 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_GravityCollapse": "연결선 강화",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_GravityCollapse": "^<c=@SkillTooltipChange>구체^</c>가 붕괴되기 시작할 때 각 연결선에 피격된 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait1_DD.tooltip1]% + $[ORB_Active_GravityCollapse_Trait1_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait1_Stun_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait1_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>기절^</c> 효과를 줍니다. 각 ^<c=@SkillTooltipChange>구체^</c>는 연결될 때 양쪽에서 연결선이 발생됩니다.",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_GravityCollapse": "구체 연결선에 기절 효과 추가",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_GravityCollapse": "연결 효과 강화",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_GravityCollapse": "^<c=@SkillTooltipChange>구체^</c> 2개가 연결된 ^<c=@SkillTooltipChange>초신성 붕괴^</c> 영역의 효과가 강화됩니다. 모든 피해량이 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait2_DD_PowerUp2.tooltip1]%^</c> 증폭되고 폭발 시 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Collide_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과로 적을 공중에 2초 동안 띄웁니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_GravityCollapse": "구체 2개 연결 시 효과 강화",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_GravityCollapse": "스태미나 정체",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_GravityCollapse": "영역 내 적의 스태미나 재생이 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait3_Debuff_StaminaRegenMod.tooltip1]%^</c> 감소합니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_GravityCollapse": "영역 내 적 스태미나 재생 -$[ORB_Active_GravityCollapse_Trait3_Debuff_StaminaRegenMod.tooltip1]%",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_GravityCollapse": "범위 증가",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_GravityCollapse": "스킬 발동 범위가 ^<c=@SkillTooltipChange>$[ORB_Active_GravityCollapse_Trait4_Area_DynamicStat.tooltip1]m^</c> 증가합니다.",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_GravityCollapse": "스킬 발동 범위 $[ORB_Active_GravityCollapse_Trait4_Area_DynamicStat.tooltip1]m 증가",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_GravityCollapse": "초신성 붕괴 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_GravityCollapse": "초신성 붕괴 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_GravityCollapse": "초신성 붕괴 특화5",
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_PartyBarrier": "기절 면역",
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_PartyBarrier": "^<c=@SkillTooltipChange>수호 방벽^</c>이 구체 2개 이상으로 강화되면 영역 내 파티원에게 ^<c=@SkillTooltipChange>기절^</c> 면역 효과를 부여합니다.",
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_PartyBarrier": "구체 2개 이상으로 강화 시 기절 면역",
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_PartyBarrier": "효과 시간 증가",
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_PartyBarrier": "^<c=@SkillTooltipChange>수호 방벽^</c> 유지 시간이 ^<c=@SkillTooltipChange>$[ORB_Active_PartyBarrier_Trait2_Duration_DynamicStat.tooltip1]초^</c> 증가합니다.",
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_PartyBarrier": "수호 방벽 유지 시간 $[ORB_Active_PartyBarrier_Trait2_Duration_DynamicStat.tooltip1]초 증가",
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_PartyBarrier": "최대 생명력 비례",
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_PartyBarrier": "시전자의 최대 생명력의 ^<c=@SkillTooltipChange>$[ORB_Active_PartyBarrier_Trait3_ShieldHpUp_By_MaxHp.tooltip1]%^</c> 만큼 ^<c=@SkillTooltipChange>수호 방벽^</c>의 생명력이 증가합니다.",
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_PartyBarrier": "최대 생명력 비례 수호 방벽 생명력 증가",
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_PartyBarrier": "수호 방벽 특화4",
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_PartyBarrier": "수호 방벽 특화4",
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_PartyBarrier": "수호 방벽 특화4",
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_PartyBarrier": "수호 방벽 특화5",
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_PartyBarrier": "수호 방벽 특화5",
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_PartyBarrier": "수호 방벽 특화5",
+        "TEXT_SKILL_Name_WM_ORB_STAT_ShieldMod": "왜곡 장막 시간 증가",
+        "TEXT_SKILL_DESC_WM_ORB_STAT_ShieldMod": "^<c=@SkillTooltipChange>왜곡 장막^</c>의 시간이 $[ORB_WM_STAT_Shield_Duration_DynamicStat.tooltip1]초 늘어납니다.",
+        "TEXT_SKILL_Name_WM_ORB_Normal_ATK": "공진 강타",
+        "TEXT_SKILL_DESC_WM_ORB_Normal_ATK": "^<c=@SkillTooltipChange>공진 균열^</c>을 활성화한 경우 ^<c=@SkillTooltipChange>쇠약: 균열^</c>이 갈라지는 조건이 치명타에서 강타로 변경되고 피해량이 ^<c=@SkillTooltipChange>$[ORB_WM_ExpandRift_DD.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_Name_WM_ORB_Normal_SUB": "공조 균열",
+        "TEXT_SKILL_DESC_WM_ORB_Normal_SUB": "^<c=@SkillTooltipChange>공진 균열^</c>을 활성화한 경우 ^<c=@SkillTooltipChange>쇠약: 균열^</c>이 파티원의 공격으로도 갈라지면서 피해를 입힙니다.",
+        "TEXT_SKILL_Name_WM_ORB_Normal_DEF": "별무리의 명멸",
+        "TEXT_SKILL_DESC_WM_ORB_Normal_DEF": "^<c=@SkillTooltipChange>별무리의 공조^</c>를 활성화한 경우 효과 지속 시간이 ^<c=@SkillTooltipChange>$[ORB_WM_SoulLink_Duration_DynamicStat.tooltip1]초^</c>로 감소하는 대신, 보호막 상태에서 받는 피해가 ^<c=@SkillTooltipChange>$[ORB_WM_SoulLink_ShieldDamageTaken_DynamicStat.tooltip1]%^</c> 감소합니다.",
+        "TEXT_SKILL_Name_WM_ORB_Normal_TAC": "은하의 가속",
+        "TEXT_SKILL_DESC_WM_ORB_Normal_TAC": "^<c=@SkillTooltipChange>은하의 맥동^</c>을 활성화한 경우 최대 중첩 도달 시 ^<c=@SkillTooltipChange>$[ORB_Passive_CastingMastery_Buff_Duration.tooltip1]초^</c> 동안 공격 속도가 ^<c=@SkillTooltipChange>$[ORB_WM_CastingMastery_FullStack_Buff.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_Name_WM_ORB_HIGH_ATK": "중첩 메아리",
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_ATK": "^<c=@SkillTooltipChange>별의 메아리^</c>를 활성화한 경우 ^<c=@SkillTooltipChange>별의 메아리^</c> 효과 중 발사되는 추가 발사체 개수가 6개에서 9개로 늘어납니다.",
+        "TEXT_SKILL_Name_WM_ORB_HIGH_SUB": "우주의 순환",
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_SUB": "^<c=@SkillTooltipChange>별의 순환^</c>을 활성화한 경우 마나 회복량이 최대 마나의 ^<c=@SkillTooltipChange>$[ORB_WM_Circulation_AddCost_FromCostMax.tooltip1]%^</c> 만큼 증가합니다.",
+        "TEXT_SKILL_Name_WM_ORB_HIGH_DEF": "천체 방어술",
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_DEF": "^<c=@SkillTooltipChange>천체 관리자^</c>를 활성화한 경우 천체 관리자 성장 단계에 비례하여 치명타 증가가 보호막 생명력 ^<c=@SkillTooltipChange>$[ORB_WM_OrbControl_ShieldHpUp_tooltip.tooltip1]%^</c> 증가로 변경됩니다.",
+        "TEXT_SKILL_Name_WM_ORB_HIGH_TAC": "영속의 신체",
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_TAC": "^<c=@SkillTooltipChange>영원의 장막^</c>을 활성화한 경우 영원의 장막 성장 단계에 비례하여 보호막 생명력 증가가 받는 스킬 회복량 ^<c=@SkillTooltipChange>$[ORB_WM_ShieldUp_SkillHealTakenMod_tooltip.tooltip1]%^</c> 증가, 받는 보호막 생명력 ^<c=@SkillTooltipChange>$[ORB_WM_ShieldUp_ShieldTakenModUp_tooltip.tooltip1]%^</c> 증가로 변경됩니다. 최대 생명력 50,000까지 ^<c=@SkillTooltipChange>1000^</c> 당 ^<c=@SkillTooltipChange>$[ORB_WM_ShieldUp_ShieldTakenModUp_By_MaxHp.tooltip1]%^</c> 만큼 받는 보호막 생명력이 추가로 증가합니다.",
+        "TEXT_SKILL_Name_WM_ORB_RARE_ATK": "흐름 전환",
+        "TEXT_SKILL_DESC_WM_ORB_RARE_ATK": "^<c=@SkillTooltipChange>구체 효과^</c>의 피해가 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_ATK_AoeOrb_Damage_DynamicStat.tooltip1]%^</c> 증폭됩니다. ^<c=@SkillTooltipChange>왜곡 장막^</c>의 보호막 생명력이 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_ATK_Shield_ShieldHp_DynamicStat.tooltip1]%^</c>, ^<c=@SkillTooltipChange>수호 방벽^</c>의 보호막 생명력이 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_ATK_PartyBarrier_ShieldHp_DynamicStat.tooltip1]%^</c> 감소합니다.",
+        "TEXT_SKILL_Name_WM_ORB_RARE_SUB": "고요한 의지",
+        "TEXT_SKILL_DESC_WM_ORB_RARE_SUB": "마나가 33% 이하일 때 마나 소모 효율이 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_SUB_CostConsumptionMod.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_Name_WM_ORB_RARE_DEF": "시공 차단",
+        "TEXT_SKILL_DESC_WM_ORB_RARE_DEF": "^<c=@SkillTooltipChange>잔영^</c> 스킬이 ^<c=@SkillTooltipChange>구르기^</c> 스킬과 동일한 방어 효과를 가집니다.",
+        "TEXT_SKILL_Name_WM_ORB_RARE_TAC": "공간 쇄도",
+        "TEXT_SKILL_DESC_WM_ORB_RARE_TAC": "^<c=@SkillTooltipChange>내 위치를 이동^</c>하는 스킬 사용 시, ^<c=@SkillTooltipChange>통찰^</c>이 80 이상인 경우 3초 동안 ^<c=@SkillTooltipChange>충돌^</c>, ^<c=@SkillTooltipChange>쇠약^</c> 적중이 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_TAC_StateAccuracy.tooltip1]^</c> 증가합니다.\n\n^<c=@SkillTooltipChange>내 위치를 이동^</c>하는 스킬 사용 시, ^<c=@SkillTooltipChange>불굴^</c>이 80 이상인 경우 3초 동안 ^<c=@SkillTooltipChange>충돌^</c>, ^<c=@SkillTooltipChange>쇠약^</c> 내성이 ^<c=@SkillTooltipChange>$[ORB_WM_RARE_TAC_StateTolerance.tooltip1]^</c> 증가합니다.",
+        "TEXT_ABNORMAL_DESC_WM_ORB_RARE_TAC": "충돌, 쇠약 적중 +$[ORB_WM_RARE_TAC_StateAccuracy.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WM_ORB_RARE_TAC_2": "충돌, 쇠약 내성 +$[ORB_WM_RARE_TAC_StateTolerance.tooltip1]",
+        "TEXT_SKILL_Name_WM_ORB_HERO_ATK": "소멸의 빛",
+        "TEXT_SKILL_DESC_WM_ORB_HERO_ATK": "^<c=@SkillTooltipChange>구체^</c>를 소모하면 ^<c=@SkillTooltipChange>$[ORB_WM_HERO_ATK_Duration.tooltip1]초^</c> 안에 사용하는 다음 사용 스킬의 치명타 피해가 ^<c=@SkillTooltipChange>$[ORB_WM_HERO_ATK_CriticalDamageDealtMod.tooltip1]%^</c> 증가합니다. 최대 3회까지 중첩됩니다.",
+        "TEXT_ABNORMAL_DESC_WM_ORB_HERO_ATK": "다음 사용 스킬 치명타 피해 +$[ORB_WM_HERO_ATK_CriticalDamageDealtMod.tooltip1]% 증가",
+        "TEXT_SKILL_Name_WM_ORB_HERO_SUB": "통찰자",
+        "TEXT_SKILL_DESC_WM_ORB_HERO_SUB": "^<c=@SkillTooltipChange>지혜^</c>, ^<c=@SkillTooltipChange>통찰^</c>이 모두 70 이상인 경우 ^<c=@SkillTooltipChange>위성^</c> 효과에 강타 피해 증가 ^<c=@SkillTooltipChange>$[ORB_WM_HERO_SUB_DoubleDamageDealtMod_DynamicStat.tooltip1]%^</c> 증가 효과가 추가됩니다.",
+        "TEXT_SKILL_Name_WM_ORB_HERO_DEF": "무한의 숨결",
+        "TEXT_SKILL_DESC_WM_ORB_HERO_DEF": "^<c=@SkillTooltipChange>보호막^</c> 효과 적용 시 대상의 생명력을 기본 피해의 ^<c=@SkillTooltipChange>$[ORB_WM_HERO_DEF_Heal.tooltip1]%^</c> + ^<c=@SkillTooltipChange>$[ORB_WM_HERO_DEF_Heal.tooltip2]^</c> 만큼 회복합니다. 나 자신에게 ^<c=@SkillTooltipChange>보호막^</c>을 사용하면 생명력을 한 번 더 회복합니다.",
+        "TEXT_SKILL_Name_WM_ORB_HERO_TAC": "암흑침식",
+        "TEXT_SKILL_DESC_WM_ORB_HERO_TAC": "^<c=@SkillTooltipChange>마력구^</c> 스킬로 ^<c=@SkillTooltipChange>충돌^</c>, ^<c=@SkillTooltipChange>기절^</c> 효과 적용 시 대상에게 걸려있는 모든 ^<c=@SkillTooltipChange>플레이어 버프^</c>의 지속 시간이 ^<c=@SkillTooltipChange>$[ORB_WM_HERO_TAC_Buff_AdjustDuration_Minus.tooltip1]초^</c> 만큼 감소합니다.",
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T1_ORB_01": "탈루스의 섬광막",
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T1_ORB_01": "왜곡 장막 사용 시 대상 반경 5m 내의 왜곡 장막 효과가 없는 가장 가까운 아군에게 $[ORB_Active_Shield_ShieldHp_FieldBoss_T1.tooltip1]% 효율의 스킬 효과와 동일한 왜곡 장막 적용",
+        "TEXT_SKILL_NAME_WP_Item_Boss_T1_ORB_01": "칠흑의 심판",
+        "TEXT_SKILL_DESC_WP_Item_Boss_T1_ORB_01": "마력구로 적 처치 시 $[WP_Item_Boss_T1_ORB_01_Duration.tooltip1]초 동안 기본 피해 $[WP_Item_Boss_T1_ORB_01_AttackPower.tooltip1] 증가",
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T1_ORB_01": "기본 피해 +$[WP_Item_Boss_T1_ORB_01_AttackPower.tooltip1]",
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T1_ORB_01": "테벤트의 잠식",
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T1_ORB_01": "멸성탄에 처음 피격된 적 및 초신성 붕괴 영역 생성 시 6m 내 가장 가까운 적에게 $[WP_Item_ArchBoss_T1_ORB_01_Aura_Duration.tooltip1]초 동안 잠식 오라 적용. 오라 반경 내 3m 내 적에게 0.5초마다 기본 피해의 $[WP_Item_ArchBoss_T1_ORB_01_DD.tooltip1]% 만큼 피해를 주고 몬스터에게는 피해가 $[WP_Item_ArchBoss_T1_ORB_01_DD_NPC.tooltip1]% 증폭되며 $[WP_Item_ArchBoss_T1_ORB_01_Rate.tooltip1]% 확률로 중첩 당 약화 지속 시간이 $[WP_Item_ArchBoss_T1_ORB_01_DebuffTakenDuration.tooltip1]% 증가하는 쇠약 효과 적용 (최대 5중첩)",
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_1": "범위 내에 0.5초 마다 피해를 주고 $[WP_Item_ArchBoss_T1_ORB_01_Rate.tooltip1]% 확률로 중첩 당 약화 지속 시간이 $[WP_Item_ArchBoss_T1_ORB_01_DebuffTakenDuration.tooltip1]% 증가하는 쇠약 효과 적용 (최대 5중첩)",
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_2": "약화 지속 시간 +$[WP_Item_ArchBoss_T1_ORB_01_DebuffTakenDuration.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_01": "마법적 조화",
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_01": "구체 효과로 공격 시 별빛 쇄도의 남은 재사용 시간 $[WP_Item_Boss_T2_ORB_01_CooldownReduction.tooltip1]% 감소. 1초에 최대 5회 발동",
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_02": "성운의 보호",
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_02": "시공 도약 효과 종료 후 $[WP_Item_Boss_T2_ORB_02_DamageTakenMod_1_Duration.tooltip1]초 동안 받는 피해 $[WP_Item_Boss_T2_ORB_02_DamageTakenMod_1.tooltip1]% 감소\n공간 전이 이동 완료 후 $[WP_Item_Boss_T2_ORB_02_DamageTakenMod_2_Duration.tooltip1]초 동안 받는 피해 $[WP_Item_Boss_T2_ORB_02_DamageTakenMod_2.tooltip1]% 감소",
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T2_ORB_02_1": "받는 피해 -$[WP_Item_Boss_T2_ORB_02_DamageTakenMod_1.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T2_ORB_02_2": "받는 피해 -$[WP_Item_Boss_T2_ORB_02_DamageTakenMod_2.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_03": "거짓된 시간",
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_03": "구체 효과 발동 시 반경 30m 내 구체 지속 시간 $[WP_Item_Boss_T2_ORB_03_AdjustDuration.tooltip1]초 연장",
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T2_ORB_01": "야수 형제의 뇌격",
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T2_ORB_01": "구체 소환 시 반경 6m 내 무작위 적 위치에 2초 후 반경 3m에 기본 피해의 $[WP_Item_FieldBoss_T2_ORB_01_DD.tooltip1]% 만큼 피해를 주는 뇌격 영역 생성",
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T2_ORB_01": "자이언트 브룩의 숲울림",
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T2_ORB_01": "수호 방벽 생명력 $[WP_Item_ArchBoss_T2_ORB_01_PartyBarrier_ShieldHp_DynamicStat.tooltip1]% 증폭. 수호 방벽 사용 시 $[WP_Item_ArchBoss_T2_ORB_01_Knockback_Rate.tooltip1]% 확률로 영역 내 적에게 충돌: 밀어냄 효과를 적용해 영역 밖으로 밀어냄. 구체 2개 이상으로 강화되면 영역 내 파티원에게 충돌 면역 효과 부여",
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T1_ORB_01_Upgrade": "분노한 테벤트의 잠식",
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade": "멸성탄에 처음 피격된 적 및 초신성 붕괴 영역 생성 시 6m 내 가장 가까운 적에게 $[WP_Item_ArchBoss_T1_ORB_01_Aura_Duration.tooltip1]초 동안 잠식 오라 적용. 오라 반경 내 3m 내 적에게 0.5초마다 기본 피해의 $[WP_Item_ArchBoss_T1_ORB_01_Upgrade_DD.tooltip1]% 만큼 피해를 주고 몬스터에게는 피해가 $[WP_Item_ArchBoss_T1_ORB_01_Upgrade_DD_NPC.tooltip1]% 증폭되며 $[WP_Item_ArchBoss_T1_ORB_01_Rate.tooltip1]% 확률로 중첩 당 약화 지속 시간이 $[WP_Item_ArchBoss_T1_ORB_01_Upgrade_DebuffTakenDuration.tooltip1]% 증가하는 쇠약 효과 적용 (최대 5중첩)",
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade_1": "범위 내에 0.5초 마다 피해를 주고 $[WP_Item_ArchBoss_T1_ORB_01_Rate.tooltip1]% 확률로 중첩 당 약화 지속 시간이 $[WP_Item_ArchBoss_T1_ORB_01_Upgrade_DebuffTakenDuration.tooltip1]% 증가하는 쇠약 효과 적용 (최대 5중첩)",
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade_2": "약화 지속 시간 +$[WP_Item_ArchBoss_T1_ORB_01_Upgrade_DebuffTakenDuration.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T3_ORB_01": "탈루스의 초월막",
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T3_ORB_01": "왜곡 장막 사용 시 대상 반경 5m 내의 왜곡 장막 효과가 없는 가장 가까운 아군에게 스킬 효과와 동일한 왜곡 장막 적용",
+        "TEXT_SKILL_NAME_WP_Item_Boss_T3_ORB_01": "고대마수의 지휘",
+        "TEXT_SKILL_DESC_WP_Item_Boss_T3_ORB_01": "별자리 소환 사용 시 6초 내에 미리내 스킬 1회 사용 가능",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Satellite_trait1": "시전자의 왜곡 장막 스킬을 따라서 사용",
+        "TEXT_SKILL_Name_WP_ORB_Active_Satellite_trait1": "보호 위성 소환",
+        "TEXT_SKILL_NAME_abn_WP_Item_Gear_ORB_03_CD": "쇠약: 공허",
+        "TEXT_SKILL_DESC_abn_WP_Item_Gear_ORB_03_CD": "지속 시간 동안 피해를 입습니다.",
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbExplosion_Gear": "공격 거리 내 모든 ^<c=@SkillTooltipChange>구체^</c>가 1초 동안 붕괴된 후 소멸합니다.\r\n\r\n^<c=@SkillTooltipChange>구체 효과^</c>\r\n소멸된 ^<c=@SkillTooltipChange>구체^</c> 위치에는 3초 동안 유지되는 반경 5m의 영역이 생성됩니다. 영역 내 모든 적에게 0.5초마다 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_01_DD.tooltip1]% + $[WP_Item_Gear_ORB_01_DD.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n몬스터에게는 피해가 $[WP_Item_Gear_ORB_01_DD_to_NPC.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_NAME_WP_ORB_Active_OrbExplosion_Gear": "공간 균열",
+        "TEXT_SKILL_NAME_WP_ORB_Active_Laser_Gear": "별빛 광선",
+        "TEXT_SKILL_DESC_abn_WP_Item_Gear_ORB_Laser": "지속 시간 동안 피해를 입습니다.",
+        "TEXT_SKILL_NAME_abn_WP_Item_Gear_ORB_Laser": "별빛 광선",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser_Gear": "대상과 자신을 6초 동안 연결하여 사이에 있는 모든 적대 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_10_DD.tooltip1]% + $[WP_Item_Gear_ORB_10_DD.tooltip2]^</c> 만큼 0.5초마다 피해를 줍니다.\r\n\r\n몬스터에게는 피해가 $[WP_Item_Gear_ORB_10_DD_to_NPC.tooltip1]% 증폭됩니다.",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration_Gear": "공명",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration_Gear": "기본 피해 +$[WP_Item_Gear_ORB_05_CD_DamageUp.tooltip1]%",
+        "TEXT_SKILL_Name_WP_ORB_Active_Restoration_Gear": "성운의 공명",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n우호 대상에게 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_05_CD_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>공명^</c> 효과 5중첩을 부여합니다. 1중첩 당 기본 피해가 $[WP_Item_Gear_ORB_05_CD_DamageUp.tooltip1]% 증가하고, 피해를 입을 때마다 1중첩씩 소모됩니다. 중첩이 모두 소모되어 효과가 종료될 경우 $[WP_Item_Gear_ORB_05_CD_Duration_Debuff.tooltip1]초 동안 기본 피해가 $[WP_Item_Gear_ORB_05_CD_DamageDown.tooltip1]% 감소됩니다.",
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration_Gear_Debuff": "기본 피해 -$[WP_Item_Gear_ORB_05_CD_DamageDown.tooltip1]%",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration_Gear_Debuff": "성운의 공명",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbExplosion_Gear": "$[WP_Item_Gear_ORB_01_DD.tooltip1]% + $[WP_Item_Gear_ORB_01_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Laser_Gear": "$[WP_Item_Gear_ORB_10_DD.tooltip1]% + $[WP_Item_Gear_ORB_10_DD.tooltip2]",
+        "TEXT_SKILL_Name_WP_ORB_Active_DispelOrb": "정화의 별",
+        "TEXT_SKILL_DESC_WP_ORB_Active_DispelOrb": "^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_08_Duration.tooltip1]초^</c> 동안 지정한 파티원을 따라다니는 ^<c=@SkillTooltipChange>구체: 정화의 별^</c>을 소환합니다. ^<c=@SkillTooltipChange>정화의 별^</c>은 3초마다 반경 4m 내 모든 파티원의 상태 이상 1개 해제 효과를 줍니다. 상태 이상은 행동 불가, 이동 불가, 쇠약, 회복 효과 감소 순으로 해제됩니다. ^<c=@SkillTooltipChange>정화의 별^</c>이 유지되는 동안 현재 마나를 초당 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Cost.tooltip1]%^</c>씩 소모합니다. 동시에 하나의 ^<c=@SkillTooltipChange>정화의 별^</c>만 유지할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>정화의 별^</c>은 ^<c=@SkillTooltipChange>공간 전이^</c>, ^<c=@SkillTooltipChange>초신성 붕괴^</c>의 ^<c=@SkillTooltipChange>구체 효과^</c>만 받을 수 있습니다.",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Trait1": "기절 면역",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_ArchBoss": "충돌 면역",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Trait1_ArchBoss": "충돌, 기절 면역",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_OrbShoot_Trait3": "막기 확률 -$[ORB_Active_OrbShootPos_Trait3_ShieldBlockDown.tooltip1]%",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_OrbShoot_Trait3": "막기 확률 감소",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_Laser": "$[ORB_Active_Laser_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_OrbExplosion": "$[ORB_Active_OrbExplosion_DD_to_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbShoot": "$[ORB_Active_OrbShoot_DD_to_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbShootPos": "$[ORB_Active_OrbShootPos_DD_to_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_OrbitSlash": "$[ORB_Active_OrbitSlash_DD_to_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_Satellite": "$[ORB_Active_Laser_DD_Satellite_NPC.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ORB_Active_Shield_Flag": "지속 시간 동안 보호 위성 소환 스킬의 왜곡 장막 효과를 받을 수 없습니다.",
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Satellite_Trait1": "보호 위성",
+        "TEXT_SKILL_Name_WP_ORB_Passive_HpUp": "별무리의 요람",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_HpUp": "중첩 당 스킬 회복량 +$[ORB_Passive_HpUp_HealModifier.tooltip1]%\r\n최대 5중첩",
+        "TEXT_SKILL_DESC_WP_ORB_Passive_HpUp": "사용 스킬로 ^<c=@SkillTooltipChange>구체 효과^</c>를 발동시킬 때마다 ^<c=@SkillTooltipChange>$[ORB_Passive_HpUp_Duration.tooltip1]초^</c> 동안 스킬 회복량이 ^<c=@SkillTooltipChange>$[ORB_Passive_HpUp_HealModifier.tooltip1]%^</c> 증가합니다. 최대 5회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_HpUp": "$[ORB_Passive_HpUp_HealModifier.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ORB_Active_OrbExplosion_Nix_FieldBoss_ORB_01_BringOn": "당겨집니다.",
+        "TEXT_ABNORMAL_NAME_abn_WP_ORB_Active_OrbExplosion_Nix_FieldBoss_ORB_01_BringOn": "당겨짐",
+        "TEXT_ABNORMAL_NAME_WP_ORB_Active_DispelOrb_Gear_DamageUp": "정화의 별",
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_DispelOrb_Gear_DamageUp": "모든 종족 피해 증폭 +$[WP_Item_Gear_ORB_18_DamageUp.tooltip1]",
+        "WP_Item_Boss_T2_ORB_04_UIName": "성왕의 심판",
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall_Nix_Arch": "지정한 대상에게",
+        "TEXT_SKILL_NAME_WP_ORB_Active_RollingBall_Nix_Arch": "별빛 멸성탄",
+        "TEXT_SKILL_DESC_WP_ORB_Active_DispelOrb_Buff1": "^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_08_Duration.tooltip1]초^</c> 동안 지정한 파티원을 따라다니는 ^<c=@SkillTooltipChange>구체: 정화의 별^</c>을 소환합니다. ^<c=@SkillTooltipChange>정화의 별^</c>은 3초마다 반경 4m 내 파티원의 상태 이상 1개 해제 효과를 줍니다. 상태 이상은 행동 불가, 이동 불가, 쇠약, 회복 효과 감소 순으로 해제되고 상태 이상 해제 성공 시 생명력이 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_09_Heal.tooltip1]% + $[WP_Item_Gear_ORB_09_Heal.tooltip2]^</c> 만큼 회복됩니다. ^<c=@SkillTooltipChange>정화의 별^</c>이 유지되는 동안 현재 마나를 초당 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Cost.tooltip1]%^</c>씩 소모합니다. 동시에 하나의 ^<c=@SkillTooltipChange>정화의 별^</c>만 유지할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>정화의 별^</c>은 ^<c=@SkillTooltipChange>공간 전이^</c>, ^<c=@SkillTooltipChange>초신성 붕괴^</c>의 ^<c=@SkillTooltipChange>구체 효과^</c>만 받을 수 있습니다.",
+        "TEXT_SKILL_DESC_WP_ORB_Active_DispelOrb_Buff2": "^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_08_Duration.tooltip1]초^</c> 동안 지정한 파티원을 따라다니는 ^<c=@SkillTooltipChange>구체: 정화의 별^</c>을 소환합니다. ^<c=@SkillTooltipChange>정화의 별^</c>은 3초마다 반경 4m 내 파티원의 모든 종족 피해가 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_18_DamageUp.tooltip1]^</c> 증가하고 상태 이상 1개 해제 효과를 줍니다. 상태 이상은 행동 불가, 이동 불가, 쇠약, 회복 효과 감소 순으로 해제됩니다. ^<c=@SkillTooltipChange>정화의 별^</c>이 유지되는 동안 현재 마나를 초당 ^<c=@SkillTooltipChange>$[ORB_AoeOrb_Cost.tooltip1]%^</c>씩 소모합니다. 동시에 하나의 ^<c=@SkillTooltipChange>정화의 별^</c>만 유지할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>정화의 별^</c>은 ^<c=@SkillTooltipChange>공간 전이^</c>, ^<c=@SkillTooltipChange>초신성 붕괴^</c>의 ^<c=@SkillTooltipChange>구체 효과^</c>만 받을 수 있습니다.",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear_Buff1": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n우호 대상에게 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_05_CD_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>공명^</c> 효과 5중첩을 부여합니다. 1중첩 당 기본 피해가 $[WP_Item_Gear_ORB_05_CD_DamageUp.tooltip1]% 증가하고, 피해를 입을 때마다 1중첩씩 소모됩니다. 방어 기술로 ^<c=@SkillTooltipChange>격노, 진노^</c> 공격을 방어하면 중첩을 소모하지 않습니다. 중첩이 모두 소모되어 효과가 종료될 경우 $[WP_Item_Gear_ORB_05_CD_Duration_Debuff.tooltip1]초 동안 기본 피해가 $[WP_Item_Gear_ORB_05_CD_DamageDown.tooltip1]% 감소됩니다.",
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear_Buff2": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n우호 대상에게 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ORB_05_CD_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>공명^</c> 효과 5중첩을 부여합니다. 1중첩 당 기본 피해가 $[WP_Item_Gear_ORB_05_CD_DamageUp.tooltip1]% 증가하고, 피해를 입을 때마다 1중첩씩 소모됩니다.",
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T2_Upgrade_ORB_01": "분노한 야수 형제의 뇌격",
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T2_Upgrade_ORB_01": "구체 소환 시 반경 6m 내 무작위 적 위치에 2초 후 반경 3m에 기본 피해의 $[WP_Item_Boss_T2_Upgrade_ORB_01_DD.tooltip1]% 만큼 피해를 주는 뇌격 영역 생성"
+      },
+      "KeysToMetaData": {
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_ExpandRift": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_Circulation": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_Circulation": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Laser_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_Circulation": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_ShieldUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_ShieldUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_ShieldUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_CastingMastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_CastingMastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_CastingMastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_CastingMastery_WM": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_CastingMastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_SoulLink": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_SoulLink": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SoulLink": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_SoulLink": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_ExpandRift": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_ExpandRift": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_ChasingOrb": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_NAME_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_RANK_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_1_TRAIT_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_NAME_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_RANK_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_2_TRAIT_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_NAME_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_RANK_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_3_TRAIT_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_NAME_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_RANK_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_4_TRAIT_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_NAME_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_RANK_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_5_TRAIT_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_STAT_ShieldMod": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_STAT_ShieldMod": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HIGH_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HIGH_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HIGH_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HIGH_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HIGH_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_RARE_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_RARE_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_RARE_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_OrbControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_RARE_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_RARE_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_RARE_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_RARE_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_RARE_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_ORB_RARE_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_ORB_RARE_TAC_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HERO_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HERO_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WM_ORB_HERO_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HERO_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HERO_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HERO_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HERO_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WM_ORB_HERO_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_ORB_HERO_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Boss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_Boss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T1_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T2_ORB_02_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_Boss_T2_ORB_02_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Boss_T2_ORB_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_Boss_T2_ORB_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T2_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_ArchBoss_T1_ORB_01_Upgrade": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_Item_ArchBoss_T1_ORB_01_Upgrade_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T3_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T3_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_Boss_T3_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_Boss_T3_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Satellite_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Satellite_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_abn_WP_Item_Gear_ORB_03_CD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_abn_WP_Item_Gear_ORB_03_CD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbExplosion_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_ORB_Active_OrbExplosion_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_ORB_Active_Laser_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_abn_WP_Item_Gear_ORB_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_abn_WP_Item_Gear_ORB_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Restoration_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration_Gear_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration_Gear_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbExplosion_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Laser_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_DispelOrb": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_ArchBoss": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Trait1_ArchBoss": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_OrbShoot_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_OrbShoot_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbShootPos": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ORB_Active_Shield_Flag": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Satellite_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_HpUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_HpUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_HpUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_HpUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ORB_Active_OrbExplosion_Nix_FieldBoss_ORB_01_BringOn": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_abn_WP_ORB_Active_OrbExplosion_Nix_FieldBoss_ORB_01_BringOn": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_ORB_Active_DispelOrb_Gear_DamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_DispelOrb_Gear_DamageUp": {
+          "MetaInfo": ""
+        },
+        "WP_Item_Boss_T2_ORB_04_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall_Nix_Arch": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_ORB_Active_RollingBall_Nix_Arch": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_DispelOrb_Buff1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_DispelOrb_Buff2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear_Buff1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Restoration_Gear_Buff2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_Item_FieldBoss_T2_Upgrade_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_Item_FieldBoss_T2_Upgrade_ORB_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_TimeDelay": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_OrbControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_ExpandRift": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Passive_OrbControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_OrbControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_OrbControl_WM": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_OrbControl": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Passive_SubProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SubProjectile_FullStack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Passive_SubProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Passive_SubProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Passive_SubProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing_Trait1_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Passive_SubProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier_Disable": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_PartyBarrier": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_TimeDelay_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_TimeDelay_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_TimeDelay_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_TimeDelay": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_TimeDelay": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_TimeDelay": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_GravityCollapse_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_GravityCollapse": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_ChasingOrb": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_ChasingOrb": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_ChasingOrb": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Restoration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_SatelliteCopy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_SatelliteCopy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Satellite_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Desc_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_Name_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Satellite": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_RollingBall_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_RollingBall_Trait4": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_RollingBall": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_ShieldSelf_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_ShieldSelf_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_ShieldSelf": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait1_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_ShieldSelf": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_ShieldSelf": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbShootPos": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbShootPos": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbShootPos": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbShoot": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Phasing_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Phasing_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Phasing_Trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_Active_Phasing_Trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Phasing": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbitSlashHeal": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbitSlashHeal": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbitSlashHeal": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbitSlashHeal": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbitSlash": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_OrbExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser_Trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Active_Laser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_Active_OrbSummon": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Context_Decoy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Context_Decoy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_Context_Comet": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_Context_Comet": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_DefenseActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ORB_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Name_WP_ORB_BasicAttack": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

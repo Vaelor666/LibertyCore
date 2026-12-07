@@ -1,0 +1,3261 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringCostume",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringCostume",
+    "StringTable": {
+      "TableNamespace": "TLCostume",
+      "KeysToEntries": {
+        "c_0103_bd_Description": "지상에 남겨진 사도의 날개. 태초의 아름다운 모습을 간직하고 있지만 하늘을 날아오를 수는 없다.",
+        "c_0104_b_UIName": "클래식 서번트 드레스",
+        "c_0104_b_Description": "클래식한 디자인으로 대저택 고용인의 품위를 보여주는 의상. 남녀 고용인 모두에게 오랜 세월 꾸준히 사랑받고 있다.",
+        "c_0104_h_UIName": "클래식 서번트 헤드드레스",
+        "c_0104_h_Description": "단정하고 세심한 마감이 돋보이는 머리 장식. 대저택 고용인의 옷차림을 마무리 하는 필수 요소라고 한다.",
+        "c_0105_b_UIName": "다크 엘프 승전 예복",
+        "c_0105_b_Description": "금사와 깃털로 장식한 화려한 의상. 먼 옛날 모습을 감춘 다크 엘프들이 승전을 기원하며 입었던 예복이라고 전해진다.",
+        "c_0105_h_UIName": "다크 엘프 승전 가면",
+        "c_0105_h_Description": "칠흑빛 금속으로 만들어진 가면. 다크 엘프의 이름에 걸맞은 차갑고 예리한 인상을 준다.",
+        "c_0106_b_UIName": "섀도우 나이트",
+        "c_0106_b_Description": "그림자를 따라 움직이는 어둠의 기사. 순간의 폭발력으로 적을 휩쓸고, 뜨거운 피와 붉은 잔광만을 남긴다.",
+        "c_0106_h_UIName": "섀도우 바이저",
+        "c_0106_h_Description": "어둠 속에 은신하여 완벽한 일격을 선사하는 섀도우 나이트의 투구",
+        "c_0107_b_UIName": "푸른 번영의 법복",
+        "c_0107_b_Description": "천신의 신임을 받아 세상의 번영을 두루 살핀다는 최고 사제의 법복",
+        "c_0107_h_UIName": "푸른 번영의 후광",
+        "c_0107_h_Description": "세상의 번영을 관장하는 최고 사제에게 나타나는 후광. 두터운 신앙과 천신의 깊은 신임을 증명한다고 한다.",
+        "wc_0056_Description": "닉스의 깊은 계곡에서 공수한 신비한 얼음을 섬세한 백금 세공으로 장식한 무기",
+        "wc_0053_Description": "별빛으로 고고하게 빛나는 자이언트 브룩의 무기. 거대 미트란을 통제하는 끝없는 지배욕과 별의 힘으로, 생명이 있는 모든 것을 정복하려 한다",
+        "c_0108_b_UIName": "설원의 해결사",
+        "c_0108_b_Description": "닉스의 평화를 책임지는 설원의 해결사. 어떤 악당도 그들 앞에서는 함부로 남을 괴롭힐 수 없다. 고풍스러운 말투 때문에 설원의 귀족이라고도 불리운다.",
+        "c_0108_h_UIName": "설원의 낭만",
+        "c_0108_h_Description": "두텁고 폭신한 원단으로 만들어 혹한에도 끄떡없는 모자. 우아한 곡선을 멋들어지게 살려, 눈 내리는 설원의 낭만적인 감성을 담아냈다.",
+        "c_0109_b_UIName": "닉스 설원 기사단",
+        "c_0109_b_Description": "혹한 속에서 더 거침없는 실력을 발휘하는 설원 기사단의 갑주. 두터운 망토는 닉스의 마수에게 거둔 전리품이라고 한다.",
+        "c_0109_h_UIName": "닉스 설원 기사단 투구",
+        "c_0109_h_Description": "닉스 설원 기사단의 상징적인 투구. 사납게 휘날리는 눈보라 속에서도 위풍당당한 기백을 엿볼 수 있다.",
+        "wc_0040_Description": "동방 대륙의 패권을 다투는 정벌 전쟁에서 도깨비 왕과 생사를 함께 한 상서로운 무기",
+        "wc_0040_Sword2h_UIName": "금장 도깨비 철퇴 대검",
+        "wc_0040_Sword_UIName": "금장 도깨비 칠지도 장검",
+        "wc_0040_Staff_UIName": "금장 도깨비 지팡이",
+        "wc_0040_Dagger_UIName": "금장 도깨비 단검",
+        "wc_0040_Crossbow_UIName": "금장 도깨비 석궁",
+        "wc_0040_Bow_UIName": "금장 도깨비 장궁",
+        "wc_0040_Wand_UIName": "금장 도깨비 부채 마법봉",
+        "wc_0040_Spear_UIName": "금장 도깨비 붓 창",
+        "wc_0040_Orb_UIName": "금장 도깨비 등불 마력구",
+        "wc_0041_Sword2h_UIName": "종말의 집행 대검",
+        "wc_0041_Sword2h_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Sword_UIName": "종말의 집행 장검",
+        "wc_0041_Sword_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Staff_UIName": "종말의 집행 지팡이",
+        "wc_0041_Staff_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Dagger_UIName": "종말의 집행 단검",
+        "wc_0041_Dagger_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Crossbow_UIName": "종말의 집행 석궁",
+        "wc_0041_Crossbow_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Bow_UIName": "종말의 집행 장궁",
+        "wc_0041_Bow_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Wand_UIName": "종말의 집행 마법봉",
+        "wc_0041_Wand_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Spear_UIName": "종말의 집행 창",
+        "wc_0041_Spear_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0041_Orb_UIName": "종말의 집행 마력구",
+        "wc_0041_Orb_Description": "종말이 선고되는 순간, 절대적인 힘을 부여 받아 집행자의 뜻을 실현하는 강력한 무기",
+        "wc_0042_Sword2h_UIName": "스타더스트 대검",
+        "wc_0042_Sword2h_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Sword_UIName": "스타더스트 장검",
+        "wc_0042_Sword_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Staff_UIName": "스타더스트 지팡이",
+        "wc_0042_Staff_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Dagger_UIName": "스타더스트 단검",
+        "wc_0042_Dagger_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Crossbow_UIName": "스타더스트 석궁",
+        "wc_0042_Crossbow_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Bow_UIName": "스타더스트 장궁",
+        "wc_0042_Bow_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Wand_UIName": "스타더스트 마법봉",
+        "wc_0042_Wand_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Spear_UIName": "스타더스트 창",
+        "wc_0042_Spear_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0042_Orb_UIName": "스타더스트 마력구",
+        "wc_0042_Orb_Description": "하늘 끝에서 쏟아지는 무한한 별의 힘이 깃든 초월적인 무기",
+        "wc_0043_Sword2h_UIName": "핑크 드레드 대검",
+        "wc_0043_Sword2h_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Sword_UIName": "핑크 드레드 장검",
+        "wc_0043_Sword_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Staff_UIName": "핑크 드레드 지팡이",
+        "wc_0043_Staff_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Dagger_UIName": "핑크 드레드 단검",
+        "wc_0043_Dagger_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Crossbow_UIName": "핑크 드레드 석궁",
+        "wc_0043_Crossbow_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Bow_UIName": "핑크 드레드 장궁",
+        "wc_0043_Bow_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Wand_UIName": "핑크 드레드 마법봉",
+        "wc_0043_Wand_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Spear_UIName": "핑크 드레드 창",
+        "wc_0043_Spear_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0043_Orb_UIName": "핑크 드레드 마력구",
+        "wc_0043_Orb_Description": "섬세한 색감의 핑크 골드와 최고급 스톤, 양질의 가죽을 아낌없이 사용하여 만든 아름다운 세공 무기",
+        "wc_0044_Sword2h_UIName": "성약 기사 금장 대검",
+        "wc_0044_Description": "신성한 맹세를 수호하는 성약 기사단의 굳은 의지를 관철시키는 무기",
+        "wc_0044_Sword_UIName": "성약 기사 금장 장검",
+        "wc_0044_Staff_UIName": "성약 기사 금장 지팡이",
+        "wc_0044_Dagger_UIName": "성약 기사 금장 단검",
+        "wc_0044_Crossbow_UIName": "성약 기사 금장 석궁",
+        "wc_0044_Bow_UIName": "성약 기사 금장 장궁",
+        "wc_0044_Wand_UIName": "성약 기사 금장 마법봉",
+        "wc_0044_Spear_UIName": "성약 기사 금장 창",
+        "wc_0044_Orb_UIName": "성약 기사 금장 마력구",
+        "wc_0045_Sword2h_UIName": "빛바랜 광휘의 대검",
+        "wc_0045_Description": "악을 심판하기 위해 수많은 피를 머금고, 끝내 신성한 빛을 잃은 사도의 무기",
+        "wc_0045_Sword_UIName": "빛바랜 광휘의 장검",
+        "wc_0045_Staff_UIName": "빛바랜 광휘의 지팡이",
+        "wc_0045_Dagger_UIName": "빛바랜 광휘의 단검",
+        "wc_0045_Crossbow_UIName": "빛바랜 광휘의 석궁",
+        "wc_0045_Bow_UIName": "빛바랜 광휘의 장궁",
+        "wc_0045_Wand_UIName": "빛바랜 광휘의 마법봉",
+        "wc_0045_Spear_UIName": "빛바랜 광휘의 창",
+        "wc_0045_Orb_UIName": "빛바랜 광휘의 마력구",
+        "wc_0046_Sword2h_UIName": "블루밍 서번트 대검",
+        "wc_0046_Description": "우아한 외형과 뛰어난 전투력을 겸비한 무기. 대저택의 품격에 걸맞아, 명망 높은 가문을 섬기는 이들의 꾸준한 사랑을 받고 있다.",
+        "wc_0046_Sword_UIName": "블루밍 서번트 장검",
+        "wc_0046_Staff_UIName": "블루밍 서번트 지팡이",
+        "wc_0046_Dagger_UIName": "블루밍 서번트 단검",
+        "wc_0046_Crossbow_UIName": "블루밍 서번트 석궁",
+        "wc_0046_Bow_UIName": "블루밍 서번트 장궁",
+        "wc_0046_Wand_UIName": "블루밍 서번트 마법봉",
+        "wc_0046_Spear_UIName": "블루밍 서번트 창",
+        "wc_0046_Orb_UIName": "블루밍 서번트 마력구",
+        "wc_0047_Sword2h_UIName": "칠흑의 승전 대검",
+        "wc_0047_Description": "승전을 기원하는 칠흑빛 금장 무기. 다크 엘프의 최정예 전사들을 위해 만들어졌다고 전해진다.",
+        "wc_0047_Sword_UIName": "칠흑의 승전 장검",
+        "wc_0047_Staff_UIName": "칠흑의 승전 지팡이",
+        "wc_0047_Dagger_UIName": "칠흑의 승전 단검",
+        "wc_0047_Crossbow_UIName": "칠흑의 승전 석궁",
+        "wc_0047_Bow_UIName": "칠흑의 승전 장궁",
+        "wc_0047_Wand_UIName": "칠흑의 승전 마법봉",
+        "wc_0047_Spear_UIName": "칠흑의 승전 창",
+        "wc_0047_Orb_UIName": "칠흑의 승전 마력구",
+        "wc_0048_Sword2h_UIName": "섀도우 나이트 대검",
+        "wc_0048_Description": "수많은 죽음으로 벼려진 섀도우 나이트의 무기. 가장 깊은 어둠을 베어냈을 때, 그 핏물이 스며들어 선명한 붉은 빛을 띤다고 전해진다.",
+        "wc_0048_Sword_UIName": "섀도우 나이트 장검",
+        "wc_0048_Staff_UIName": "섀도우 나이트 지팡이",
+        "wc_0048_Dagger_UIName": "섀도우 나이트 단검",
+        "wc_0048_Crossbow_UIName": "섀도우 나이트 석궁",
+        "wc_0048_Bow_UIName": "섀도우 나이트 장궁",
+        "wc_0048_Wand_UIName": "섀도우 나이트 마법봉",
+        "wc_0048_Spear_UIName": "섀도우 나이트 창",
+        "wc_0048_Orb_UIName": "섀도우 나이트 마력구",
+        "wc_0049_Sword2h_UIName": "푸른 번영의 대검",
+        "wc_0049_Description": "천신의 최고 사제들을 위해 창공의 빛을 담았다는 아름다운 무기. 엄격하고 강한 힘을 발휘한다고 한다.",
+        "wc_0049_Sword_UIName": "푸른 번영의 장검",
+        "wc_0049_Staff_UIName": "푸른 번영의 지팡이",
+        "wc_0049_Dagger_UIName": "푸른 번영의 단검",
+        "wc_0049_Crossbow_UIName": "푸른 번영의 석궁",
+        "wc_0049_Bow_UIName": "푸른 번영의 장궁",
+        "wc_0049_Wand_UIName": "푸른 번영의 마법봉",
+        "wc_0049_Spear_UIName": "푸른 번영의 창",
+        "wc_0049_Orb_UIName": "푸른 번영의 마력구",
+        "wc_0050_Sword2h_UIName": "챔피언스 대검",
+        "wc_0050_Description": "영웅이 되고 싶은 새싹들이 꿈에 그리는 챔피언 무기. 굳은 믿음과 희망을 걸면 영광과 환희로 돌려준다고 한다.",
+        "wc_0050_Sword_UIName": "챔피언스 장검",
+        "wc_0050_Staff_UIName": "챔피언스 지팡이",
+        "wc_0050_Dagger_UIName": "챔피언스 단검",
+        "wc_0050_Crossbow_UIName": "챔피언스 석궁",
+        "wc_0050_Bow_UIName": "챔피언스 장궁",
+        "wc_0050_Wand_UIName": "챔피언스 마법봉",
+        "wc_0050_Spear_UIName": "챔피언스 창",
+        "wc_0050_Orb_UIName": "챔피언스 마력구",
+        "wc_0051_Sword2h_UIName": "닉스 설원 기사단 대검",
+        "wc_0051_Description": "닉스 설원 기사단의 철제 무기. 혹한 속에서 맺힌 고드름은 무기가 맞부딪힐 때마다 산산이 부서지며 장관을 이룬다고 한다.",
+        "wc_0051_Sword_UIName": "닉스 설원 기사단 장검",
+        "wc_0051_Staff_UIName": "닉스 설원 기사단 지팡이",
+        "wc_0051_Dagger_UIName": "닉스 설원 기사단 단검",
+        "wc_0051_Crossbow_UIName": "닉스 설원 기사단 석궁",
+        "wc_0051_Bow_UIName": "닉스 설원 기사단 장궁",
+        "wc_0051_Wand_UIName": "닉스 설원 기사단 마법봉",
+        "wc_0051_Spear_UIName": "닉스 설원 기사단 창",
+        "wc_0051_Orb_UIName": "닉스 설원 기사단 마력구",
+        "wc_0051_Gauntlet_UIName": "닉스 설원 기사단 권갑",
+        "c_0110_b_UIName": "백조의 기사단",
+        "c_0110_b_ToolTipDescription": "암흑의 시대에 정의의 편에 섰던 백조의 기사단, 그 순결한 의지가 깃든 옷",
+        "c_0097_h_UIName": "파도 추격자의 모자",
+        "c_0097_h_Description": "파도 뒤에 숨어 습격하는 바다 괴수들을 소탕하며, 종횡무진 활약했다는 전설 속 사냥꾼의 모자",
+        "c_0111_h_UIName": "가시꽃 총사령관 보호구",
+        "c_0111_h_Description": "톨랜드 최정예 기사단인 가시꽃 근위대를 호령하던 총사령관의 보호구",
+        "c_0111_b_UIName": "가시꽃 총사령관 갑옷",
+        "c_0111_b_Description": "뛰어난 기백과 탁월한 실력으로 베르칸트 장원을 수호하던 가시꽃 근위대 총사령관의 갑옷",
+        "wc_0052_Sword_UIName": "별의 델루즈 노아 냉기검",
+        "wc_0052_Description_001": "별빛으로 고고하게 빛나는 델루즈 노아의 무기. 폭주한 델루즈 노아의 마력과 별의 힘으로, 극저온에서 응집된 혹한의 냉기와 증오의 힘을 담아냈다고 한다",
+        "wc_0052_Staff_UIName": "별의 델루즈 노아 얼음목",
+        "wc_0052_Dagger_UIName": "별의 델루즈 노아 빙결참",
+        "wc_0052_Bow_UIName": "별의 델루즈 노아 서리활",
+        "wc_0052_Spear_UIName": "별의 델루즈 노아 해일창",
+        "wc_0052_Gauntlet_UIName": "별의 델루즈 노아 폭풍설",
+        "wc_0053_Sword2h_UIName": "별의 자이언트 브룩 부패검",
+        "wc_0053_Crossbow_UIName": "별의 자이언트 브룩 지배궁",
+        "wc_0053_Wand_UIName": "별의 자이언트 브룩 포자손",
+        "wc_0053_Orb_UIName": "별의 자이언트 브룩 부활석",
+        "wc_0056_Sword2h_UIName": "백금 장식 빙결 대검",
+        "c_0131_h_UIName": "심해 투시경 모자",
+        "c_0131_h_Description": "니모고스의 보물이라고 알려진 특별한 모자. 아무리 깊고 탁한 바다라도 바닥까지 투시하는 마법 안경이 달려 있다고 한다.",
+        "wc_0001_Gauntlet_UIName": "글라키아 권갑",
+        "wc_0001_Gauntlet_Description": "글라키아 권갑 Desc",
+        "wc_0002_Gauntlet_UIName": "아르데오 권갑",
+        "wc_0002_Gauntlet_Description": "살기 위해 더 강한 무기를 고안해 내야 했던 절박한 마음이 투영된 마법 권갑",
+        "wc_0003_Gauntlet_UIName": "에센티아 권갑",
+        "wc_0003_Gauntlet_Description": "에센티아 권갑 Desc",
+        "wc_0005_Gauntlet_UIName": "에오신 권갑",
+        "wc_0005_Gauntlet_Description": "에오신 권갑 Desc",
+        "wc_0004_Gauntlet_UIName": "플로렌사 권갑",
+        "wc_0004_Gauntlet_Description": "플로렌사 권갑 Desc",
+        "wc_0007_Gauntlet_UIName": "스카이나 권갑",
+        "wc_0007_Gauntlet_Description": "스카이나 권갑 Desc",
+        "wc_0006_Gauntlet_UIName": "프레헨도 권갑",
+        "wc_0006_Gauntlet_Description": "프레헨도 권갑 Desc",
+        "wc_0008_Gauntlet_UIName": "제누스 권갑",
+        "wc_0008_Gauntlet_Description": "제누스 권갑 Desc",
+        "wc_0009_Gauntlet_UIName": "나이아스 권갑",
+        "wc_0009_Gauntlet_Description": "나이아스 권갑 Desc",
+        "wc_0010_Gauntlet_UIName": "팬텀 오라 권갑",
+        "wc_0010_Gauntlet_Description": "팬텀 오라 권갑 Desc",
+        "wc_0012_Gauntlet_UIName": "달빛 여의주 권갑",
+        "wc_0012_Gauntlet_Description": "달빛 여의주 권갑 Desc",
+        "wc_0011_Gauntlet_UIName": "리베르 권갑",
+        "wc_0011_Gauntlet_Description": "리베르 권갑 Desc",
+        "wc_0014_Gauntlet_UIName": "스마일 잭 권갑",
+        "wc_0014_Gauntlet_Description": "스마일 잭 권갑 Desc",
+        "wc_0013_Gauntlet_UIName": "블러디 둠 권갑",
+        "wc_0013_Gauntlet_Description": "블러디 둠 권갑 Desc",
+        "wc_0015_Gauntlet_UIName": "설야의 빛 권갑",
+        "wc_0015_Gauntlet_Description": "설야의 빛 권갑 Desc",
+        "wc_0016_Gauntlet_UIName": "해피 버니 당근 권갑",
+        "wc_0016_Gauntlet_Description": "해피 버니 당근 권갑 Desc",
+        "wc_0017_Gauntlet_UIName": "큰별나무 권갑",
+        "wc_0017_Gauntlet_Description": "큰별나무 권갑 Desc",
+        "wc_0021_Gauntlet_UIName": "심연 군주 권갑",
+        "wc_0021_Gauntlet_Description": "심연 군주 권갑 Desc",
+        "wc_0018_Gauntlet_UIName": "청사 수호 권갑",
+        "wc_0018_Gauntlet_Description": "청사 수호 권갑 Desc",
+        "wc_0019_Gauntlet_UIName": "환몽의 주시자 권갑",
+        "wc_0019_Gauntlet_Description": "환몽의 주시자 권갑 Desc",
+        "wc_0033_Gauntlet_UIName": "시간 이탈자의 권갑",
+        "wc_0033_Gauntlet_Description": "시간 이탈자의 권갑 Desc",
+        "wc_0020_Gauntlet_UIName": "순백의 심판 권갑",
+        "wc_0020_Gauntlet_Description": "순백의 심판 권갑 Desc",
+        "wc_0022_Gauntlet_UIName": "낙뢰 심판 권갑",
+        "wc_0022_Gauntlet_Description": "창공을 가로질러 일격에 악을 멸하는 뇌신의 낙뢰를 형상화한 무기. 강력한 번개의 힘이 감돌고 있다",
+        "wc_0023_Gauntlet_UIName": "지옥 학살자 권갑",
+        "wc_0023_Gauntlet_Description": "지옥 학살자 권갑 Desc",
+        "wc_0028_Gauntlet_UIName": "솔리시움 수호 권갑",
+        "wc_0028_Gauntlet_Description": "솔리시움 수호 권갑 Desc",
+        "wc_0024_Gauntlet_UIName": "잊혀진 왕국의 권갑",
+        "wc_0024_Gauntlet_Description": "잊혀진 왕국의 권갑 Desc",
+        "wc_0025_Gauntlet_UIName": "벤티우스 황금 권갑",
+        "wc_0025_Gauntlet_Description": "벤티우스 황금 권갑 Desc",
+        "wc_Arene_0001_Gauntlet_UIName": "영광의 고룡 권갑",
+        "wc_Arene_0001_Gauntlet_Description": "영광의 고룡 권갑 Desc",
+        "wc_0029_Gauntlet_UIName": "황금 맹수 권갑",
+        "wc_0029_Gauntlet_Description": "황금 맹수 권갑 Desc",
+        "wc_0030_Gauntlet_UIName": "흑암 절멸 권갑",
+        "wc_0030_Gauntlet_Description": "흑암 절멸 권갑 Desc",
+        "wc_0031_Gauntlet_UIName": "부활 사제 황금 권갑",
+        "wc_0031_Gauntlet_Description": "부활 사제 황금 권갑 Desc",
+        "wc_0034_Gauntlet_UIName": "홍염 가시 권갑",
+        "wc_0034_Gauntlet_Description": "홍염 가시 권갑 Desc",
+        "wc_0032_Gauntlet_UIName": "천마 기사 권갑",
+        "wc_0032_Gauntlet_Description": "천마 기사 권갑 Desc",
+        "wc_0035_Gauntlet_UIName": "월광 망혼 권갑",
+        "wc_0035_Gauntlet_Description": "월광 망혼 권갑 Desc",
+        "wc_0037_Gauntlet_UIName": "영광의 음영 권갑",
+        "wc_0037_Gauntlet_Description": "영광의 음영 권갑 Desc",
+        "wc_0038_Gauntlet_UIName": "설원 사냥꾼 권갑",
+        "wc_0038_Gauntlet_Description": "설원 사냥꾼 권갑 Desc",
+        "wc_0039_Gauntlet_UIName": "행복한 눈사람 권갑",
+        "wc_0039_Gauntlet_Description": "행복한 눈사람 권갑 Desc",
+        "wc_0040_Gauntlet_UIName": "금장 도깨비 철퇴 권갑",
+        "wc_0040_Gauntlet_Description": "금장 도깨비 철퇴 권갑 Desc",
+        "wc_0041_Gauntlet_UIName": "종말의 집행 권갑",
+        "wc_0041_Gauntlet_Description": "종말의 집행 권갑 Desc",
+        "wc_0042_Gauntlet_UIName": "스타더스트 권갑",
+        "wc_0042_Gauntlet_Description": "스타더스트 권갑 Desc",
+        "wc_0043_Gauntlet_UIName": "핑크 드레드 권갑",
+        "wc_0043_Gauntlet_Description": "핑크 드레드 권갑 Desc",
+        "wc_0044_Gauntlet_UIName": "성약 기사 금장 권갑",
+        "wc_0044_Gauntlet_Description": "성약 기사 금장 권갑 Desc",
+        "wc_0045_Gauntlet_UIName": "빛바랜 광휘의 권갑",
+        "wc_0045_Gauntlet_Description": "빛바랜 광휘의 권갑 Desc",
+        "wc_0046_Gauntlet_UIName": "블루밍 서번트 권갑",
+        "wc_0046_Gauntlet_Description": "블루밍 서번트 권갑 Desc",
+        "wc_0047_Gauntlet_UIName": "칠흑의 승전 권갑",
+        "wc_0047_Gauntlet_Description": "칠흑의 승전 권갑 Desc",
+        "wc_0048_Gauntlet_UIName": "섀도우 나이트 권갑",
+        "wc_0048_Gauntlet_Description": "섀도우 나이트 권갑 Desc",
+        "wc_0049_Gauntlet_UIName": "푸른 번영의 권갑",
+        "wc_0049_Gauntlet_Description": "푸른 번영의 권갑 Desc",
+        "wc_0050_Gauntlet_UIName": "챔피언스 권갑",
+        "wc_0056_Sword_UIName": "백금 장식 빙결 장검",
+        "wc_0056_Staff_UIName": "백금 장식 빙결 지팡이",
+        "wc_0056_Dagger_UIName": "백금 장식 빙결 단검",
+        "wc_0056_Crossbow_UIName": "백금 장식 빙결 석궁",
+        "wc_0056_Bow_UIName": "백금 장식 빙결 장궁",
+        "wc_0056_Wand_UIName": "백금 장식 빙결 마법봉",
+        "wc_0056_Spear_UIName": "백금 장식 빙결 창",
+        "wc_0056_Orb_UIName": "백금 장식 빙결 마력구",
+        "wc_0056_Gauntlet_UIName": "백금 장식 빙결 권갑",
+        "c_0132_h_0001_UIName": "챔피언스 볼캡",
+        "c_0132_b_0001_UIName": "스카이리프트 챔피언",
+        "c_0132_h_Description": "뙤약볕 아래서도 소중한 피부를 지켜주는 볼캡. 어떻게 착용하느냐에 따라 멋과 개성이 살아난다.",
+        "c_0132_b_Description": "색상만으로도 큰 의미와 상징이 되는 챔피언의 의상. 사람들을 하나로 모으는 강력한 힘이 있다.",
+        "c_0132_b_0002_UIName": "솔라리 챔피언",
+        "c_0132_b_0003_UIName": "버던트 챔피언",
+        "c_0132_b_0004_UIName": "엠버하트 챔피언",
+        "c_0132_b_0005_UIName": "펄가드 챔피언",
+        "c_0132_b_0006_UIName": "사파이어 챔피언",
+        "c_0132_b_0007_UIName": "섀도우스틸 챔피언",
+        "c_0132_b_0008_UIName": "타이드크레스트 챔피언",
+        "c_0132_b_0009_UIName": "던파이어 챔피언",
+        "c_0132_b_0010_UIName": "제이드리프 챔피언",
+        "c_0132_b_0011_UIName": "더스크와인 챔피언",
+        "c_0132_b_0012_UIName": "블레이즈크라운 챔피언",
+        "c_0132_b_0013_UIName": "스타필드 챔피언",
+        "wc_0054_Gauntlet_UIName": "라무스 컨셉 권갑",
+        "wc_0055_Gauntlet_UIName": "테라보스 컨셉 권갑",
+        "wc_0055_Gauntlet_Description": "테라보스 컨셉 권갑 Desc",
+        "wc_0054_Gauntlet_Description": "라무스 컨셉 권갑 Desc",
+        "c_0112_h_UIName": "녹음의 수호자 투구",
+        "c_0112_h_Description": "푸른 숲의 아름다움과 싱그러움을 영원토록 수호하고자 하는 신령의 가호를 부르는 투구",
+        "c_0112_b_UIName": "녹음의 수호자",
+        "c_0112_b_Description": "푸른 숲의 아름다움과 싱그러움을 영원토록 수호하고자 하는 신령의 가호를 부르는 의상",
+        "c_0113_h_UIName": "청기사 컨셉 모자",
+        "c_0113_h_Description": "청기사 컨셉 모자 Desc",
+        "c_0113_b_UIName": "청기사 컨셉",
+        "c_0113_b_Description": "청기사 컨셉 Desc",
+        "c_0114_h_UIName": "수영 이벤트 시즌 컨셉 모자",
+        "c_0114_h_Description": "수영 이벤트 시즌 컨셉 모자 Desc",
+        "c_0114_b_UIName": "수영 이벤트 시즌 컨셉",
+        "c_0114_b_Description": "수영 이벤트 시즌 컨셉 Desc",
+        "c_0115_h_UIName": "닌자 컨셉 모자",
+        "c_0115_h_Description": "닌자 컨셉 모자 Desc",
+        "c_0115_b_UIName": "닌자 컨셉",
+        "c_0115_b_Description": "닌자 컨셉 Desc",
+        "c_0116_h_UIName": "레드 나이트 컨셉 모자",
+        "c_0116_h_Description": "레드 나이트 컨셉 모자 Desc",
+        "c_0116_b_UIName": "레드 나이트 컨셉",
+        "c_0116_b_Description": "레드 나이트 컨셉 Desc",
+        "c_0117_h_UIName": "폴리네시아 컨셉 모자",
+        "c_0117_h_Description": "폴리네시아 컨셉 모자 Desc",
+        "c_0117_b_UIName": "폴리네시아 컨셉",
+        "c_0117_b_Description": "폴리네시아 컨셉 Desc",
+        "c_0118_h_UIName": "8월 NPC Outfit 컨셉 모자",
+        "c_0118_h_Description": "8월 NPC Outfit 컨셉 모자 Desc",
+        "c_0118_b_UIName": "8월 NPC Outfit 컨셉",
+        "c_0118_b_Description": "8월 NPC Outfit 컨셉 Desc",
+        "c_0119_h_UIName": "SF 파워아머 컨셉 모자",
+        "c_0119_h_Description": "SF 파워아머 컨셉 모자 Desc",
+        "c_0119_b_UIName": "SF 파워아머 컨셉",
+        "c_0119_b_Description": "SF 파워아머 컨셉 Desc",
+        "c_0120_h_UIName": "독일 전통 맥주 축제 컨셉 모자",
+        "c_0120_h_Description": "독일 전통 맥주 축제 컨셉 모자 Desc",
+        "c_0120_b_UIName": "독일 전통 맥주 축제 컨셉",
+        "c_0120_b_Description": "독일 전통 맥주 축제 컨셉 Desc",
+        "c_0121_h_UIName": "가시 거미 컨셉 모자",
+        "c_0121_h_Description": "가시 거미 컨셉 모자 Desc",
+        "c_0121_b_UIName": "가시 거미 컨셉",
+        "c_0121_b_Description": "가시 거미 컨셉 Desc",
+        "c_0122_h_UIName": "골든 드레스 컨셉 모자",
+        "c_0122_h_Description": "골든 드레스 컨셉 모자 Desc",
+        "c_0122_b_UIName": "골든 드레스 컨셉",
+        "c_0122_b_Description": "골든 드레스 컨셉 Desc",
+        "c_0123_h_UIName": "10월 NPC Outfit 컨셉 모자",
+        "c_0123_h_Description": "10월 NPC Outfit 컨셉 모자 Desc",
+        "c_0123_b_UIName": "10월 NPC Outfit 컨셉",
+        "c_0123_b_Description": "10월 NPC Outfit 컨셉 Desc",
+        "c_0124_h_UIName": "해적 컨셉 모자",
+        "c_0124_h_Description": "해적 컨셉 모자 Desc",
+        "c_0124_b_UIName": "해적 컨셉",
+        "c_0124_b_Description": "해적 컨셉 Desc",
+        "c_0125_h_UIName": "스노우 나이트 컨셉 모자",
+        "c_0125_h_Description": "스노우 나이트 컨셉 모자 Desc",
+        "c_0125_b_UIName": "스노우 나이트 컨셉",
+        "c_0125_b_Description": "스노우 나이트 컨셉 Desc",
+        "c_0126_h_UIName": "사이버 펑크 컨셉 모자",
+        "c_0126_h_Description": "사이버 펑크 컨셉 모자 Desc",
+        "c_0126_b_UIName": "사이버 펑크 컨셉",
+        "c_0126_b_Description": "사이버 펑크 컨셉 Desc",
+        "c_0127_h_UIName": "리치 킹 컨셉 모자",
+        "c_0127_h_Description": "리치 킹 컨셉 모자 Desc",
+        "c_0127_b_UIName": "리치 킹 컨셉",
+        "c_0127_b_Description": "리치 킹 컨셉 Desc",
+        "c_0128_h_UIName": "스트릿 웨어 컨셉 모자",
+        "c_0128_h_Description": "스트릿 웨어 컨셉 모자 Desc",
+        "c_0128_b_UIName": "스트릿 웨어 컨셉",
+        "c_0128_b_Description": "스트릿 웨어 컨셉 Desc",
+        "c_0129_h_UIName": "12월 NPC Outfit 컨셉 모자",
+        "c_0129_h_Description": "12월 NPC Outfit 컨셉 모자 Desc",
+        "c_0129_b_UIName": "12월 NPC Outfit 컨셉",
+        "c_0129_b_Description": "12월 NPC Outfit 컨셉 Desc",
+        "c_0130_h_UIName": "겨울 컨셉 모자",
+        "c_0130_h_Description": "겨울 컨셉 모자 Desc",
+        "c_0130_b_UIName": "겨울 컨셉",
+        "c_0130_b_Description": "겨울 컨셉 Desc",
+        "wc_0057_Sword2h_UIName": "녹음의 수호 대검",
+        "wc_0057_Description": "푸른 숲의 아름다움과 싱그러움을 영원토록 수호하는 신령의 축복을 받은 무기",
+        "wc_0057_Sword_UIName": "녹음의 수호 장검",
+        "wc_0057_Staff_UIName": "녹음의 수호 지팡이",
+        "wc_0057_Dagger_UIName": "녹음의 수호 단검",
+        "wc_0057_Crossbow_UIName": "녹음의 수호 석궁",
+        "wc_0057_Bow_UIName": "녹음의 수호 장궁",
+        "wc_0057_Wand_UIName": "녹음의 수호봉",
+        "wc_0057_Spear_UIName": "녹음의 수호창",
+        "wc_0057_Orb_UIName": "녹음의 수호 마력구",
+        "wc_0057_Gauntlet_UIName": "녹음의 수호 권갑",
+        "wc_0058_Sword2h_UIName": "청기사 컨셉  대검",
+        "wc_0058_Description": "청기사 Desc",
+        "wc_0058_Sword_UIName": "청기사 컨셉  장검",
+        "wc_0058_Staff_UIName": "청기사 컨셉  지팡이",
+        "wc_0058_Dagger_UIName": "청기사 컨셉  단검",
+        "wc_0058_Crossbow_UIName": "청기사 컨셉  석궁",
+        "wc_0058_Bow_UIName": "청기사 컨셉  장궁",
+        "wc_0058_Wand_UIName": "청기사 컨셉  마법봉",
+        "wc_0058_Spear_UIName": "청기사 컨셉  창",
+        "wc_0058_Orb_UIName": "청기사 컨셉  마력구",
+        "wc_0058_Gauntlet_UIName": "청기사 컨셉  권갑",
+        "wc_0059_Sword2h_UIName": "수영 이벤트 시즌 컨셉 대검",
+        "wc_0059_Description": " Desc",
+        "wc_0059_Sword_UIName": "수영 이벤트 시즌 컨셉 장검",
+        "wc_0059_Staff_UIName": "수영 이벤트 시즌 컨셉 지팡이",
+        "wc_0059_Dagger_UIName": "수영 이벤트 시즌 컨셉 단검",
+        "wc_0059_Crossbow_UIName": "수영 이벤트 시즌 컨셉 석궁",
+        "wc_0059_Bow_UIName": "수영 이벤트 시즌 컨셉 장궁",
+        "wc_0059_Wand_UIName": "수영 이벤트 시즌 컨셉 마법봉",
+        "wc_0059_Spear_UIName": "수영 이벤트 시즌 컨셉 창",
+        "wc_0059_Orb_UIName": "수영 이벤트 시즌 컨셉 마력구",
+        "wc_0059_Gauntlet_UIName": "수영 이벤트 시즌 컨셉 권갑",
+        "wc_0060_Sword2h_UIName": "닌자 컨셉 대검",
+        "wc_0060_Description": " Desc",
+        "wc_0060_Sword_UIName": "닌자 컨셉 장검",
+        "wc_0060_Staff_UIName": "닌자 컨셉 지팡이",
+        "wc_0060_Dagger_UIName": "닌자 컨셉 단검",
+        "wc_0060_Crossbow_UIName": "닌자 컨셉 석궁",
+        "wc_0060_Bow_UIName": "닌자 컨셉 장궁",
+        "wc_0060_Wand_UIName": "닌자 컨셉 마법봉",
+        "wc_0060_Spear_UIName": "닌자 컨셉 창",
+        "wc_0060_Orb_UIName": "닌자 컨셉 마력구",
+        "wc_0060_Gauntlet_UIName": "닌자 컨셉 권갑",
+        "wc_0061_Sword2h_UIName": "레드 나이트 컨셉 대검",
+        "wc_0061_Description": " Desc",
+        "wc_0061_Sword_UIName": "레드 나이트 컨셉 장검",
+        "wc_0061_Staff_UIName": "레드 나이트 컨셉 지팡이",
+        "wc_0061_Dagger_UIName": "레드 나이트 컨셉 단검",
+        "wc_0061_Crossbow_UIName": "레드 나이트 컨셉 석궁",
+        "wc_0061_Bow_UIName": "레드 나이트 컨셉 장궁",
+        "wc_0061_Wand_UIName": "레드 나이트 컨셉 마법봉",
+        "wc_0061_Spear_UIName": "레드 나이트 컨셉 창",
+        "wc_0061_Orb_UIName": "레드 나이트 컨셉 마력구",
+        "wc_0061_Gauntlet_UIName": "레드 나이트 컨셉 권갑",
+        "wc_0062_Sword2h_UIName": "폴리네시아 컨셉 대검",
+        "wc_0062_Description": " Desc",
+        "wc_0062_Sword_UIName": "폴리네시아 컨셉 장검",
+        "wc_0062_Staff_UIName": "폴리네시아 컨셉 지팡이",
+        "wc_0062_Dagger_UIName": "폴리네시아 컨셉 단검",
+        "wc_0062_Crossbow_UIName": "폴리네시아 컨셉 석궁",
+        "wc_0062_Bow_UIName": "폴리네시아 컨셉 장궁",
+        "wc_0062_Wand_UIName": "폴리네시아 컨셉 마법봉",
+        "wc_0062_Spear_UIName": "폴리네시아 컨셉 창",
+        "wc_0062_Orb_UIName": "폴리네시아 컨셉 마력구",
+        "wc_0062_Gauntlet_UIName": "폴리네시아 컨셉 권갑",
+        "wc_0063_Sword2h_UIName": "8월 NPC Outfit 컨셉 대검",
+        "wc_0063_Description": " Desc",
+        "wc_0063_Sword_UIName": "8월 NPC Outfit 컨셉 장검",
+        "wc_0063_Staff_UIName": "8월 NPC Outfit 컨셉 지팡이",
+        "wc_0063_Dagger_UIName": "8월 NPC Outfit 컨셉 단검",
+        "wc_0063_Crossbow_UIName": "8월 NPC Outfit 컨셉 석궁",
+        "wc_0063_Bow_UIName": "8월 NPC Outfit 컨셉 장궁",
+        "wc_0063_Wand_UIName": "8월 NPC Outfit 컨셉 마법봉",
+        "wc_0063_Spear_UIName": "8월 NPC Outfit 컨셉 창",
+        "wc_0063_Orb_UIName": "8월 NPC Outfit 컨셉 마력구",
+        "wc_0063_Gauntlet_UIName": "8월 NPC Outfit 컨셉 권갑",
+        "wc_0064_Sword2h_UIName": "SF 파워아머 컨셉 대검",
+        "wc_0064_Description": " Desc",
+        "wc_0064_Sword_UIName": "SF 파워아머 컨셉 장검",
+        "wc_0064_Staff_UIName": "SF 파워아머 컨셉 지팡이",
+        "wc_0064_Dagger_UIName": "SF 파워아머 컨셉 단검",
+        "wc_0064_Crossbow_UIName": "SF 파워아머 컨셉 석궁",
+        "wc_0064_Bow_UIName": "SF 파워아머 컨셉 장궁",
+        "wc_0064_Wand_UIName": "SF 파워아머 컨셉 마법봉",
+        "wc_0064_Spear_UIName": "SF 파워아머 컨셉 창",
+        "wc_0064_Orb_UIName": "SF 파워아머 컨셉 마력구",
+        "wc_0064_Gauntlet_UIName": "SF 파워아머 컨셉 권갑",
+        "wc_0065_Sword2h_UIName": "독일 전통 맥주 축제 컨셉 대검",
+        "wc_0065_Description": " Desc",
+        "wc_0065_Sword_UIName": "독일 전통 맥주 축제 컨셉 장검",
+        "wc_0065_Staff_UIName": "독일 전통 맥주 축제 컨셉 지팡이",
+        "wc_0065_Dagger_UIName": "독일 전통 맥주 축제 컨셉 단검",
+        "wc_0065_Crossbow_UIName": "독일 전통 맥주 축제 컨셉 석궁",
+        "wc_0065_Bow_UIName": "독일 전통 맥주 축제 컨셉 장궁",
+        "wc_0065_Wand_UIName": "독일 전통 맥주 축제 컨셉 마법봉",
+        "wc_0065_Spear_UIName": "독일 전통 맥주 축제 컨셉 창",
+        "wc_0065_Orb_UIName": "독일 전통 맥주 축제 컨셉 마력구",
+        "wc_0065_Gauntlet_UIName": "독일 전통 맥주 축제 컨셉 권갑",
+        "wc_0066_Sword2h_UIName": "가시 거미 컨셉 대검",
+        "wc_0066_Description": " Desc",
+        "wc_0066_Sword_UIName": "가시 거미 컨셉 장검",
+        "wc_0066_Staff_UIName": "가시 거미 컨셉 지팡이",
+        "wc_0066_Dagger_UIName": "가시 거미 컨셉 단검",
+        "wc_0066_Crossbow_UIName": "가시 거미 컨셉 석궁",
+        "wc_0066_Bow_UIName": "가시 거미 컨셉 장궁",
+        "wc_0066_Wand_UIName": "가시 거미 컨셉 마법봉",
+        "wc_0066_Spear_UIName": "가시 거미 컨셉 창",
+        "wc_0066_Orb_UIName": "가시 거미 컨셉 마력구",
+        "wc_0066_Gauntlet_UIName": "가시 거미 컨셉 권갑",
+        "wc_0067_Sword2h_UIName": "골든 드레스 컨셉 대검",
+        "wc_0067_Description": " Desc",
+        "wc_0067_Sword_UIName": "골든 드레스 컨셉 장검",
+        "wc_0067_Staff_UIName": "골든 드레스 컨셉 지팡이",
+        "wc_0067_Dagger_UIName": "골든 드레스 컨셉 단검",
+        "wc_0067_Crossbow_UIName": "골든 드레스 컨셉 석궁",
+        "wc_0067_Bow_UIName": "골든 드레스 컨셉 장궁",
+        "wc_0067_Wand_UIName": "골든 드레스 컨셉 마법봉",
+        "wc_0067_Spear_UIName": "골든 드레스 컨셉 창",
+        "wc_0067_Orb_UIName": "골든 드레스 컨셉 마력구",
+        "wc_0067_Gauntlet_UIName": "골든 드레스 컨셉 권갑",
+        "wc_0068_Sword2h_UIName": "10월 NPC Outfit 컨셉 대검",
+        "wc_0068_Description": " Desc",
+        "wc_0068_Sword_UIName": "10월 NPC Outfit 컨셉 장검",
+        "wc_0068_Staff_UIName": "10월 NPC Outfit 컨셉 지팡이",
+        "wc_0068_Dagger_UIName": "10월 NPC Outfit 컨셉 단검",
+        "wc_0068_Crossbow_UIName": "10월 NPC Outfit 컨셉 석궁",
+        "wc_0068_Bow_UIName": "10월 NPC Outfit 컨셉 장궁",
+        "wc_0068_Wand_UIName": "10월 NPC Outfit 컨셉 마법봉",
+        "wc_0068_Spear_UIName": "10월 NPC Outfit 컨셉 창",
+        "wc_0068_Orb_UIName": "10월 NPC Outfit 컨셉 마력구",
+        "wc_0068_Gauntlet_UIName": "10월 NPC Outfit 컨셉 권갑",
+        "wc_0069_Sword2h_UIName": "해적 컨셉 대검",
+        "wc_0069_Description": " Desc",
+        "wc_0069_Sword_UIName": "해적 컨셉 장검",
+        "wc_0069_Staff_UIName": "해적 컨셉 지팡이",
+        "wc_0069_Dagger_UIName": "해적 컨셉 단검",
+        "wc_0069_Crossbow_UIName": "해적 컨셉 석궁",
+        "wc_0069_Bow_UIName": "해적 컨셉 장궁",
+        "wc_0069_Wand_UIName": "해적 컨셉 마법봉",
+        "wc_0069_Spear_UIName": "해적 컨셉 창",
+        "wc_0069_Orb_UIName": "해적 컨셉 마력구",
+        "wc_0069_Gauntlet_UIName": "해적 컨셉 권갑",
+        "wc_0070_Sword2h_UIName": "스노우 나이트 컨셉 대검",
+        "wc_0070_Description": " Desc",
+        "wc_0070_Sword_UIName": "스노우 나이트 컨셉 장검",
+        "wc_0070_Staff_UIName": "스노우 나이트 컨셉 지팡이",
+        "wc_0070_Dagger_UIName": "스노우 나이트 컨셉 단검",
+        "wc_0070_Crossbow_UIName": "스노우 나이트 컨셉 석궁",
+        "wc_0070_Bow_UIName": "스노우 나이트 컨셉 장궁",
+        "wc_0070_Wand_UIName": "스노우 나이트 컨셉 마법봉",
+        "wc_0070_Spear_UIName": "스노우 나이트 컨셉 창",
+        "wc_0070_Orb_UIName": "스노우 나이트 컨셉 마력구",
+        "wc_0070_Gauntlet_UIName": "스노우 나이트 컨셉 권갑",
+        "wc_0071_Sword2h_UIName": "사이버 펑크 컨셉 대검",
+        "wc_0071_Description": " Desc",
+        "wc_0071_Sword_UIName": "사이버 펑크 컨셉 장검",
+        "wc_0071_Staff_UIName": "사이버 펑크 컨셉 지팡이",
+        "wc_0071_Dagger_UIName": "사이버 펑크 컨셉 단검",
+        "wc_0071_Crossbow_UIName": "사이버 펑크 컨셉 석궁",
+        "wc_0071_Bow_UIName": "사이버 펑크 컨셉 장궁",
+        "wc_0071_Wand_UIName": "사이버 펑크 컨셉 마법봉",
+        "wc_0071_Spear_UIName": "사이버 펑크 컨셉 창",
+        "wc_0071_Orb_UIName": "사이버 펑크 컨셉 마력구",
+        "wc_0071_Gauntlet_UIName": "사이버 펑크 컨셉 권갑",
+        "wc_0072_Sword2h_UIName": "리치 킹 컨셉 대검",
+        "wc_0072_Description": " Desc",
+        "wc_0072_Sword_UIName": "리치 킹 컨셉 장검",
+        "wc_0072_Staff_UIName": "리치 킹 컨셉 지팡이",
+        "wc_0072_Dagger_UIName": "리치 킹 컨셉 단검",
+        "wc_0072_Crossbow_UIName": "리치 킹 컨셉 석궁",
+        "wc_0072_Bow_UIName": "리치 킹 컨셉 장궁",
+        "wc_0072_Wand_UIName": "리치 킹 컨셉 마법봉",
+        "wc_0072_Spear_UIName": "리치 킹 컨셉 창",
+        "wc_0072_Orb_UIName": "리치 킹 컨셉 마력구",
+        "wc_0072_Gauntlet_UIName": "리치 킹 컨셉 권갑",
+        "wc_0073_Sword2h_UIName": "스트릿 웨어 컨셉 대검",
+        "wc_0073_Description": " Desc",
+        "wc_0073_Sword_UIName": "스트릿 웨어 컨셉 장검",
+        "wc_0073_Staff_UIName": "스트릿 웨어 컨셉 지팡이",
+        "wc_0073_Dagger_UIName": "스트릿 웨어 컨셉 단검",
+        "wc_0073_Crossbow_UIName": "스트릿 웨어 컨셉 석궁",
+        "wc_0073_Bow_UIName": "스트릿 웨어 컨셉 장궁",
+        "wc_0073_Wand_UIName": "스트릿 웨어 컨셉 마법봉",
+        "wc_0073_Spear_UIName": "스트릿 웨어 컨셉 창",
+        "wc_0073_Orb_UIName": "스트릿 웨어 컨셉 마력구",
+        "wc_0073_Gauntlet_UIName": "스트릿 웨어 컨셉 권갑",
+        "wc_0074_Sword2h_UIName": "12월 NPC Outfit 컨셉 대검",
+        "wc_0074_Description": " Desc",
+        "wc_0074_Sword_UIName": "12월 NPC Outfit 컨셉 장검",
+        "wc_0074_Staff_UIName": "12월 NPC Outfit 컨셉 지팡이",
+        "wc_0074_Dagger_UIName": "12월 NPC Outfit 컨셉 단검",
+        "wc_0074_Crossbow_UIName": "12월 NPC Outfit 컨셉 석궁",
+        "wc_0074_Bow_UIName": "12월 NPC Outfit 컨셉 장궁",
+        "wc_0074_Wand_UIName": "12월 NPC Outfit 컨셉 마법봉",
+        "wc_0074_Spear_UIName": "12월 NPC Outfit 컨셉 창",
+        "wc_0074_Orb_UIName": "12월 NPC Outfit 컨셉 마력구",
+        "wc_0074_Gauntlet_UIName": "12월 NPC Outfit 컨셉 권갑",
+        "wc_0075_Sword2h_UIName": "겨울 컨셉 대검",
+        "wc_0075_Description": " Desc",
+        "wc_0075_Sword_UIName": "겨울 컨셉 장검",
+        "wc_0075_Staff_UIName": "겨울 컨셉 지팡이",
+        "wc_0075_Dagger_UIName": "겨울 컨셉 단검",
+        "wc_0075_Crossbow_UIName": "겨울 컨셉 석궁",
+        "wc_0075_Bow_UIName": "겨울 컨셉 장궁",
+        "wc_0075_Wand_UIName": "겨울 컨셉 마법봉",
+        "wc_0075_Spear_UIName": "겨울 컨셉 창",
+        "wc_0075_Orb_UIName": "겨울 컨셉 마력구",
+        "wc_0075_Gauntlet_UIName": "겨울 컨셉 권갑",
+        "c_0103_bd_UIName": "잊혀진 사도의 날개",
+        "c_0103_h_Description": "태초의 광휘가 사라진 회백색 머리카락. 신의 곁으로 돌아갈 수 없는 사도의 슬픔이 서려 있다.",
+        "c_0103_h_UIName": "잊혀진 사도의 상흔",
+        "c_0103_b_Description": "신의 뜻을 거스르고 강림하여 악과 맞서 싸운 사도의 예복. 생명을 빼앗은 대가로 날개를 잃고 지상에 남겨졌다고 전해진다.",
+        "c_0103_b_UIName": "잊혀진 사도의 예복",
+        "c_0102_h_Description": "단정한 실루엣으로 성약 기사단의 품격과 규율을 상징하는 헤어스타일",
+        "c_0102_h_UIName": "은빛 성약의 바람",
+        "c_0102_b_Description": "신에게 바친 신성한 맹세를 지키는 성약 기사단의 갑옷",
+        "c_0102_b_UIName": "성약 기사단 제식 갑옷",
+        "c_0101_h_Description": "무심한 듯 시크한 도시 고양이의 매력과 귀여움을 가득 담아낸 머리 장식",
+        "c_0101_h_UIName": "시티 캣",
+        "c_0101_b_Description": "이른바 도시 전설로 불리며 쿨한 성격과 감각적인 패션으로 압도적인 팬덤을 거느린 모험가의 의상",
+        "c_0101_b_UIName": "어반 레전드",
+        "c_0100_bd_Description": "은하수를 재단한 듯 황홀한 빛을 담아, 밤하늘을 질주하는 위용을 표현한 화려한 날개\n\n^<c=@MK_D_JN>뽐내기 모드 활성화^</c>\n뽐내기 조건 설정 가능",
+        "c_0100_bd_UIName": "스톰 체이서",
+        "c_0100_h_Description": "강력한 권위로 폭풍처럼 몰아치는 별의 힘을 다스리는 지배자의 장신구",
+        "c_0100_h_UIName": "스톰 브링거",
+        "c_0100_b_Description": "모든 것을 삼키는 밤하늘의 깊은 어둠과 폭풍처럼 몰아치는 별의 마력을 담은 강력한 의상",
+        "c_0100_b_UIName": "갤럭시 스톰",
+        "c_0099_h_Description": "종말을 선고하는 집행자의 의지를 날카로운 뿔로 표현한 투구",
+        "c_0099_h_UIName": "종말의 집행 투구",
+        "c_0099_b_Description": "그 어떤 저항도 용납하지 않고, 적들에게 종말을 선고하는 집행자의 갑옷",
+        "c_0099_b_UIName": "종말의 집행자",
+        "c_0098_h_Description": "머나먼 동방에서 대륙을 정복하고 패권을 휘어잡은 도깨비 왕의 금관",
+        "c_0098_h_UIName": "도깨비 왕 금관",
+        "c_0098_b_Description": "신통한 힘으로 동방 대륙을 정벌하여, 도깨비 왕이라고도 불리는 패왕의 출정 갑옷",
+        "c_0098_b_UIName": "도깨비 왕 정벌 갑옷",
+        "c_0097_b_ToolTipDescription": "#26년4월NPC아웃핏코스튬설명",
+        "c_0093_b_ToolTipDescription": "묵묵히 사명을 다한 기사의 마지막 맹세가 깃든 갑옷",
+        "c_0093_b_UIName": "침묵의 기사",
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index2_Name": "None",
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index1_Name": "None",
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_7_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index2_Name": "None",
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index1_Name": "None",
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_5_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0074_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0073_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0072_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0071_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0070_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0069_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0068_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0068_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0067_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0067_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0066_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0066_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_se_0001_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_se_0001_b_UIName": "검문대원의 의상",
+        "c_0065_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0064_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0063_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0063_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0062_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0062_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0061_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0060_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0060_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0059_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0059_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_se_0001_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_se_0001_h_UIName": "검문대원의 모자",
+        "c_0058_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0058_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0057_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0057_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0057_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0056_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0055_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0054_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0053_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0052_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0052_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0051_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0051_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0050_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0050_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0049_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0049_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0048_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0047_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0047_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0046_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0046_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0045_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0045_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0044_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0043_b_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0043_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0043_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0043_h_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0043_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0043_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0042_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0041_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0041_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0040_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0040_h_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0040_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0040_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0039_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0039_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0039_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0007_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0038_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0037_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0037_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0037_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0037_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0036_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0036_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0006_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0035_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0035_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0034_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0034_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0033_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0033_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0032_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0031_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0030_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0030_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0029_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0029_h_CostumeStyles_Index3_ColorLayers_Index0_Name": "None",
+        "c_0029_h_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0029_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0029_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0028_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0028_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0028_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0027_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0026_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0026_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0025_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0025_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0024_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0024_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0023_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0022_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_Arena_0001_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_Arena_0001_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0021_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0020_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_4_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0005_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0004_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0003_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0002_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_system_0001_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0019_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0018_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0017_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0005_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0005_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0016_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0015_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0015_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0010_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0014_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0013_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0013_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0013_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0013_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0012_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0011_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0010_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0010_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0009_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0008_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0007_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0006_b_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0006_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0006_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0006_h_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0006_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0006_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0005_b_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0005_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0005_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0004_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0004_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0003_b_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0003_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0003_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0003_h_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0003_h_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0003_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0002_b_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0002_b_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0002_b_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0002_h_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index2_Name": "None",
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index1_Name": "None",
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index2_Name": "None",
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index1_Name": "None",
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index2_Name": "None",
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index1_Name": "None",
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_test_2_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_test_2_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_test_2_CostumeStyles_Index0_ColorLayers_Index0_Name": "None",
+        "c_0001_f_CostumeStyles_Index2_ColorLayers_Index0_Name": "None",
+        "c_0001_f_CostumeStyles_Index1_ColorLayers_Index0_Name": "None",
+        "c_0001_f_CostumeStyles_Index0_ColorLayers_Index0_Name": "None"
+      },
+      "KeysToMetaData": {
+        "wc_0043_Staff_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Dagger_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Crossbow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Bow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Wand_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Spear_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Orb_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0051_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0110_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0110_b_ToolTipDescription": {
+          "MetaInfo": ""
+        },
+        "c_0097_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0097_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0111_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0111_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0111_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0111_b_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Description_001": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0052_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0053_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0053_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0053_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0053_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0131_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0131_h_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0001_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0001_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0002_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0002_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0003_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0003_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0005_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0005_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0004_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0004_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0007_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0007_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0006_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0006_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0008_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0008_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0009_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0009_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0010_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0010_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0012_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0012_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0011_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0011_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0014_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0014_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0013_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0013_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0015_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0015_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0016_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0016_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0017_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0017_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0021_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0021_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0018_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0018_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0019_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0019_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0033_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0033_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0020_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0020_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0022_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0022_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0023_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0023_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0028_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0028_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0024_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0024_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0025_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0025_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_Arene_0001_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_Arene_0001_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0029_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0029_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0030_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0030_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0031_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0031_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0034_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0034_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0032_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0032_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0035_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0035_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0037_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0037_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0038_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0038_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0039_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0039_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0044_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0045_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0046_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0047_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0048_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0049_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0050_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Sword_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0132_h_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0132_b_0001_UIName": {
+          "MetaInfo": "Argentina"
+        },
+        "c_0132_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0132_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0132_b_0002_UIName": {
+          "MetaInfo": "Australia"
+        },
+        "c_0132_b_0003_UIName": {
+          "MetaInfo": "Brazil"
+        },
+        "c_0132_b_0004_UIName": {
+          "MetaInfo": "Canada"
+        },
+        "c_0132_b_0005_UIName": {
+          "MetaInfo": "England"
+        },
+        "c_0132_b_0006_UIName": {
+          "MetaInfo": "France"
+        },
+        "c_0132_b_0007_UIName": {
+          "MetaInfo": "Germany"
+        },
+        "c_0132_b_0008_UIName": {
+          "MetaInfo": "Japan"
+        },
+        "c_0132_b_0009_UIName": {
+          "MetaInfo": "Korea Republic"
+        },
+        "c_0132_b_0010_UIName": {
+          "MetaInfo": "Mexico"
+        },
+        "c_0132_b_0011_UIName": {
+          "MetaInfo": "Portugal"
+        },
+        "c_0132_b_0012_UIName": {
+          "MetaInfo": "Spain"
+        },
+        "c_0132_b_0013_UIName": {
+          "MetaInfo": "United States"
+        },
+        "wc_0054_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0055_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0055_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0054_Gauntlet_Description": {
+          "MetaInfo": ""
+        },
+        "c_0112_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0112_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0112_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0112_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0113_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0113_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0113_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0113_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0114_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0114_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0114_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0114_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0115_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0115_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0115_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0115_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0116_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0116_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0116_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0116_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0117_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0117_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0117_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0117_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0118_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0118_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0118_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0118_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0119_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0119_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0119_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0119_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0120_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0120_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0120_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0120_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0121_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0121_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0121_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0121_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0122_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0122_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0122_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0122_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0123_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0123_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0123_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0123_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0124_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0124_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0124_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0124_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0125_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0125_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0125_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0125_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0126_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0126_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0126_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0126_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0127_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0127_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0127_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0127_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0128_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0128_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0128_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0128_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0129_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0129_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0129_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0129_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0130_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0130_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0130_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0130_b_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0107_h_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0057_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0058_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0059_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0060_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0061_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0062_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0063_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0064_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0065_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0066_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0067_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0056_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0068_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0069_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0070_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0071_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0072_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0073_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Sword2h_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0043_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Orb_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Spear_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Wand_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Bow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Crossbow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Dagger_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Staff_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Sword_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0074_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0075_Gauntlet_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Sword2h_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0042_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Orb_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Spear_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Wand_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Bow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Crossbow_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Dagger_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Staff_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Sword_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Sword2h_Description": {
+          "MetaInfo": ""
+        },
+        "wc_0041_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Orb_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Spear_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Wand_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Bow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Crossbow_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Dagger_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Staff_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Sword_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Sword2h_UIName": {
+          "MetaInfo": ""
+        },
+        "wc_0040_Description": {
+          "MetaInfo": ""
+        },
+        "c_0109_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0109_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0109_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0109_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0108_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0108_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0108_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0108_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0107_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0103_bd_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0103_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0103_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0103_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0103_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0102_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0102_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0102_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0102_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0101_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0101_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0101_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0101_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0100_bd_Description": {
+          "MetaInfo": ""
+        },
+        "c_0100_bd_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0100_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0100_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0100_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0100_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0099_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0099_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0099_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0099_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0098_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0098_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0098_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0098_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0097_b_ToolTipDescription": {
+          "MetaInfo": ""
+        },
+        "c_0093_b_ToolTipDescription": {
+          "MetaInfo": ""
+        },
+        "c_0093_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_8_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_7_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_6_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_5_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0074_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0073_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0072_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0071_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0070_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0069_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0068_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0068_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0067_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0067_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0066_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0066_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_se_0001_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_se_0001_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0065_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0064_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0063_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0063_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0062_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0062_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0061_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0060_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0060_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0059_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0059_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_se_0001_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_se_0001_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0058_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0058_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0057_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0057_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0057_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0056_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0055_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0054_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0053_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0052_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0052_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0051_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0051_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0050_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0050_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0049_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0049_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0048_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0047_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0047_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0046_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0046_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0045_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0045_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0044_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_b_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_h_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0043_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0042_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0041_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0041_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0040_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0040_h_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0040_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0040_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0039_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0039_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0039_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0007_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0038_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0037_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0037_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0037_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0037_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0036_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0036_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0006_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0035_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0035_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0034_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0034_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0033_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0033_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0032_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0031_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0030_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0030_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0029_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0029_h_CostumeStyles_Index3_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0029_h_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0029_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0029_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0028_b_xbox_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0028_b_ps_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0028_b_pc_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0027_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0026_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0026_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0025_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0025_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0024_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0024_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0023_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0022_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_Arena_0001_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_Arena_0001_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0021_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0020_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_4_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0005_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0004_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0003_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0002_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_system_0001_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0019_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0018_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0017_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0005_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0005_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0016_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0015_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0015_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0010_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0014_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0013_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0013_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0013_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0013_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0012_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0011_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0010_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0010_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0009_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0008_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0007_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_b_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_h_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0006_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0005_b_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0005_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0005_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0004_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0004_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_b_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_h_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_h_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0003_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0002_b_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0002_b_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0002_b_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0002_h_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_3_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_2_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_2_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_test_2_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0001_f_CostumeStyles_Index2_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0001_f_CostumeStyles_Index1_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0001_f_CostumeStyles_Index0_ColorLayers_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "c_0107_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0107_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0106_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0106_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0106_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0106_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0105_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0105_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0105_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0105_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0104_h_Description": {
+          "MetaInfo": ""
+        },
+        "c_0104_h_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0104_b_Description": {
+          "MetaInfo": ""
+        },
+        "c_0104_b_UIName": {
+          "MetaInfo": ""
+        },
+        "c_0103_bd_Description": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

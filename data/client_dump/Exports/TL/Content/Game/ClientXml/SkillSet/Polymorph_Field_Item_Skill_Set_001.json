@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="948615637" id="Polymorph_Field_Item_Skill_Set_001" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="필드 아이템 스킬 세트 1">
+  <skill_complex_list>
+    <skill_complex guid="948550163" id="SkillSet_Field_Item_MaxHP30_Damage" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="타겟 최대 HP의 30% 데미지">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948484857" description="타겟 최대 HP의 30% 데미지">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_MaxHP30_Damage" skill_id_disable="false" description="타겟 최대 HP의 30% 데미지" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948570062" id="SkillSet_Field_Item_MaxHP50_Damage" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="타겟 최대 HP의 50% 데미지">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948504605" description="타겟 최대 HP의 50% 데미지">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_MaxHP50_Damage" skill_id_disable="false" description="타겟 최대 HP의 50% 데미지" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948627082" id="SkillSet_Field_Item_Temptation" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="유혹" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948561668" description="유혹">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Temptation" skill_id_disable="false" description="유혹" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948576954" id="SkillSet_Field_Item_Blood_Sucking" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="흡혈">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="948511504" description="흡혈">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Blood_Sucking_ver4" skill_id_disable="false" description="흡혈" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948574253" id="SkillSet_Field_Item_TimeBomb" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="시한 폭탄">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="948508796" description="시한 폭탄">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_TimeBomb" skill_id_disable="false" description="시한 폭탄" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948569935" id="SkillSet_Field_Item_ChainSickle" skill_slot_affinity="kButton06" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="추적 사슬 낫">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948504450" description="추적 사슬 낫">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_ChainSickle" skill_id_disable="false" description="추적 사슬 낫" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948573617" id="SkillSet_Field_Item_HPRecoveryImmune" skill_slot_affinity="kButton07" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kDebuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="혈류 차단">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948508145" description="혈류 차단">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_HPRecoveryImmune" skill_id_disable="false" description="혈류 차단" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948590840" id="SkillSet_Field_Item_AirRaid" skill_slot_affinity="kButton08" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="공습">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948525367" description="공습">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_AirRaid" skill_id_disable="false" description="공습" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965990257" id="SkillSet_Field_Item_LaserBind" skill_slot_affinity="kButton09" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="결박 레이저">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="965793780" description="결박 레이저">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_LaserBind" skill_id_disable="false" description="결박 레이저" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965989824" id="SkillSet_Field_Item_NoReturnZone" skill_slot_affinity="kButton10" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="순간이동불가오라">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="965793216" description="순간이동불가오라">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_NoReturnZone" skill_id_disable="false" description="순간이동불가오라" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965961404" id="SkillSet_Field_Item_Extortion" skill_slot_affinity="kButton11" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="아이템 갈취">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="965764796" description="아이템 갈취">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Extortion" skill_id_disable="false" description="아이템 갈취" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

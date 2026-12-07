@@ -1,0 +1,28 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringChatTabInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringChatTabInfo",
+    "StringTable": {
+      "TableNamespace": "TLChatTabInfo",
+      "KeysToEntries": {
+        "Menu_Friend_TabName": "친구 목록",
+        "Expand_Group_TabName": "그룹 접기",
+        "Expand_Whisper_TabName": "귓속말 접기"
+      },
+      "KeysToMetaData": {
+        "Expand_Whisper_TabName": {
+          "MetaInfo": ""
+        },
+        "Expand_Group_TabName": {
+          "MetaInfo": ""
+        },
+        "Menu_Friend_TabName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

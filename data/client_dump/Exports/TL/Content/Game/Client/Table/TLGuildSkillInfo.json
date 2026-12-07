@@ -1,0 +1,1817 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLGuildSkillInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLGuildSkillInfo",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeGuildSkill'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Skill_Guild_Member_Buff_WeaponMasteryUp": {
+        "Uid": 10010,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_WeaponMasteryUp"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Sollant"
+            },
+            "Count": 306600,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 1910,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 82800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_WeaponMasteryUp_01"
+            },
+            "GuildLevel": 2,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 306600,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 1910,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_WeaponMasteryUp_02"
+            },
+            "GuildLevel": 12,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 354600,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 2210,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_WeaponMasteryUp_03"
+            },
+            "GuildLevel": 22,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 454100,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 2840,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_Gold": {
+        "Uid": 10002,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_Gold"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 1550,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Fabric"
+            },
+            "Count": 1550,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 82800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_Gold_01"
+            },
+            "GuildLevel": 3,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 1550,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 1550,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_Gold_02"
+            },
+            "GuildLevel": 13,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 1790,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 1790,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_Gold_03"
+            },
+            "GuildLevel": 23,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 2330,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 2330,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Summon_GuildWaypoint": {
+        "Uid": 10003,
+        "Skill": {
+          "RowName": "Skill_Guild_Summon_Waypoint"
+        },
+        "SkillType": "EGuildSkillType::Active",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Steel"
+            },
+            "Count": 460,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Wood"
+            },
+            "Count": 460,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 1200,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": true,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Waypoint_01"
+            },
+            "GuildLevel": 4,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 460,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 460,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Waypoint_02"
+            },
+            "GuildLevel": 14,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 740,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 740,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Waypoint_03"
+            },
+            "GuildLevel": 24,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 1130,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 1130,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Active_Abyss_Absolute_Zero": {
+        "Uid": 10013,
+        "Skill": {
+          "RowName": "System_Guild_Abyss_Absolute_Zero"
+        },
+        "SkillType": "EGuildSkillType::Active",
+        "GuildLevel": 4,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 1800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": true,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "System_Guild_Abyss_Absolute_Zero"
+            },
+            "GuildLevel": 4,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_DungeonStone"
+                },
+                "Count": 100,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 200000,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Active_Abyss_Wave_Of_corruption": {
+        "Uid": 10014,
+        "Skill": {
+          "RowName": "System_Guild_Abyss_Wave_Of_corruption"
+        },
+        "SkillType": "EGuildSkillType::Active",
+        "GuildLevel": 4,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 1800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": true,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "System_Guild_Abyss_Wave_Of_corruption"
+            },
+            "GuildLevel": 4,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_DungeonStone"
+                },
+                "Count": 100,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 200000,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_AttackRange": {
+        "Uid": 10004,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_AttackRange"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Sollant"
+            },
+            "Count": 24800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Steel"
+            },
+            "Count": 470,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 7200,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_AttackRange_01"
+            },
+            "GuildLevel": 5,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 24800,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 470,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_AttackRange_02"
+            },
+            "GuildLevel": 15,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 33500,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 640,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_AttackRange_03"
+            },
+            "GuildLevel": 25,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 50300,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 960,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_CostRegen": {
+        "Uid": 10005,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_CostRegen"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Wood"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 7200,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_CostRegen_01"
+            },
+            "GuildLevel": 6,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_CostRegen_02"
+            },
+            "GuildLevel": 16,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 650,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 650,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_CostRegen_03"
+            },
+            "GuildLevel": 26,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 980,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 980,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Summon_GuildResurrection": {
+        "Uid": 10006,
+        "Skill": {
+          "RowName": "Skill_Guild_Summon_Resurrection"
+        },
+        "SkillType": "EGuildSkillType::Active",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Fabric"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 1800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": true,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Resurrection_01"
+            },
+            "GuildLevel": 7,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Resurrection_02"
+            },
+            "GuildLevel": 17,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 900,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 900,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Summon_Resurrection_03"
+            },
+            "GuildLevel": 27,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 1400,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 1400,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_LivingExp": {
+        "Uid": 10011,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_LivingExp"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Steel"
+            },
+            "Count": 410,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Wood"
+            },
+            "Count": 410,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 82800,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_LivingExp_01"
+            },
+            "GuildLevel": 8,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 410,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 410,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_LivingExp_02"
+            },
+            "GuildLevel": 18,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 500,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 500,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_LivingExp_03"
+            },
+            "GuildLevel": 28,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Steel"
+                },
+                "Count": 660,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Wood"
+                },
+                "Count": 660,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 82800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_BossDamageReduction": {
+        "Uid": 10008,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_BossDamageReduction"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Sollant"
+            },
+            "Count": 13900,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 260,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 7200,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BossDamageReduction_01"
+            },
+            "GuildLevel": 9,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 13900,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 260,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BossDamageReduction_02"
+            },
+            "GuildLevel": 19,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 25100,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 470,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BossDamageReduction_03"
+            },
+            "GuildLevel": 29,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Sollant"
+                },
+                "Count": 30100,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 570,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Member_Buff_BonusBossAttack": {
+        "Uid": 10009,
+        "Skill": {
+          "RowName": "Skill_Guild_Member_Buff_BonusBossAttack"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Fabric"
+            },
+            "Count": 260,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 260,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 7200,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BonusBossAttack_01"
+            },
+            "GuildLevel": 10,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 260,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 260,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BonusBossAttack_02"
+            },
+            "GuildLevel": 20,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 470,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 470,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Member_Buff_BonusBossAttack_03"
+            },
+            "GuildLevel": 30,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Fabric"
+                },
+                "Count": 570,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 570,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 7200,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_Active_ResurrectArea": {
+        "Uid": 10012,
+        "Skill": {
+          "RowName": "Skill_Guild_Active_ResurrectArea"
+        },
+        "SkillType": "EGuildSkillType::Active",
+        "GuildLevel": 1,
+        "Items": [
+          {
+            "GuildResource": {
+              "RowName": "GR_Mana_Leather"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "GuildResource": {
+              "RowName": "GR_Gold"
+            },
+            "Count": 480,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "SkillCooldownSeconds": 3600,
+        "CanNotUseContentsMapType": [
+          "ETLJsonMapType::kCodex",
+          "ETLJsonMapType::kInfinityDungeon",
+          "ETLJsonMapType::kPartyDungeon",
+          "ETLJsonMapType::kTimeAttackDungeon",
+          "ETLJsonMapType::kArena",
+          "ETLJsonMapType::kChallengeSingleDungeon",
+          "ETLJsonMapType::kRaid",
+          "ETLJsonMapType::kWorldBossGate",
+          "ETLJsonMapType::kFieldBossGate",
+          "ETLJsonMapType::kInstanceRegionStoneWarfare",
+          "ETLJsonMapType::kInstanceBossStoneWarfare",
+          "ETLJsonMapType::kMobilityPolymorphFesta",
+          "ETLJsonMapType::kBattleGround"
+        ],
+        "IsShowGuildSkillList": true,
+        "IsCloseGuildUIOnSkillCast": true,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_Active_ResurrectArea_01"
+            },
+            "GuildLevel": 10,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 480,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 3600,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 2,
+            "Skill": {
+              "RowName": "Skill_Guild_Active_ResurrectArea_02"
+            },
+            "GuildLevel": 20,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 900,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 900,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 1800,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          },
+          {
+            "Step": 3,
+            "Skill": {
+              "RowName": "Skill_Guild_Active_ResurrectArea_03"
+            },
+            "GuildLevel": 30,
+            "Items": [
+              {
+                "GuildResource": {
+                  "RowName": "GR_Mana_Leather"
+                },
+                "Count": 1400,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              },
+              {
+                "GuildResource": {
+                  "RowName": "GR_Gold"
+                },
+                "Count": 1400,
+                "PublisherTag": "ETLPublisherTag::ALL",
+                "FeatureTag": {
+                  "FeatureTag": "ETLFeatureTag::BASE_LH"
+                }
+              }
+            ],
+            "SkillCooldownSeconds": 3600,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_DungeonStone_Protect": {
+        "Uid": 10100,
+        "Skill": {
+          "RowName": "Skill_Guild_DungeonStone_Protect"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [],
+        "SkillCooldownSeconds": 36000,
+        "CanNotUseContentsMapType": [],
+        "IsShowGuildSkillList": false,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_DungeonStone_Protect"
+            },
+            "GuildLevel": 1,
+            "Items": [],
+            "SkillCooldownSeconds": 36000,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "Skill_Guild_DungeonStone_Waiver": {
+        "Uid": 10101,
+        "Skill": {
+          "RowName": "Skill_Guild_DungeonStone_Waiver"
+        },
+        "SkillType": "EGuildSkillType::Passive",
+        "GuildLevel": 1,
+        "Items": [],
+        "SkillCooldownSeconds": 0,
+        "CanNotUseContentsMapType": [],
+        "IsShowGuildSkillList": false,
+        "IsCloseGuildUIOnSkillCast": false,
+        "GuildSkillInfos": [
+          {
+            "Step": 1,
+            "Skill": {
+              "RowName": "Skill_Guild_DungeonStone_Waiver"
+            },
+            "GuildLevel": 1,
+            "Items": [],
+            "SkillCooldownSeconds": 0,
+            "PublisherTag": "ETLPublisherTag::ALL",
+            "FeatureTag": {
+              "FeatureTag": "ETLFeatureTag::BASE_LH"
+            }
+          }
+        ],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      }
+    }
+  }
+]

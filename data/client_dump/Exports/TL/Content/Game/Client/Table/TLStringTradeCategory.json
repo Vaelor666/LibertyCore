@@ -1,0 +1,48 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTradeCategory",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTradeCategory",
+    "StringTable": {
+      "TableNamespace": "TLTradeCategory",
+      "KeysToEntries": {
+        "Weapon_UIName": "무기",
+        "Armor_UIName": "방어구",
+        "Accessory_UIName": "장신구",
+        "RS_Weapon_UIName": "무기 탁본지",
+        "RS_Armor_UIName": "방어구 탁본지",
+        "RS_Accessory_UIName": "장신구 탁본지",
+        "Misc_UIName": "아이템",
+        "Furniture_UIName": "가구"
+      },
+      "KeysToMetaData": {
+        "Furniture_UIName": {
+          "MetaInfo": ""
+        },
+        "Misc_UIName": {
+          "MetaInfo": ""
+        },
+        "RS_Accessory_UIName": {
+          "MetaInfo": ""
+        },
+        "RS_Armor_UIName": {
+          "MetaInfo": ""
+        },
+        "RS_Weapon_UIName": {
+          "MetaInfo": ""
+        },
+        "Accessory_UIName": {
+          "MetaInfo": ""
+        },
+        "Armor_UIName": {
+          "MetaInfo": ""
+        },
+        "Weapon_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

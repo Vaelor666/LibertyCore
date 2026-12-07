@@ -1,0 +1,168 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L06_Nebula",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L06_Nebula",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L06_Nebula",
+      "KeysToEntries": {
+        "abn_Common_BurstRegen_SignalFx_S100_UIName": "폭주",
+        "abn_Common_BurstRegen_SignalFx_S120_UIName": "폭주",
+        "abn_Common_BurstRegen_SignalFx_S140_UIName": "폭주",
+        "abn_Common_PotalSpawn_SignalFx_S100_UIName": "균열",
+        "abn_Common_PotalSpawn_SignalFx_S120_UIName": "균열",
+        "abn_Common_PotalSpawn_SignalFx_S140_UIName": "균열",
+        "abn_EvilEyeExavis_MagicSphere_AirBind_UIName": "마력 감옥",
+        "abn_EvilEyeExavis_MagicSphere_AirBind_UIDescription": "부패 상태일 때 '영혼 가두기'스킬에 피격이 되면 공중 상태가 됩니다. 다른 플레이어가 점프 부딪치면 마력감옥에서 벗어날 수 있습니다.",
+        "abn_EvilEyeExavis_MagicSphere_AirBind_RankDescription_ValueIndex0": "부패 상태일 때 '영혼 가두기'스킬에 피격이 되면 공중 상태가 됩니다. 다른 플레이어가 점프 부딪치면 마력감옥에서 벗어날 수 있습니다.",
+        "abn_EvilEyeExavis_Purify_UIName": "정화",
+        "abn_EvilEyeExavis_Purify_Aura_UIName": "정화",
+        "abn_EvilEyeExavis_Purify_Aura_UIDescription": "엑사비스의 부패를 해제할 수 있는 정화 효과를 가집니다.",
+        "abn_EvilEyeExavis_Rot_UIName": "부패",
+        "abn_EvilEyeExavis_Rot_UIDescription": "일정 시간 동안 초당 피해와 회복량 감소 효과가 적용된 상태. 정화 효과를 통해 부패를 해제 할 수 있습니다.",
+        "abn_EvilEyeExavis_Rot_tolerance_UIName": "부패 내성",
+        "abn_EvilEyeExavis_Rot_tolerance_UIDescription": "부패 효과 시간이 종료되면 일정 시간동안 부패 효과에 면역이 되는 내성 효과를 가집니다.",
+        "abn_GhostNebula_Curse_UIName": "그림투르그의 저주",
+        "abn_GhostNebula_Curse_UIDescription": "그림투르그가 침입자로 간주하여 저주를 내린 상태. 제한시간 안에 원혼에게 저주를 옮기지 못 하면 사망합니다.",
+        "abn_GhostNebula_Grudge_UIName": "침입자의 원한",
+        "abn_GhostNebula_Grudge_UIDescription": "10스택이 되면 보스가 일시적으로 무력화 상태가 됩니다.",
+        "abn_GhostNebula_SoulArrest_UIName": "침입자의 원한",
+        "abn_GhostNebula_SoulArrest_UIDescription": "제한시간이 끝날 때까지 원혼을 떼어내지 못 하면 원혼과 함께 사망합니다.",
+        "abn_LichOrcGrimthurgh_Addict_UIName": "고통의 잠식",
+        "abn_LichOrcGrimthurgh_Addict_RankDescription_ValueIndex0": "일정 시간 동안 피해 받음",
+        "abn_LichOrcGrimthurgh_DamageModifier_UIName": "받는 피해 증가",
+        "abn_LichOrcGrimthurgh_DamageModifier_RankDescription_ValueIndex0": "받는 피해가 증가합니다.",
+        "abn_LichOrcGrimthurgh_Knockdown_UIName": "넘어짐",
+        "abn_LichOrcGrimthurgh_SoulArrest_SoulSteal_UIName": "영혼 강탈",
+        "abn_LichOrcGrimthurgh_SoulArrest_SoulSteal_UIDescription": "그림투르그에게 영혼의 일부를 빼앗긴 상태. 받는 회복 효과가 감소합니다.",
+        "abn_NPC_EvilEyeExavis_Aggro_UIName": "주시",
+        "abn_NPC_EvilEyeExavis_Aggro_RankDescription_ValueIndex0": "엑사비스의 주시 대상이 됩니다. 대상이 여럿일 때엔 중첩 수가 많은 대상을 공격합니다.",
+        "abn_NPC_EvilEyeExavis_Paralysis_UIName": "전율의 마비",
+        "abn_NPC_EvilEyeExavis_Paralysis_RankDescription_ValueIndex0": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_LichOrcGrimthurgh_Knockdown_UIName": "넘어짐",
+        "abn_NPC_LichOrcGrimthurgh_Knockdown_RankDescription_ValueIndex0": "일정 시간 동안 행동 불가",
+        "abn_NPC_LichOrcGrimthurgh_Stun_UIName": "기절",
+        "abn_NPC_LichOrcGrimthurgh_Stun_RankDescription_ValueIndex0": "행동이 불가능합니다.",
+        "abn_SwampTotemS50A_stayFx_UIName": "늪지대 토템 대기"
+      },
+      "KeysToMetaData": {
+        "abn_SwampTotemS50A_stayFx_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LichOrcGrimthurgh_Stun_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LichOrcGrimthurgh_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LichOrcGrimthurgh_Knockdown_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LichOrcGrimthurgh_Knockdown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EvilEyeExavis_Paralysis_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EvilEyeExavis_Paralysis_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EvilEyeExavis_Aggro_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EvilEyeExavis_Aggro_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_SoulArrest_SoulSteal_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_SoulArrest_SoulSteal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_Knockdown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_DamageModifier_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_DamageModifier_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_Addict_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_LichOrcGrimthurgh_Addict_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_SoulArrest_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_SoulArrest_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_Grudge_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_Grudge_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_Curse_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_GhostNebula_Curse_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Rot_tolerance_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Rot_tolerance_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Rot_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Rot_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Purify_Aura_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Purify_Aura_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_Purify_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_MagicSphere_AirBind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_MagicSphere_AirBind_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_EvilEyeExavis_MagicSphere_AirBind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_PotalSpawn_SignalFx_S140_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_PotalSpawn_SignalFx_S120_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_PotalSpawn_SignalFx_S100_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_BurstRegen_SignalFx_S140_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_BurstRegen_SignalFx_S120_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Common_BurstRegen_SignalFx_S100_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

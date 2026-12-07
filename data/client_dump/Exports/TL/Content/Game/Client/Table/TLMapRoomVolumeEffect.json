@@ -1,0 +1,38 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLMapRoomVolumeEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLMapRoomVolumeEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeMapRoomVolumeEffect'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "MRVE_Fire_01": {
+        "UID": 1,
+        "MapRoomVolumeEffect": "EMapRoomVolumeEffect::kMapRoomVolumeEffectType1",
+        "EffectID": {
+          "RowName": "Effect_MRVE_Fire_01"
+        }
+      },
+      "MRVE_poison_01": {
+        "UID": 2,
+        "MapRoomVolumeEffect": "EMapRoomVolumeEffect::kMapRoomVolumeEffectType2",
+        "EffectID": {
+          "RowName": "Effect_MRVE_Poison_01"
+        }
+      },
+      "MRVE_BlueFire_01": {
+        "UID": 3,
+        "MapRoomVolumeEffect": "EMapRoomVolumeEffect::kMapRoomVolumeEffectType3",
+        "EffectID": {
+          "RowName": "Effect_MRVE_BlueFire_01"
+        }
+      }
+    }
+  }
+]

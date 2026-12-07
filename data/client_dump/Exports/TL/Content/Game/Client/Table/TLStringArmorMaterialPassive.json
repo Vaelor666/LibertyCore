@@ -1,0 +1,101 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringArmorMaterialPassive",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringArmorMaterialPassive",
+    "StringTable": {
+      "TableNamespace": "TLStringArmorMaterialPassive",
+      "KeysToEntries": {
+        "Dagger_Title": "방어구 재질 효과: 단검",
+        "Dagger_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\r\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\r\n\r\n^<c=@SkillTooltipChange>미스릴^</c>\r\n- 치명타 80\r\n- 회피 60\r\n^<c=@SkillTooltipChange>판금^</c>\r\n- 최대 생명력 1.4%\r\n- 치명타 피해 저항 1.2%\r\n^<c=@SkillTooltipChange>가죽^</c>\r\n- 치명타 40\r\n- 회피 30\r\n^<c=@SkillTooltipChange>천^</c>\r\n- 스킬 재사용 속도 2%\r\n- 치명타 피해 1.2%",
+        "Sword_Title": "방어구 재질 효과: 장검",
+        "Sword_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 최대 생명력 4%\n- 모든 상태이상 저항 50\n^<c=@SkillTooltipChange>판금^</c>\n- 최대 생명력 2%\n- 모든 상태이상 저항 25\n^<c=@SkillTooltipChange>가죽^</c>\n- 최대 생명력 1.5%\n- 모든 회피 25\n^<c=@SkillTooltipChange>천^</c>\n- 최대 마나 2%\n- 받는 보호막 회복량 2.5%",
+        "Sword2h_Title": "방어구 재질 효과: 양손검",
+        "Sword2h_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 최대 생명력 3.2%\n- 강타 피해 저항 4%\n^<c=@SkillTooltipChange>판금^</c>\n- 최대 생명력 1.6%\n- 강타 피해 저항 2%\n^<c=@SkillTooltipChange>가죽^</c>\n- 최대 생명력 1.2%\n- 강타 피해 2%\n^<c=@SkillTooltipChange>천^</c>\n- 치명타 35\n- 회피 20",
+        "Spear_Title": "방어구 재질 효과: 창",
+        "Spear_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\r\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\r\n\r\n^<c=@SkillTooltipChange>미스릴^</c>\r\n- 최대 생명력 3.2%\r\n- 모든 상태이상 적중 50\r\n^<c=@SkillTooltipChange>판금^</c>\r\n- 최대 생명력 1.6%\r\n- 모든 상태이상 적중 25\r\n^<c=@SkillTooltipChange>가죽^</c>\r\n- 최대 생명력 1.2%\r\n- 공격 속도 2%\r\n^<c=@SkillTooltipChange>천^</c>\r\n- 마나 재생 20\r\n- 강타 25",
+        "CrossBow_Title": "방어구 재질 효과: 석궁",
+        "CrossBow_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 추가 피해량 8\n- 마나 재생 50\n^<c=@SkillTooltipChange>판금^</c>\n- 최대 생명력 1.2%\n- 모든 상태이상 적중 25\n^<c=@SkillTooltipChange>가죽^</c>\n- 추가 피해량 4\n- 마나 재생 25\n^<c=@SkillTooltipChange>천^</c>\n- 공격 속도 2%\n- 마나 소모 효율 2%",
+        "Bow_Title": "방어구 재질 효과: 장궁",
+        "Bow_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 공격 거리 3%\n- 치명타 피해 3%\n^<c=@SkillTooltipChange>판금^</c>\n- 마나 재생 25\n- 받는 지속 스킬 회복량 2.5%\n^<c=@SkillTooltipChange>가죽^</c>\n- 공격 거리 1.5%\n- 치명타 피해 1.5%\n^<c=@SkillTooltipChange>천^</c>\n- 지속 스킬 회복량 3%\n- 마나 재생 25",
+        "Staff_Title": "방어구 재질 효과: 지팡이",
+        "Staff_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 마나 재생 60\n- 강타 60\n^<c=@SkillTooltipChange>판금^</c>\n- 인내 25\n- 강타 회피 30\n^<c=@SkillTooltipChange>가죽^</c>\n- 공격 속도 2%\n- 치명타 25\n^<c=@SkillTooltipChange>천^</c>\n- 마나 재생 30\n- 강타 30",
+        "Wand_Title": "방어구 재질 효과: 마법봉",
+        "Wand_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 마나 소모 효율 6%\n- 스킬 회복량 6%\n^<c=@SkillTooltipChange>판금^</c>\n- 최대 생명력 1.4%\n- 받는 스킬 회복량 2.5%\n^<c=@SkillTooltipChange>가죽^</c>\n- 스킬 재사용 속도 2%\n- 마나 소모 효율 2%\n^<c=@SkillTooltipChange>천^</c>\n- 마나 소모 효율 3%\n- 스킬 회복량 3%",
+        "Orb_Title": "방어구 재질 효과: 마력구",
+        "Orb_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\n\n^<c=@SkillTooltipChange>미스릴^</c>\n- 공격 거리 3%\n- 보호막 생명력 6%\n^<c=@SkillTooltipChange>판금^</c>\n- 인내 25\n- 받는 보호막 생명력 1.5%\n^<c=@SkillTooltipChange>가죽^</c>\n- 스킬 재사용 속도 1.5%\n- 공격 속도 2%\n^<c=@SkillTooltipChange>천^</c>\n- 공격 거리 1.5%\n- 보호막 생명력 3%",
+        "Gauntlet_Title": "방어구 재질 효과: 권갑",
+        "Gauntlet_Description": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\r\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>\r\n\r\n^<c=@SkillTooltipChange>미스릴^</c>\r\n- 최대 생명력 4%\r\n- 치명타 피해 4%\r\n^<c=@SkillTooltipChange>판금^</c>\r\n- 최대 생명력 2%\r\n- 치명타 피해 2%\r\n^<c=@SkillTooltipChange>가죽^</c>\r\n- 치명타 피해 2%\r\n- 모든 회피 30\r\n^<c=@SkillTooltipChange>천^</c>\r\n- 스킬 재사용 속도 2%\r\n- 모든 치명타 25",
+        "TEXT_NAME_ARMORMATERIAL": "방어구 재질 효과: {0}",
+        "TEXT_DESC_ARMORMATERIAL": "착용한 방어구 재질의 개수에 따라 추가 효과를 얻습니다.\r\n^<c=@UI_TXT_Red_Disable>망토는 적용 대상에서 제외됩니다.^</c>"
+      },
+      "KeysToMetaData": {
+        "Sword2h_Title": {
+          "MetaInfo": ""
+        },
+        "Sword2h_Description": {
+          "MetaInfo": ""
+        },
+        "Spear_Title": {
+          "MetaInfo": ""
+        },
+        "Spear_Description": {
+          "MetaInfo": ""
+        },
+        "CrossBow_Title": {
+          "MetaInfo": ""
+        },
+        "CrossBow_Description": {
+          "MetaInfo": ""
+        },
+        "Bow_Title": {
+          "MetaInfo": ""
+        },
+        "Bow_Description": {
+          "MetaInfo": ""
+        },
+        "Staff_Title": {
+          "MetaInfo": ""
+        },
+        "Staff_Description": {
+          "MetaInfo": ""
+        },
+        "Wand_Title": {
+          "MetaInfo": ""
+        },
+        "Wand_Description": {
+          "MetaInfo": ""
+        },
+        "Orb_Title": {
+          "MetaInfo": ""
+        },
+        "Orb_Description": {
+          "MetaInfo": ""
+        },
+        "Gauntlet_Title": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_ARMORMATERIAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_ARMORMATERIAL": {
+          "MetaInfo": ""
+        },
+        "Sword_Description": {
+          "MetaInfo": ""
+        },
+        "Sword_Title": {
+          "MetaInfo": ""
+        },
+        "Dagger_Description": {
+          "MetaInfo": ""
+        },
+        "Dagger_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

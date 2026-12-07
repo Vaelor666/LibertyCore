@@ -1,0 +1,1103 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAchievementLooks_Combat",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAchievementLooks_Combat",
+    "StringTable": {
+      "TableNamespace": "TLAchievementLooks",
+      "KeysToEntries": {
+        "achv_combat_test_001_TitleText": "#전투팀 업적",
+        "achv_combat_test_001_Description": "#전투팀 화이팅",
+        "achv_combat_test_001_0_TitleText": "플레이어 처치",
+        "achv_combat_test_001_0_Description": "100명 처치",
+        "achv_combat_Kill_Count_1": "플레이어 처치",
+        "achv_combat_Kill_Count_10": "10명 처치",
+        "achv_combat_Kill_Count_100": "100명 처치",
+        "achv_combat_Kill_Count_1000": "1000명 처치",
+        "achv_combat_KillTheWeapon": "무기 절멸자{0}",
+        "achv_combat_KillTheSword": "장검을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheSword2h": "양손검을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheDagger": "단검을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheCrossBow": "석궁을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheBow": "장궁을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheStaff": "지팡이를 들고 있는 플레이어 처치",
+        "achv_combat_KillTheWand": "마법봉을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheSpear": "창을 들고 있는 플레이어 처치",
+        "achv_combat_KillTheOrb": "마력구를 들고 있는 대상 처치",
+        "achv_combat_KillTheSword_Title": "철벽 파괴자{0}",
+        "achv_combat_KillTheSword2h_Title": "거검 파괴자{0}",
+        "achv_combat_KillTheDagger_Title": "그림자 척살자{0}",
+        "achv_combat_KillTheCrossBow_Title": "추적자 사냥꾼{0}",
+        "achv_combat_KillTheBow_Title": "저격 심판자{0}",
+        "achv_combat_KillTheStaff_Title": "마도 봉인자{0}",
+        "achv_combat_KillTheWand_Title": "성역 종결자{0}",
+        "achv_combat_KillTheSpear_Title": "철권 파괴자{0}",
+        "achv_combat_KillTheOrb_Title": "수호 종결자{0}",
+        "achv_combat_UseSkill": "수양의 길{0}",
+        "achv_combat_UseSkill_100": "100회 사용",
+        "achv_combat_UseSkill_500": "500회 사용",
+        "achv_combat_UseSkill_1000": "1000회 사용",
+        "achv_combat_UseSkill_5000": "5000회 사용",
+        "achv_combat_UseSkill_10000": "10000회 사용",
+        "achv_combat_UseSkill_50000": "50000회 사용",
+        "achv_combat_UseSkill_100000": "100000회 사용",
+        "achv_combat_UseSkill_Sword_1": "무적 배포기{0}",
+        "achv_combat_UseSkill_Sword2h_1": "방패 대신 양손검{0}",
+        "achv_combat_UseSkill_Dagger_1": "닌자 계약직{0}",
+        "achv_combat_UseSkill_CrossBow_1": "내 주변은 금지구역{0}",
+        "achv_combat_UseSkill_Bow_1": "끝없는 되감기의 굴레{0}",
+        "achv_combat_UseSkill_Staff_1": "운빨이 아니라 운석빨{0}",
+        "achv_combat_UseSkill_Wand_1": "체력 주입 완료{0}",
+        "achv_combat_UseSkill_Spear_1": "하늘 찍고 옵니다{0}",
+        "achv_combat_UseSkill_Orb_1": "안 아프게 맞는 법{0}",
+        "achv_combat_UseSkill_Sword_1_Name": "장검 - 철옹성 스킬 사용",
+        "achv_combat_UseSkill_Sword2h_Name": "양손검 - 헌신의 혈계 스킬 사용",
+        "achv_combat_UseSkill_Dagger_Name": "단검 - 환영의 연막 스킬 사용",
+        "achv_combat_UseSkill_CrossBow_Name": "석궁 - 무자비 난사 스킬 사용",
+        "achv_combat_UseSkill_Bow_Name": "장궁 - 속전속결 스킬 사용",
+        "achv_combat_UseSkill_Staff_Name": "지팡이 - 지옥불 운석 스킬 사용",
+        "achv_combat_UseSkill_Wand_Name": "마법봉 - 클레이의 구원 스킬 사용",
+        "achv_combat_UseSkill_Spear_Name": "창 - 망령 폭풍 스킬 사용",
+        "achv_combat_UseSkill_Orb_Name": "마력구 - 수호 방벽 스킬 사용",
+        "achv_combat_Kill_Count_10000": "10000명 처치",
+        "achv_combat_KillThePC": "절멸자{0}",
+        "achv_combat_KillThePC_Desc": "다른 플레이어 처치",
+        "achv_combat_Hit_10000": "10000회 타격",
+        "achv_combat_Hit_50000": "50000회 사용",
+        "achv_combat_Hit_100000": "10000회 타격",
+        "achv_combat_Hit_500000": "500000회 사용",
+        "achv_combat_Hit_1000000": "1000000회 타격",
+        "achv_combat_Hit_5000000": "5000000회 사용",
+        "achv_combat_Hit_10000000": "10000000회 타격",
+        "achv_combat_HitDummy": "농부의 원수",
+        "achv_combat_HitDummy_Desc": "허수아비 타격",
+        "achv_combat_HitFish": "주방장의 스트레스 해소법",
+        "achv_combat_HitFish_Desc": "참치 타격",
+        "achv_combat_KilledPC": "피로 새긴 이름",
+        "achv_combat_KilledPC_Desc": "다른 플레이어에게 사망",
+        "achv_combat_Killed_1": "1회 사망",
+        "achv_combat_Killed_10": "10회 사망",
+        "achv_combat_Killed_100": "100회 사망",
+        "achv_combat_Killed_1000": "1000회 사망",
+        "achv_combat_Killed_10000": "10000회 사망",
+        "achv_combat_JustPerfectDefence": "찰나를 가르는 예술{0}",
+        "achv_combat_JustPerfectDefence_Desc": "완벽한 방어 성공",
+        "achv_combat_JustPerfectDefence_1": "위태로운 방어",
+        "achv_combat_JustPerfectDefence_10": "초점의 손길",
+        "achv_combat_JustPerfectDefence_100": "타이밍의 완성",
+        "achv_combat_JustPerfectDefence_1000": "흐름의 장인",
+        "achv_combat_JustPerfectDefence_10000": "찰나를 가르는 예술",
+        "achv_combat_monster_kill_count_1": "1마리 처치",
+        "achv_combat_monster_kill_count_10": "10마리 처치",
+        "achv_combat_monster_kill_count_100": "100마리 처치",
+        "achv_combat_monster_kill_count_1000": "1000마리 처치",
+        "achv_combat_monster_kill_count_10000": "10000마리 처치",
+        "achv_combat_monster_kill_count_100000": "100000마리 처치",
+        "achv_combat_monster_kill_dot": "느리지만 확실하게{0}",
+        "achv_combat_monster_kill_dot_desc": "맹독 주입, 연발 불꽃탄, 절망의 손길의 지속 대미지로 몬스터 처치",
+        "achv_combat_Get_Unique_Weapon": "황금빛 무기고{0}",
+        "achv_combat_Get_Unique_Weapon_Desc": "유니크 등급의 무기 획득",
+        "achv_combat_Get_Unique_Armor": "오늘도 방어구 쇼핑 중{0}",
+        "achv_combat_Get_Unique_Armor_Desc": "유니크 등급 방어구 획득",
+        "achv_combat_Get_Unique_Acc": "패션 완성형 고객{0}",
+        "achv_combat_Get_Unique_Acc_Desc": "유니크 등급 장신구 획득",
+        "achv_combat_Get_Unique_1": "1회 획득",
+        "achv_combat_Get_Unique_5": "5회 획득",
+        "achv_combat_Get_Unique_10": "10회 획득",
+        "achv_combat_Get_Unique_50": "50회 획득",
+        "achv_combat_Get_Unique_100": "100회 획득",
+        "achv_combat_Get_Unique_500": "500회 획득",
+        "achv_combat_KillTheSword_01": "장검 플레이어 처치",
+        "achv_combat_KillTheSword2h_01": "대검 플레이어 처치",
+        "achv_combat_KillTheDagger_01": "단검 플레이어 처치",
+        "achv_combat_KillTheCrossBow_01": "석궁 플레이어 처치",
+        "achv_combat_KillTheBow_01": "장궁 플레이어 처치",
+        "achv_combat_KillTheStaff_01": "지팡이 플레이어 처치",
+        "achv_combat_KillTheWand_01": "마법봉 플레이어 처치",
+        "achv_combat_KillTheSpear_01": "창 플레이어 처치",
+        "achv_combat_KillTheOrb_01": "마력구 플레이어 처치",
+        "achv_combat_KillPC_01": "플레이어 처치",
+        "achv_combat_KilledPC_01": "플레이어에게 사망",
+        "achv_combat_JustPerfectDefence_01": "완벽한 방어 성공",
+        "achv_combat_MonsterKill_01": "지속 대미지로 몬스터 처치",
+        "achv_combat_UseSkill_Sword_01": "철옹성 사용",
+        "achv_combat_UseSkill_Sword2h_01": "헌신의 혈계 사용",
+        "achv_combat_UseSkill_Dagger_01": "환영의 연막 사용",
+        "achv_combat_UseSkill_CrossBow_01": "무자비 난사 사용",
+        "achv_combat_UseSkill_Bow_01": "속전속결 사용",
+        "achv_combat_UseSkill_Staff_01": "지옥불 운석 사용",
+        "achv_combat_UseSkill_Wand_01": "클레이의 구원 사용",
+        "achv_combat_UseSkill_Spear_01": "망령 폭풍 사용",
+        "achv_combat_UseSkill_Orb_01": "수호 방벽 사용",
+        "achv_combat_Get_Unique_Weapon_01": "유니크 무기 획득",
+        "achv_combat_Get_Unique_Armor_01": "유니크 방어구 획득",
+        "achv_combat_Get_Unique_Acc_01": "유니크 장신구 획득",
+        "achv_combat_KillTheSword_1": "방패 정복 시작",
+        "achv_combat_KillTheSword_10": "방패 균열자",
+        "achv_combat_KillTheSword_100": "방패 파괴자",
+        "achv_combat_KillTheSword_1000": "방패 분쇄자",
+        "achv_combat_KillTheSword_10000": "방패 정복 완료",
+        "achv_combat_KillTheSword2h_1": "양손검 정복 시작",
+        "achv_combat_KillTheSword2h_10": "양손검 균열자",
+        "achv_combat_KillTheSword2h_100": "양손검 파괴자",
+        "achv_combat_KillTheSword2h_1000": "양손검 분쇄자",
+        "achv_combat_KillTheSword2h_10000": "양손검 정복 완료",
+        "achv_combat_KillTheDagger_1": "단검 정복 시작",
+        "achv_combat_KillTheDagger_10": "단검 균열자",
+        "achv_combat_KillTheDagger_100": "단검 파괴자",
+        "achv_combat_KillTheDagger_1000": "단검 분쇄자",
+        "achv_combat_KillTheDagger_10000": "단검 정복 완료",
+        "achv_combat_KillTheCrossbow_1": "석궁 정복 시작",
+        "achv_combat_KillTheCrossbow_10": "석궁 균열자",
+        "achv_combat_KillTheCrossbow_100": "석궁 파괴자",
+        "achv_combat_KillTheCrossbow_1000": "석궁 분쇄자",
+        "achv_combat_KillTheCrossbow_10000": "석궁 정복 완료",
+        "achv_combat_KillTheBow_1": "장궁 정복 시작",
+        "achv_combat_KillTheBow_10": "장궁 균열자",
+        "achv_combat_KillTheBow_100": "장궁 파괴자",
+        "achv_combat_KillTheBow_1000": "장궁 분쇄자",
+        "achv_combat_KillTheBow_10000": "장궁 정복 완료",
+        "achv_combat_KillTheStaff_1": "지팡이 정복 시작",
+        "achv_combat_KillTheStaff_10": "지팡이 균열자",
+        "achv_combat_KillTheStaff_100": "지팡이 파괴자",
+        "achv_combat_KillTheStaff_1000": "지팡이 분쇄자",
+        "achv_combat_KillTheStaff_10000": "지팡이 정복 완료",
+        "achv_combat_KillTheWand_1": "마법봉 정복 시작",
+        "achv_combat_KillTheWand_10": "마법봉 균열자",
+        "achv_combat_KillTheWand_100": "마법봉 파괴자",
+        "achv_combat_KillTheWand_1000": "마법봉 분쇄자",
+        "achv_combat_KillTheWand_10000": "마법봉 정복 완료",
+        "achv_combat_KillTheSpear_1": "창 정복 시작",
+        "achv_combat_KillTheSpear_10": "창 균열자",
+        "achv_combat_KillTheSpear_100": "창 파괴자",
+        "achv_combat_KillTheSpear_1000": "창 분쇄자",
+        "achv_combat_KillTheSpear_10000": "창 정복 완료",
+        "achv_combat_KillTheOrb_1": "마력구 정복 시작",
+        "achv_combat_KillTheOrb_10": "마력구 균열자",
+        "achv_combat_KillTheOrb_100": "마력구 파괴자",
+        "achv_combat_KillTheOrb_1000": "마력구 분쇄자",
+        "achv_combat_KillTheOrb_10000": "마력구 정복 완료",
+        "achv_combat_KillPC_1": "사냥의 시작",
+        "achv_combat_KillPC_10": "파괴의 전조",
+        "achv_combat_KillPC_100": "전장의 공포",
+        "achv_combat_KillPC_1000": "격멸의 파도",
+        "achv_combat_KillPC_10000": "학살의 종결",
+        "achv_combat_KilledPC_1": "너무 아프다",
+        "achv_combat_KilledPC_10": "익숙해진 고통",
+        "achv_combat_KilledPC_100": "무감각의 시작",
+        "achv_combat_KilledPC_1000": "죽음과 동행",
+        "achv_combat_KilledPC_10000": "죽음은 일상",
+        "achv_combat_monster_Dot_count_1": "조심스러운 시작",
+        "achv_combat_monster_Dot_count_10": "서서히 스며들다",
+        "achv_combat_monster_Dot_count_100": "불길하게 퍼지다",
+        "achv_combat_monster_Dot_count_1000": "꾸준한 압박",
+        "achv_combat_monster_Dot_count_10000": "강렬한 잔혹함",
+        "achv_combat_monster_Dot_count_100000": "끝없는 피해",
+        "achv_combat_Get_Unique_Weapon_1": "첫 번째 무기",
+        "achv_combat_Get_Unique_Weapon_5": "빛나는 손길",
+        "achv_combat_Get_Unique_Weapon_10": "컬렉션의 시작",
+        "achv_combat_Get_Unique_Weapon_50": "수집의 설렘",
+        "achv_combat_Get_Unique_Weapon_100": "전설의 창고",
+        "achv_combat_Get_Unique_Weapon_500": "황금빛 무기고 완성",
+        "achv_combat_Get_Unique_Armor_1": "첫 장만",
+        "achv_combat_Get_Unique_Armor_5": "창고에 한줄",
+        "achv_combat_Get_Unique_Armor_10": "스타일 완성",
+        "achv_combat_Get_Unique_Armor_50": "패션 감각 폭발",
+        "achv_combat_Get_Unique_Armor_100": "쇼핑 전문가",
+        "achv_combat_Get_Unique_Armor_500": "방어구 백화점",
+        "achv_combat_Get_Unique_Acc_1": "첫 장신구",
+        "achv_combat_Get_Unique_Acc_5": "손끝의 감각",
+        "achv_combat_Get_Unique_Acc_10": "개성있는 스타일",
+        "achv_combat_Get_Unique_Acc_50": "장식의 미학",
+        "achv_combat_Get_Unique_Acc_100": "패션 거장",
+        "achv_combat_Get_Unique_Acc_500": "완벽한 코디네이터",
+        "achv_combat_UseSkill_Sword_count_100": "초보 방패수",
+        "achv_combat_UseSkill_Sword_count_500": "파티 수호자",
+        "achv_combat_UseSkill_Sword_count_1000": "방어의 손길",
+        "achv_combat_UseSkill_Sword_count_5000": "철벽 지원",
+        "achv_combat_UseSkill_Sword_count_10000": "전장의 버팀목",
+        "achv_combat_UseSkill_Sword_count_50000": "무적 지휘관",
+        "achv_combat_UseSkill_Sword_count_100000": "철벽의 심장부",
+        "achv_combat_UseSkill_Sword2h_count_100": "위험의 시작",
+        "achv_combat_UseSkill_Sword2h_count_500": "피의 흔적",
+        "achv_combat_UseSkill_Sword2h_count_1000": "철과 살",
+        "achv_combat_UseSkill_Sword2h_count_5000": "위태로운 중심",
+        "achv_combat_UseSkill_Sword2h_count_10000": "전장의 버팀목",
+        "achv_combat_UseSkill_Sword2h_count_50000": "피로 단련된 심장",
+        "achv_combat_UseSkill_Sword2h_count_100000": "철혈의 심장",
+        "achv_combat_UseSkill_Dagger_count_100": "연막의 시초",
+        "achv_combat_UseSkill_Dagger_count_500": "은밀한 그림자",
+        "achv_combat_UseSkill_Dagger_count_1000": "장막의 시작",
+        "achv_combat_UseSkill_Dagger_count_5000": "전장의 은폐",
+        "achv_combat_UseSkill_Dagger_count_10000": "완전한 장막",
+        "achv_combat_UseSkill_Dagger_count_50000": "그림자의 지휘",
+        "achv_combat_UseSkill_Dagger_count_100000": "어둠의 지휘자",
+        "achv_combat_UseSkill_Crossbow_count_100": "날카로운 비",
+        "achv_combat_UseSkill_Crossbow_count_500": "화살 장막",
+        "achv_combat_UseSkill_Crossbow_count_1000": "폭풍 전개",
+        "achv_combat_UseSkill_Crossbow_count_5000": "우레의 연속",
+        "achv_combat_UseSkill_Crossbow_count_10000": "비의 장벽",
+        "achv_combat_UseSkill_Crossbow_count_50000": "천둥의 군주",
+        "achv_combat_UseSkill_Crossbow_count_100000": "광풍의 화살",
+        "achv_combat_UseSkill_Bow_count_100": "리셋의 리듬",
+        "achv_combat_UseSkill_Bow_count_500": "순환의 감각",
+        "achv_combat_UseSkill_Bow_count_1000": "기민한 판단",
+        "achv_combat_UseSkill_Bow_count_5000": "전술의 흐름",
+        "achv_combat_UseSkill_Bow_count_10000": "숙련된 순환",
+        "achv_combat_UseSkill_Bow_count_50000": "완전한 통제",
+        "achv_combat_UseSkill_Bow_count_100000": "시간의 지배자",
+        "achv_combat_UseSkill_Staff_count_100": "운석의 기원",
+        "achv_combat_UseSkill_Staff_count_500": "화염의 낙하",
+        "achv_combat_UseSkill_Staff_count_1000": "화염 폭풍",
+        "achv_combat_UseSkill_Staff_count_5000": "천공의 불길",
+        "achv_combat_UseSkill_Staff_count_10000": "대지의 충격",
+        "achv_combat_UseSkill_Staff_count_50000": "강림하는 화염",
+        "achv_combat_UseSkill_Staff_count_100000": "운명의 대격변",
+        "achv_combat_UseSkill_Wand_count_100": "희망의 손길",
+        "achv_combat_UseSkill_Wand_count_500": "온기의 장막",
+        "achv_combat_UseSkill_Wand_count_1000": "회복의 흐름",
+        "achv_combat_UseSkill_Wand_count_5000": "생명의 장",
+        "achv_combat_UseSkill_Wand_count_10000": "전장의 안식",
+        "achv_combat_UseSkill_Wand_count_50000": "완전한 치유",
+        "achv_combat_UseSkill_Wand_count_100000": "생명의 중심",
+        "achv_combat_UseSkill_Spear_count_100": "낙하의 감각",
+        "achv_combat_UseSkill_Spear_count_500": "충격의 예고",
+        "achv_combat_UseSkill_Spear_count_1000": "대지의 울림",
+        "achv_combat_UseSkill_Spear_count_5000": "공포의 전조",
+        "achv_combat_UseSkill_Spear_count_10000": "천공의 위협",
+        "achv_combat_UseSkill_Spear_count_50000": "공포의 강림",
+        "achv_combat_UseSkill_Spear_count_100000": "파멸의 낙하",
+        "achv_combat_UseSkill_Orb_count_100": "보호의 기운",
+        "achv_combat_UseSkill_Orb_count_500": "구체의 장막",
+        "achv_combat_UseSkill_Orb_count_1000": "수호의 울림",
+        "achv_combat_UseSkill_Orb_count_5000": "장벽의 흐름",
+        "achv_combat_UseSkill_Orb_count_10000": "반격의 통제",
+        "achv_combat_UseSkill_Orb_count_50000": "완전한 장막",
+        "achv_combat_UseSkill_Orb_count_100000": "구체의 지배",
+        "achv_combat_KillTheGauntlet": "권갑을 들고 있는 플레이어 처치",
+        "achv_combat_UseSkill_Gauntlet_Name": "권갑 - 무아지경 스킬 사용",
+        "achv_combat_KillTheGauntlet_Title": "철권 파괴자{0}",
+        "achv_combat_UseSkill_Gauntlet_1": "과몰입 전문가{0}",
+        "achv_combat_KillTheGauntlet_1": "권갑 정복 시작",
+        "achv_combat_KillTheGauntlet_10": "권갑 균열자",
+        "achv_combat_KillTheGauntlet_100": "권갑 파괴자",
+        "achv_combat_KillTheGauntlet_1000": "권갑 분쇄자",
+        "achv_combat_KillTheGauntlet_10000": "권갑 정복 완료",
+        "achv_combat_KillTheGauntlet_01": "권갑 플레이어 처치",
+        "achv_combat_UseSkill_Gauntlet_01": "무아지경 사용",
+        "achv_combat_UseSkill_Gauntlet_count_100": "심호흡",
+        "achv_combat_UseSkill_Gauntlet_count_500": "정신통일",
+        "achv_combat_UseSkill_Gauntlet_count_1000": "일념통천",
+        "achv_combat_UseSkill_Gauntlet_count_5000": "일심분란",
+        "achv_combat_UseSkill_Gauntlet_count_10000": "무념무상",
+        "achv_combat_UseSkill_Gauntlet_count_50000": "심권일여",
+        "achv_combat_UseSkill_Gauntlet_count_100000": "무아지경"
+      },
+      "KeysToMetaData": {
+        "achv_combat_Kill_Count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWeapon": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossBow": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossBow_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_Title": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_CrossBow_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_1_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_CrossBow_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_Name": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Kill_Count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillThePC": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillThePC_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_500000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_1000000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_5000000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Hit_10000000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_HitDummy": {
+          "MetaInfo": ""
+        },
+        "achv_combat_HitDummy_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_HitFish": {
+          "MetaInfo": ""
+        },
+        "achv_combat_HitFish_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Killed_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Killed_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Killed_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Killed_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Killed_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_dot": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_kill_dot_desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_Desc": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_5": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_50": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossBow_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_JustPerfectDefence_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_MonsterKill_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_CrossBow_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_01": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSword2h_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheDagger_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossbow_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossbow_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossbow_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossbow_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheCrossbow_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheBow_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheStaff_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheWand_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheSpear_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillTheOrb_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KillPC_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_KilledPC_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_monster_Dot_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_5": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_50": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Weapon_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_5": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_50": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Armor_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_5": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_50": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Get_Unique_Acc_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Sword2h_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Dagger_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Crossbow_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Bow_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Staff_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Wand_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Spear_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_500": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_1000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_5000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_10000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_50000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_UseSkill_Orb_count_100000": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Kill_Count_100": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Kill_Count_10": {
+          "MetaInfo": ""
+        },
+        "achv_combat_Kill_Count_1": {
+          "MetaInfo": ""
+        },
+        "achv_combat_test_001_0_Description": {
+          "MetaInfo": ""
+        },
+        "achv_combat_test_001_0_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_combat_test_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_combat_test_001_TitleText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

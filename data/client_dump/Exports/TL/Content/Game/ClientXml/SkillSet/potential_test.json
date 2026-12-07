@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="945710417" id="potential_test" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="잠재능력 테스트용">
+  <skill_complex_list>
+    <skill_complex guid="945644949" id="SkillSet_potential_test_Adjust_Stat" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="945579479">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="potential_test" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953311369" id="SkillSet_potential_test_Adjust_Stat2" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953186466">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="potential_test2" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953508092" id="SkillSet_potential_test_Adjust_Stat3" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953383106">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="potential_test3" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953442588" id="SkillSet_potential_test_Adjust_Stat4" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953317581">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="potential_test4" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

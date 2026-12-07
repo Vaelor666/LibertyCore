@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="1886086001" id="Raid_Janice_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="제니스 공격대 스킬셋 (로엔 효과 유지)">
+  <skill_complex_list>
+    <skill_complex guid="1886086002" id="Skill_Raiders_Summon_Janice_IceArea" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" skill_grade="kS" description="제니스 얼음지대 (로엔 공격형 효과 유지)" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="1886086005">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Raiders_Summon_Janice_IceArea" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1886086003" id="Skill_Raiders_Summon_Janice_IceSpear" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" skill_grade="kAA" description="제니스 얼음창 (로엔 방어형 효과 유지)" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="1886086006">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Raiders_Summon_Janice_IceSpear" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1886086004" id="Skill_Raiders_Summon_Janice_IceCure" skill_slot_affinity="kNotAssigned" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" skill_grade="kA" description="제니스 얼음치유 (로엔 회복형 효과 유지)" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="1886086007">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Raiders_Summon_Janice_IceCure" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

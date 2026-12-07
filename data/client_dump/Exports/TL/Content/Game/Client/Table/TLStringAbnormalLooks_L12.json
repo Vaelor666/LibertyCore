@@ -1,0 +1,468 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L12",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L12",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L12",
+      "KeysToEntries": {
+        "abn_NPC_GolemMurdoch_ChainPhase_UIName": "사슬 풀기",
+        "abn_NPC_GolemMurdoch_ChainShard_UIName": "사슬 파편",
+        "abn_NPC_GolemMurdoch_ChainShard_RankDescription_ValueIndex0": "1 중첩 당 방어력이 10% 감소합니다. 5 중첩을 초과하면 큰 피해를 받습니다.",
+        "abn_NPC_FlowerHumanBerens_Bleed_UIName": "출혈",
+        "abn_NPC_FlowerHumanBerens_Bleed_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_FlowerHumanBerens_BleedAuraCheck_UIName": "출혈 오라 체크용",
+        "abn_NPC_FlowerHumanBerens_DisCharge_UIName": "진물",
+        "abn_NPC_FlowerHumanBerens_DisCharge_RankDescription_ValueIndex0": "가시 꽃의 진물 효과를 받아 공격 속도와 이동 속도가 감소합니다.",
+        "abn_FO_MysticGalleryCrack_Stun_UIName": "기절",
+        "abn_FO_MysticGalleryCrack_Stun_UIDescription": "행동 불가",
+        "abn_FO_Normal_04_Buff_001_UIName": "공격력 강화",
+        "abn_FO_Normal_04_Buff_001_UIDescription": "공격력이 증가합니다. 현재 구간에서만 유효합니다.",
+        "abn_FO_Normal_04_Buff_002_UIName": "최대 체력 증가",
+        "abn_FO_Normal_04_Buff_002_UIDescription": "최대 체력이 증가합니다. 현재 구간에서만 유효합니다.",
+        "abn_FO_Normal_04_Buff_003_UIName": "스킬 재사용 속도 증가",
+        "abn_FO_Normal_04_Buff_003_UIDescription": "스킬의 재사용 속도가 증가합니다. 현재 구간에서만 유효합니다.",
+        "abn_FO_Normal_04_Buff_004_UIName": "고통의 영역",
+        "abn_FO_Normal_04_Buff_004_UIDescription": "일정 시간 동안 주변에 지속적으로 피해를 주는 영역이 생성됩니다. 고통의 파편을 흡수하면 영역 유지 시간이 증가합니다.",
+        "abn_FO_Normal_04_Debuff_006_UIName": "쇠퇴의 저주",
+        "abn_FO_Normal_04_Debuff_006_UIDescription": "공격력이 감소합니다.",
+        "abn_FO_Normal_04_Debuff_007_UIName": "이동 속도 감소",
+        "abn_FO_Normal_04_Debuff_007_UIDescription": "이동 속도가 감소합니다.",
+        "abn_PC_Movement_NoSkill_UIName": "스킬 사용 불가",
+        "abn_PC_Movement_NoSkill_UIDescription": "현재 구역에서는 스킬 사용이 제한됩니다.",
+        "abn_Event_Fixed_Movement_Speed_UIName": "이동 속도 제한",
+        "abn_Event_Fixed_Movement_Speed_UIDescription": "현재 구역에서는 이동 속도가 제한됩니다.",
+        "abn_FO_MazeCrack_Explosion_Check_UIDescription": "균열 폭발 이니시",
+        "abn_FO_MazeCrack_MoveSpeedDown_UIName": "이동 속도 감소",
+        "abn_FO_MazeCrack_MoveSpeedDown_UIDescription": "이동 속도가 감소합니다.",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_UIName": "토템 연결",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_UIDescription": "토템과 동일한 문양을 가진 원혼에게 접촉하면 원혼을 봉인할 수 있습니다.",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_2_UIName": "토템 연결",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_2_UIDescription": "토템과 동일한 문양을 가진 원혼에게 접촉하면 원혼을 봉인할 수 있습니다.",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_3_UIName": "토템 연결",
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_3_UIDescription": "토템과 동일한 문양을 가진 원혼에게 접촉하면 원혼을 봉인할 수 있습니다.",
+        "abn_NPC_MazeLionHead_NPC_Stun_UIName": "원혼의 도움",
+        "abn_NPC_MazeLionHead_NPC_Stun_UIDescription": "봉인된 전사들의 원혼이 힘을 모아 라이온헤드를 약화시킨 상태입니다. 받는 대미지가 증가합니다.",
+        "abn_NPC_MazeLionHead_NPC_StunCheck_A0_UIDescription": "보스 봉인 체크 A",
+        "abn_NPC_MazeLionHead_NPC_StunCheck_B0_UIDescription": "보스 봉인 체크 B",
+        "abn_NPC_MazeLionHead_NPC_StunCheck_C0_UIDescription": "보스 봉인 체크 C",
+        "abn_NPC_MazeWarriorSoul_HPMPRegenUp_UIName": "마법사의 도움",
+        "abn_NPC_MazeWarriorSoul_HPMPRegenUp_UIDescription": "일시적으로 생명력의 재생력이 증가합니다.",
+        "abn_NPC_MazeWarriorSoul_SpeeddownImmune_UIName": "궁수의 도움",
+        "abn_NPC_MazeWarriorSoul_SpeeddownImmune_UIDescription": "일시적으로 이동 속도 감소 효과에 면역 됩니다.",
+        "abn_NPC_MazeLionHead_MazeCrack_Stun_UIName": "기절",
+        "abn_NPC_Marta_Bleed_UIName": "저주받은 상처",
+        "abn_NPC_Marta_Bleed_UIDescription": "만월의 저주에 노출되었습니다. 마르타가 울부짖을 때 중첩 수에 비례하는 피해를 입습니다.",
+        "abn_NPC_Umbrakan_Wound_UIName": "메마른 상처",
+        "abn_NPC_Umbrakan_Wound_RankDescription_ValueIndex0": "움브라칸의 공격이 가로 막혀 생긴 상처.\r\n상처가 일정 갯수 이상 쌓이면 행동 불능 상태에 빠집니다.",
+        "abn_NPC_Umbrakan_StaminaRegen_PC_UIName": "숲의 정기",
+        "abn_NPC_Umbrakan_StaminaRegen_PC_RankDescription_ValueIndex0": "숲의 정기로 인해 스태미나가 계속 회복됩니다",
+        "abn_NPC_Umbrakan_Rage_PCBuff_UIName": "정기파동",
+        "abn_NPC_Umbrakan_Rage_PCBuff_RankDescription_ValueIndex0": "상처를 최대로 입혀, \r\n움브라칸에게 주는 피해가 증가합니다.  ",
+        "abn_NPC_MazeOgreShaman_Buff_UIName": "토템 공명",
+        "abn_NPC_MazeOgreShaman_Buff_RankDescription_ValueIndex0": "소환된 토템의 수만큼 보스의 공격력이  증가합니다.",
+        "abn_NPC_MazeOgreShaman_Stun_UIName": "기절",
+        "abn_NPC_MazeOgreShaman_Stun_UIDescription": "행동 불가",
+        "abn_NPC_Umbrakan_WoundCheck_UIName": "상처파열",
+        "abn_NPC_Umbrakan_Groogy_UIName": "숲의 정기 흡수",
+        "abn_NPC_Umbrakan_Groogy_RankDescription_ValueIndex0": "상처가 파열되어, 나무의 정기를 흡수하여 회복을 시작합니다.",
+        "abn_NPC_MazeCCImmune_NoSCT_UIName": "상태 이상 면역",
+        "abn_NPC_MazeCCImmune_NoSCT_RankDescription_ValueIndex0": "상태 이상에 면역입니다.",
+        "abn_NPC_MazeLionHead_Knockdown_UIName": "넘어짐",
+        "abn_NPC_CSD_FlameCore_UIName": "화염핵",
+        "abn_NPC_CSD_FlameCore_UIDescription": "9초 후 폭발하여 주변에 큰 피해를 주고 바닥에 화염 지대를 생성합니다.",
+        "abn_NPC_CSD_GuardTotem_UIName": "수호의 토템",
+        "abn_NPC_CSD_GuardTotem_UIDescription": "주변 대상의 받는 피해를 감소시킵니다.",
+        "abn_NPC_CSD_MudArea_UIName": "진창",
+        "abn_NPC_CSD_MudArea_UIDescription": "대상 위치에 진흙영역이 생성되어 이동 속도 및 공격 속도를 감소시킵니다.",
+        "abn_NPC_CSD_GuardTotem_PassiveOn_UIName": "수호의 토템",
+        "abn_NPC_CSD_GuardTotem_PassiveOn_UIDescription": "일정 시간 이후 주변 대상의 받는 피해를 감소시키는 토템을 소환합니다.",
+        "abn_NPC_CSD_Lightning_UIName": "낙뢰",
+        "abn_NPC_CSD_Lightning_UIDescription": "대상 위치에 낙뢰가 떨어져 피해를 입힙니다.",
+        "abn_NPC_MazeOgreShaman_SafeZone_UIName": "잔류 기운",
+        "abn_NPC_MazeOgreShaman_SafeZone_RankDescription_ValueIndex0": "일부 공격을 무효화합니다.",
+        "abn_FO_CSD_StaminaIncrement_UIName": "최대 스태미나 증가",
+        "abn_FO_CSD_StaminaIncrement_RankDescription_ValueIndex0": "최대 스태미나가 증가합니다.",
+        "abn_FO_CSD_HpMaxIncrement_UIName": "최대 생명력 증가",
+        "abn_FO_CSD_HpMaxIncrement_RankDescription_ValueIndex0": "최대 생명력이 증가합니다.",
+        "abn_FO_CSD_MoveSpeedIncrement_UIName": "이동 속도 증가",
+        "abn_FO_CSD_MoveSpeedIncrement_RankDescription_ValueIndex0": "이동 속도가 증가합니다.",
+        "abn_FO_CSD_BloodSucking_UIName": "흡혈",
+        "abn_FO_CSD_BloodSucking_RankDescription_ValueIndex0": "공격 시 피해량의 일부를 회복합니다.",
+        "abn_PC_CSD_CCImmune_UIName": "축복의 가호",
+        "abn_PC_CSD_CCImmune_UIDescription": "상태이상에 면역이 됩니다.",
+        "abn_PC_CSD_CCImmune_RankDescription_ValueIndex0": "이동 속도가 증가합니다.",
+        "abn_NPC_Marta_Knockdown_UIName": "넘어짐",
+        "abn_MazeFrozenGolemRageKnight_Frost_UIName": "동창",
+        "abn_MazeFrozenGolemRageKnight_Frost_RankDescription_ValueIndex0": "이동 속도가 5%씩 감소됩니다.",
+        "abn_MazeFrozenGolemRageKnight_Freezing_UIName": "동결",
+        "abn_MazeFrozenGolemRageKnight_Freezing_RankDescription_ValueIndex0": "행동 불가 상태",
+        "abn_MazeFrozenGolemRageKnight_Freeze_3_UIName": "냉기",
+        "abn_MazeFrozenGolemRageKnight_Freeze_3_RankDescription_ValueIndex0": "눈보라에 의해 냉기가 쌓였습니다.\r\n냉기를 이겨내면 몸에 활력이 생깁니다.",
+        "abn_MazeFrozenGolemRageKnight_Freeze_1_UIName": "냉기",
+        "abn_MazeFrozenGolemRageKnight_Freeze_1_RankDescription_ValueIndex0": "눈보라에 의해 냉기가 쌓였습니다. \r\n냉기를 이겨내면 몸에 활력이 생깁니다.",
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_UIName": "활력",
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_RankDescription_ValueIndex0": "몸이 활기찬 기운으로 불타오릅니다. \r\n모든 냉기에 면역인 상태로, 주변의 냉기가 녹아 없어집니다.",
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_Small_UIName": "활기",
+        "abn_NPC_MazeFrozenGolemRageKnight_FOAlive_UIName": "얼음체크",
+        "abn_NPC_FireGolemGaudian_Shield_UIName": "봉인 파편",
+        "abn_NPC_FireGolemGaudian_Shield_RankDescription_ValueIndex0": "가우디언의 공격을 1회 무효화합니다.",
+        "abn_PC_CSD_CaveStone_Immune_UIName": "보호막",
+        "abn_PC_CSD_CaveStone_Immune_RankDescription_ValueIndex0": "낙석 피해를 1회 무효화 시킵니다.",
+        "abn_NPC_CSD_CaveStone_DamageTakenModifier_UIName": "피해 감소",
+        "abn_NPC_CSD_CaveStone_DamageTakenModifier_RankDescription_ValueIndex0": "받은 피해를 90% 감소합니다.\r\n낙석에 피격당하면 효과가 사라집니다.",
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_PCBuff_UIName": "초활력",
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_PCBuff_RankDescription_ValueIndex0": "공간의 냉기를 모두 녹여내어 몸의 활력이 크게 상승합니다. \r\n주는 피해가 증가합니다.",
+        "abn_NPC_Marta_Bleed_Hard_UIName": "저주받은 상처",
+        "abn_NPC_Marta_Bleed_Hard_UIDescription": "만월의 저주에 노출되었습니다. 중첩에 따라 지속 피해가 증가하고 받는 치유량이 감소합니다. 마르타가 울부짖을 때 중첩 수에 비례하는 피해를 입습니다.",
+        "abn_PC_CSD_StoneGolem_CaveStone_UIName": "낙석",
+        "abn_PC_CSD_StoneGolem_CaveStone_UIDescription": "7중첩 시 현재 위치에 낙석이 떨어져 피해를 입힙니다.",
+        "abn_NPC_CSD_Bomb_UIName": "폭탄 저주",
+        "abn_NPC_CSD_Bomb_UIDescription": "사망 시 일정 확률로 폭탄을 떨어트립니다."
+      },
+      "KeysToMetaData": {
+        "abn_NPC_CSD_Bomb_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_Bomb_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_StoneGolem_CaveStone_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_StoneGolem_CaveStone_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Marta_Bleed_Hard_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Marta_Bleed_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_PCBuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_PCBuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_CaveStone_DamageTakenModifier_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_CaveStone_DamageTakenModifier_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_CaveStone_Immune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_CaveStone_Immune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FireGolemGaudian_Shield_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FireGolemGaudian_Shield_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeFrozenGolemRageKnight_FOAlive_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_Small_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_FireEnergy_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freeze_1_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freeze_1_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freeze_3_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freeze_3_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freezing_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Freezing_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Frost_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_MazeFrozenGolemRageKnight_Frost_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Marta_Knockdown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_CCImmune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_CCImmune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_PC_CSD_CCImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_BloodSucking_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_BloodSucking_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_MoveSpeedIncrement_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_MoveSpeedIncrement_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_HpMaxIncrement_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_HpMaxIncrement_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_StaminaIncrement_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_FO_CSD_StaminaIncrement_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_SafeZone_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_SafeZone_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_Lightning_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_Lightning_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_GuardTotem_PassiveOn_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_GuardTotem_PassiveOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_MudArea_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_MudArea_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_GuardTotem_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_GuardTotem_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_FlameCore_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_CSD_FlameCore_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_Knockdown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeCCImmune_NoSCT_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeCCImmune_NoSCT_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Groogy_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Groogy_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_WoundCheck_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_Stun_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeOgreShaman_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Rage_PCBuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Rage_PCBuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_StaminaRegen_PC_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_StaminaRegen_PC_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Wound_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Umbrakan_Wound_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Marta_Bleed_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Marta_Bleed_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_MazeCrack_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeWarriorSoul_SpeeddownImmune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeWarriorSoul_SpeeddownImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeWarriorSoul_HPMPRegenUp_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeWarriorSoul_HPMPRegenUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_NPC_StunCheck_C0_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_NPC_StunCheck_B0_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_NPC_StunCheck_A0_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_NPC_Stun_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLionHead_NPC_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_3_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_3_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_2_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeImprisonmentStone_ImprisonLine_Check_PC_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeCrack_MoveSpeedDown_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeCrack_MoveSpeedDown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MazeCrack_Explosion_Check_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Event_Fixed_Movement_Speed_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Event_Fixed_Movement_Speed_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_Movement_NoSkill_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_PC_Movement_NoSkill_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Debuff_007_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Debuff_007_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Debuff_006_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Debuff_006_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_004_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_004_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_003_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_003_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_002_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_002_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_001_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_Normal_04_Buff_001_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MysticGalleryCrack_Stun_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_FO_MysticGalleryCrack_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlowerHumanBerens_DisCharge_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlowerHumanBerens_DisCharge_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlowerHumanBerens_BleedAuraCheck_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlowerHumanBerens_Bleed_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlowerHumanBerens_Bleed_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GolemMurdoch_ChainShard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GolemMurdoch_ChainShard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GolemMurdoch_ChainPhase_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,776 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringMiniGameEventLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringMiniGameEventLooks",
+    "StringTable": {
+      "TableNamespace": "TLMiniGameEventLooks",
+      "KeysToEntries": {
+        "L09_W01_Q01_G08_Description": "라슬란 - 투라네 페허",
+        "L09_W01_Q01_G09_Description": "라슬란 - 정화의 언덕",
+        "L09_W01_Q01_G10_Description": "라슬란 - 파괴된 신전",
+        "L09_W01_Q01_S02_Description": "보스 전조 스텝",
+        "L09_W01_Q02_S02_Description": "보스 전조 스텝",
+        "L09_W01_Q03_S02_Description": "보스 전조 스텝",
+        "L09_W01_Q01_S04_Description": "라슬란-보스 스텝",
+        "L09_W01_Q02_S04_Description": "스톤가드-보스 스텝",
+        "L09_W01_Q03_S04_Description": "톨랜드-보스 스텝",
+        "L09_W01_Q00_G01_Description": "보스",
+        "L09_W01_Q00_End_Description": "아키움 완료",
+        "L13_A02_PurifySanctuary_Pre_Title": "쉐르미르의 천구가 곧 비활성화 됩니다.",
+        "L13_A02_PurifySanctuary_S01_Title": "쉐르미르의 천구를 수리부대와 함께 수리하세요.",
+        "L13_A02_PurifySanctuary_G01_Title": "수리된 못",
+        "L13_A02_PurifySanctuary_G02_Title": "망치 수리공 찾아 구출",
+        "L13_A02_PurifySanctuary_G03_Title": "석탄 배달부 찾아 구출",
+        "L13_A02_PurifySanctuary_Cpt_Title": "쉐르미르의 천구 수리가 완료되었습니다.",
+        "L13_Common_MonstersMind_Q01_Title": "전지적 마물 시점",
+        "L13_Common_MonstersMind_S01_Title": "마물의 생각이 들려옵니다.",
+        "L13_Common_MonstersMind_G01_Title": "정답",
+        "L13_Common_MonstersMind_Cpt_Title": "전지적 마물 시점이 곧 종료됩니다.",
+        "L13_A02_OasisTree_Q01_Title": "오아시스의 축복",
+        "L13_A02_OasisTree_Pre_Title": "오아시스에 축복이 내립니다.",
+        "L13_A02_OasisTree_Cpt_Title": "오아시스에 축복이 사라집니다.",
+        "L13_A03_SaltStorage_Q01_Title": "소금 창고 결투",
+        "L13_A03_SaltStorage_Pre_Title": "결투를 진행할 상대를 내보내는 중입니다.",
+        "L13_A03_SaltStorage_S01_Title": "솔루트를 걸고 펼쳐지는 피의 전투에서 승리하세요.",
+        "L13_A03_SaltStorage_G01_Title": "전투에서 승리",
+        "L13_A03_SaltStorage_Cpt_Title": "결투에서 승리하였습니다.",
+        "L13_A03_SaltStorage_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_2> 검은칼 해안의 해묵은 창고에 오랜 시간 피에 물들어 분홍빛을 띄는 귀한 솔루트가 있습니다. 값비싼 솔루트를 걸고 펼쳐지는 결투에 참여하세요.",
+        "L13_A01_TrialoftheBeast_Pre_Title": "잠시 후, 잠든 야성을 증명할 시련이 시작됩니다.",
+        "L13_A01_TrialoftheBeast_S010_Title": "첫번째 시련 : 깨어난 군단의 광기",
+        "L13_A01_TrialoftheBeast_S010_G01_Title": "시련의 전사 처치",
+        "L13_A01_TrialoftheBeast_S020_Title": "잠시 후, 더 깊은 시련의 장소로 이동합니다.",
+        "L13_A01_TrialoftheBeast_S030_Title": "두번째 시련 : 숨통을 조여 오는 교활함",
+        "L13_A01_TrialoftheBeast_S030_G01_Title": "타우르크 전사 처치",
+        "L13_A01_TrialoftheBeast_S040_Title": "잠시 후, 가혹한 도전의 시련이 시작됩니다.",
+        "L13_A01_TrialoftheBeast_S050_Title": "세번째 시련 : 파도처럼 쏟아지는 공세",
+        "L13_A01_TrialoftheBeast_S050_G01_Title": "야성의 증명 : 타우르크 투사 처치",
+        "L13_A01_TrialoftheBeast_S060_Title": "마지막 시련 : 포식자의 시간",
+        "L13_A01_TrialoftheBeast_S060_G01_Title": "타우르크 용사와 군단을 처치하여 시련 돌파",
+        "L13_A01_TrialoftheBeast_Cpt_Title": "시련이 종료되었습니다.포탈을 통해 이동할 수 있습니다.",
+        "L13_A03_IceFloorSurvive_Q01_Tilte": "빙판 생존",
+        "L13_A03_IceFloorSurvive_Pre_Tilte": "20초 뒤 시작됩니다.",
+        "L13_A03_IceFloorSurvive_S01_Tilte": "깨지는 빙판 위에서 코인 주머니 150개를 모으세요.",
+        "L13_A03_IceFloorSurvive_G01_Tilte": "점수",
+        "L13_A03_IceFloorSurvive_Cpt_Tilte": "생존에 성공했습니다.",
+        "L13_A03_IceFloorSurvive_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_3> 검은칼 해적들은 용기를 증명하기 위해 깨질 것 같은 빙판 위로 몸을 던진다고 합니다. 빙판 위에서 금화 주머니를 모아 자신의 담력를 시험해 보세요. 단, 바다에 떨어지면 굶주린 상어들이 달려들 수 있으니 조심해야 합니다.",
+        "L13_A03_SoulTree_Q01_Tilte": "영혼의 나무",
+        "L13_A03_SoulTree_Pre_Tilte": "영혼의 나무가 빛나기 시작합니다.",
+        "L13_A03_SoulTree_S01_Tilte": "영혼의 나무 근처에서 사납게 변한 부엉이, 곰, 표범들을 처치",
+        "L13_A03_SoulTree_G01_Tilte": "부엉이, 곰, 표범 처치",
+        "L13_A03_SoulTree_Cpt_Tilte": "영혼의 나무가 잠잠해 졌습니다.",
+        "L13_A03_SoulTree_Q01_GoalText": "영혼의 숲에는 주위의 동물들을 감화시켜 난폭하게 만드는 영혼의 나무가 있습니다. 영혼의 나무 근처에서 사납게 변한 부엉이, 곰, 표범들을 처치하세요.",
+        "L13_A01_CrimsonNightmare_Q01_Title": "피의 환몽",
+        "L13_A01_CrimsonNightmare_Pre_Title": "잠시 후, 얼어붙은 핏빛 환몽이 시작됩니다.",
+        "L13_A01_CrimsonNightmare_S010_Title": "최초의 환상 : 되살아난 악몽",
+        "L13_A01_CrimsonNightmare_S010_G01_Title": "기억 속 환영 처치",
+        "L13_A01_CrimsonNightmare_S011_Title": "쓰러트렸던 과거의 적이 환영이 되어 맴돕니다.",
+        "L13_A01_CrimsonNightmare_S011_G01_Title": "처치한 환영이 남긴 영혼 흡수",
+        "L13_A01_CrimsonNightmare_S020_Title": "개화한 환상 : 짙어지는 백일몽",
+        "L13_A01_CrimsonNightmare_S020_G01_Title": "기억 속 환영 처치",
+        "L13_A01_CrimsonNightmare_S021_Title": "더욱 강한 과거의 적이 환영이 되어 나타납니다.",
+        "L13_A01_CrimsonNightmare_S021_G01_Title": "처치한 환영이 남긴 영혼 흡수",
+        "L13_A01_CrimsonNightmare_S030_Title": "최후의 환상 : 핏빛 환몽의 끝",
+        "L13_A01_CrimsonNightmare_S030_G01_Title": "기억 속 환영 처치",
+        "L13_A01_CrimsonNightmare_Cpt_Title": "전당의 환상을 극복했습니다. 포탈을 통해 귀환하십시오.",
+        "L13_A01_HeartofFrost_Q01_Title": "서리의 심장",
+        "L13_A01_HeartofFrost_Pre_Title": "잠들어 있던 냉기의 정령이 깨어나고 있습니다.",
+        "L13_A01_HeartofFrost_S010_Title": "첫번째 냉기의 마력석의 연결을 끊어내십시오.",
+        "L13_A01_HeartofFrost_S010_G01_Title": "좀비 무리",
+        "L13_A01_HeartofFrost_S020_Title": "두번째 냉기의 마력석의 연결을 끊어내십시오.",
+        "L13_A01_HeartofFrost_S020_G01_Title": "냉기의 마력석 파괴",
+        "L13_A04_TumgirRuins_Q01_Title": "왜곡된 툼기르의 광기",
+        "L13_A04_TumgirRuins_Q01_S01_Title": "광기로 얼룩진 미궁",
+        "L13_A04_TumgirRuins_Q01_S02_Title": "쓰러진 거인의 사념",
+        "L13_A04_TumgirRuins_Q02_Title": "참회의 전당",
+        "L13_A04_TumgirRuins_Q02_S01_Title": "전당의 시련 확인",
+        "L13_A04_TumgirRuins_Q02_S02_Title": "아키움이 만든 시련의 덫",
+        "L13_A04_TumgirRuins_Q01_S01_O01_Title": "툼기르의 사념체 조사",
+        "L13_A04_TumgirRuins_Q01_S02_O01_Title": "화염 골렘 처치",
+        "L13_A04_TumgirRuins_Q02_S01_O01_Title": "시간 내 모든 층 공략",
+        "L13_A04_TumgirRuins_Q02_S02_O01_Title": "시작하기",
+        "L13_A04_TumgirRuins_Q01_S02_O02_Title": "화염 골렘 처치",
+        "L13_A04_TumgirRuins_Q01_S02_O03_Title": "포털로 이동하기",
+        "L13_AbyssDungeon_G01_Title": "1층 : 수장고의 마물 처치",
+        "L13_AbyssDungeon_G02_Title": "2층 : 수장고의 마물 처치",
+        "L13_AbyssDungeon_G03_Title": "3층 : 수장고의 마물 처치",
+        "L13_AbyssDungeon_G04_Title": "3층 : 침묵의 수문장 바헬론 처치",
+        "L13_AbyssDungeon_G05_Title": "4층 : 수장고의 마물 처치",
+        "L13_AbyssDungeon_G06_Title": "5층 : 수장고의 마물 처치",
+        "L13_AbyssDungeon_G07_Title": "6층 : 봉인의 집행자 쿠엔테 처치",
+        "L13_A01_HeartofFrost_S030_Title": "마지막 냉기의 마력석의 연결을 끊어내십시오.",
+        "L13_Common_Meteor_Q01_Title": "별의 폭우",
+        "L13_Common_Meteor_Pre_Title": "곧 밤 하늘에서 별이 떨어집니다.",
+        "L13_Common_Meteor_S01_Title": "밤 하늘에서 별이 떨어집니다.",
+        "L13_A02_CrossRoad_Q01_Title": "영원을 녹이는 촛불",
+        "L13_A02_CrossRoad_S01_Title": "망령이 마법의 촛불에 도달하지 못하게 저지해야 합니다.",
+        "L13_A02_CrossRoad_G01_Title": "1차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G00_Title": "영혼을 비추는 거울 사용",
+        "L13_A04_TumgirRuins_Q02_S01_O02_Title": "이동하기",
+        "L13_A04_TumgirRuins_Q02_S03_Title": "참회의 전당 나가기",
+        "L13_A04_TumgirRuins_Q02_S04_Title": "냉기의 방 극복하기",
+        "L13_A04_TumgirRuins_Q02_S02_01_Title": "다음 층 이동하기",
+        "L13_A04_TumgirRuins_Q01_S01_O02_Title": "흩어진 툼기르의 사념체 찾기",
+        "L13_A04_TumgirRuins_Q01_S03_Title": "밀려오는 광기의 불길",
+        "L09_A01_S01_Description": "진행 - 서브 스텝",
+        "L09_A01_Prg_Description": "진행 스텝 - 사운드 출력용",
+        "L09_A01_Pre_Description": "전조 스텝",
+        "L09_A01_Q01_Description": "퀘스트",
+        "L13_EliteEvent_001_Title": "타우르크 용사",
+        "L13_EliteEvent_002_Title": "얼음눈 파수꾼",
+        "L09_A01_G01_Description": "진행 - 오브젝티브 - 1번",
+        "L13_A02_TownDefense_G02_Title": "2차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G03_Title": "3차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G04_Title": "4차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G05_Title": "5차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G06_Title": "6차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G07_Title": "7차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_G08_Title": "8차 망령의 범람 저지하기",
+        "L13_A02_TownDefense_S00_Title": "진혼의 마녀가 마법의 촛불을 밝혀 영혼을 어루만집니다.",
+        "L13_A02_TownDefense_G00_1_Title": "키아라에게 ^<c=@Hint_HighLight>영력^</c> 받기",
+        "L13_A04_TumgirRuins_Q01_End_Title": "왜곡된 공간에서 나가기",
+        "L09_W01_Q01_Description": "퀘스트",
+        "L09_A01_Cpt_Description": "완료 스텝",
+        "L09_A01_G06_Description": "진행 - 오브젝티브 - 6번",
+        "L09_A01_G05_Description": "진행 - 오브젝티브 - 5번",
+        "L09_A01_G04_Description": "진행 - 오브젝티브 - 4번",
+        "L09_A01_G03_Description": "진행 - 오브젝티브 - 3번",
+        "L09_A01_G02_Description": "진행 - 오브젝티브 - 2번",
+        "L13_A01_TrialoftheBeast_Next_S_Title": "초월 시련 : 신화의 목격자",
+        "L13_A01_TrialoftheBeast_S060_G01_0_Title": "죽음이 당신을 멈출 때까지 살아남으십시오.",
+        "L13_A05_TimeStop_Q01_Title": "멈춰버린 찰나의 틈",
+        "L13_A05_TimeStop_S01_Title": "경고!!",
+        "L13_A05_TimeStop_S02_Title": "1단계 : 낮",
+        "L13_A05_TimeStop_S03_Title": "2단계 : 밤",
+        "L13_A05_TimeStop_S04_Title": "3단계 : 낮",
+        "L13_A05_TimeStop_S05_Title": "4단계 : 밤",
+        "L13_A05_TimeStop_S06_Title": "5단계 : 낮",
+        "L13_A05_TimeStop_S07_Title": "6단계 : 일식",
+        "L13_A05_TimeStop_S08_Title": "생존에 성공했습니다.",
+        "L13_A05_TimeStop_G01_Title": "절대 만지지 마시오!!",
+        "L13_A05_TimeStop_G02_Title": "제한시간 동안 살아남으세요.",
+        "L13_Common_PurifySanctuary_Q01_GoalText": "혹독한 닉스의 환경에서는 그 누구도 무사할 수 없습니다. 고장난 쉐르미르의 천구를 수리하여 신비한 힘을 되찾아 주세요.",
+        "L13_A01_TrialoftheBeast_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_3> 타우르크 군단이 끊임없이 숨통을 조여옵니다. 파도처럼 쏟아지는 공세를 견뎌내고, 시련을 돌파하여 진정한 야성을 증명하세요.",
+        "L13_A01_CrimsonNightmare_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_6> 전당을 맴도는 얼어붙은 피의 기억 속에서 환몽이 피어오릅니다.몰려드는 강력한 보스들의 환영을 격파하고 그들의 영혼을 흡수하여 과거의 굴레를 끊어내세요.",
+        "L13_A01_CrimsonNightmare_S000_Title": "기억 속 적이 환영이 되어 맴돕니다.",
+        "L13_A01_CrimsonNightmare_S000_G01_Title": "기억 속 환영이 남긴 영혼 흡수",
+        "L09_A02_Q01_Pre_Description": "전조 스텝",
+        "L09_W01_Q03_Description": "퀘스트",
+        "L09_W01_Q02_Description": "퀘스트",
+        "L13_Common_Balance_Q01_Title": "동토의 조율자",
+        "L13_Common_Meteor_Q01_GoalText": "설원의 밤이 침묵합니다. 별들이 구름 너머로 일렁이기 시작합니다...",
+        "L13_Common_Balance_Q01_GoalText": "세상을 저울질하려던 거인이 남긴 천칭이 움직이기 시작합니다. 닉스의 마물을 처치하여 동토의 균형을 맞춰 주세요.",
+        "L13_A02_TownDefense_Pre_Title": "곧 진혼의 촛불이 피어오르기 시작합니다.",
+        "L13_Common_Balance_Pre_Title": "천칭의 무게추가 곧 기울기 시작합니다.",
+        "L13_Common_Balance_S01_Title": "닉스 전역에서 마물을 처치하여 천칭의 균형을 맞춰야 합니다.",
+        "L13_Common_Balance_G01_Title": "처치한 마물",
+        "L13_Common_Balance_S02_Title": "천칭의 균형을 무너뜨리기 위해 곧 서리 이두 악령이 등장합니다.",
+        "L13_Common_Balance_S03_Title": "천칭의 균형을 무너뜨리는 서리 이두 악령을 처치하세요.",
+        "L13_Common_Balance_G03_Title": "서리 이두 악령 처치",
+        "L13_Common_Balance_Cpt_Title": "천칭의 일렁임이 종료되었습니다.",
+        "L13_A04_AkiumTower_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_6> 아키움이 툼기르 유적지에서 얻은 자원을 활용해 군단을 강화하기 위한 실험을 자행하고 있습니다. 참회의 전당으로 올라가 이들의 가혹한 실험을 막아야 합니다.",
+        "L13_A04_TumgirRuins_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_3> 세상을 지배하려는 야욕을 품었던 거인 툼기르의 이루지 못한 집착이 사념체로 남았습니다. \r\n아키움이 검은 마수를 뻗치기 전에, 툼기르의 사념체를 찾아 안식을 찾도록 도와주세요.",
+        "L13_A05_TimeStop_Q01_GoalText": "^<imgf=Tex_MarkUp_Party_6> 침묵의 동토 어딘가에 위대한 마법사 쉐르미르가 사용했다는 연구실이 숨겨져 있다고 합니다. 닉스가 동결되던 그 때, 주인의 고통에 공명하며 시간마저 함께 얼어붙었다는 전설이 서려 있습니다.전설 속 연구실을 찾아 조사해 주세요. 위대한 마법사의 보물이 숨겨져 있을지도 모릅니다. ",
+        "L13_A02_TownDefense_Cpt_Title": "진혼의 의식이 종료되었습니다.",
+        "L13_Rift_Pre_Title": "가혹한 눈보라가 몰아치는 뒤틀린 공간에서 적을 처치하고, 한정된 자원을 선점해 시간 내 무사히 탈출하십시오. ",
+        "L13_Rift_G01_Title": "닉스의 잔영은 생성부터 강제 소멸까지 총 30분 동안 진행되고, 진행 도중 난입이 가능합니다.",
+        "L13_Rift_G02_Title": "닉스의 잔영 내부에서 미감정 상태인 '붉은 서리' 장비를 획득할 수 있으며, 이 강력한 전리품은 탈출 포트를 이용해 안전 지대로 이동 후 정화하여 사용할 수 있습니다. ",
+        "L13_Rift_G03_Title": "붉은 서리 장비를 획득 했더라도 닉스의 잔영 내부에서 사망 시, 안전 가방에 등록되지 않은 붉은 서리 장비의 소유권을 잃게 될 수 있습니다.",
+        "L13_Rift_G04_Title": "닉스의 잔영이 종료되어 소멸되거나 이탈할  때 안전 가방에 있지 않거나 정화되지 않은 붉은 서리 장비는 모두 소멸됩니다. ",
+        "L13_Rift_Cpt_Title": "모든 탈출 포트가 폐쇄되었습니다. 곧 차원이 붕괴합니다.",
+        "L13_Rift_Prg_Title": "^<c=@Notification_Highlight>25:00^</c> ^<imgf=IMG_Rift_NixBunker>탈출 포트 활성화",
+        "L13_Rift_S01_Title": "^<c=@Notification_Highlight>20:00^</c> ^<imgf=IMG_FO_AuroraSpiers>별의 등대 활성화",
+        "L13_Rift_S03_Title": "닉스의 잔영 탈출",
+        "L13_A01_CrimsonNightmare_S040_Title": "잔재의 환상 : 균열의 메아리",
+        "L13_A01_CrimsonNightmare_S050_Title": "잔재의 환상 : 뒤틀린 잔영",
+        "L13_A01_CrimsonNightmare_S060_Title": "잔재의 환상 : 핏빛 침식",
+        "L13_A01_CrimsonNightmare_S070_Title": "잔재의 환상 : 붕괴",
+        "L13_A01_CrimsonNightmare_S080_Title": "잔재의 환상 : 끝없는 악몽",
+        "L09_W01_Q01_G07_Description": "라슬란 - 포노스 분지",
+        "L09_W01_Q01_G06_Description": "라슬란 - 둥지 초원",
+        "L09_W01_Q01_G05_Description": "라슬란 - 검붉은 숲",
+        "L09_W01_Q01_G04_Description": "라슬란 - 흰곰자리 들판",
+        "L09_W01_Q01_G03_Description": "라슬란 - 검은 울음 평원",
+        "L09_W01_Q01_G02_Description": "라슬란 - 바람언덕 해안",
+        "L09_W01_Q01_G01_Description": "라슬란 - 금빛호밀농장",
+        "L09_W01_Q00_S01_Description": "FO 스텝",
+        "L09_A02_Q03_Pre_Description": "전조 스텝",
+        "L09_A02_Q02_Pre_Description": "전조 스텝"
+      },
+      "KeysToMetaData": {
+        "L13_A02_TownDefense_G04_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S04_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S05_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S06_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S07_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S08_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_G02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_PurifySanctuary_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S000_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S000_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L09_A02_Q01_Pre_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q03_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q02_Description": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_EliteEvent_002_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_S03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_G03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Balance_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_AkiumTower_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S060_G01_0_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_Next_S_Title": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G02_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G03_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G04_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G05_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G06_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_Cpt_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_Description": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_End_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G00_1_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_S00_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G08_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G07_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G06_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A05_TimeStop_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G05_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G02_Title": {
+          "MetaInfo": ""
+        },
+        "L09_A01_G01_Description": {
+          "MetaInfo": ""
+        },
+        "L13_EliteEvent_001_Title": {
+          "MetaInfo": ""
+        },
+        "L09_A01_Q01_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_Pre_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_Prg_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A01_S01_Description": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S01_O02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S02_01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S04_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S01_O02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_TownDefense_G00_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_CrossRoad_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_CrossRoad_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_G02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_G03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_G04_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_Prg_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_CrossRoad_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_Meteor_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_S030_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G07_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G06_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G05_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G04_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_AbyssDungeon_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S02_O03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S02_O02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S02_O01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S01_O01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S02_O01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S01_O01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A04_TumgirRuins_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_S020_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_S020_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_S010_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_S010_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_HeartofFrost_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S030_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S030_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S021_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S021_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S020_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S020_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S011_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S011_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S010_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S010_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_Rift_S03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S040_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S050_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_Cpt_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_G01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_S01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_Pre_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SoulTree_Q01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_Cpt_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_G01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_S01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_Pre_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A03_IceFloorSurvive_Q01_Tilte": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S060_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S060_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S050_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S050_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S040_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S030_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S030_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S020_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S010_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_S010_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_TrialoftheBeast_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_Q01_GoalText": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S060_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S070_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A03_SaltStorage_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OasisTree_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OasisTree_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_OasisTree_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_MonstersMind_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_MonstersMind_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_MonstersMind_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_Common_MonstersMind_Q01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_Cpt_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_G03_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_G02_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_G01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_S01_Title": {
+          "MetaInfo": ""
+        },
+        "L13_A02_PurifySanctuary_Pre_Title": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q00_End_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q00_G01_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q03_S04_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q02_S04_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_S04_Description": {
+          "MetaInfo": ""
+        },
+        "L13_A01_CrimsonNightmare_S080_Title": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q03_S02_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q02_S02_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_S02_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G10_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G09_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G08_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G07_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G06_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G05_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G04_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G03_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G02_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q01_G01_Description": {
+          "MetaInfo": ""
+        },
+        "L09_W01_Q00_S01_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A02_Q03_Pre_Description": {
+          "MetaInfo": ""
+        },
+        "L09_A02_Q02_Pre_Description": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

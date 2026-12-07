@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="980586705" id="Polymorph_BG_AirRaid_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="전장 봉인전 에어레이드 스킬셋" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="980521223" id="SkillSet_BG_AirRaid_LeapAttack" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="1번 스킬 리프어택">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="980455822">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BG_AirRaid_LeapAttack" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980914650" id="SkillSet_BG_AirRaid_BackStep" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="2번 스킬 백 스텝">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="980849114">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BG_AirRaid_BackStep" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_BG_AirRaid_BackStep_Check">
+                    <set_skill skill_id="Skill_BG_AirRaid_ChangePosition" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="980783587" id="SkillSet_BG_AirRaid_WindyWay" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="3번 스킬 바람길">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="980718051">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BG_AirRaid_WindyWay" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

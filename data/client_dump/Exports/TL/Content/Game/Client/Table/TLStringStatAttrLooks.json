@@ -1,0 +1,5272 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringStatAttrLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringStatAttrLooks",
+    "StringTable": {
+      "TableNamespace": "TLStatAttrLooks",
+      "KeysToEntries": {
+        "1_CharacterUIName": "공격 속도",
+        "1_ItemUIName": "공격 속도",
+        "1_ValueFormat": "{0}초",
+        "1_TooltipTitle": "공격 속도 ^<c=@stat_white>{0}초^</c>",
+        "1_TooltipDesc": "주무기를 이용한 일반 공격과 스킬 공격에 걸리는 시간입니다.",
+        "3_CharacterUIName": "부무기 공격 확률",
+        "3_ItemUIName": "부무기 공격 확률",
+        "3_ValueFormat": "{0}%",
+        "3_TooltipTitle": "부무기 공격 확률 ^<c=@stat_white>{0}%^</c>",
+        "3_TooltipDesc": "일반 공격이나 스킬 사용시 부무기로 같이 공격할 확률을 나타냅니다.",
+        "4_CharacterUIName": "최대 피해",
+        "4_ItemUIName": "피해",
+        "4_ValueFormat": "{0}",
+        "4_TooltipTitle": "피해 ^<c=@stat_white>{0}^</c>",
+        "4_TooltipDesc": "주무기로 공격 시 적용되는 기본 피해를 나타냅니다.",
+        "5_CharacterUIName": "최대 피해",
+        "5_ItemUIName": "부무기 피해",
+        "5_ValueFormat": "{0}",
+        "5_TooltipTitle": "피해 ^<c=@stat_white>{0}^</c>",
+        "5_TooltipDesc": "부무기로 공격 시 적용되는 기본 피해를 나타냅니다.",
+        "6_CharacterUIName": "기본 피해",
+        "6_ItemUIName": "피해",
+        "6_ValueFormat": "{0}",
+        "6_TooltipTitle": "피해 ^<c=@stat_white>{0}^</c>",
+        "6_TooltipDesc": "주무기로 공격 시 적용되는 기본 피해를 나타냅니다.",
+        "7_CharacterUIName": "기본 피해",
+        "7_ItemUIName": "부무기 기본 피해",
+        "7_ValueFormat": "{0}",
+        "7_TooltipTitle": "피해 ^<c=@stat_white>{0}^</c>",
+        "7_TooltipDesc": "부무기로 공격 시 적용되는 기본 피해를 나타냅니다.",
+        "8_ItemUIName": "추가 피해",
+        "8_ValueFormat": "{0}",
+        "NewRow_ItemUIName": "무기 피해",
+        "NewRow_ValueFormat": "{0}%",
+        "9_CharacterUIName": "이동 속도",
+        "9_ValueFormat": "{0}",
+        "9_TooltipTitle": "이동 속도 ^<c=@stat_white>{0}^</c>",
+        "9_TooltipDesc": "걷고 뛰는 속도를 나타냅니다. 점프 거리에도 영향을 줍니다. 최대 1000 까지 증가할 수 있습니다. 야성 변신을 통해 추가적인 가속을 받을 수 있습니다.",
+        "11_CharacterUIName": "공격 거리",
+        "11_ItemUIName": "공격 거리",
+        "11_ValueFormat": "{0}m",
+        "11_TooltipTitle": "주무기 공격 거리 ^<c=@stat_white>{0}m^</c>",
+        "11_TooltipDesc": "주무기의 공격이 닿는 거리입니다. 공격 거리는 최대 30m까지만 적용됩니다.",
+        "12_CharacterUIName": "근거리 방어",
+        "12_ItemUIName": "근거리 방어",
+        "12_ValueFormat": "{0}",
+        "12_TooltipTitle": "근거리 방어 ^<c=@stat_white>{0}^</c>",
+        "12_TooltipDesc": "근거리 공격의 피해가 비율로 감소합니다.",
+        "12_0_CharacterUIName": "원거리 방어",
+        "12_0_ItemUIName": "원거리 방어",
+        "12_0_ValueFormat": "{0}",
+        "12_0_TooltipTitle": "원거리 방어 ^<c=@stat_white>{0}^</c>",
+        "12_0_TooltipDesc": "원거리 공격의 피해가 비율로 감소합니다.",
+        "12_1_CharacterUIName": "마법 방어",
+        "12_1_ItemUIName": "마법 방어",
+        "12_1_ValueFormat": "{0}",
+        "12_1_TooltipTitle": "마법 방어 ^<c=@stat_white>{0}^</c>",
+        "12_1_TooltipDesc": "마법 공격의 피해가 비율로 감소합니다.",
+        "13_CharacterUIName": "막기 확률",
+        "13_ItemUIName": "막기 확률",
+        "13_ValueFormat": "{0}%",
+        "13_TooltipTitle": "막기 확률 ^<c=@stat_white>{0}%^</c>",
+        "13_TooltipDesc": "적의 공격을 막을 확률을 나타냅니다. 적의 공격을 막으면 피해가 감소하고 쇠약 효과 이외의 상태이상에 걸리지 않습니다.",
+        "14_CharacterUIName": "투지",
+        "14_ItemUIName": "투지",
+        "14_ValueFormat": "{0}",
+        "14_TooltipTitle": "투지 ^<c=@stat_white>{0}^</c>",
+        "14_TooltipDesc": "육체적 능력의 근간으로, 튼튼한 방어력은 물론 최대 생명력과 생명력 재생 속도와 최대 피해와 최소 피해도 증가합니다.",
+        "15_CharacterUIName": "기량",
+        "15_ItemUIName": "기량",
+        "15_ValueFormat": "{0}",
+        "15_TooltipTitle": "기량 ^<c=@stat_white>{0}^</c>",
+        "15_TooltipDesc": "능숙함의 근간이 되는 능력으로, 빠르고 치명적인 공격은 물론 회피와 최대 피해도 증가합니다.",
+        "16_CharacterUIName": "지혜",
+        "16_ItemUIName": "지혜",
+        "16_ValueFormat": "{0}",
+        "16_TooltipTitle": "지혜 ^<c=@stat_white>{0}^</c>",
+        "16_TooltipDesc": "정신적 능력의 근간으로, 최대 마나와 마나 재생은 물론 스킬 재사용 능력과 최대 피해도 증가합니다.",
+        "17_CharacterUIName": "통찰",
+        "17_ItemUIName": "통찰",
+        "17_ValueFormat": "{0}",
+        "17_TooltipTitle": "통찰 ^<c=@stat_white>{0}^</c>",
+        "17_TooltipDesc": "감각의 근간이 되는 능력으로, 공격과 상태이상의 정확한 명중은 물론 강화 시간 증폭 능력과 최대 피해와 최소 피해도 증가합니다.",
+        "18_CharacterUIName": "불굴",
+        "18_ItemUIName": "불굴",
+        "18_ValueFormat": "{0}",
+        "18_TooltipTitle": "불굴 ^<c=@stat_white>{0}^</c>",
+        "18_TooltipDesc": "강인함의 근간이 되는 능력으로, 인내력과 상태이상 내성은 물론 마법 방어력과 최대 피해와 최소 피해도 증가합니다.",
+        "20_CharacterUIName": "적중도",
+        "20_ItemUIName": "적중도",
+        "20_ValueFormat": "{0}",
+        "20_TooltipTitle": "적중도 ^<c=@stat_white>{0}^</c>",
+        "20_TooltipDesc": "유저에게 보여주지 않는 스탯입니다.",
+        "21_CharacterUIName": "근거리 명중",
+        "21_ItemUIName": "근거리 명중",
+        "21_ValueFormat": "{0}",
+        "21_TooltipTitle": "근거리 명중 ^<c=@stat_white>{0}^</c>",
+        "21_TooltipDesc": "근거리 공격의 명중 확률이 증가하며, 근거리 스킬의 상태이상 확률이 증가합니다. 피격자의 근거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "22_CharacterUIName": "원거리 명중",
+        "22_ItemUIName": "원거리 명중",
+        "22_ValueFormat": "{0}",
+        "22_TooltipTitle": "원거리 명중 ^<c=@stat_white>{0}^</c>",
+        "22_TooltipDesc": "원거리 공격의 명중 확률이 증가하며, 원거리 스킬의 상태이상 확률이 증가합니다. 피격자의 원거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "23_CharacterUIName": "마법 명중",
+        "23_ItemUIName": "마법 명중",
+        "23_ValueFormat": "{0}",
+        "23_TooltipTitle": "마법 명중 ^<c=@stat_white>{0}^</c>",
+        "23_TooltipDesc": "마법 공격의 명중 확률이 증가하며, 마법 스킬의 상태이상 확률이 증가합니다. 피격자의 마법 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "24_CharacterUIName": "근거리 회피",
+        "24_ItemUIName": "근거리 회피",
+        "24_ValueFormat": "{0}",
+        "24_TooltipTitle": "근거리 회피 ^<c=@stat_white>{0}^</c>",
+        "24_TooltipDesc": "근거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "25_CharacterUIName": "원거리 회피",
+        "25_ItemUIName": "원거리 회피",
+        "25_ValueFormat": "{0}",
+        "25_TooltipTitle": "원거리 회피 ^<c=@stat_white>{0}^</c>",
+        "25_TooltipDesc": "원거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "26_CharacterUIName": "마법 회피",
+        "26_ItemUIName": "마법 회피",
+        "26_ValueFormat": "{0}",
+        "26_TooltipTitle": "마법 회피 ^<c=@stat_white>{0}^</c>",
+        "26_TooltipDesc": "마법 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "27_CharacterUIName": "근거리 치명타",
+        "27_ItemUIName": "근거리 치명타",
+        "27_ValueFormat": "{0}",
+        "27_TooltipTitle": "근거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "27_TooltipDesc": "근거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 근거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "27_0_CharacterUIName": "원거리 치명타",
+        "27_0_ItemUIName": "원거리 치명타",
+        "27_0_ValueFormat": "{0}",
+        "27_0_TooltipTitle": "원거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "27_0_TooltipDesc": "원거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 원거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "27_1_CharacterUIName": "마법 치명타",
+        "27_1_ItemUIName": "마법 치명타",
+        "27_1_ValueFormat": "{0}",
+        "27_1_TooltipTitle": "마법 치명타 ^<c=@stat_white>{0}^</c>",
+        "27_1_TooltipDesc": "마법 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 마법 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "28_CharacterUIName": "근거리 인내력",
+        "28_ItemUIName": "근거리 인내력",
+        "28_ValueFormat": "{0}",
+        "28_TooltipTitle": "근거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "28_TooltipDesc": "근거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 근거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "28_0_CharacterUIName": "원거리 인내력",
+        "28_0_ItemUIName": "원거리 인내력",
+        "28_0_ValueFormat": "{0}",
+        "28_0_TooltipTitle": "원거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "28_0_TooltipDesc": "원거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 원거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "28_1_CharacterUIName": "마법 인내력",
+        "28_1_ItemUIName": "마법 인내력",
+        "28_1_ValueFormat": "{0}",
+        "28_1_TooltipTitle": "마법 인내력 ^<c=@stat_white>{0}^</c>",
+        "28_1_TooltipDesc": "마법 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 마법 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "29_CharacterUIName": "추가 피해량",
+        "29_ItemUIName": "추가 피해량",
+        "29_ValueFormat": "{0}",
+        "29_TooltipTitle": "추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "29_TooltipDesc": "가하는 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "30_CharacterUIName": "피해량 경감",
+        "30_ItemUIName": "피해량 경감",
+        "30_ValueFormat": "{0}",
+        "30_TooltipTitle": "피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "30_TooltipDesc": "받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에만 적용됩니다.",
+        "31_CharacterUIName": "근거리 강타 적중",
+        "31_ItemUIName": "근거리 강타 적중",
+        "31_ValueFormat": "{0}",
+        "31_TooltipTitle": "근거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "31_TooltipDesc": "근거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 근거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "31_0_CharacterUIName": "원거리 강타 적중",
+        "31_0_ItemUIName": "원거리 강타 적중",
+        "31_0_ValueFormat": "{0}",
+        "31_0_TooltipTitle": "원거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "31_0_TooltipDesc": "원거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 원거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "31_1_CharacterUIName": "마법 강타 적중",
+        "31_1_ItemUIName": "마법 강타 적중",
+        "31_1_ValueFormat": "{0}",
+        "31_1_TooltipTitle": "마법 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "31_1_TooltipDesc": "마법 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 마법 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "32_CharacterUIName": "근거리 강타 회피",
+        "32_ItemUIName": "근거리 강타 회피",
+        "32_ValueFormat": "{0}",
+        "32_TooltipTitle": "근거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "32_TooltipDesc": "근거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "32_0_CharacterUIName": "원거리 강타 회피",
+        "32_0_ItemUIName": "원거리 강타 회피",
+        "32_0_ValueFormat": "{0}",
+        "32_0_TooltipTitle": "원거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "32_0_TooltipDesc": "원거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "32_1_CharacterUIName": "마법 강타 회피",
+        "32_1_ItemUIName": "마법 강타 회피",
+        "32_1_ValueFormat": "{0}",
+        "32_1_TooltipTitle": "마법 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "32_1_TooltipDesc": "마법 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "33_CharacterUIName": "쇠약 적중",
+        "33_ItemUIName": "쇠약 적중",
+        "33_ValueFormat": "{0}",
+        "33_TooltipTitle": "쇠약 적중 ^<c=@stat_white>{0}^</c>",
+        "33_TooltipDesc": "쇠약 효과를 적용하는 확률이 증가합니다. 피격자의 쇠약 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "34_CharacterUIName": "기절 적중",
+        "34_ItemUIName": "기절 적중",
+        "34_ValueFormat": "{0}",
+        "34_TooltipTitle": "기절 적중 ^<c=@stat_white>{0}^</c>",
+        "34_TooltipDesc": "기절 효과를 적용하는 확률이 증가합니다. 피격자의 기절 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "35_CharacterUIName": "석화 적중",
+        "35_ItemUIName": "석화 적중",
+        "35_ValueFormat": "{0}",
+        "35_TooltipTitle": "석화 적중 ^<c=@stat_white>{0}^</c>",
+        "35_TooltipDesc": "석화 효과를 적용하는 확률이 증가합니다. 피격자의 석화 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "36_CharacterUIName": "수면 적중",
+        "36_ItemUIName": "수면 적중",
+        "36_ValueFormat": "{0}",
+        "36_TooltipTitle": "수면 적중 ^<c=@stat_white>{0}^</c>",
+        "36_TooltipDesc": "수면 효과를 적용하는 확률이 증가합니다. 피격자의 수면 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "37_CharacterUIName": "침묵 적중",
+        "37_ItemUIName": "침묵 적중",
+        "37_ValueFormat": "{0}",
+        "37_TooltipTitle": "침묵 적중 ^<c=@stat_white>{0}^</c>",
+        "37_TooltipDesc": "침묵 효과를 적용하는 확률이 증가합니다. 피격자의 침묵 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "38_CharacterUIName": "공포 적중",
+        "38_ItemUIName": "공포 적중",
+        "38_ValueFormat": "{0}",
+        "38_TooltipTitle": "공포 적중 ^<c=@stat_white>{0}^</c>",
+        "38_TooltipDesc": "공포 효과를 적용하는 확률이 증가합니다. 피격자의 공포 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "39_CharacterUIName": "속박 적중",
+        "39_ItemUIName": "속박 적중",
+        "39_ValueFormat": "{0}",
+        "39_TooltipTitle": "속박 적중 ^<c=@stat_white>{0}^</c>",
+        "39_TooltipDesc": "속박 효과를 적용하는 확률이 증가합니다. 피격자의 속박 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "40_CharacterUIName": "충돌 적중",
+        "40_ItemUIName": "충돌 적중",
+        "40_ValueFormat": "{0}",
+        "40_TooltipTitle": "충돌 적중 ^<c=@stat_white>{0}^</c>",
+        "40_TooltipDesc": "충돌 효과를 적용하는 확률과 밀어내는 거리가 증가합니다. 피격자의 충돌 내성 스탯보다 높을 경우 스탯 10차이당 효과가 적용되지 않을 확률이 약 4% 감소하고 밀어내는 거리가 약 4% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "41_CharacterUIName": "쇠약 내성",
+        "41_ItemUIName": "쇠약 내성",
+        "41_ValueFormat": "{0}",
+        "41_TooltipTitle": "쇠약 내성 ^<c=@stat_white>{0}^</c>",
+        "41_TooltipDesc": "쇠약 효과에 저항하는 확률이 증가합니다. 공격자의 쇠약 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "42_CharacterUIName": "기절 내성",
+        "42_ItemUIName": "기절 내성",
+        "42_ValueFormat": "{0}",
+        "42_TooltipTitle": "기절 내성 ^<c=@stat_white>{0}^</c>",
+        "42_TooltipDesc": "기절 효과에 저항하는 확률이 증가합니다. 공격자의 기절 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "43_CharacterUIName": "석화 내성",
+        "43_ItemUIName": "석화 내성",
+        "43_ValueFormat": "{0}",
+        "43_TooltipTitle": "석화 내성 ^<c=@stat_white>{0}^</c>",
+        "43_TooltipDesc": "석화 효과에 저항하는 확률이 증가합니다. 공격자의 석화 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "44_CharacterUIName": "수면 내성",
+        "44_ItemUIName": "수면 내성",
+        "44_ValueFormat": "{0}",
+        "44_TooltipTitle": "수면 내성 ^<c=@stat_white>{0}^</c>",
+        "44_TooltipDesc": "수면 효과에 저항하는 확률이 증가합니다. 공격자의 수면 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "45_CharacterUIName": "침묵 내성",
+        "45_ItemUIName": "침묵 내성",
+        "45_ValueFormat": "{0}",
+        "45_TooltipTitle": "침묵 내성 ^<c=@stat_white>{0}^</c>",
+        "45_TooltipDesc": "침묵 효과에 저항하는 확률이 증가합니다. 공격자의 침묵 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "46_CharacterUIName": "공포 내성",
+        "46_ItemUIName": "공포 내성",
+        "46_ValueFormat": "{0}",
+        "46_TooltipTitle": "공포 내성 ^<c=@stat_white>{0}^</c>",
+        "46_TooltipDesc": "공포 효과에 저항하는 확률이 증가합니다. 공격자의 공포 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "47_CharacterUIName": "속박 내성",
+        "47_ItemUIName": "속박 내성",
+        "47_ValueFormat": "{0}",
+        "47_TooltipTitle": "속박 내성 ^<c=@stat_white>{0}^</c>",
+        "47_TooltipDesc": "속박 효과에 저항하는 확률이 증가합니다. 공격자의 속박 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률이 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "48_CharacterUIName": "충돌 내성",
+        "48_ItemUIName": "충돌 내성",
+        "48_ValueFormat": "{0}",
+        "48_TooltipTitle": "충돌 내성 ^<c=@stat_white>{0}^</c>",
+        "48_TooltipDesc": "충돌 효과에 저항하는 확률이 증가하고 밀려나는 거리가 감소합니다. 공격자의 충돌 적중 스탯보다 높을 경우 스탯 10차이당 효과가 적용될 확률과 밀려나는 거리가 약 4% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "49_CharacterUIName": "최대 생명력",
+        "49_ItemUIName": "최대 생명력",
+        "49_ValueFormat": "{0}",
+        "49_TooltipTitle": "최대 생명력 ^<c=@stat_white>{0}^</c>",
+        "49_TooltipDesc": "생명력이 모두 소진되면 사망합니다.",
+        "50_CharacterUIName": "생명력 재생",
+        "50_ItemUIName": "생명력 재생",
+        "50_ValueFormat": "{0}",
+        "50_TooltipTitle": "생명력 재생 ^<c=@stat_white>{0}^</c>",
+        "50_TooltipDesc": "10초당 재생되는 생명력을 나타냅니다.",
+        "51_CharacterUIName": "최대 마나",
+        "51_ItemUIName": "최대 마나",
+        "51_ValueFormat": "{0}",
+        "51_TooltipTitle": "최대 마나 ^<c=@stat_white>{0}^</c>",
+        "51_TooltipDesc": "스킬을 시전하기 위해서 사용되는 자원을 나타냅니다.",
+        "52_CharacterUIName": "마나 재생",
+        "52_ItemUIName": "마나 재생",
+        "52_ValueFormat": "{0}",
+        "52_TooltipTitle": "마나 재생 ^<c=@stat_white>{0}^</c>",
+        "52_TooltipDesc": "10초당 재생되는 마나를 나타냅니다.",
+        "53_CharacterUIName": "마나 소모 효율",
+        "53_ItemUIName": "마나 소모 효율",
+        "53_ValueFormat": "{0}%",
+        "53_TooltipTitle": "마나 소모 효율 ^<c=@stat_white>{0}%^</c>",
+        "53_TooltipDesc": "스킬의 마나 소모를 줄여줍니다.",
+        "53_DecreaseDesc": "스킬 마나 소모 {0}%",
+        "54_CharacterUIName": "회복의 영석 회복량",
+        "54_ItemUIName": "회복의 영석 회복량",
+        "54_ValueFormat": "{0}%",
+        "54_TooltipTitle": "회복의 영석 회복량 ^<c=@stat_white>{0}%^</c>",
+        "54_TooltipDesc": "회복의 영석의 생명력 회복량이 증가합니다.",
+        "54_0_CharacterUIName": "아미토이 회복량",
+        "54_0_ItemUIName": "아미토이 회복량",
+        "54_0_ValueFormat": "{0}%",
+        "54_0_TooltipTitle": "아미토이 회복량 ^<c=@stat_white>{0}%^</c>",
+        "54_0_TooltipDesc": "아미토이의 생명력 회복량이 증가합니다.",
+        "55_CharacterUIName": "스킬 재사용 속도",
+        "55_ItemUIName": "스킬 재사용 속도",
+        "55_ValueFormat": "{0}%",
+        "55_TooltipTitle": "스킬 재사용 속도 ^<c=@stat_white>{0}%^</c>",
+        "55_TooltipDesc": "스킬 재사용이 가능한 시간이 더 빠르게 감소합니다. 최대 120% 까지 증가할 수 있습니다.",
+        "55_DecreaseDesc": "스킬 재사용 시간 {0}%",
+        "56_CharacterUIName": "스킬 피해 증폭",
+        "56_ItemUIName": "스킬 피해 증폭",
+        "56_ValueFormat": "{0}",
+        "56_TooltipTitle": "스킬 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "56_TooltipDesc": "스킬로 입히는 피해와 회복량이 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "57_CharacterUIName": "스킬 피해 저항",
+        "57_ItemUIName": "스킬 피해 저항",
+        "57_ValueFormat": "{0}",
+        "57_TooltipTitle": "스킬 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "57_TooltipDesc": "스킬로 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "58_CharacterUIName": "강화 지속 시간",
+        "58_ItemUIName": "강화 지속 시간",
+        "58_ValueFormat": "{0}%",
+        "58_TooltipTitle": "강화 지속 시간 ^<c=@stat_white>{0}%^</c>",
+        "58_TooltipDesc": "이로운 효과를 받았을 때의 이로운 효과의 지속 시간이 증가합니다. 최대 150% 까지 증가할 수 있습니다.",
+        "59_CharacterUIName": "약화 지속 시간",
+        "59_ItemUIName": "약화 지속 시간",
+        "59_ValueFormat": "{0}%",
+        "59_TooltipTitle": "약화 지속 시간 ^<c=@stat_white>{0}%^</c>",
+        "59_TooltipDesc": "해로운 효과를 받았을 때의 해로운 효과의 지속 시간이 감소합니다. 수치가 낮을수록 효율이 증가합니다.",
+        "60_CharacterUIName": "공격 거리",
+        "60_ItemUIName": "공격 거리",
+        "60_ValueFormat": "{0}%",
+        "60_TooltipTitle": "공격 거리 ^<c=@stat_white>{0}%^</c>",
+        "61_CharacterUIName": "최대 스태미나",
+        "61_ItemUIName": "최대 스태미나",
+        "61_ValueFormat": "{0}",
+        "61_TooltipTitle": "최대 스태미나 ^<c=@stat_white>{0}^</c>",
+        "61_TooltipDesc": "스태미나는 격렬한 이동을 할 수있는 지구력을 나타냅니다. 수영이나 활공 등을 사용할 때 소모합니다.",
+        "62_CharacterUIName": "스태미나 재생",
+        "62_ItemUIName": "스태미나 재생",
+        "62_ValueFormat": "{0}",
+        "62_TooltipTitle": "스태미나 재생 ^<c=@stat_white>{0}^</c>",
+        "62_TooltipDesc": "10초당 재생되는 스태미나를 나타냅니다.",
+        "71_CharacterUIName": "아인류 추가 피해량",
+        "71_ItemUIName": "아인류 추가 피해량",
+        "71_ValueFormat": "{0}",
+        "71_TooltipTitle": "아인류 추가 피해량^<c=@stat_white>{0}^</c>",
+        "71_TooltipDesc": "아인류를 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "72_CharacterUIName": "악마류 추가 피해량",
+        "72_ItemUIName": "악마류 추가 피해량",
+        "72_ValueFormat": "{0}",
+        "72_TooltipTitle": "악마류 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "72_TooltipDesc": "악마류를 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "73_CharacterUIName": "불사류 추가 피해량",
+        "73_ItemUIName": "불사류 추가 피해량",
+        "73_ValueFormat": "{0}",
+        "73_TooltipTitle": "불사류 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "73_TooltipDesc": "불사류를 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "74_CharacterUIName": "피조류 추가 피해량",
+        "74_ItemUIName": "피조류 추가 피해량",
+        "74_ValueFormat": "{0}",
+        "74_TooltipTitle": "피조류 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "74_TooltipDesc": "피조류를 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "75_CharacterUIName": "야생류 추가 피해량",
+        "75_ItemUIName": "야생류 추가 피해량",
+        "75_ValueFormat": "{0}",
+        "75_TooltipTitle": "아생류 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "75_TooltipDesc": "아생류를 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "76_CharacterUIName": "아인류 피해량 경감",
+        "76_ItemUIName": "아인류 피해량 경감",
+        "76_ValueFormat": "{0}",
+        "76_TooltipTitle": "아인류 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "76_TooltipDesc": "아인류에게 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "77_CharacterUIName": "악마류 피해량 경감",
+        "77_ItemUIName": "악마류 피해량 경감",
+        "77_ValueFormat": "{0}",
+        "77_TooltipTitle": "악마류 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "77_TooltipDesc": "악마류에게 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "78_CharacterUIName": "불사류 피해량 경감",
+        "78_ItemUIName": "불사류 피해량 경감",
+        "78_ValueFormat": "{0}",
+        "78_TooltipTitle": "불사류 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "78_TooltipDesc": "불사류에게 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "79_CharacterUIName": "피조류 피해량 경감",
+        "79_ItemUIName": "피조류 피해량 경감",
+        "79_ValueFormat": "{0}",
+        "79_TooltipTitle": "피조류 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "79_TooltipDesc": "피조류에게 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "80_CharacterUIName": "야생류 피해량 경감",
+        "80_ItemUIName": "야생류 피해량 경감",
+        "80_ValueFormat": "{0}",
+        "80_TooltipTitle": "야생류 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "80_TooltipDesc": "야생류에게 받는 피해가 감소합니다.",
+        "91_CharacterUIName": "공격 속도",
+        "91_ItemUIName": "공격 속도",
+        "91_ValueFormat": "{0}%",
+        "91_TooltipTitle": "공격 속도 ^<c=@stat_white>{0}%^</c>",
+        "91_TooltipDesc": "공격 속도가 추가로 증가하는 비율을 나타냅니다. 최대 150% 까지 증가할 수 있습니다.",
+        "92_CharacterUIName": "부무기 공격 확률",
+        "92_ItemUIName": "부무기 공격 확률",
+        "92_ValueFormat": "{0}%",
+        "92_TooltipTitle": "부무기 공격 확률 ^<c=@stat_white>{0}%^</c>",
+        "92_TooltipDesc": "부무기 공격 확률이 추가로 증가하는 비율을 나타냅니다.",
+        "93_CharacterUIName": "이동 속도",
+        "93_ItemUIName": "이동 속도",
+        "93_ValueFormat": "{0}%",
+        "93_TooltipTitle": "이동 속도 ^<c=@stat_white>{0}%^</c>",
+        "95_CharacterUIName": "오라 효과",
+        "95_ItemUIName": "오라 효과",
+        "95_ValueFormat": "{0}%",
+        "95_TooltipTitle": "오라 효과 ^<c=@stat_white>{0}%^</c>",
+        "95_TooltipDesc": "오라의 효과가 증가합니다.",
+        "96_CharacterUIName": "오라 범위",
+        "96_ValueFormat": "{0}%",
+        "96_TooltipTitle": "오라 범위 증가 ^<c=@stat_white>{0}%^</c>",
+        "96_TooltipDesc": "오라 영역의 반지름이 증가합니다.",
+        "97_CharacterUIName": "받는 회복 효과",
+        "97_ItemUIName": "받는 회복 효과",
+        "97_ValueFormat": "{0}%",
+        "97_TooltipTitle": "받는 회복 효과 ^<c=@stat_white>{0}%^</c>",
+        "97_TooltipDesc": "내가 생명력을 회복할 때, 회복량이 증가합니다.",
+        "98_CharacterUIName": "스킬 회복량",
+        "98_ItemUIName": "스킬 회복량",
+        "98_ValueFormat": "{0}%",
+        "98_TooltipTitle": "스킬 회복량 ^<c=@stat_white>{0}%^</c>",
+        "98_TooltipDesc": "사용하는 스킬의 회복량이 증가합니다.",
+        "99_CharacterUIName": "받는 스킬 회복량",
+        "99_ItemUIName": "받는 스킬 회복량",
+        "99_ValueFormat": "{0}%",
+        "99_TooltipTitle": "받는 스킬 회복량 ^<c=@stat_white>{0}%^</c>",
+        "99_TooltipDesc": "나에게 사용하는 스킬의 회복량이 증가합니다.",
+        "100_CharacterUIName": "어그로",
+        "100_ValueFormat": "{0}%",
+        "100_TooltipTitle": "어그로 증감 비율 ^<c=@stat_white>{0}%^</c>",
+        "101_CharacterUIName": "경험치 획득량",
+        "101_ItemUIName": "경험치 획득량",
+        "101_ValueFormat": "{0}%",
+        "101_TooltipTitle": "경험치 획득량 ^<c=@stat_white>{0}%^</c>",
+        "101_TooltipDesc": "획득하는 경험치가 증가합니다.",
+        "102_CharacterUIName": "아이템 획득 확률",
+        "102_ItemUIName": "아이템 획득 확률",
+        "102_ValueFormat": "{0}%",
+        "102_TooltipTitle": "아이템 획득 확률 ^<c=@stat_white>{0}%^</c>",
+        "102_TooltipDesc": "아이템을 획득할 확률이 증가합니다.",
+        "103_CharacterUIName": "솔란트 획득량",
+        "103_ItemUIName": "솔란트 획득량",
+        "103_ValueFormat": "{0}%",
+        "103_TooltipTitle": "솔란트 획득량 ^<c=@stat_white>{0}%^</c>",
+        "103_TooltipDesc": "획득하는 솔란트가 증가합니다.",
+        "104_CharacterUIName": "재료 획득 확률",
+        "104_ItemUIName": "재료 획득 확률",
+        "104_ValueFormat": "{0}%",
+        "104_TooltipTitle": "재료 획득 확률 ^<c=@stat_white>{0}%^</c>",
+        "104_TooltipDesc": "재료를 획득할 확률이 증가합니다.",
+        "105_CharacterUIName": "기절 면역",
+        "105_ItemUIName": "기절 면역",
+        "105_ValueFormat": "{0}%",
+        "105_TooltipTitle": "기절 면역 ^<c=@stat_white>{0}%^</c>",
+        "105_TooltipDesc": "기절 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "106_CharacterUIName": "석화 면역",
+        "106_ItemUIName": "석화 면역",
+        "106_ValueFormat": "{0}%",
+        "106_TooltipTitle": "석화 면역 ^<c=@stat_white>{0}%^</c>",
+        "106_TooltipDesc": "석화 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "107_CharacterUIName": "수면 면역",
+        "107_ItemUIName": "수면 면역",
+        "107_ValueFormat": "{0}%",
+        "107_TooltipTitle": "수면 면역 ^<c=@stat_white>{0}%^</c>",
+        "107_TooltipDesc": "수면 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "108_CharacterUIName": "침묵 면역",
+        "108_ItemUIName": "침묵 면역",
+        "108_ValueFormat": "{0}%",
+        "108_TooltipTitle": "침묵 면역 ^<c=@stat_white>{0}%^</c>",
+        "108_TooltipDesc": "침묵 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "109_CharacterUIName": "속박 면역",
+        "109_ItemUIName": "속박 면역",
+        "109_ValueFormat": "{0}%",
+        "109_TooltipTitle": "속박 면역 ^<c=@stat_white>{0}%^</c>",
+        "109_TooltipDesc": "속박 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "110_CharacterUIName": "공포 면역",
+        "110_ItemUIName": "공포 면역",
+        "110_ValueFormat": "{0}%",
+        "110_TooltipTitle": "공포 면역 ^<c=@stat_white>{0}%^</c>",
+        "110_TooltipDesc": "공포 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "111_CharacterUIName": "충돌 면역",
+        "111_ItemUIName": "충돌 면역",
+        "111_ValueFormat": "{0}%",
+        "111_TooltipTitle": "충돌 면역 ^<c=@stat_white>{0}%^</c>",
+        "111_TooltipDesc": "충돌 효과에 피격당하고 같은 효과에 피격되지 않는 최대 시간 비율을 나타냅니다.",
+        "112_CharacterUIName": "이동속도 증가",
+        "112_ValueFormat": "{0}%",
+        "113_CharacterUIName": "아이템 자동 줍기",
+        "113_ValueFormat": " {0}",
+        "114_CharacterUIName": "최대 생명력",
+        "114_ValueFormat": " {0}",
+        "115_CharacterUIName": "생명력 재생",
+        "115_ValueFormat": " {0}",
+        "116_CharacterUIName": "최대 마나",
+        "116_ValueFormat": " {0}",
+        "117_CharacterUIName": "마나 재생",
+        "117_ValueFormat": " {0}",
+        "118_CharacterUIName": "마나 소모 효율",
+        "118_ValueFormat": " {0}%",
+        "119_CharacterUIName": "스킬 재사용 속도",
+        "119_ValueFormat": " {0}%",
+        "119_DecreaseDesc": "스킬 재사용 속도 {0}%",
+        "120_CharacterUIName": "이동 속도",
+        "120_ValueFormat": " {0}%",
+        "121_CharacterUIName": "경험치 획득량",
+        "121_ValueFormat": " {0}%",
+        "122_CharacterUIName": "솔란트 획득량",
+        "122_ValueFormat": " {0}%",
+        "123_CharacterUIName": "아이템 획득 확률",
+        "123_ValueFormat": " {0}%",
+        "124_CharacterUIName": "보유 무게",
+        "124_ValueFormat": " +{0}",
+        "125_CharacterUIName": "계약의 증표: 심연 생성 효율",
+        "125_ValueFormat": " {0}%",
+        "126_CharacterUIName": "계약의 증표: 심연 소모 효율",
+        "126_ValueFormat": " {0}%",
+        "127_CharacterUIName": "전역 스킬 재사용 속도",
+        "127_ValueFormat": "{0}%",
+        "127_TooltipTitle": "전역 스킬 재사용 속도 ^<c=@stat_white>{0}%^</c>",
+        "127_TooltipDesc": "연속으로 스킬 재사용이 가능한 시간이 더 빠르게 감소합니다.",
+        "127_DecreaseDesc": "전역 스킬 재사용 시간 {0}%",
+        "128_CharacterUIName": "계약의 증표: 심연 생성 효율",
+        "128_ValueFormat": "{0}%",
+        "128_TooltipTitle": "계약의 증표: 심연 생성 효율 ^<c=@stat_white>{0}%^</c>",
+        "128_TooltipDesc": "획득하는 계약의 증표: 심연이 증가합니다.",
+        "129_CharacterUIName": "계약의 증표: 심연 소모 효율",
+        "129_ValueFormat": "{0}%",
+        "129_TooltipTitle": "계약의 증표: 심연 소모 효율 ^<c=@stat_white>{0}%^</c>",
+        "129_TooltipDesc": "계약의 증표: 심연을 사용하는 효율이 증가합니다.",
+        "130_CharacterUIName": "무기 전문화 경험치 획득량",
+        "130_ItemUIName": "무기 전문화 경험치 획득량",
+        "130_ValueFormat": "{0}%",
+        "130_TooltipTitle": "무기 전문화 경험치 획득량 ^<c=@stat_white>{0}%^</c>",
+        "130_TooltipDesc": "획득하는 무기 전문화 경험치가 증가합니다.",
+        "131_CharacterUIName": "막기 피해 감소율",
+        "131_ValueFormat": "{0}%",
+        "131_TooltipTitle": "막기 피해 감소율 ^<c=@stat_white>{0}%^</c>",
+        "131_TooltipDesc": "적의 공격을 막았을때 피해감소 비율을 나타냅니다.",
+        "132_CharacterUIName": "대인 근거리 치명타",
+        "132_ValueFormat": "{0}",
+        "132_TooltipTitle": "대인 근거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "132_TooltipDesc": "대인 상황에서 근거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 근거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "132_0_CharacterUIName": "대인 원거리 치명타",
+        "132_0_ValueFormat": "{0}",
+        "132_0_TooltipTitle": "대인 원거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "132_0_TooltipDesc": "대인 상황에서 원거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 원거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "132_1_CharacterUIName": "대인 마법 치명타",
+        "132_1_ValueFormat": "{0}",
+        "132_1_TooltipTitle": "대인 마법 치명타 ^<c=@stat_white>{0}^</c>",
+        "132_1_TooltipDesc": "대인 상황에서 마법 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 마법 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "133_CharacterUIName": "대인 근거리 인내력",
+        "133_ValueFormat": "{0}",
+        "133_TooltipTitle": "대인 근거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "133_TooltipDesc": "대인 상황에서 근거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 근거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "133_0_CharacterUIName": "대인 원거리 인내력",
+        "133_0_ValueFormat": "{0}",
+        "133_0_TooltipTitle": "대인 원거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "133_0_TooltipDesc": "대인 상황에서 원거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 원거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "133_1_CharacterUIName": "대인 마법 인내력",
+        "133_1_ValueFormat": "{0}",
+        "133_1_TooltipTitle": "대인 마법 인내력 ^<c=@stat_white>{0}^</c>",
+        "133_1_TooltipDesc": "대인 상황에서 마법 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 마법 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "134_CharacterUIName": "대인 근거리 명중",
+        "134_ValueFormat": "{0}",
+        "134_TooltipTitle": "대인 근거리 명중 ^<c=@stat_white>{0}^</c>",
+        "134_TooltipDesc": "대인 상황에서 근거리 공격의 명중 확률이 증가하며, 근거리 스킬의 상태이상 확률이 증가합니다. 피격자의 근거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "135_CharacterUIName": "대인 원거리 명중",
+        "135_ValueFormat": "{0}",
+        "135_TooltipTitle": "대인 원거리 명중 ^<c=@stat_white>{0}^</c>",
+        "135_TooltipDesc": "대인 상황에서 원거리 공격의 명중 확률이 증가하며, 원거리 스킬의 상태이상 확률이 증가합니다. 피격자의 원거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "136_CharacterUIName": "대인 마법 명중",
+        "136_ValueFormat": "{0}",
+        "136_TooltipTitle": "대인 마법 명중 ^<c=@stat_white>{0}^</c>",
+        "136_TooltipDesc": "대인 상황에서 마법 공격의 명중 확률이 증가하며, 마법 스킬의 상태이상 확률이 증가합니다. 피격자의 마법 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "137_CharacterUIName": "대인 근거리 회피",
+        "137_ValueFormat": "{0}",
+        "137_TooltipTitle": "대인 근거리 회피 ^<c=@stat_white>{0}^</c>",
+        "137_TooltipDesc": "대인 상황에서 근거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "138_CharacterUIName": "대인 원거리 회피",
+        "138_ValueFormat": "{0}",
+        "138_TooltipTitle": "대인 원거리 회피 ^<c=@stat_white>{0}^</c>",
+        "138_TooltipDesc": "대인 상황에서 원거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "139_CharacterUIName": "대인 마법 회피",
+        "139_ValueFormat": "{0}",
+        "139_TooltipTitle": "대인 마법 회피 ^<c=@stat_white>{0}^</c>",
+        "139_TooltipDesc": "대인 상황에서 마법 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "140_CharacterUIName": "대인 근거리 강타 적중",
+        "140_ValueFormat": "{0}",
+        "140_TooltipTitle": "대인 근거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "140_TooltipDesc": "대인 상황에서 근거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 근거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "140_0_CharacterUIName": "대인 원거리 강타 적중",
+        "140_0_ValueFormat": "{0}",
+        "140_0_TooltipTitle": "대인 원거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "140_0_TooltipDesc": "대인 상황에서 원거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 원거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "140_1_CharacterUIName": "대인 마법 강타 적중",
+        "140_1_ValueFormat": "{0}",
+        "140_1_TooltipTitle": "대인 마법 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "140_1_TooltipDesc": "대인 상황에서 마법 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 마법 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "141_CharacterUIName": "대인 근거리 강타 회피",
+        "141_ValueFormat": "{0}",
+        "141_TooltipTitle": "대인 근거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "141_TooltipDesc": "대인 상황에서 근거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "141_0_CharacterUIName": "대인 원거리 강타 회피",
+        "141_0_ValueFormat": "{0}",
+        "141_0_TooltipTitle": "대인 원거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "141_0_TooltipDesc": "대인 상황에서 원거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "141_1_CharacterUIName": "대인 마법 강타 회피",
+        "141_1_ValueFormat": "{0}",
+        "141_1_TooltipTitle": "대인 마법 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "141_1_TooltipDesc": "대인 상황에서 마법 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "142_CharacterUIName": "대인 쇠약 치명",
+        "142_ValueFormat": "{0}",
+        "142_TooltipTitle": "대인 쇠약 치명타 ^<c=@stat_white>{0}^</c>",
+        "142_TooltipDesc": "대인 상황에서 쇠약 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "143_CharacterUIName": "대인 기절 치명",
+        "143_ValueFormat": "{0}",
+        "143_TooltipTitle": "대인 기절 치명타 ^<c=@stat_white>{0}^</c>",
+        "143_TooltipDesc": "대인 상황에서 기절 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "144_CharacterUIName": "대인 석화 치명",
+        "144_ValueFormat": "{0}",
+        "144_TooltipTitle": "대인 석화 치명타 ^<c=@stat_white>{0}^</c>",
+        "144_TooltipDesc": "대인 상황에서 석화 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "145_CharacterUIName": "대인 수면 치명",
+        "145_ValueFormat": "{0}",
+        "145_TooltipTitle": "대인 수면 치명타 ^<c=@stat_white>{0}^</c>",
+        "145_TooltipDesc": "대인 상황에서 수면 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "146_CharacterUIName": "대인 침묵 치명",
+        "146_ValueFormat": "{0}",
+        "146_TooltipTitle": "대인 침묵 치명타 ^<c=@stat_white>{0}^</c>",
+        "146_TooltipDesc": "대인 상황에서 침묵 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "147_CharacterUIName": "대인 공포 치명",
+        "147_ValueFormat": "{0}",
+        "147_TooltipTitle": "대인 공포 치명타 ^<c=@stat_white>{0}^</c>",
+        "147_TooltipDesc": "대인 상황에서 공포 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "148_CharacterUIName": "대인 속박 치명",
+        "148_ValueFormat": "{0}",
+        "148_TooltipTitle": "대인 속박 치명타 ^<c=@stat_white>{0}^</c>",
+        "148_TooltipDesc": "대인 상황에서 속박 치명타 효과를 가해 최대 지속 시간이 적용될 확률이 증가합니다.",
+        "149_CharacterUIName": "대인 쇠약 인내력",
+        "149_ValueFormat": "{0}",
+        "149_TooltipTitle": "대인 쇠약 인내력 ^<c=@stat_white>{0}^</c>",
+        "149_TooltipDesc": "대인 상황에서 쇠약 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "150_CharacterUIName": "대인 기절 인내력",
+        "150_ValueFormat": "{0}",
+        "150_TooltipTitle": "대인 기절 인내력 ^<c=@stat_white>{0}^</c>",
+        "150_TooltipDesc": "대인 상황에서 기절 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "151_CharacterUIName": "대인 석화 인내력",
+        "151_ValueFormat": "{0}",
+        "151_TooltipTitle": "대인 석화 인내력 ^<c=@stat_white>{0}^</c>",
+        "151_TooltipDesc": "대인 상황에서 석화 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "152_CharacterUIName": "대인 수면 인내력",
+        "152_ValueFormat": "{0}",
+        "152_TooltipTitle": "대인 수면 인내력 ^<c=@stat_white>{0}^</c>",
+        "152_TooltipDesc": "대인 상황에서 수면 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "153_CharacterUIName": "대인 침묵 인내력",
+        "153_ValueFormat": "{0}",
+        "153_TooltipTitle": "대인 침묵 인내력 ^<c=@stat_white>{0}^</c>",
+        "153_TooltipDesc": "대인 상황에서 침묵 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "154_CharacterUIName": "대인 공포 인내력",
+        "154_ValueFormat": "{0}",
+        "154_TooltipTitle": "대인 공포 인내력 ^<c=@stat_white>{0}^</c>",
+        "154_TooltipDesc": "대인 상황에서 공포 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "155_CharacterUIName": "대인 속박 인내력",
+        "155_ValueFormat": "{0}",
+        "155_TooltipTitle": "대인 속박 인내력 ^<c=@stat_white>{0}^</c>",
+        "155_TooltipDesc": "대인 상황에서 속박 치명타 효과를 피해 최소 지속 시간이 적용될 확률이 증가합니다.",
+        "156_CharacterUIName": "대인 쇠약 두배",
+        "156_ValueFormat": "{0}",
+        "156_TooltipTitle": "대인 쇠약 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "156_TooltipDesc": "대인 상황에서 쇠약 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "157_CharacterUIName": "대인 기절 두배",
+        "157_ValueFormat": "{0}",
+        "157_TooltipTitle": "대인 기절 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "157_TooltipDesc": "대인 상황에서 기절 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "158_CharacterUIName": "대인 석화 두배",
+        "158_ValueFormat": "{0}",
+        "158_TooltipTitle": "대인 석화 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "158_TooltipDesc": "대인 상황에서 석화 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "159_CharacterUIName": "대인 수면 두배",
+        "159_ValueFormat": "{0}",
+        "159_TooltipTitle": "대인 수면 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "159_TooltipDesc": "대인 상황에서 수면 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "160_CharacterUIName": "대인 침묵 두배",
+        "160_ValueFormat": "{0}",
+        "160_TooltipTitle": "대인 침묵 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "160_TooltipDesc": "대인 상황에서 침묵 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "161_CharacterUIName": "대인 공포 두배",
+        "161_ValueFormat": "{0}",
+        "161_TooltipTitle": "대인 공포 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "161_TooltipDesc": "대인 상황에서 공포 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "162_CharacterUIName": "대인 속박 두배",
+        "162_ValueFormat": "{0}",
+        "162_TooltipTitle": "대인 속박 두배 적중 ^<c=@stat_white>{0}^</c>",
+        "162_TooltipDesc": "대인 상황에서 속박 두배 효과를 가해 두배 지속 시간이 적용될 확률이 증가합니다.",
+        "163_CharacterUIName": "대인 쇠약 두배 회피",
+        "163_ValueFormat": "{0}",
+        "163_TooltipTitle": "대인 쇠약 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "163_TooltipDesc": "대인 상황에서 쇠약 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "164_CharacterUIName": "대인 기절 두배 회피",
+        "164_ValueFormat": "{0}",
+        "164_TooltipTitle": "대인 기절 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "164_TooltipDesc": "대인 상황에서 기절 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "165_CharacterUIName": "대인 석화 두배 회피",
+        "165_ValueFormat": "{0}",
+        "165_TooltipTitle": "대인 석화 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "165_TooltipDesc": "대인 상황에서 석화 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "166_CharacterUIName": "대인 수면 두배 회피",
+        "166_ValueFormat": "{0}",
+        "166_TooltipTitle": "대인 수면 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "166_TooltipDesc": "대인 상황에서 수면 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "167_CharacterUIName": "대인 침묵 두배 회피",
+        "167_ValueFormat": "{0}",
+        "167_TooltipTitle": "대인 침묵 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "167_TooltipDesc": "대인 상황에서 침묵 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "168_CharacterUIName": "대인 공포 두배 회피",
+        "168_ValueFormat": "{0}",
+        "168_TooltipTitle": "대인 공포 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "168_TooltipDesc": "대인 상황에서 공포 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "169_CharacterUIName": "대인 속박 두배 회피",
+        "169_ValueFormat": "{0}",
+        "169_TooltipTitle": "대인 속박 두배 회피 ^<c=@stat_white>{0}^</c>",
+        "169_TooltipDesc": "대인 상황에서 속박 두배 효과를 피해 두배 지속 시간이 적용될 확률이 감소합니다.",
+        "170_CharacterUIName": "{0} 획득 확률 증가",
+        "170_ValueFormat": " {0}%",
+        "171_CharacterUIName": "보스 추가 피해량",
+        "171_ItemUIName": "보스 추가 피해량",
+        "171_ValueFormat": "{0}",
+        "171_TooltipTitle": "보스 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "171_TooltipDesc": "보스를 공격시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "172_CharacterUIName": "보스 피해량 경감",
+        "172_ItemUIName": "보스 피해량 경감",
+        "172_ValueFormat": "{0}",
+        "172_TooltipTitle": "보스 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "172_TooltipDesc": "보스에게 받는 피해가 감소합니다.",
+        "173_CharacterUIName": "보스 근거리 치명타",
+        "173_ItemUIName": "보스 근거리 치명타",
+        "173_ValueFormat": "{0}",
+        "173_TooltipTitle": "보스 근거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "173_TooltipDesc": "보스에게 근거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 근거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "173_0_CharacterUIName": "보스 원거리 치명타",
+        "173_0_ItemUIName": "보스 원거리 치명타",
+        "173_0_ValueFormat": "{0}",
+        "173_0_TooltipTitle": "보스 원거리 치명타 ^<c=@stat_white>{0}^</c>",
+        "173_0_TooltipDesc": "보스에게 원거리 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 원거리 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "173_1_CharacterUIName": "보스 마법 치명타",
+        "173_1_ItemUIName": "보스 마법 치명타",
+        "173_1_ValueFormat": "{0}",
+        "173_1_TooltipTitle": "보스 마법 치명타 ^<c=@stat_white>{0}^</c>",
+        "173_1_TooltipDesc": "보스에게 마법 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 마법 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "174_CharacterUIName": "보스 근거리 인내력",
+        "174_ItemUIName": "보스 근거리 인내력",
+        "174_ValueFormat": "{0}",
+        "174_TooltipTitle": "보스 근거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "174_TooltipDesc": "보스에게서 근거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 근거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "174_0_CharacterUIName": "보스 원거리 인내력",
+        "174_0_ItemUIName": "보스 원거리 인내력",
+        "174_0_ValueFormat": "{0}",
+        "174_0_TooltipTitle": "보스 원거리 인내력 ^<c=@stat_white>{0}^</c>",
+        "174_0_TooltipDesc": "보스에게서 원거리 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 원거리 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "174_1_CharacterUIName": "보스 마법 인내력",
+        "174_1_ItemUIName": "보스 마법 인내력",
+        "174_1_ValueFormat": "{0}",
+        "174_1_TooltipTitle": "보스 마법 인내력 ^<c=@stat_white>{0}^</c>",
+        "174_1_TooltipDesc": "보스에게서 마법 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 마법 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "175_CharacterUIName": "보스 근거리 명중",
+        "175_ItemUIName": "보스 근거리 명중",
+        "175_ValueFormat": "{0}",
+        "175_TooltipTitle": "보스 근거리 명중 ^<c=@stat_white>{0}^</c>",
+        "175_TooltipDesc": "보스에게 근거리 공격의 명중 확률이 증가하며, 근거리 스킬의 상태이상 확률이 증가합니다. 피격자의 근거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "176_CharacterUIName": "보스 원거리 명중",
+        "176_ItemUIName": "보스 원거리 명중",
+        "176_ValueFormat": "{0}",
+        "176_TooltipTitle": "보스 원거리 명중 ^<c=@stat_white>{0}^</c>",
+        "176_TooltipDesc": "보스에게 원거리 공격의 명중 확률이 증가하며, 원거리 스킬의 상태이상 확률이 증가합니다. 피격자의 원거리 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "177_CharacterUIName": "보스 마법 명중",
+        "177_ItemUIName": "보스 마법 명중",
+        "177_ValueFormat": "{0}",
+        "177_TooltipTitle": "보스 마법 명중 ^<c=@stat_white>{0}^</c>",
+        "177_TooltipDesc": "보스에게 마법 공격의 명중 확률이 증가하며, 마법 스킬의 상태이상 확률이 증가합니다. 피격자의 마법 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "178_CharacterUIName": "보스 근거리 회피",
+        "178_ItemUIName": "보스 근거리 회피",
+        "178_ValueFormat": "{0}",
+        "178_TooltipTitle": "보스 근거리 회피 ^<c=@stat_white>{0}^</c>",
+        "178_TooltipDesc": "보스에게서 근거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "179_CharacterUIName": "보스 원거리 회피",
+        "179_ItemUIName": "보스 원거리 회피",
+        "179_ValueFormat": "{0}",
+        "179_TooltipTitle": "보스 원거리 회피 ^<c=@stat_white>{0}^</c>",
+        "179_TooltipDesc": "보스에게서 원거리 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "180_CharacterUIName": "보스 마법 회피",
+        "180_ItemUIName": "보스 마법 회피",
+        "180_ValueFormat": "{0}",
+        "180_TooltipTitle": "보스 마법 회피 ^<c=@stat_white>{0}^</c>",
+        "180_TooltipDesc": "보스에게서 마법 공격의 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "181_CharacterUIName": "보스 근거리 강타 적중",
+        "181_ItemUIName": "보스 근거리 강타 적중",
+        "181_ValueFormat": "{0}",
+        "181_TooltipTitle": "보스 근거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "181_TooltipDesc": "보스에게 근거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 근거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "181_0_CharacterUIName": "보스 원거리 강타 적중",
+        "181_0_ItemUIName": "보스 원거리 강타 적중",
+        "181_0_ValueFormat": "{0}",
+        "181_0_TooltipTitle": "보스 원거리 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "181_0_TooltipDesc": "보스에게 원거리 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 원거리 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "181_1_CharacterUIName": "보스 마법 강타 적중",
+        "181_1_ItemUIName": "보스 마법 강타 적중",
+        "181_1_ValueFormat": "{0}",
+        "181_1_TooltipTitle": "보스 마법 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "181_1_TooltipDesc": "보스에게 마법 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 마법 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "182_CharacterUIName": "보스 근거리 강타 회피",
+        "182_ItemUIName": "보스 근거리 강타 회피",
+        "182_ValueFormat": "{0}",
+        "182_TooltipTitle": "보스 근거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "182_TooltipDesc": "보스에게서 근거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "182_0_CharacterUIName": "보스 원거리 강타 회피",
+        "182_0_ItemUIName": "보스 원거리 강타 회피",
+        "182_0_ValueFormat": "{0}",
+        "182_0_TooltipTitle": "보스 원거리 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "182_0_TooltipDesc": "보스에게서 원거리 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "182_1_CharacterUIName": "보스 마법 강타 회피",
+        "182_1_ItemUIName": "보스 마법 강타 회피",
+        "182_1_ValueFormat": "{0}",
+        "182_1_TooltipTitle": "보스 마법 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "182_1_TooltipDesc": "보스에게서 마법 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "183_CharacterUIName": "채집 속도",
+        "183_ItemUIName": "채집 속도",
+        "183_ValueFormat": "{0}%",
+        "183_TooltipTitle": "채집 속도 ^<c=@stat_white>{0}%^</c>",
+        "183_TooltipDesc": "채집을 하는 속도입니다.",
+        "184_CharacterUIName": "채집 재료 추가 획득 확률",
+        "184_ItemUIName": "채집 재료 추가 획득 확률",
+        "184_ValueFormat": "{0}%",
+        "184_TooltipTitle": "채집 재료 추가 획득 확률 ^<c=@stat_white>{0}%^</c>",
+        "184_TooltipDesc": "채집 시 재료를 추가로 획득할 확률이 증가합니다.",
+        "185_CharacterUIName": "채집 희귀 재료 획득 확률",
+        "185_ItemUIName": "채집 희귀 재료 획득 확률",
+        "185_ValueFormat": "{0}%",
+        "185_TooltipTitle": "채집 희귀 재료 획득 확률 ^<c=@stat_white>{0}%^</c>",
+        "185_TooltipDesc": "채집 시 희귀 재료를 획득할 확률이 증가합니다.",
+        "187_CharacterUIName": "소환 시간 증가",
+        "187_ItemUIName": "소환 시간 증가",
+        "187_ValueFormat": "{0}초",
+        "189_CharacterUIName": "모든 회피",
+        "189_ItemUIName": "모든 회피",
+        "189_ValueFormat": "{0}",
+        "189_TooltipTitle": "모든 회피 ^<c=@stat_white>{0}^</c>",
+        "190_CharacterUIName": "질주 변신 시 가속 속도 증가",
+        "190_ValueFormat": "{0}%",
+        "190_TooltipTitle": "질주 변신 시 가속 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "190_TooltipDesc": "질주 변신 시 가속 이동 속도 증가가 증가합니다.",
+        "191_CharacterUIName": "질주 변신 시 이동 속도 증가",
+        "191_ValueFormat": "{0}%",
+        "191_TooltipTitle": "질주 변신 시 일반 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "191_TooltipDesc": "질주 변신 시 일반 이동 속도 증가가 증가합니다.",
+        "192_CharacterUIName": "수영 변신 시 가속 속도 증가",
+        "192_ValueFormat": "{0}%",
+        "192_TooltipTitle": "수영 변신 시 가속 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "192_TooltipDesc": "수영 변신 시 가속 이동 속도 증가가 증가합니다.",
+        "193_CharacterUIName": "수영 변신 시 이동 속도 증가",
+        "193_ValueFormat": "{0}%",
+        "193_TooltipTitle": "수영 변신 시 일반 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "193_TooltipDesc": "수영 변신 시 일반 이동 속도 증가가 증가합니다.",
+        "194_CharacterUIName": "활공 변신 시 가속 속도 증가",
+        "194_ValueFormat": "{0}%",
+        "194_TooltipTitle": "활공 변신 시 가속 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "194_TooltipDesc": "활공 변신 시 가속 이동 속도 증가가 증가합니다.",
+        "195_CharacterUIName": "활공 변신 시 이동 속도 증가",
+        "195_ValueFormat": "{0}%",
+        "195_TooltipTitle": "활공 변신 시 일반 이동 속도 증가 ^<c=@stat_white>{0}^</c>",
+        "195_TooltipDesc": "활공 변신 시 일반 이동 속도 증가가 증가합니다.",
+        "196_CharacterUIName": "스태미나 소모 효율 증가",
+        "196_ValueFormat": "{0}%",
+        "196_TooltipTitle": "야성 변신 시 스태미나 소모 효율이 증가",
+        "196_TooltipDesc": "질주/수영/활공 중 소모되는 스태미나의 소모 효율이 증가합니다.",
+        "197_CharacterUIName": "명중",
+        "197_ItemUIName": "명중",
+        "197_ValueFormat": "{0}",
+        "197_TooltipTitle": "명중 ^<c=@stat_white>{0}^</c>",
+        "197_TooltipDesc": "일반 공격의 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 스탯 10마다 빗나갈 확률이 약 1% 감소합니다.",
+        "198_CharacterUIName": "치명타",
+        "198_ItemUIName": "치명타",
+        "198_ValueFormat": "{0}",
+        "198_TooltipTitle": "치명타 ^<c=@stat_white>{0}^</c>",
+        "198_TooltipDesc": "공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 증가합니다.",
+        "199_CharacterUIName": "강타 적중",
+        "199_ItemUIName": "강타 적중",
+        "199_ValueFormat": "{0}",
+        "199_TooltipTitle": "강타 적중 ^<c=@stat_white>{0}^</c>",
+        "199_TooltipDesc": "강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 스탯 10마다 강타 확률이 약 1% 증가합니다.",
+        "200_CharacterUIName": "방어",
+        "200_ItemUIName": "방어",
+        "200_ValueFormat": "{0}",
+        "200_TooltipTitle": "방어 ^<c=@stat_white>{0}^</c>",
+        "200_TooltipDesc": "공격의 피해가 비율로 감소합니다.",
+        "201_CharacterUIName": "회피",
+        "201_ItemUIName": "회피",
+        "201_ValueFormat": "{0}",
+        "201_TooltipTitle": "회피 ^<c=@stat_white>{0}^</c>",
+        "201_TooltipDesc": "공격의 회피 확률이 증가합니다. 스탯 10마다 공격에 명중당할 확률이 약 1% 감소합니다.",
+        "202_CharacterUIName": "인내력",
+        "202_ItemUIName": "인내력",
+        "202_ValueFormat": "{0}",
+        "202_TooltipTitle": "인내력 ^<c=@stat_white>{0}^</c>",
+        "202_TooltipDesc": "피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 감소합니다.",
+        "203_CharacterUIName": "강타 회피",
+        "203_ItemUIName": "강타 회피",
+        "203_ValueFormat": "{0}",
+        "203_TooltipTitle": "강타 회피 ^<c=@stat_white>{0}^</c>",
+        "203_TooltipDesc": "강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "204_CharacterUIName": "보스 명중",
+        "204_ItemUIName": "보스 명중",
+        "204_ValueFormat": "{0}",
+        "204_TooltipTitle": "보스 명중 ^<c=@stat_white>{0}^</c>",
+        "204_TooltipDesc": "보스에게 일반 공격의 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 스탯 10마다 빗나갈 확률이 약 1% 감소합니다.",
+        "205_CharacterUIName": "보스 치명타",
+        "205_ItemUIName": "보스 치명타",
+        "205_ValueFormat": "{0}",
+        "205_TooltipTitle": "보스 치명타 ^<c=@stat_white>{0}^</c>",
+        "205_TooltipDesc": "보스에게 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 증가합니다.",
+        "206_CharacterUIName": "보스 강타 적중",
+        "206_ItemUIName": "보스 강타 적중",
+        "206_ValueFormat": "{0}",
+        "206_TooltipTitle": "보스 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "206_TooltipDesc": "보스에게 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 스탯 10마다 강타 확률이 약 1% 증가합니다.",
+        "207_CharacterUIName": "보스 회피",
+        "207_ItemUIName": "보스 회피",
+        "207_ValueFormat": "{0}",
+        "207_TooltipTitle": "보스 회피 ^<c=@stat_white>{0}^</c>",
+        "207_TooltipDesc": "보스에게서 공격의 회피 확률이 증가합니다. 스탯 10마다 명중당할 확률이 약 1% 감소합니다.",
+        "208_CharacterUIName": "보스 인내력",
+        "208_ItemUIName": "보스 인내력",
+        "208_ValueFormat": "{0}",
+        "208_TooltipTitle": "보스 인내력 ^<c=@stat_white>{0}^</c>",
+        "208_TooltipDesc": "보스에게서 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 감소합니다.",
+        "209_CharacterUIName": "보스 강타 회피",
+        "209_ItemUIName": "보스 강타 회피",
+        "209_ValueFormat": "{0}",
+        "209_TooltipTitle": "보스 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "209_TooltipDesc": "보스에게서 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "210_CharacterUIName": "대인 명중",
+        "210_ItemUIName": "대인 명중",
+        "210_ValueFormat": "{0}",
+        "210_TooltipTitle": "대인 명중 ^<c=@stat_white>{0}^</c>",
+        "210_TooltipDesc": "대인 상황에서 일반 공격의 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 스탯 10마다 빗나갈 확률이 약 1% 감소합니다.",
+        "211_CharacterUIName": "대인 치명타",
+        "211_ItemUIName": "대인 치명타",
+        "211_ValueFormat": "{0}",
+        "211_TooltipTitle": "대인 치명타 ^<c=@stat_white>{0}^</c>",
+        "211_TooltipDesc": "대인 상황에서 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 증가합니다.",
+        "212_CharacterUIName": "대인 강타 적중",
+        "212_ItemUIName": "대인 강타 적중",
+        "212_ValueFormat": "{0}",
+        "212_TooltipTitle": "대인 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "212_TooltipDesc": "대인 상황에서 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 스탯 10마다 강타 확률이 약 1% 증가합니다.",
+        "213_CharacterUIName": "대인 회피",
+        "213_ItemUIName": "대인 회피",
+        "213_ValueFormat": "{0}",
+        "213_TooltipTitle": "대인 회피 ^<c=@stat_white>{0}^</c>",
+        "213_TooltipDesc": "대인 상황에서 공격의 회피 확률이 증가합니다. 스탯 10마다 명중당할 확률이 약 1% 감소합니다.",
+        "214_CharacterUIName": "대인 인내력",
+        "214_ItemUIName": "대인 인내력",
+        "214_ValueFormat": "{0}",
+        "214_TooltipTitle": "대인 인내력 ^<c=@stat_white>{0}^</c>",
+        "214_TooltipDesc": "대인 상황에서 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 스탯 10마다 치명타 확률이 약 1% 감소합니다.",
+        "215_CharacterUIName": "대인 강타 회피",
+        "215_ItemUIName": "대인 강타 회피",
+        "215_ValueFormat": "{0}",
+        "215_TooltipTitle": "대인 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "215_TooltipDesc": "대인 상황에서 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "216_CharacterUIName": "상태이상 적중",
+        "216_ItemUIName": "상태이상 적중",
+        "216_ValueFormat": "{0}",
+        "216_TooltipTitle": "상태이상 적중 ^<c=@stat_white>{0}^</c>",
+        "216_TooltipDesc": "상태이상 효과를 적용하는 확률이 증가합니다. 스탯 10마다 효과가 적용되지 않을 확률이 약 4% 감소합니다.",
+        "217_CharacterUIName": "상태이상 내성",
+        "217_ItemUIName": "상태이상 내성",
+        "217_ValueFormat": "{0}",
+        "217_TooltipTitle": "상태이상 내성 ^<c=@stat_white>{0}^</c>",
+        "217_TooltipDesc": "상태이상 효과에 저항하는 확률이 증가합니다. 스탯 10마다 효과가 적용될 확률이 약 4% 감소합니다.",
+        "218_CharacterUIName": "막기 확률 관통",
+        "218_ItemUIName": "막기 확률 관통",
+        "218_ValueFormat": "{0}%",
+        "218_TooltipTitle": "막기 확률 관통 ^<c=@stat_white>{0}%^</c>",
+        "218_TooltipDesc": "피격자가 공격을 막을 확률을 감소시킵니다.",
+        "219_CharacterUIName": "치명타 피해",
+        "219_ItemUIName": "치명타 피해",
+        "219_ValueFormat": "{0}%",
+        "219_TooltipTitle": "치명타 피해 ^<c=@stat_white>{0}%^</c>",
+        "219_TooltipDesc": "치명타 공격을 가했을 때의 피해량이 증가합니다.",
+        "220_CharacterUIName": "치명타 피해 저항",
+        "220_ItemUIName": "치명타 피해 저항",
+        "220_ValueFormat": "{0}%",
+        "220_TooltipTitle": "치명타 피해 저항 ^<c=@stat_white>{0}%^</c>",
+        "220_TooltipDesc": "치명타 피해 스탯으로 증가된 치명타 공격을 받았을 때의 피해량이 감소합니다. 치명타 공격의 기본 피해량 미만으로 피해를 감소시킬 수 없습니다.",
+        "221_CharacterUIName": "아인류 피해 증폭",
+        "221_ItemUIName": "아인류 피해 증폭",
+        "221_ValueFormat": "{0}",
+        "221_TooltipTitle": "아인류 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "221_TooltipDesc": "아인류 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "222_CharacterUIName": "불사류 피해 증폭",
+        "222_ItemUIName": "불사류 피해 증폭",
+        "222_ValueFormat": "{0}",
+        "222_TooltipTitle": "불사류 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "222_TooltipDesc": "불사류 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "223_CharacterUIName": "야생류 피해 증폭",
+        "223_ItemUIName": "야생류 피해 증폭",
+        "223_ValueFormat": "{0}",
+        "223_TooltipTitle": "야생류 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "223_TooltipDesc": "야생류 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "224_CharacterUIName": "피조류 피해 증폭",
+        "224_ItemUIName": "피조류 피해 증폭",
+        "224_ValueFormat": "{0}",
+        "224_TooltipTitle": "피조류 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "224_TooltipDesc": "피조류 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "225_CharacterUIName": "악마류 피해 증폭",
+        "225_ItemUIName": "악마류 피해 증폭",
+        "225_ValueFormat": "{0}",
+        "225_TooltipTitle": "악마류 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "225_TooltipDesc": "악마류 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "226_CharacterUIName": "아인류 피해 저항",
+        "226_ItemUIName": "아인류 피해 저항",
+        "226_ValueFormat": "{0}",
+        "226_TooltipTitle": "아인류 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "226_TooltipDesc": "아인류 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "227_CharacterUIName": "불사류 피해 저항",
+        "227_ItemUIName": "불사류 피해 저항",
+        "227_ValueFormat": "{0}",
+        "227_TooltipTitle": "불사류 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "227_TooltipDesc": "불사류 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "228_CharacterUIName": "야생류 피해 저항",
+        "228_ItemUIName": "야생류 피해 저항",
+        "228_ValueFormat": "{0}",
+        "228_TooltipTitle": "야생류 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "228_TooltipDesc": "야생류 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "229_CharacterUIName": "피조류 피해 저항",
+        "229_ItemUIName": "피조류 피해 저항",
+        "229_ValueFormat": "{0}",
+        "229_TooltipTitle": "피조류 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "229_TooltipDesc": "피조류 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "230_CharacterUIName": "악마류 피해 저항",
+        "230_ItemUIName": "악마류 피해 저항",
+        "230_ValueFormat": "{0}",
+        "230_TooltipTitle": "악마류 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "230_TooltipDesc": "악마류 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "231_CharacterUIName": "낚시 숙련도 획득량",
+        "231_ItemUIName": "낚시 숙련도 획득량",
+        "231_ValueFormat": "{0}%",
+        "231_TooltipTitle": "낚시 숙련도 획득량 ^<c=@stat_white>{0}%^</c>",
+        "231_TooltipDesc": "획득하는 낚시 숙련도가 증가합니다.",
+        "232_CharacterUIName": "대형 물고기 입질 기회",
+        "232_ItemUIName": "대형 물고기 입질 기회",
+        "232_ValueFormat": "{0}%",
+        "232_TooltipTitle": "대형 물고기 입질 기회 ^<c=@stat_white>{0}%^</c>",
+        "232_TooltipDesc": "대형 물고기가 입질을 할 기회가 증가합니다.",
+        "233_CharacterUIName": "중형 물고기 입질 기회",
+        "233_ItemUIName": "중형 물고기 입질 기회",
+        "233_ValueFormat": "{0}%",
+        "233_TooltipTitle": "중형 물고기 입질 기회 ^<c=@stat_white>{0}%^</c>",
+        "233_TooltipDesc": "중형 물고기가 입질을 할 기회가 증가합니다.",
+        "234_CharacterUIName": "소형 물고기 입질 기회",
+        "234_ItemUIName": "소형 물고기 입질 기회",
+        "234_ValueFormat": "{0}%",
+        "234_TooltipTitle": "소형 물고기 입질 기회 ^<c=@stat_white>{0}%^</c>",
+        "234_TooltipDesc": "소형 물고기가 입질을 할 기회가 증가합니다.",
+        "235_CharacterUIName": "낚시 추가 레벨",
+        "235_ItemUIName": "낚시 추가 레벨",
+        "235_ValueFormat": "{0}",
+        "235_TooltipTitle": "낚시 추가 레벨 ^<c=@stat_white>{0}^</c>",
+        "235_TooltipDesc": "추가 적용되는 낚시 레벨입니다.",
+        "236_CharacterUIName": "요리 숙련도 획득량",
+        "236_ItemUIName": "요리 숙련도 획득량",
+        "236_ValueFormat": "{0}%",
+        "236_TooltipTitle": "요리 숙련도 획득량 ^<c=@stat_white>{0}%^</c>",
+        "236_TooltipDesc": "획득하는 요리 숙련도가 증가합니다.",
+        "237_CharacterUIName": "대인 피해 증가",
+        "237_ItemUIName": "대인 피해 증가",
+        "237_ValueFormat": "{0}%",
+        "237_TooltipTitle": "대인 피해 증가 ^<c=@stat_white>{0}%^</c>",
+        "237_TooltipDesc": "대인 상황에서 주는 피해가 증가합니다.",
+        "238_CharacterUIName": "대인 받는 피해",
+        "238_ItemUIName": "대인 받는 피해",
+        "238_ValueFormat": "{0}%",
+        "238_TooltipTitle": "대인 받는 피해 ^<c=@stat_white>{0}%^</c>",
+        "238_TooltipDesc": "대인 상황에서 받는 피해가 감소합니다.",
+        "239_CharacterUIName": "근거리 피해 증폭",
+        "239_ItemUIName": "근거리 피해 증폭",
+        "239_ValueFormat": "{0}%",
+        "239_TooltipTitle": "가하는 근거리 피해 ^<c=@stat_white>{0}%^</c>",
+        "239_TooltipDesc": "가하는 근거리 피해가 증가합니다.",
+        "240_CharacterUIName": "원거리 피해 증폭",
+        "240_ItemUIName": "원거리 피해 증폭",
+        "240_ValueFormat": "{0}%",
+        "240_TooltipTitle": "가하는 원거리 피해 ^<c=@stat_white>{0}%^</c>",
+        "240_TooltipDesc": "가하는 원거리 피해가 증가합니다.",
+        "241_CharacterUIName": "마법 피해 증폭",
+        "241_ItemUIName": "마법 피해 증폭",
+        "241_ValueFormat": "{0}%",
+        "241_TooltipTitle": "가하는 마법 피해 ^<c=@stat_white>{0}%^</c>",
+        "241_TooltipDesc": "가하는 마법 피해가 증가합니다.",
+        "242_CharacterUIName": "종족 피해 증폭",
+        "242_ItemUIName": "종족 피해 증폭",
+        "242_ValueFormat": "{0}",
+        "242_TooltipTitle": "종족 피해 증폭 ^<c=@stat_white>{0}^</c>",
+        "242_TooltipDesc": "모든 종족 대상에게 입히는 피해가 비율로 증가합니다. 스탯 10마다 효과가 약 1% 증가합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "243_CharacterUIName": "종족 추가 피해량",
+        "243_ItemUIName": "종족 추가 피해량",
+        "243_ValueFormat": "{0}",
+        "243_TooltipTitle": "종족 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "243_TooltipDesc": "모든 종족 대상을 공격 시 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "244_CharacterUIName": "종족 피해 저항",
+        "244_ItemUIName": "종족 피해 저항",
+        "244_ValueFormat": "{0}",
+        "244_TooltipTitle": "종족 피해 저항 ^<c=@stat_white>{0}^</c>",
+        "244_TooltipDesc": "모든 종족 대상에게 입는 피해가 비율로 감소합니다. 스탯 10마다 받는 피해가 약 1% 감소합니다. 수치가 커질수록 효율은 점차 감소합니다.",
+        "245_CharacterUIName": "종족 피해량 경감",
+        "245_ItemUIName": "종족 피해량 경감",
+        "245_ValueFormat": "{0}",
+        "245_TooltipTitle": "종족 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "245_TooltipDesc": "모든 종족 대상에게 받는 피해가 감소합니다.",
+        "246_CharacterUIName": "전방 명중",
+        "246_ItemUIName": "전방 명중",
+        "246_ValueFormat": "{0}",
+        "246_TooltipTitle": "전방 명중 ^<c=@stat_white>{0}^</c>",
+        "246_TooltipDesc": "적 전방 공격 시 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 피격자의 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "247_CharacterUIName": "측방 명중",
+        "247_ItemUIName": "측방 명중",
+        "247_ValueFormat": "{0}",
+        "247_TooltipTitle": "측방 명중 ^<c=@stat_white>{0}^</c>",
+        "247_TooltipDesc": "적 측방 공격 시 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 피격자의 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "248_CharacterUIName": "후방 명중",
+        "248_ItemUIName": "후방 명중",
+        "248_ValueFormat": "{0}",
+        "248_TooltipTitle": "후방 명중 ^<c=@stat_white>{0}^</c>",
+        "248_TooltipDesc": "적 후방 공격 시 명중 확률이 증가하며, 스킬의 상태이상 확률이 증가합니다. 피격자의 회피 스탯보다 높을 경우 스탯 10차이당 빗나갈 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "249_CharacterUIName": "전방 치명타",
+        "249_ItemUIName": "전방 치명타",
+        "249_ValueFormat": "{0}",
+        "249_TooltipTitle": "전방 치명타 ^<c=@stat_white>{0}^</c>",
+        "249_TooltipDesc": "적 전방 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "250_CharacterUIName": "측방 치명타",
+        "250_ItemUIName": "측방 치명타",
+        "250_ValueFormat": "{0}",
+        "250_TooltipTitle": "측방 치명타 ^<c=@stat_white>{0}^</c>",
+        "250_TooltipDesc": "적 측방 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "251_CharacterUIName": "후방 치명타",
+        "251_ItemUIName": "후방 치명타",
+        "251_ValueFormat": "{0}",
+        "251_TooltipTitle": "후방 치명타 ^<c=@stat_white>{0}^</c>",
+        "251_TooltipDesc": "적 후방 공격 시 치명타를 가해 최대 피해가 적용될 확률이 증가합니다. 피격자의 인내력 스탯보다 높을 경우 스탯 10차이당 치명타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "252_CharacterUIName": "전방 강타 적중",
+        "252_ItemUIName": "전방 강타 적중",
+        "252_ValueFormat": "{0}",
+        "252_TooltipTitle": "전방 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "252_TooltipDesc": "적 전방 공격 시 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "253_CharacterUIName": "측방 강타 적중",
+        "253_ItemUIName": "측방 강타 적중",
+        "253_ValueFormat": "{0}",
+        "253_TooltipTitle": "측방 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "253_TooltipDesc": "적 측방 공격 시 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "254_CharacterUIName": "후방 강타 적중",
+        "254_ItemUIName": "후방 강타 적중",
+        "254_ValueFormat": "{0}",
+        "254_TooltipTitle": "후방 강타 적중 ^<c=@stat_white>{0}^</c>",
+        "254_TooltipDesc": "적 후방 공격 시 강타 공격을 가해 강력한 피해를 가하는 확률이 증가합니다. 피격자의 강타 회피 스탯보다 높을 경우 스탯 10차이당 강타 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "255_CharacterUIName": "전방 추가 피해량",
+        "255_ItemUIName": "전방 추가 피해량",
+        "255_ValueFormat": "{0}",
+        "255_TooltipTitle": "전방 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "255_TooltipDesc": "적 전방 공격 시 가하는 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "256_CharacterUIName": "측방 추가 피해량",
+        "256_ItemUIName": "측방 추가 피해량",
+        "256_ValueFormat": "{0}",
+        "256_TooltipTitle": "측방 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "256_TooltipDesc": "적 측방 공격 시 가하는 피해가 증가합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "257_CharacterUIName": "후방 추가 피해량",
+        "257_ItemUIName": "후방 추가 피해량",
+        "257_ValueFormat": "{0}",
+        "257_TooltipTitle": "후방 추가 피해량 ^<c=@stat_white>{0}^</c>",
+        "257_TooltipDesc": "적 후방 공격 시 가하는 피해가 증가합니다.",
+        "258_CharacterUIName": "전방 회피",
+        "258_ItemUIName": "전방 회피",
+        "258_ValueFormat": "{0}",
+        "258_TooltipTitle": "전방 회피 ^<c=@stat_white>{0}^</c>",
+        "258_TooltipDesc": "전방 공격 피격 시 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "259_CharacterUIName": "측방 회피",
+        "259_ItemUIName": "측방 회피",
+        "259_ValueFormat": "{0}",
+        "259_TooltipTitle": "측방 회피 ^<c=@stat_white>{0}^</c>",
+        "259_TooltipDesc": "측방 공격 피격 시 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "260_CharacterUIName": "후방 회피",
+        "260_ItemUIName": "후방 회피",
+        "260_ValueFormat": "{0}",
+        "260_TooltipTitle": "후방 회피 ^<c=@stat_white>{0}^</c>",
+        "260_TooltipDesc": "후방 공격 피격 시 회피 확률이 증가합니다. 공격자의 명중 스탯보다 높을 경우 스탯 10차이당 공격에 명중당할 확률이 약 1% 감소합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "261_CharacterUIName": "전방 인내력",
+        "261_ItemUIName": "전방 인내력",
+        "261_ValueFormat": "{0}",
+        "261_TooltipTitle": "전방 인내력 ^<c=@stat_white>{0}^</c>",
+        "261_TooltipDesc": "전방 공격 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "262_CharacterUIName": "측방 인내력",
+        "262_ItemUIName": "측방 인내력",
+        "262_ValueFormat": "{0}",
+        "262_TooltipTitle": "측방 인내력 ^<c=@stat_white>{0}^</c>",
+        "262_TooltipDesc": "측방 공격 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "263_CharacterUIName": "후방 인내력",
+        "263_ItemUIName": "후방 인내력",
+        "263_ValueFormat": "{0}",
+        "263_TooltipTitle": "후방 인내력 ^<c=@stat_white>{0}^</c>",
+        "263_TooltipDesc": "후방 공격 피격 시 치명타를 피해 최소 피해가 적용될 확률이 증가합니다. 공격자의 치명 스탯보다 높을 경우 스탯 10차이당 빗나감 확률이 약 1% 증가합니다. 수치 차이가 커질수록 효율은 점차 감소합니다.",
+        "264_CharacterUIName": "전방 강타 회피",
+        "264_ItemUIName": "전방 강타 회피",
+        "264_ValueFormat": "{0}",
+        "264_TooltipTitle": "전방 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "264_TooltipDesc": "전방 공격 피격 시 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "265_CharacterUIName": "측방 강타 회피",
+        "265_ItemUIName": "측방 강타 회피",
+        "265_ValueFormat": "{0}",
+        "265_TooltipTitle": "측방 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "265_TooltipDesc": "측방 공격 피격 시 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "266_CharacterUIName": "후방 강타 회피",
+        "266_ItemUIName": "후방 강타 회피",
+        "266_ValueFormat": "{0}",
+        "266_TooltipTitle": "후방 강타 회피 ^<c=@stat_white>{0}^</c>",
+        "266_TooltipDesc": "후방 공격 피격 시 강타 공격을 맞아 강력한 피해를 입을 확률이 감소합니다. 스탯 10마다 강타 확률이 약 1% 감소합니다.",
+        "267_CharacterUIName": "전방 피해량 경감",
+        "267_ItemUIName": "전방 피해량 경감",
+        "267_ValueFormat": "{0}",
+        "267_TooltipTitle": "전방 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "267_TooltipDesc": "전방 공격에 피격 시 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "268_CharacterUIName": "측방 피해량 경감",
+        "268_ItemUIName": "측방 피해량 경감",
+        "268_ValueFormat": "{0}",
+        "268_TooltipTitle": "측방 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "268_TooltipDesc": "측방 공격에 피격 시 받는 피해가 감소합니다. 적중 시 효과가 발생하는 피해에 적용됩니다.",
+        "269_CharacterUIName": "후방 피해량 경감",
+        "269_ItemUIName": "후방 피해량 경감",
+        "269_ValueFormat": "{0}",
+        "269_TooltipTitle": "후방 피해량 경감 ^<c=@stat_white>{0}^</c>",
+        "269_TooltipDesc": "후방 공격에 피격 시 받는 피해가 감소합니다.",
+        "270_CharacterUIName": "스킬 지속 회복량",
+        "270_ItemUIName": "스킬 지속 회복량",
+        "270_ValueFormat": "{0}%",
+        "270_TooltipTitle": "스킬 지속 회복량 ^<c=@stat_white>{0}%^</c>",
+        "270_TooltipDesc": "사용하는 스킬의 지속 회복량이 증가합니다.",
+        "271_CharacterUIName": "받는 스킬 지속 회복량",
+        "271_ItemUIName": "받는 스킬 지속 회복량",
+        "271_ValueFormat": "{0}%",
+        "271_TooltipTitle": "받는 스킬 지속 회복량 ^<c=@stat_white>{0}%^</c>",
+        "271_TooltipDesc": "나에게 사용하는 스킬의 지속 회복량이 증가합니다.",
+        "272_CharacterUIName": "보호막 생명력",
+        "272_ItemUIName": "보호막 생명력",
+        "272_ValueFormat": "{0}%",
+        "272_TooltipTitle": "보호막 생명력 ^<c=@stat_white>{0}%^</c>",
+        "272_TooltipDesc": "사용하는 보호막 스킬의 생명력이 증가합니다.",
+        "273_CharacterUIName": "받는 보호막 생명력",
+        "273_ItemUIName": "받는 보호막 생명력",
+        "273_ValueFormat": "{0}%",
+        "273_TooltipTitle": "받는 보호막 생명력 ^<c=@stat_white>{0}%^</c>",
+        "273_TooltipDesc": "나에게 사용하는 보호막 스킬의 생명력이 증가합니다.",
+        "274_CharacterUIName": "보호막 대상 피해 증가",
+        "274_ItemUIName": "보호막 대상 피해 증가",
+        "274_ValueFormat": "{0}%",
+        "274_TooltipTitle": "보호막 대상 피해 증가 ^<c=@stat_white>{0}%^</c>",
+        "274_TooltipDesc": "보호막 상태인 적에게 가하는 피해가 증가합니다.",
+        "275_CharacterUIName": "보호막 상태 피해 감소",
+        "275_ItemUIName": "보호막 상태 피해 감소",
+        "275_ValueFormat": "{0}%",
+        "275_TooltipTitle": "보호막 상태 피해 감소 ^<c=@stat_white>{0}%^</c>",
+        "275_TooltipDesc": "내가 보호막 상태일 때 받는 피해가 감소합니다.",
+        "276_CharacterUIName": "강타 피해",
+        "276_ItemUIName": "강타 피해",
+        "276_ValueFormat": "{0}%",
+        "276_TooltipTitle": "강타 피해 ^<c=@stat_white>{0}%^</c>",
+        "276_TooltipDesc": "강타 공격을 가했을 때에 증가하는 피해량입니다.",
+        "277_CharacterUIName": "강타 피해 저항",
+        "277_ItemUIName": "강타 피해 저항",
+        "277_ValueFormat": "{0}%",
+        "277_TooltipTitle": "강타 피해 저항 ^<c=@stat_white>{0}%^</c>",
+        "277_TooltipDesc": "강타 공격을 받았을 때의 피해량이 감소합니다. 강타 피해는 기본 피해의 150% 미만으로 감소시킬 수 없습니다.",
+        "278_CharacterUIName": "최대 생명력",
+        "278_ItemUIName": "최대 생명력",
+        "278_ValueFormat": "{0}%",
+        "278_TooltipTitle": "최대 생명력 ^<c=@stat_white>{0}%^</c>",
+        "278_TooltipDesc": "생명력이 모두 소진되면 사망합니다.",
+        "279_CharacterUIName": "근거리 방어",
+        "279_ItemUIName": "근거리 방어",
+        "279_ValueFormat": "{0}%",
+        "279_TooltipTitle": "근거리 방어 ^<c=@stat_white>{0}^</c>",
+        "279_TooltipDesc": "근거리 공격의 피해가 비율로 감소합니다.",
+        "280_CharacterUIName": "원거리 방어",
+        "280_ItemUIName": "원거리 방어",
+        "280_ValueFormat": "{0}%",
+        "280_TooltipTitle": "원거리 방어 ^<c=@stat_white>{0}^</c>",
+        "280_TooltipDesc": "원거리 공격의 피해가 비율로 감소합니다.",
+        "281_CharacterUIName": "마법 방어",
+        "281_ItemUIName": "마법 방어",
+        "281_ValueFormat": "{0}%",
+        "281_TooltipTitle": "마법 방어 ^<c=@stat_white>{0}^</c>",
+        "281_TooltipDesc": "마법 공격의 피해가 비율로 감소합니다.",
+        "282_CharacterUIName": "확정 명중",
+        "282_ItemUIName": "확정 명중",
+        "282_ValueFormat": "{0}%",
+        "282_TooltipTitle": "확정 명중 ^<c=@stat_white>{0}%^</c>",
+        "282_TooltipDesc": "공격이 무조건 명중할 확률이 증가합니다.",
+        "60_TooltipDesc": "공격 거리가 추가로 증가하는 비율을 나타냅니다. 최대 100% 까지 증가할 수 있습니다.",
+        "186_CharacterUIName": "채집물 획득 확률 증가",
+        "186_ItemUIName": "채집물 획득 확률 증가",
+        "186_ValueFormat": "{0}%",
+        "186_TooltipTitle": "채집물 획득 확률 증가 ^<c=@stat_white>{0}%^</c>",
+        "186_TooltipDesc": "채집 시 재료를 획득할 확률이 증가합니다."
+      },
+      "KeysToMetaData": {
+        "11_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "11_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "11_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "11_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "11_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "12_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "12_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "12_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "12_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "12_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "12_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "12_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "12_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "12_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "12_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "12_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "12_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "12_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "12_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "12_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "13_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "13_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "13_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "13_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "13_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "14_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "14_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "14_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "14_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "14_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "15_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "15_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "15_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "15_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "15_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "16_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "16_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "16_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "16_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "16_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "17_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "17_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "17_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "17_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "17_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "18_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "18_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "18_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "18_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "18_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "20_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "20_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "20_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "20_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "20_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "21_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "21_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "21_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "21_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "21_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "22_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "22_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "22_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "22_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "22_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "23_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "23_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "23_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "23_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "23_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "24_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "24_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "24_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "24_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "24_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "25_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "25_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "25_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "25_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "25_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "26_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "26_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "26_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "26_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "26_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "27_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "27_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "27_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "27_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "27_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "27_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "27_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "27_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "27_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "27_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "27_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "27_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "27_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "27_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "27_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "28_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "28_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "28_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "28_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "28_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "28_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "28_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "28_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "28_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "28_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "28_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "28_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "28_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "28_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "28_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "29_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "29_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "29_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "29_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "29_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "30_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "30_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "30_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "30_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "30_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "31_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "31_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "31_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "31_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "31_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "31_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "31_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "31_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "31_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "31_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "31_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "31_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "31_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "31_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "31_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "32_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "32_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "32_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "32_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "32_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "32_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "32_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "32_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "32_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "32_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "32_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "32_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "32_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "32_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "32_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "33_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "33_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "33_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "33_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "33_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "34_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "34_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "34_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "34_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "34_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "35_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "35_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "35_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "35_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "35_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "36_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "36_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "36_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "36_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "36_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "37_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "37_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "37_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "37_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "37_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "38_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "38_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "38_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "38_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "38_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "39_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "39_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "39_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "39_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "39_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "40_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "40_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "40_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "40_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "40_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "41_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "41_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "41_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "41_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "41_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "42_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "42_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "42_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "42_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "42_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "43_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "43_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "43_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "43_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "43_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "44_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "44_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "44_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "44_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "44_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "45_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "45_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "45_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "45_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "45_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "46_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "46_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "46_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "46_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "46_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "47_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "47_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "47_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "47_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "47_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "48_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "48_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "48_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "48_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "48_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "49_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "49_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "49_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "49_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "49_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "50_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "50_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "50_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "50_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "50_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "51_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "51_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "51_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "51_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "51_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "52_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "52_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "52_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "52_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "52_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "53_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "53_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "53_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "53_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "53_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "53_DecreaseDesc": {
+          "MetaInfo": ""
+        },
+        "54_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "54_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "54_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "54_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "54_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "54_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "54_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "54_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "54_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "54_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "55_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "55_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "55_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "55_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "55_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "55_DecreaseDesc": {
+          "MetaInfo": ""
+        },
+        "56_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "56_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "56_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "56_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "56_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "57_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "57_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "57_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "57_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "57_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "58_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "58_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "58_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "58_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "58_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "59_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "59_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "59_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "59_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "59_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "60_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "60_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "60_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "60_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "61_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "61_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "61_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "61_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "61_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "62_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "62_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "62_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "62_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "62_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "71_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "71_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "71_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "71_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "71_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "72_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "72_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "72_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "72_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "72_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "73_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "73_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "73_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "73_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "73_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "74_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "74_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "74_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "74_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "74_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "75_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "75_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "75_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "75_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "75_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "76_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "76_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "76_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "76_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "76_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "77_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "77_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "77_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "77_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "77_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "78_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "78_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "78_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "78_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "78_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "79_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "79_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "79_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "79_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "79_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "80_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "80_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "80_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "80_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "80_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "91_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "91_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "91_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "91_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "91_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "92_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "92_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "92_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "92_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "92_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "93_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "93_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "93_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "93_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "95_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "95_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "95_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "95_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "95_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "96_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "96_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "96_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "96_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "97_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "97_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "97_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "97_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "97_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "98_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "98_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "98_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "98_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "98_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "99_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "99_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "99_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "99_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "99_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "100_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "100_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "100_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "101_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "101_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "101_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "101_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "101_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "102_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "102_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "102_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "102_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "102_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "103_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "103_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "103_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "103_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "103_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "104_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "104_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "104_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "104_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "104_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "105_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "105_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "105_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "105_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "105_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "106_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "106_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "106_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "106_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "106_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "107_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "107_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "107_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "107_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "107_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "108_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "108_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "108_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "108_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "108_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "109_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "109_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "109_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "109_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "109_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "110_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "110_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "110_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "110_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "110_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "111_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "111_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "111_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "111_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "111_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "112_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "112_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "113_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "113_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "114_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "114_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "115_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "115_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "116_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "116_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "117_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "117_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "118_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "118_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "119_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "119_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "119_DecreaseDesc": {
+          "MetaInfo": ""
+        },
+        "120_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "120_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "121_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "121_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "122_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "122_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "123_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "123_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "124_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "124_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "125_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "125_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "126_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "126_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "127_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "127_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "127_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "127_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "127_DecreaseDesc": {
+          "MetaInfo": ""
+        },
+        "128_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "128_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "128_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "128_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "129_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "129_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "129_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "129_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "130_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "130_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "130_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "130_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "130_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "131_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "131_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "131_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "131_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "132_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "132_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "132_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "132_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "132_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "132_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "132_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "132_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "132_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "132_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "132_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "132_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "133_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "133_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "133_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "133_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "133_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "133_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "133_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "133_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "133_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "133_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "133_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "133_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "134_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "134_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "134_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "134_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "135_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "135_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "135_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "135_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "136_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "136_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "136_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "136_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "137_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "137_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "137_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "137_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "138_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "138_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "138_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "138_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "139_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "139_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "139_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "139_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "140_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "140_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "140_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "140_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "140_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "140_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "140_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "140_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "140_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "140_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "140_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "140_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "141_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "141_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "141_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "141_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "141_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "141_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "141_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "141_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "141_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "141_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "141_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "141_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "142_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "142_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "142_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "142_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "143_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "143_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "143_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "143_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "144_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "144_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "144_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "144_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "145_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "145_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "145_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "145_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "146_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "146_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "146_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "146_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "147_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "147_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "147_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "147_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "148_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "148_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "148_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "148_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "149_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "149_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "149_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "149_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "150_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "150_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "150_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "150_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "151_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "151_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "151_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "151_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "152_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "152_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "152_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "152_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "153_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "153_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "153_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "153_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "154_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "154_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "154_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "154_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "155_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "155_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "155_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "155_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "156_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "156_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "156_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "156_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "157_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "157_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "157_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "157_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "158_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "158_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "158_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "158_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "159_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "159_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "159_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "159_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "160_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "160_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "160_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "160_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "161_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "161_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "161_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "161_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "162_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "162_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "162_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "162_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "163_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "163_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "163_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "163_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "164_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "164_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "164_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "164_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "165_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "165_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "165_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "165_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "166_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "166_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "166_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "166_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "167_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "167_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "167_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "167_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "168_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "168_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "168_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "168_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "169_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "169_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "169_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "169_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "170_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "170_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "171_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "171_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "171_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "171_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "171_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "172_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "172_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "172_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "172_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "172_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "173_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "173_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "173_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "173_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "173_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "173_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "173_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "173_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "173_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "173_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "173_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "173_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "173_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "173_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "173_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "174_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "174_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "174_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "174_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "174_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "174_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "174_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "174_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "174_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "174_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "174_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "174_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "174_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "174_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "174_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "175_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "175_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "175_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "175_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "175_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "176_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "176_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "176_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "176_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "176_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "177_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "177_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "177_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "177_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "177_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "178_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "178_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "178_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "178_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "178_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "179_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "179_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "179_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "179_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "179_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "180_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "180_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "180_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "180_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "180_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "181_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "181_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "181_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "181_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "181_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "181_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "181_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "181_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "181_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "181_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "181_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "181_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "181_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "181_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "181_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "182_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "182_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "182_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "182_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "182_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "182_0_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "182_0_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "182_0_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "182_0_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "182_0_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "182_1_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "182_1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "182_1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "182_1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "182_1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "183_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "183_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "183_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "183_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "183_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "184_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "184_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "184_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "184_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "184_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "185_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "185_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "185_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "185_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "185_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "187_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "187_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "187_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "189_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "189_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "189_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "189_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "190_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "190_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "190_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "190_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "191_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "191_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "191_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "191_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "192_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "192_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "192_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "192_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "193_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "193_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "193_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "193_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "194_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "194_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "194_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "194_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "195_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "195_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "195_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "195_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "196_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "196_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "196_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "196_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "197_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "197_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "197_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "197_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "197_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "198_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "198_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "198_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "198_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "198_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "199_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "199_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "199_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "199_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "199_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "200_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "200_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "200_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "200_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "200_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "201_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "201_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "201_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "201_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "201_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "202_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "202_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "202_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "202_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "202_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "203_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "203_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "203_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "203_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "203_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "204_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "204_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "204_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "204_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "204_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "205_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "205_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "205_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "205_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "205_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "206_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "206_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "206_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "206_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "206_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "207_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "207_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "207_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "207_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "207_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "208_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "208_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "208_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "208_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "208_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "209_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "209_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "209_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "209_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "209_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "210_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "210_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "210_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "210_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "210_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "211_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "211_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "211_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "211_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "211_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "212_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "212_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "212_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "212_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "212_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "213_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "213_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "213_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "213_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "213_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "214_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "214_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "214_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "214_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "214_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "215_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "215_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "215_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "215_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "215_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "216_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "216_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "216_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "216_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "216_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "217_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "217_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "217_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "217_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "217_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "218_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "218_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "218_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "218_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "218_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "219_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "219_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "219_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "219_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "219_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "220_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "220_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "220_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "220_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "220_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "221_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "221_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "221_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "221_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "221_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "222_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "222_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "222_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "222_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "222_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "223_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "223_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "223_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "223_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "223_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "224_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "224_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "224_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "224_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "224_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "225_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "225_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "225_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "225_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "225_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "226_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "226_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "226_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "226_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "226_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "227_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "227_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "227_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "227_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "227_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "228_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "228_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "228_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "228_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "228_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "229_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "229_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "229_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "229_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "229_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "230_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "230_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "230_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "230_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "230_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "231_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "231_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "231_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "231_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "231_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "232_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "232_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "232_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "232_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "232_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "233_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "233_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "233_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "233_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "233_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "234_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "234_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "234_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "234_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "234_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "235_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "235_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "235_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "235_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "235_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "236_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "236_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "236_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "236_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "236_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "237_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "237_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "237_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "237_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "237_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "238_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "238_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "238_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "238_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "238_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "239_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "239_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "239_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "239_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "239_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "240_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "240_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "240_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "240_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "240_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "241_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "241_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "241_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "241_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "241_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "242_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "242_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "242_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "242_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "242_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "243_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "243_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "243_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "243_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "243_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "244_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "244_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "244_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "244_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "244_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "245_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "245_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "245_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "245_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "245_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "246_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "246_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "246_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "246_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "246_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "247_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "247_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "247_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "247_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "247_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "248_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "248_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "248_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "248_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "248_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "249_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "249_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "249_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "249_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "249_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "250_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "250_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "250_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "250_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "250_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "251_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "251_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "251_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "251_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "251_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "252_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "252_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "252_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "252_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "252_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "253_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "253_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "253_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "253_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "253_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "254_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "254_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "254_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "254_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "254_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "255_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "255_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "255_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "255_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "255_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "256_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "256_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "256_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "256_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "256_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "257_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "257_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "257_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "257_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "257_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "258_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "258_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "258_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "258_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "258_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "259_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "259_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "259_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "259_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "259_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "260_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "260_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "260_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "260_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "260_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "261_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "261_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "261_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "261_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "261_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "262_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "262_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "262_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "262_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "262_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "263_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "263_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "263_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "263_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "263_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "264_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "264_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "264_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "264_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "264_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "265_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "265_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "265_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "265_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "265_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "266_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "266_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "266_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "266_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "266_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "267_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "267_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "267_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "267_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "267_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "268_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "268_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "268_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "268_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "268_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "269_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "269_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "269_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "269_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "269_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "270_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "270_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "270_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "270_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "270_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "271_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "271_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "271_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "271_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "271_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "272_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "272_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "272_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "272_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "272_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "273_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "273_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "273_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "273_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "273_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "274_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "274_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "274_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "274_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "274_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "275_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "275_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "275_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "275_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "275_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "276_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "276_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "276_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "276_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "276_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "277_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "277_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "277_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "277_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "277_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "278_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "278_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "278_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "278_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "278_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "279_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "279_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "279_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "279_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "279_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "280_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "280_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "280_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "280_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "280_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "281_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "281_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "281_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "281_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "281_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "9_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "9_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "9_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "9_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "NewRow_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "NewRow_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "8_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "8_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "7_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "7_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "7_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "7_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "7_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "6_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "6_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "6_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "282_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "282_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "60_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "6_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "6_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "5_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "5_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "5_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "5_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "5_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "4_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "4_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "4_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "4_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "4_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "3_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "3_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "3_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "3_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "3_CharacterUIName": {
+          "MetaInfo": ""
+        },
+        "1_TooltipDesc": {
+          "MetaInfo": ""
+        },
+        "1_TooltipTitle": {
+          "MetaInfo": ""
+        },
+        "1_ValueFormat": {
+          "MetaInfo": ""
+        },
+        "1_ItemUIName": {
+          "MetaInfo": ""
+        },
+        "1_CharacterUIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

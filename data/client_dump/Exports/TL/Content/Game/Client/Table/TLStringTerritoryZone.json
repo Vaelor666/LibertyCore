@@ -1,0 +1,392 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTerritoryZone",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTerritoryZone",
+    "StringTable": {
+      "TableNamespace": "TLTerritoryZone",
+      "KeysToEntries": {
+        "TerritoryZone_Gludio_UIName": "라슬란",
+        "TerritoryZone_Windawood_UIName": "스톤가드",
+        "TerritoryZone_Talland_UIName": "톨랜드",
+        "TerritoryZone_Draco_UIName": "드라코",
+        "TerritoryZone_ServerTransfer_UIName": "서버 이전",
+        "TerritoryZone_ForgottenIsland_INS_UIName": "위스프 섬",
+        "TerritoryZone_GuildRaid_Normal_UIName": "길드 레이드",
+        "TerritoryZone_GuildRaid_Hard_UIName": "길드 레이드",
+        "TerritoryZone_GuildRaid_Challenge_UIName": "길드 레이드",
+        "TerritoryZone_GuildRaid_UIName": "길드 레이드",
+        "TerritoryZone_PortalArea_UIName": "차원 공간",
+        "TerritoryZone_SpecialDungeon_TL_UIName": "타이달의 탑",
+        "TerritoryZone_L06_TAD_UIName": "무한의 관문",
+        "TerritoryZone_Event_PolymorpRace_UIName": "야성 변신 축제",
+        "TerritoryZone_Codex9_Nightmare_INS_UIName": "???",
+        "TerritoryZone_L08_CPD_UIName": "도전 차원진",
+        "TerritoryZone_L10_SpearWithWolves_UIName": "아란카의 심상",
+        "TerritoryZone_InterServer_OriginArea_UIName": "인터 서버: 기원석",
+        "TerritoryZone_InterServer_PortalArea_UIName": "인터 서버: 차원석",
+        "TerritoryZone_CustomGame_OriginArea_UIName": "모의 전장: 기원석",
+        "TerritoryZone_CustomGame_PortalArea_UIName": "모의 전장: 차원석",
+        "TerritoryZone_Arena_UIName": "투기장",
+        "TerritoryZone_LastManStanding_UIName": "시즈널 이벤트 - 악마의 생존 시합장",
+        "TerritoryZone_MyHouse_MagicdollHouse_UIName": "아미토이 하우스",
+        "TerritoryZone_Nebula_UIName": "네뷸라 섬",
+        "TerritoryZone_CaninaVillage_Defence_UIName": "시즈널 이벤트 - 송곳니 마을 디펜스",
+        "TerritoryZone_Interserver_SiegeWar_UIName": "인터 서버: 공성전",
+        "TerritoryZone_Battalon_UIName": "바탈론",
+        "DM_TerritoryZone_Gludio_UIName": "라슬란",
+        "DM_TerritoryZone_Windawood_UIName": "스톤가드",
+        "DM_TerritoryZone_Talland_UIName": "톨랜드",
+        "Territory_Housing_L02B01_L_01_01_UIName": "캐슬러 3-1 번지",
+        "Territory_Housing_L02B01_L_02_01_UIName": "캐슬러 3-2 번지",
+        "Territory_Housing_L02B01_L_03_01_UIName": "캐슬러 3-3 번지",
+        "Territory_Housing_L02B01_L_04_01_UIName": "캐슬러 3-4 번지",
+        "Territory_Housing_L02B01_M_01_01_UIName": "캐슬러 2-1 번지",
+        "Territory_Housing_L02B01_M_02_01_UIName": "캐슬러 2-2 번지",
+        "Territory_Housing_L02B01_M_03_01_UIName": "캐슬러 2-3 번지",
+        "Territory_Housing_L02B01_M_04_01_UIName": "캐슬러 2-4 번지",
+        "Territory_Housing_L02B01_S_03_01_UIName": "캐슬러 1-1 번지",
+        "Territory_Housing_L02B01_S_05_01_UIName": "캐슬러 1-2 번지",
+        "Territory_Housing_L02B01_U_01_01_UIName": "캐슬러 지하실",
+        "Territory_Housing_L03B01_L_01_01_UIName": "비엔타 3-1 번지",
+        "Territory_Housing_L03B01_L_02_01_UIName": "비엔타 3-2 번지",
+        "Territory_Housing_L03B01_L_03_01_UIName": "비엔타 3-3 번지",
+        "Territory_Housing_L03B01_L_04_01_UIName": "비엔타 3-4 번지",
+        "Territory_Housing_L03B01_L_05_01_UIName": "비엔타 3-5 번지",
+        "Territory_Housing_L03B01_L_06_01_UIName": "비엔타 3-6 번지",
+        "Territory_Housing_L03B01_M_01_01_UIName": "비엔타 2-1 번지",
+        "Territory_Housing_L03B01_M_02_01_UIName": "비엔타 2-2 번지",
+        "Territory_Housing_L03B01_M_03_01_UIName": "비엔타 2-3 번지",
+        "Territory_Housing_L03B01_M_06_01_UIName": "비엔타 2-5 번지",
+        "Territory_Housing_L03B01_M_07_01_UIName": "비엔타 2-6 번지",
+        "Territory_Housing_L03B01_S_01_01_UIName": "비엔타 1-1 번지",
+        "Territory_Housing_L03B01_S_02_01_UIName": "비엔타 1-2 번지",
+        "Territory_Housing_L03B01_S_03_01_UIName": "비엔타 1-3 번지",
+        "Territory_Housing_L03B01_S_04_01_UIName": "비엔타 1-4 번지",
+        "Territory_Housing_L03B01_S_05_01_UIName": "비엔타 1-5 번지",
+        "Territory_Housing_L03B01_U_01_01_UIName": "비엔타 지하실",
+        "TerritoryZone_Housing_L02B01_L_01_01_UIName": "캐슬러 3-1 번지",
+        "TerritoryZone_Housing_L02B01_L_02_01_UIName": "캐슬러 3-2 번지",
+        "TerritoryZone_Housing_L02B01_L_03_01_UIName": "캐슬러 3-3 번지",
+        "TerritoryZone_Housing_L02B01_L_04_01_UIName": "캐슬러 3-4 번지",
+        "TerritoryZone_Housing_L02B01_M_01_01_UIName": "캐슬러 2-1 번지",
+        "TerritoryZone_Housing_L02B01_M_02_01_UIName": "캐슬러 2-2 번지",
+        "TerritoryZone_Housing_L02B01_M_03_01_UIName": "캐슬러 2-3 번지",
+        "TerritoryZone_Housing_L02B01_M_04_01_UIName": "캐슬러 2-4 번지",
+        "TerritoryZone_Housing_L02B01_S_03_01_UIName": "캐슬러 1-1 번지",
+        "TerritoryZone_Housing_L02B01_S_05_01_UIName": "캐슬러 1-2 번지",
+        "Territory_Housing_L02B01_M_06_01_UIName": "캐슬러 2-6 번지",
+        "TerritoryZone_Housing_L02B01_U_01_01_UIName": "캐슬러 지하실",
+        "TerritoryZone_Housing_L03B01_L_01_01_UIName": "비엔타 3-1 번지",
+        "TerritoryZone_Housing_L03B01_L_02_01_UIName": "비엔타 3-2 번지",
+        "TerritoryZone_Housing_L03B01_L_03_01_UIName": "비엔타 3-2 번지",
+        "TerritoryZone_Housing_L03B01_L_04_01_UIName": "비엔타 3-3 번지",
+        "TerritoryZone_Housing_L03B01_L_05_01_UIName": "비엔타 3-5 번지",
+        "TerritoryZone_Housing_L03B01_L_06_01_UIName": "비엔타 3-4 번지",
+        "TerritoryZone_Housing_L03B01_M_01_01_UIName": "비엔타 2-1 번지",
+        "TerritoryZone_Housing_L03B01_M_02_01_UIName": "비엔타 2-2 번지",
+        "TerritoryZone_Housing_L03B01_M_03_01_UIName": "비엔타 2-3 번지",
+        "TerritoryZone_Housing_L03B01_M_06_01_UIName": "비엔타 2-4 번지",
+        "TerritoryZone_Housing_L03B01_M_07_01_UIName": "비엔타 2-5 번지",
+        "TerritoryZone_Housing_L03B01_S_01_01_UIName": "비엔타 1-1 번지",
+        "TerritoryZone_Housing_L03B01_S_02_01_UIName": "비엔타 1-2 번지",
+        "TerritoryZone_Housing_L03B01_S_03_01_UIName": "비엔타 1-3 번지",
+        "TerritoryZone_Housing_L03B01_S_04_01_UIName": "비엔타 1-2 번지",
+        "TerritoryZone_Housing_L03B01_S_05_01_UIName": "비엔타 1-5 번지",
+        "TerritoryZone_Housing_L03B01_U_01_01_UIName": "비엔타 지하실",
+        "TerritoryZone_Housing_L02B01_M_06_01_UIName": "캐슬러 2-5 번지",
+        "TerritoryZone_BattleGround_TitanTown_UIName": "거인의 시가지",
+        "TerritoryZone_BattleGround_ElfRuin_UIName": "엘프의 유적지",
+        "TerritoryZone_Nix_UIName": "닉스",
+        "TerritoryZone_L13_AbyssDungeon": "툼기르 수장고",
+        "TerritoryZone_L17_SJ_TimeSpacePortal_UIName": "시공의 특이점"
+      },
+      "KeysToMetaData": {
+        "TerritoryZone_Talland_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Draco_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_ServerTransfer_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_ForgottenIsland_INS_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_GuildRaid_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_GuildRaid_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_GuildRaid_Challenge_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_GuildRaid_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_PortalArea_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_SpecialDungeon_TL_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_L06_TAD_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Event_PolymorpRace_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Codex9_Nightmare_INS_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_L08_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_L10_SpearWithWolves_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_InterServer_OriginArea_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_InterServer_PortalArea_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_CustomGame_OriginArea_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_CustomGame_PortalArea_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Arena_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_LastManStanding_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_MyHouse_MagicdollHouse_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Nebula_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_CaninaVillage_Defence_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Interserver_SiegeWar_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Battalon_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryZone_Gludio_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryZone_Windawood_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryZone_Talland_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_S_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_S_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_07_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_L_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_M_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_S_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_S_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_L_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_M_07_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_S_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_S_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_S_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_S_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_S_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L03B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Housing_L02B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_BattleGround_TitanTown_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_BattleGround_ElfRuin_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Nix_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_L13_AbyssDungeon": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_L17_SJ_TimeSpacePortal_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Windawood_UIName": {
+          "MetaInfo": ""
+        },
+        "TerritoryZone_Gludio_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

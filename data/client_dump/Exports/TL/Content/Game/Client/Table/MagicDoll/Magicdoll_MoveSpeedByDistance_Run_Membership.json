@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "CurveFloat",
+    "Name": "Magicdoll_MoveSpeedByDistance_Run_Membership",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CurveFloat'",
+    "Package": "/Game/Game/Client/Table/MagicDoll/Magicdoll_MoveSpeedByDistance_Run_Membership",
+    "Properties": {
+      "FloatCurve": {
+        "Keys": [
+          {
+            "InterpMode": "RCIM_Cubic",
+            "TangentMode": "RCTM_Auto",
+            "TangentWeightMode": "RCTWM_WeightedNone",
+            "Time": -45.4,
+            "Value": 200.0,
+            "ArriveTangent": 1.9579455,
+            "ArriveTangentWeight": 0.0,
+            "LeaveTangent": 1.9579455,
+            "LeaveTangentWeight": 0.0
+          },
+          {
+            "InterpMode": "RCIM_Cubic",
+            "TangentMode": "RCTM_Auto",
+            "TangentWeightMode": "RCTWM_WeightedNone",
+            "Time": 287.5,
+            "Value": 1500.0,
+            "ArriveTangent": 1.8209298,
+            "ArriveTangentWeight": 0.0,
+            "LeaveTangent": 1.8209298,
+            "LeaveTangentWeight": 0.0
+          },
+          {
+            "InterpMode": "RCIM_Cubic",
+            "TangentMode": "RCTM_Auto",
+            "TangentWeightMode": "RCTWM_WeightedNone",
+            "Time": 477.3,
+            "Value": 2100.0,
+            "ArriveTangent": 1.2348726,
+            "ArriveTangentWeight": 0.0,
+            "LeaveTangent": 1.2348726,
+            "LeaveTangentWeight": 0.0
+          },
+          {
+            "InterpMode": "RCIM_Linear",
+            "TangentMode": "RCTM_Auto",
+            "TangentWeightMode": "RCTWM_WeightedNone",
+            "Time": 692.4,
+            "Value": 2500.0,
+            "ArriveTangent": 0.0,
+            "ArriveTangentWeight": 0.0,
+            "LeaveTangent": 0.0,
+            "LeaveTangentWeight": 0.0
+          }
+        ]
+      }
+    }
+  }
+]

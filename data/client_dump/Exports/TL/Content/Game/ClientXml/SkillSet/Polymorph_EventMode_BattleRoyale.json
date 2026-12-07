@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="948589172" id="Polymorph_EventMode_BattleRoyale" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="948523750" id="SkillSet_Scroll_Item_Bomb_Summon" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="함정 폭탄 소환">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948458397" description="폭탄 소환">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Scroll_Item_BarrelBomb_Summon" skill_id_disable="false" description="폭탄 소환" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948543436" id="SkillSet_Scroll_Item_SocialMotion" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="왕좌 앉기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948478029" description="왕좌 앉기">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Scroll_Item_SocialMotion" skill_id_disable="false" description="왕좌 앉기" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948596992" id="SkillSet_Scroll_Item_Explosion" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="익스플로전">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="948531540" description="익스플로전">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Scroll_item_Explosion" skill_id_disable="false" description="익스플로전" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948613813" id="SkillSet_Scroll_Item_Stealth" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kBuff" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="은신" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="948548363" description="은신">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Scroll_Item_Stealth" skill_id_disable="false" description="은신" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948597611" id="SkillSet_Scroll_Item_WaterGun" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="물총 발사">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="948532196">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Scroll_Item_WaterGun" skill_id_disable="false" description="물총 발사" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

@@ -1,0 +1,385 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAchievement",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAchievement",
+    "StringTable": {
+      "TableNamespace": "TLStringAchievement",
+      "KeysToEntries": {
+        "TEXT_RES_ACHV_RECENT_COMPLETE": "최근 달성한 업적",
+        "TEXT_RES_ACHV_ALMOST_COMPLETE": "달성 임박 업적",
+        "TEXT_RES_ACHV_RECENT_ONGOING": "최근 진행한 업적",
+        "TEXT_RES_ACHV_ONBOARD": "해당 업적이 없습니다.",
+        "TEXT_RES_ACHV_MSG_SYSTEM_COMPLETE": "{0} 업적을 완료하였습니다.",
+        "TEXT_RES_ACHV_FILTER_ALL": "전체",
+        "TEXT_RES_ACHV_FILTER_COMPLETE": "완료",
+        "TEXT_RES_ACHV_FILTER_ONGOING": "진행",
+        "TEXT_RES_ACHV_FILTER_NOT_STARTED": "미진행",
+        "TEXT_RES_ACHV_NAMECARD_SHOW_SCORE": "업적 점수 공개",
+        "TEXT_RES_ACHV_DETAIL_SHOW": "펼치기",
+        "TEXT_RES_ACHV_DETAIL_HIDE": "접기",
+        "TEXT_RES_ACHV_FAVORITE": "즐겨찾기 {0}/{1}\r\n콘텐츠 알리미에 등록됩니다.",
+        "TEXT_RES_ACHV_MSG_SCREEN_COMPLETE": "업적을 완료하였습니다.",
+        "TEXT_RES_ACHV_CATEGORY_ALL": "개요",
+        "TEXT_RES_ACHV_CATEGORY_GREAT": "특별 업적",
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION": "모험",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS": "콘텐츠",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER": "캐릭터",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT": "전투",
+        "TEXT_RES_ACHV_CATEGORY_LIFE": "생활",
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY": "협력",
+        "TEXT_RES_ACHV_CATEGORY_NORMAL": "일반",
+        "TEXT_RES_ACHV_CATEGORY_EVENT": "이벤트",
+        "TEXT_RES_ACHV_PROGRESS": "{0} ({1}/{2})",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_PVP": "대인전투",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_ITEM": "아이템",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CODEX": "모험 코덱스",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON": "협력 던전",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DE": "지역 이벤트",
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_GUILD": "길드",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_GROWTH": "성장",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_COLLECTION": "수집",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_GATHERING": "채집",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_COOK": "요리",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_FISHING": "낚시",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_HOUSING": "주택",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_WEAPON": "장비",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_MONSTER": "토벌",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_RAID": "공격대",
+        "TEXT_RES_ACHV_CATEGORY_HIDDEN": "숨겨진 업적",
+        "TEXT_RES_ACHV_SCORE_CONDITION": "{0}",
+        "TEXT_RES_ACHV_NOT_COMPLETE": "미완료",
+        "TEXT_RES_ACHV_COMPLETE": "완료",
+        "TEXT_RES_ACHV_ACQUISITION_DESC": "업적 완료 시 획득할 수 있습니다. 리스트를 선택하면 업적 정보가 열립니다.",
+        "TEXT_RES_ACHV_REWARD_POST": "완료 시 우편이 발송됩니다.",
+        "TEXT_RES_ACHV_CONFIRM_ACCOUNT_REWARD": "계정 공유 업적입니다.\r\n보상 수령 시 현재 캐릭터로 보상을 획득합니다.\r\n수령하시겠습니까?",
+        "TEXT_RES_ACHV_SCORE_TITLE": "업적 점수",
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS": "{0}",
+        "TEXT_RES_ACHV_TITLE_PROGRESS": "{0}% 달성 ({1}/{2})",
+        "TEXT_RES_ACHV_PROGRESS_TOTAL": "업적 개요",
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_PERCENT": "{0}%",
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_DETAIL": "{0}/{1}",
+        "TEXT_RES_ACHV_SEARCH_DEFAULT": "업적 검색",
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_HIDDEN": "{0}개",
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_HIDDEN_DETAIL": "{0}/??",
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_LASLAN": "라슬란",
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_STONEGARD": "스톤가드",
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_TALLAND": "톨랜드",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CONTRACT": "의뢰",
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_MONEY": "재화",
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_PARTY": "파티",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_CRAFT": "제작",
+        "TEXT_RES_ACHV_CATEGORY_ETC": "기타",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_PHOTO": "사진찍기",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON_SECRET": "특수 던전",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_CONTENTS": "전장",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_SIEGE": "공성전",
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_RAID": "공격대",
+        "TEXT_RES_ACHV_CATEGORY_GREAT_NORMAL": "위업",
+        "TEXT_RES_ACHV_CATEGORY_GREAT_EVENT": "이벤트",
+        "TEXT_RES_ACHV_CATEGORY_GREAT_TEST": "테스트",
+        "TEXT_RES_ACHV_FIGPIN_POST": "우편 받기",
+        "TEXT_RES_ACHV_ACCUMULATION_01": "^<imgf=IMG_Achievement_Step_01>",
+        "TEXT_RES_ACHV_ACCUMULATION_02": "^<imgf=IMG_Achievement_Step_02>",
+        "TEXT_RES_ACHV_ACCUMULATION_03": "^<imgf=IMG_Achievement_Step_03>",
+        "TEXT_RES_ACHV_ACCUMULATION_04": "^<imgf=IMG_Achievement_Step_04>",
+        "TEXT_RES_ACHV_ACCUMULATION_05": "^<imgf=IMG_Achievement_Step_05>",
+        "TEXT_RES_ACHV_ACCUMULATION_06": "^<imgf=IMG_Achievement_Step_06>",
+        "TEXT_RES_ACHV_ACCUMULATION_07": "^<imgf=IMG_Achievement_Step_07>",
+        "TEXT_RES_ACHV_ACCUMULATION_08": "^<imgf=IMG_Achievement_Step_08>",
+        "TEXT_RES_ACHV_ACCUMULATION_09": "^<imgf=IMG_Achievement_Step_09>",
+        "TEXT_RES_ACHV_ACCUMULATION_10": "^<imgf=IMG_Achievement_Step_10>",
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_CHALLENGE": "토벌: 도전",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON_CHALLENGE": "협력 던전: 도전",
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CODEX_ETC": "코덱스",
+        "TEXT_RES_ACHV_SEARCH_TITLE": "검색 결과",
+        "TEXT_RES_ACHV_SEARCH_DESCRIPTION": "총 {0}건 검색",
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_NIX": "닉스",
+        "TEXT_RES_ACHV_CATEGORY_TOTAL": "전체",
+        "TEXT_RES_ACHV_PREV_ACHV_CLEAR": "{0} 완료",
+        "TEXT_RES_ACHV_CATEGORY_LIFE_Furniture": "가구",
+        "TEXT_RES_ACHV_CATEGORY_LEGACY": "유산"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_ACHV_SEARCH_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CODEX_ETC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON_CHALLENGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_CHALLENGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_10": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_08": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_07": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_06": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACCUMULATION_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FIGPIN_POST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_GREAT_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_GREAT_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_GREAT_NORMAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_RAID": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_CONTENTS": {
+          "MetaInfo": "투기장, 대전장"
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON_SECRET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_PHOTO": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_ETC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_CRAFT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_MONEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_TALLAND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_STONEGARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_LASLAN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_HIDDEN_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_HIDDEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_SEARCH_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_DETAIL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS_PERCENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_PROGRESS_TOTAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_TITLE_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_SCORE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CONFIRM_ACCOUNT_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_REWARD_POST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ACQUISITION_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_NOT_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_SCORE_CONDITION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_HIDDEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_RAID": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_MONSTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_WEAPON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_HOUSING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_FISHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_COOK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_COLLECTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_GROWTH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_DUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT_PVP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_PROGRESS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_NORMAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMMUNITY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_COMBAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CHARACTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_CONTENTS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_GREAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_MSG_SCREEN_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FAVORITE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_DETAIL_HIDE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_DETAIL_SHOW": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_NAMECARD_SHOW_SCORE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FILTER_NOT_STARTED": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FILTER_ONGOING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FILTER_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_FILTER_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_MSG_SYSTEM_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_SEARCH_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_EXPLORATION_NIX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_TOTAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_PREV_ACHV_CLEAR": {
+          "MetaInfo": "0: 선행 업적 이름"
+        },
+        "TEXT_RES_ACHV_ONBOARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_RECENT_ONGOING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_ALMOST_COMPLETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_CATEGORY_LIFE_Furniture": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ACHV_RECENT_COMPLETE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

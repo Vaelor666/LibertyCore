@@ -1,0 +1,2136 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Staff",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Staff",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_DESC_WP_ST_S_BasicAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_PrimeAttack_DD.tooltip1]%^</c> 만큼 피해를 줍니다.",
+        "TEXT_RES_SKILL_NAME_CM_ST_CounterMove_ActionSkill_slot": "신비 보호막",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[CM_ST_CounterMove_Projectile_Ice_Slow_Rate.tooltip1]% 확률로 $[CM_ST_CounterMove_Projectile_Ice_Slow_Time.tooltip1]초 동안 이동 속도가 $[CM_ST_CounterMove_Projectile_Ice_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>을 사용합니다. 0.5초 이내에 격노 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>전격 송곳^</c> 스킬로 전환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하여 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>작열구^</c> 스킬로 전환됩니다.\n\n^<c=@SkillTooltipChange>전격 송곳^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 $[CM_ST_CounterMove_Projectile_Burn_ADD.tooltip1]% 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다.\n\n^<c=@SkillTooltipChange>작열구^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 3중첩 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다.",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Rare": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[CM_ST_CounterMove_Projectile_Ice_Slow_Rate.tooltip1]% 확률로 $[CM_ST_CounterMove_Projectile_Ice_Slow_Time.tooltip1]초 동안 이동 속도가 $[CM_ST_CounterMove_Projectile_Ice_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>을 사용합니다. 0.5초 이내에 격노 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>전격 송곳^</c> 스킬로 전환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하여 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>작열구^</c> 스킬로 전환됩니다.\n\n^<c=@SkillTooltipChange>전격 송곳^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 $[CM_ST_CounterMove_Projectile_Burn_ADD.tooltip1]% 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다.\n\n^<c=@SkillTooltipChange>작열구^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 3중첩 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다.",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Hero": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[CM_ST_CounterMove_Projectile_Ice_Slow_Rate.tooltip1]% 확률로 $[CM_ST_CounterMove_Projectile_Ice_Slow_Time.tooltip1]초 동안 이동 속도가 $[CM_ST_CounterMove_Projectile_Ice_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>을 사용합니다. 0.5초 이내에 격노 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>전격 송곳^</c> 스킬로 전환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하여 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>작열구^</c> 스킬로 전환됩니다.\n\n^<c=@SkillTooltipChange>노련한 대처^</c>\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\n재사용 대기 시간 30초",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Legend": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[CM_ST_CounterMove_Projectile_Ice_Slow_Rate.tooltip1]% 확률로 $[CM_ST_CounterMove_Projectile_Ice_Slow_Time.tooltip1]초 동안 이동 속도가 $[CM_ST_CounterMove_Projectile_Ice_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>을 사용합니다. 0.5초 이내에 격노 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>전격 송곳^</c> 스킬로 전환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하여 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 3초 동안 신비 보호막이 ^<c=@SkillTooltipChange>작열구^</c> 스킬로 전환됩니다.\n\n^<c=@SkillTooltipChange>전격 송곳^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 $[CM_ST_CounterMove_Projectile_Burn_ADD.tooltip1]% 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다.\n\n^<c=@SkillTooltipChange>작열구^</c>\n기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 3중첩 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다.",
+        "TEXT_SKILL_AWAKEN_01_RARE_CM_ST_CounterMove_ActionSkill": "0.5초 이내에 격노 공격을 방어하면 최대 마나의 $[CM_ST_CounterMove_CostRecovery.tooltip1]% 만큼 마나 회복",
+        "TEXT_SKILL_AWAKEN_02_HERO_CM_ST_CounterMove_ActionSkill": "0.5초 이내에 격노 공격을 방어하면 최대 마나의 $[CM_ST_CounterMove_CostRecovery.tooltip2]% 만큼 마나 회복",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_CM_ST_CounterMove_ActionSkill": "격노 공격을 방어 하면 $[CM_ST_CounterMove_Projectile_SkillAmplification_Duration.tooltip1]초 동안 스킬 피해 증폭 $[CM_ST_CounterMove_Projectile_SkillAmplification.tooltip1] 증가",
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill": "$[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Ice.tooltip2]",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Item": "마법 방어를 사용합니다. 격노 공격을 방어하면 공격을 가한 대상에게 번개를 날려 피해를 주고 이동 속도를 감소시킵니다. 대상이 젖음, 자신이 건 서리 상태면 다른 적들에게 효과가 전이됩니다.",
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_CounterMove_SkillPowerAmplification": "신비 보호막",
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_CounterMove_SkillPowerAmplification": "스킬 피해 증폭 $[CM_ST_CounterMove_Projectile_SkillAmplification.tooltip1] 증가",
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_Shockdebuff": "감전",
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Shockdebuff": "이동 속도 -$[CM_ST_CounterMove_Projectile_Slow.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_Stackbuff": "흐르는 마나",
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Stackbuff": "스킬 사용 시 해제",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MainAttack": "사슬 벼락",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_MainAttack": "사슬 벼락",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_MainAttack": "사슬 벼락",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_MainAttack": "사슬 벼락",
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_MainAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD.tooltip1]% + $[ST_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 ^<c=@SkillTooltipChange>$[ST_MainAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_MainAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD.tooltip1]% + $[ST_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 ^<c=@SkillTooltipChange>$[ST_MainAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다. 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 재사용 시간이 $[ST_MainAttack_Hero_CoolDownReduction.tooltip1]% 감소합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_MainAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD.tooltip1]% + $[ST_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화, 발화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 ^<c=@SkillTooltipChange>$[ST_MainAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다. 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 재사용 시간이 $[ST_MainAttack_Hero_CoolDownReduction.tooltip1]% 감소합니다. 측방, 후방에서 공격 시 스킬의 명중이 ^<c=@SkillTooltipAbnormal>$[ST_MainAttack_AccuracyBonus.tooltip1]^</c> 증가합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_MainAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD.tooltip1]% + $[ST_MainAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 착화시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 ^<c=@SkillTooltipChange>$[ST_MainAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 추가 피해를 줍니다. 대상이 젖음 상태면 반경 5m 내의 다른 적들에게 최대 ^<c=@SkillTooltipChange>4회^</c>까지 피해가 전이 됩니다. 전이가 될 때마다 피해가 20%씩 감소하며 한번 전이가 된 대상에게는 다시 전이되지 않습니다. 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 재사용 시간이 $[ST_MainAttack_Hero_CoolDownReduction.tooltip1]% 감소합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_MainAttack": "$[ST_MainAttack_DD.tooltip1]% + $[ST_MainAttack_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_MainAttack": "내가 젖음 상태면 재사용 시간 $[ST_MainAttack_Hero_CoolDownReduction.tooltip1]% 감소",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_MainAttack": "착화 대상에게 입히는 추가 피해가 $[ST_MainAttack_ToBurn_ADD_DD_01.tooltip2]%로 증가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_MainAttack": "최대 전이 횟수가 4회로 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MainAttack_BD": "사슬 벼락",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_MainAttack_Item": "기본 피해에 비례한 피해를 주고 착화 대상은 추가 피해를 줍니다. 대상이 젖음 상태면 다른 적들에게 피해가 전이됩니다.",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_MainAttack_debuff": "이동 속도 -$[ST_MainAttack_Slow_percent.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaAttack": "연발 불꽃탄",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_WideAreaAttack": "연발 불꽃탄",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaAttack": "연발 불꽃탄",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaAttack": "연발 불꽃탄",
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_WideAreaAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 대상의 반경 3m 내의 모든 적에게 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속으로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하고 마나 소모량이 증가합니다. 모든 ^<c=@SkillTooltipChange>화염 스킬^</c>의 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과 피해량은 연발 불꽃탄과 동일합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaAttack_1": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 대상의 반경 3m 내의 모든 적에게 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 치명타 적중 시 대상에게 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 1중첩 추가로 부여합니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속으로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하고 마나 소모량이 증가합니다. 모든 ^<c=@SkillTooltipChange>화염 스킬^</c>의 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과 피해량은 연발 불꽃탄과 동일합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaAttack_1": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 대상의 반경 3m 내의 모든 적에게 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 대상에게는 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 2중첩(치명타 적중 시 3중첩)으로 부여합니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속으로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하고 마나 소모량이 증가합니다. 모든 ^<c=@SkillTooltipChange>화염 스킬^</c>의 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과 피해량은 연발 불꽃탄과 동일합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaAttack_1": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 대상의 반경 3m 내의 모든 적에게 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 2중첩(치명타로 적중 시 3중첩)하는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속으로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하고 마나 소모량이 증가합니다. 모든 ^<c=@SkillTooltipChange>화염 스킬^</c>의 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 피해량은 연발 불꽃탄과 동일합니다.",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_WideAreaAttack": "치명타 적중 시 대상에게 착화 1중첩 추가",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_WideAreaAttack": "한 번의 공격으로 대상에게 착화를 2중첩",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_WideAreaAttack": "피해가 기본 피해의 $[ST_WideAreaAttack_DD_Tooltip.tooltip1]% 만큼 추가 증가",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_WideAreaAttack": "$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_WideAreaAttack": "$[ST_WideAreaAttack_DD_Burn.tooltip1]% + $[ST_WideAreaAttack_DD_Burn.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaAttack_BD": "연발 불꽃탄",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaAttack_Item": "기본 피해에 비례한 피해를 주고 확률적으로 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 줍니다. 착화는 일정 시간 동안 유지되며 중첩에 비례하여 초당 피해를 주고 최대 10회 중첩됩니다. 3초 이내에 다시 사용하면 최대 3회까지 연속 사용 가능합니다. 연속 사용할 때마다 시전 시간이 줄어들고 소모 마나가 증가합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 적용(치명타로 적중 시 2중첩)합니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속 사용 스킬로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하는 대신 마나 소모량이 증가합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 2중첩(치명타로 적중 시 2중첩)합니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속 사용 스킬로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하는 대신 마나 소모량이 증가합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD.tooltip1]% + $[ST_WideAreaAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 2중첩(치명타로 적중 시 2중첩)합니다. 착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 연속 사용 스킬로 최대 3회까지 사용할 수 있으며 사용할 때마다 시전 시간이 감소하는 대신 마나 소모량이 증가합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport": "서리 연막진",
+        "TEXT_SKILL_DESC_ST_S_AoeTeleport": "^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 반경 4m의 영역을 생성하고 $[ST_AoeTeleport_Fixed_Distance.tooltip1]m 뒤로 순간이동하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다.",
+        "TEXT_SKILL_DESC_RARE_ST_S_AoeTeleport": "^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 반경 4m의 영역을 생성하고 $[ST_AoeTeleport_Fixed_Distance.tooltip1]m 뒤로 순간이동하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.",
+        "TEXT_SKILL_DESC_LEGEND_ST_S_AoeTeleport": "^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 반경 4m의 영역을 생성하고 $[ST_AoeTeleport_Fixed_Distance.tooltip1]m 지정한 방향으로 순간이동하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.",
+        "TEXT_SKILL_AWAKEN_RARE_WP_ST_S_AoeTeleport": "최대 충전 횟수가 2회인 충전 스킬로 변경",
+        "TEXT_SKILL_AWAKEN_HERO_WP_ST_S_AoeTeleport": "영역의 지속 시간이 $[ST_AoeTeleport_Area_Duration.tooltip2]초로 증가",
+        "TEXT_SKILL_AWAKEN_LEGEND_WP_ST_S_AoeTeleport": "초당 피해가 기본 피해의 $[ST_AoeTeleport_CD_Tooltip.tooltip1]% 만큼 추가 증가",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_AoeTeleport": "$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_AoeTeleport_Item": "대상에게 이동속도 감소를 부여하는 영역을 생성하고, 8m 뒤로 순간이동 합니다.",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff": "지속 피해",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Rare": "이동 속도 -$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRengeUp": "내면의 평정",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_ManaRengeUp": "내면의 평정",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_ManaRengeUp": "내면의 평정",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_ManaRengeUp": "내면의 평정",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_ManaRengeUp": "$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 이동하면 스킬이 해제됩니다. 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, ^<c=@SkillTooltipAbnormal>젖음^</c> 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_ManaRengeUp": "초당 5회 번개를 떨어뜨리는 반경 5m의 원형 및 전방 부채꼴 영역이 생성됩니다. 영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 줍니다. 이동하면 스킬이 해제됩니다.\r\n$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_ManaRengeUp": "초당 5회 번개를 떨어뜨리는 반경 5m의 원형 및 전방 부채꼴 영역이 생성됩니다. 영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 줍니다. 이동하면 스킬이 해제됩니다.\r\n$[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_ManaRengeUp": "$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_ST_S_ManaRengeUp": "$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_ManaRengeUp": "재사용 시간 $[WP_ST_S_ManaRengeUp_CoolDown.tooltip2]초로 감소",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_ManaRengeUp": "지속 시간이 $[WP_ST_S_ManaRengeUp_Duration.tooltip2]초로 증가",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp_Add": "마나 재생 +$[WP_ST_S_ManaRengeUp_CostRegenUp_Wet.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp": "마나 재생 +$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp_Cost": "마나 소모 효율 +$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRengeUp_BD": "내면의 평정",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_ManaRengeUp_Item": "마나 재생이 증가하고 젖음 상태면 추가로 마나 재생이 증가합니다. 젖음 상태가 아니면 스킬 사용이 종료된 후 일정 시간 동안 마나 소모 효율이 증가합니다. 이동하면 스킬이 종료됩니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaDebuffAttack": "폭염의 파장",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_WideAreaDebuffAttack": "폭염의 파장",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaDebuffAttack": "폭염의 파장",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaDebuffAttack": "폭염의 파장",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaDebuffAttack": "대상의 반경 3m 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_DD.tooltip1]% + $[ST_WideAreaDebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게 사용하면 반경 내 모든 적에게 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 추가 피해를 주고, $[ST_WideAreaDebuffAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 줍니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게 강타로 적중 시 반경 내 모든 적에게 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 2중첩으로 적용합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaDebuffAttack": "대상의 반경 3m 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_DD.tooltip1]% + $[ST_WideAreaDebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 적에게 피해를 입히면 1중첩 당 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_ToBurn_ADD_Rate.tooltip1]%^</c> 만큼 피해가 증폭되며, $[ST_WideAreaDebuffAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 줍니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 적에게 강타로 적중 시 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 2중첩으로 적용합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaDebuffAttack": "대상의 반경 3m 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_DD.tooltip1]% + $[ST_WideAreaDebuffAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 내가 적용한 ^<c=@SkillTooltipAbnormal>착화^</c> 대상에게 사용하면 1중첩 당 모든 스킬의 재사용 시간이 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_CoolDownReduction.tooltip1]초^</c> 감소하며 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 반경 3m 내의 모든 적에게 추가 피해를 주고, $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 적용합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_WideAreaDebuffAttack": "$[ST_WideAreaDebuffAttack_DD.tooltip1]% + $[ST_WideAreaDebuffAttack_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_WideAreaDebuffAttack": "착화 1중첩 당 추가 피해가 기본 피해의 $[ST_WideAreaDebuffAttack_ToBurn_ADD_DD_01.tooltip2]%로 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_WideAreaDebuffAttack": "내가 적용한 착화 대상에게 적중 시 착화 1중첩 당 재사용 시간이 $[ST_WideAreaDebuffAttack_CoolDownReduction.tooltip1]초 감소",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaDebuffAttack_BD": "폭염의 파장",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaDebuffAttack_Item": "대상 반경 모든 적에게 피해를 줍니다. ^<c=@SkillTooltipChange>쇠약: 착화^</c> 대상에게는 추가 피해를 줍니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_GlobalCoolDownBuff": "고도의 집중",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_GlobalCoolDownBuff": "고도의 집중",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_GlobalCoolDownBuff": "고도의 집중",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_GlobalCoolDownBuff": "$[WP_ST_S_GlobalCoolDownBuff_Duration.tooltip1]초 동안 스킬 재사용 속도가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%^</c>, 이동 속도가 $[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_GlobalCoolDownBuff": "$[WP_ST_S_GlobalCoolDownBuff_Duration.tooltip1]초 동안 스킬 재사용 속도가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%^</c>, 전역 스킬 재사용 속도가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_GlobalSkillCooldownModifier.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_GlobalCoolDownBuff": "$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_GlobalCoolDownBuff": "전역 스킬 재사용 속도가 $[WP_ST_S_GlobalCoolDownBuff_GlobalSkillCooldownModifier.tooltip2]%로 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_GlobalCoolDownBuff_BD": "고도의 집중",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_Item": "스킬 재사용 속도와 이동 속도가 증가합니다.",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff": "스킬 재사용 속도 +$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%\n이동 속도 +$[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_Legend": "스킬 재사용 속도 +$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%\n이동 속도 +$[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_PowerAttack": "심판의 낙뢰",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_PowerAttack": "심판의 낙뢰",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_PowerAttack": "심판의 낙뢰",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_PowerAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD.tooltip1]% + $[ST_PowerAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내 최대 5명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD_Wet.tooltip1]% + $[ST_PowerAttack_DD_Wet.tooltip2]^</c> 만큼 피해를 줍니다. 내가 ^<c=@SkillTooltipAbnormal>착화, 발화^</c>시킨 대상에게 사용하면 1중첩 당 $[ST_PowerAttack_ToBurn_CooldownRate_01.tooltip1]% 확률로 2회까지 사용할 수 있습니다. 착화, 발화 중 높은 중첩의 확률이 적용됩니다. 대상에게 강타로 적중 시 바로 추가 사용이 가능하며, 두번째 심판의 낙뢰가 대상에게 강타로 적중 시 재사용 시간이 30% 감소합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_PowerAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD.tooltip1]% + $[ST_PowerAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 대상이 젖음 상태면 반경 5m 내 최대 5명의 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD_Wet.tooltip1]% + $[ST_PowerAttack_DD_Wet.tooltip2]^</c> 만큼 피해를 줍니다. 10초 이내에 ^<c=@SkillTooltipChange>$[ST_PowerAttack_ToBurn_CooldownRate_00.tooltip1]%^</c> 확률로 1회 추가 사용이 가능하며 내가 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>시킨 대상에게 사용하면 추가 사용 확률이 1중첩 당 5% 증가합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_PowerAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_PowerAttack": "$[ST_PowerAttack_DD.tooltip1]% + $[ST_PowerAttack_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_PowerAttack": "추가 사용을 위한 기본 확률 $[ST_PowerAttack_ToBurn_CooldownRate_00.tooltip1]% 추가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_PowerAttack_BD": "심판의 낙뢰",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_PowerAttack_Item": "기본 피해에 비례한 피해를 줍니다. 대상이 젖음 효과가 적용되어 있을 경우 주변의 적에게도 피해를 줍니다. ^<c=@SkillTooltipChange>쇠약: 착화^</c> 대상에게는 추가 피해를 줍니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_PowerAttack_Wet": "$[ST_PowerAttack_DD_Wet.tooltip1]% + $[ST_PowerAttack_DD_Wet.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaPowerAttack": "지옥불 운석",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaPowerAttack": "지옥불 운석",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaPowerAttack": "지옥불 운석",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaPowerAttack": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n반경 4m 내의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD.tooltip1]% + $[ST_WideAreaPowerAttack_DD.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 강타로 적중 시 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 5중첩 줍니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaPowerAttack": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n거대한 운석을 떨어트려 범위 내의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD.tooltip1]% + $[ST_WideAreaPowerAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[ST_WideAreaPowerAttack_Collide_Rate_PVP.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 절반의 피해를 입히는 작은 운석이 2개 추가로 떨어집니다. 몬스터에게는 효과 적용 확률이 $[ST_WideAreaPowerAttack_Collide_Rate.tooltip2]% 증가합니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_WideAreaPowerAttack": "범위 내 대상에게 운석이 2개 추가로 떨어집니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_WideAreaPowerAttack": "$[ST_WideAreaPowerAttack_DD.tooltip1]% + $[ST_WideAreaPowerAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_ST_S_WideAreaPowerAttack": "$[ST_WideAreaPowerAttack_Area_DD.tooltip1]% + $[ST_WideAreaPowerAttack_Area_DD.tooltip2]",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaPowerAttack_BD": "지옥불 운석",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaPowerAttack_Item": "반경 4m 내의 대상에게 피해를 줍니다. 강타로 적중 시 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 5중첩 줍니다.",
+        "TEXT_SKILL_DESC_ST_S_WideAreaPowerAttack": "거대한 운석을 떨어트려 일정 범위 내에 기본 피해의 $[ST_WideAreaPowerAttack_DD.tooltip1]% + $[ST_WideAreaPowerAttack_DD.tooltip2] 만큼 피해를 주고 피해를 입은 대상들을 밀어냅니다.",
+        "TEXT_SKILL_DESC_ST_S_WideAreaPowerAttack_Special": "거대한 운석을 떨어트려 대상과 주변에 기본 피해의 $[ST_WideAreaPowerAttack_DD.tooltip1]% + $[ST_WideAreaPowerAttack_DD.tooltip2] 만큼 피해를 주고 피해를 입은 대상들을 밀어냅니다. 절반의 피해를 입히는 작은 운석이 2개 추가로 떨어집니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceSpear": "얼음창",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceSpear": "지정한 방향으로 폭 1.5m의 대상을 관통하는 얼음창을 날려 기본 피해의 ^<c=@SkillTooltipChange>$[ST_IceSpear_DD.tooltip1]% + $[ST_IceSpear_DD.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[ST_IceSpear_Spear_Slow_Rate.tooltip1]% 확률로 $[ST_IceSpear_Spear_Slow_Time.tooltip1]초 동안 이동 속도가 $[ST_IceSpear_Spear_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 후방에서 스킬 적중 시 대상의 막기 확률을 무시합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceSpear": "$[ST_IceSpear_DD.tooltip1]% + $[ST_IceSpear_DD.tooltip2]",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_IceSpear_Slow": "이동 속도 -$[ST_IceSpear_Spear_Slow.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceFreeze": "빙결 무덤",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceFreeze": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_IceFreeze_DD.tooltip1]% + $[ST_IceFreeze_DD.tooltip2]^</c> 만큼 피해를 주고 대상을 $[ST_IceFreeze_Freeze_Rate_PVP.tooltip1]% 확률로 $[ST_IceFreeze_Freeze_Time_PVP.tooltip1]초(몬스터에게는 $[ST_IceFreeze_Freeze_Time.tooltip1]초) 동안 ^<c=@SkillTooltipAbnormal>석화: 동결^</c>시키는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 대상의 반경 3m 내에 $[ST_IceFreeze_Freeze_Rate.tooltip1]% 확률로 $[ST_IceFreeze_Freeze_Slow_Time.tooltip1]초 동안 이동 속도가 $[ST_IceFreeze_Freeze_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 대상이 ^<c=@SkillTooltipAbnormal>석화: 동결^</c>되면, 추가 사용하여 동결을 즉시 해제할 수 있습니다. 대상의 막기 확률을 무시합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze": "$[ST_IceFreeze_Freeze_Time_PVP.tooltip1]초",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_IceFreeze_Slow": "이동 속도 -$[ST_IceFreeze_Freeze_Slow.tooltip1]%",
+        "TEXT_RES_SKILL_Name_abn_WP_ST_S_Ice": "석화: 동결",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_Ice": "일정 시간 동안 행동 불능 상태가 되지만 피해를 받지 않습니다.",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_ManaRegenBuff": "고행의 술책",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_ManaRegenBuff": "고행의 술책",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_ManaRegenBuff": "고행의 술책",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRegenBuff": "고행의 술책",
+        "TEXT_SKILL_DESC_ST_S_ManaRegenBuff": "마나 재생이 증가하는 능력으로 마나 재생이 $[ST_Passive_01_ManaRegen_Normal.tooltip1] 증가하고, 이동하지 않고 5초 동안 제자리를 유지하면 마나 재생이 $[ST_Passive_01_ManaRegen_Low.tooltip1] 추가 증가합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_ManaRegenBuff": "마나 재생이 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Normal.tooltip1]^</c> 증가합니다. 제자리에서 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_SecondTime.tooltip1]초^</c> 동안 이동하지 않으면 마나 재생이 추가로 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Low.tooltip1]^</c> 증가합니다. 효과가 발동한 후 이동하더라도 2초 동안 유지됩니다. 스킬 사용으로 이동 시에는 유지됩니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_ManaRegenBuff": "마나 재생이 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Normal.tooltip1]^</c> 증가합니다. 제자리에서 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_SecondTime.tooltip1]초^</c> 동안 이동하지 않으면 마나 재생이 추가로 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Low.tooltip1]^</c> 증가합니다. 효과가 발동한 후 이동하더라도 2초 동안 유지됩니다. 스킬 사용으로 이동 시에는 유지됩니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_ManaRegenBuff": "마나 재생이 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Normal.tooltip1]^</c> 증가합니다. 제자리에서 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_SecondTime.tooltip1]초^</c> 동안 이동하지 않으면 마나 재생이 추가로 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Low.tooltip1]^</c> 증가하고, 근거리, 원거리, 마법 강타 적중이 $[ST_Passive_01_ManaRegen_Double.tooltip1] 증가합니다. 효과가 발동한 후 이동하더라도 2초 동안 유지됩니다. 스킬 사용으로 이동 시에는 유지됩니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_ManaRegenBuff": "마나 재생이 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Normal.tooltip1]^</c> 증가합니다. 이동하지 않고 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_SecondTime.tooltip1]초^</c> 동안 제자리를 유지하면 마나 재생이 추가로 ^<c=@SkillTooltipChange>$[ST_Passive_01_ManaRegen_Low.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_ManaRegenBuff": "$[ST_Passive_01_ManaRegen_Normal.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_ManaRegenBuff": "$[ST_Passive_01_ManaRegen_Low.tooltip1]",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_ManaRegenBuff": "마나 재생이 추가 증가하기 위해 필요한 제자리 유지 시간이 3초로 감소",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_ManaRegenBuff": "마나 재생이 추가 증가 시 근거리, 원거리, 마법 강타 적중이 $[ST_Passive_01_ManaRegen_Double.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_ManaRegenBuff": "마나 재생이 추가 증가하기 위해 필요한 제자리 유지 시간이 2초로 감소",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRegenBuff_BD": "고행의 술책",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_ManaRegenBuff_Item": "마나 재생이 증가하는 능력으로 제자리를 유지하면 더 큰 효과를 얻습니다.",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_ManaRegenBuff": "마나 재생 +$[ST_Passive_01_ManaRegen_Low.tooltip1]",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_AddProjectile": "마나구 분출",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_AddProjectile": "마나구 분출",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_AddProjectile": "마나구 분출",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AddProjectile": "마나구 분출",
+        "TEXT_SKILL_DESC_ST_S_AddProjectile": "지팡이, 마법봉, 마력구로 기본 공격을 하거나 마법 투사체를 발사하면 대상에게 $[ST_Passive_03_AdditionalAttack_Rate.tooltip1]% 확률로 기본 피해의 $[ST_Passive_03_AdditionalAttack_DD.tooltip1]% 만큼 피해를 주는 마나구를 추가 발사합니다. 마나 재생 1당 확률이 $[ST_Passive_03_AdditionalAttack_Rate.tooltip2,0.001]% 만큼 증가합니다.",
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_AddProjectile": "지팡이, 마법봉, 마력구로 기본 공격을 하거나 마법 투사체를 발사하면 $[ST_Passive_03_AdditionalAttack_Rate.tooltip1]% 확률로 기본 피해의 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_DD.tooltip1]%^</c> 만큼 피해를 주는 마나구를 추가 발사합니다. 마나 재생 1당 확률이 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_Rate.tooltip2,0.001]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_AddProjectile": "지팡이, 마법봉, 마력구로 기본 공격을 하거나 마법 투사체를 발사하면 $[ST_Passive_03_AdditionalAttack_Rate.tooltip1]% 확률로 기본 피해의 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_DD.tooltip1]%^</c> 만큼 피해를 주는 마나구를 추가 발사합니다. 마나 재생 1당 확률이 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_Rate.tooltip2,0.001]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_AddProjectile": "지팡이, 마법봉, 마력구로 기본 공격을 하거나 마법 투사체를 발사하면 $[ST_Passive_03_AdditionalAttack_Rate.tooltip1]% 확률로 기본 피해의 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_DD.tooltip1]%^</c> 만큼 피해를 주는 마나구를 추가 발사합니다. 마나 재생 1당 확률이 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_Rate.tooltip2,0.001]%^</c> 증가합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>추가 마나구로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_AddProjectile": "지팡이나 마법봉의 기본 공격 시 $[ST_Passive_03_AdditionalAttack_Rate.tooltip1]% 확률(마나 재생 1000당 확률이 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_Rate.tooltip2]%^</c> 증가)로 추가 발사체가 발동되어 기본 피해의 ^<c=@SkillTooltipChange>$[ST_Passive_03_AdditionalAttack_DD.tooltip1]%^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c>를 적용합니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_AddProjectile": "$[ST_Passive_03_AdditionalAttack_Rate.tooltip2,0.001]%",
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_AddProjectile": "피해가 기본 피해의 $[ST_Passive_03_AdditionalAttack_DD_Tooltip.tooltip1]%로 증가",
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_AddProjectile": "피해가 기본 피해의 $[ST_Passive_03_AdditionalAttack_DD_Tooltip.tooltip2]%로 증가",
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_AddProjectile": "피격 대상에게 착화 1중첩 적용",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AddProjectile_BD": "마나구 분출",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_AddProjectile_Item": "기본 공격 마법 사용 시 추가 발사체가 발동되어 피해를 줍니다. 발동 확률이 마나 재생의 영향을 받아 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MaxManaUp": "마나 증폭술",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_MaxManaUp": "마나 증폭술",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_MaxManaUp": "마나 증폭술",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_MaxManaUp": "마나 증폭술",
+        "TEXT_SKILL_DESC_ST_S_MaxManaUp": "최대 마나가 $[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_MaxManaUp": "최대 마나가 ^<c=@SkillTooltipChange>$[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_MaxManaUp": "최대 마나가 ^<c=@SkillTooltipChange>$[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1]^</c> 증가하며 최대 생명력이 ^<c=@SkillTooltipChange>$[WP_ST_S_MaxManaUp_HPMaxUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_MaxManaUp": "최대 마나가 ^<c=@SkillTooltipChange>$[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1]^</c> 증가하며 최대 생명력이 ^<c=@SkillTooltipChange>$[WP_ST_S_MaxManaUp_HPMaxUp.tooltip2]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_MaxManaUp": "$[WP_ST_S_MaxManaUp_CostMaxUp.tooltip1]",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_MaxManaUp": "최대 생명력 $[WP_ST_S_MaxManaUp_HPMaxUp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_MaxManaUp": "최대 생명력 $[WP_ST_S_MaxManaUp_HPMaxUp_Tooltip.tooltip2] 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MaxManaUp_BD": "마나 증폭술",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_MaxManaUp_Item": "최대 마나가 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_KillByResistanceSkill": "화염 응집술",
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_KillByResistanceSkill": "화염 응집술",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_KillByResistanceSkill": "화염 응집술",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_KillByResistanceSkill": "화염 응집술",
+        "TEXT_SKILL_DESC_ST_S_KillByResistanceSkill": "탐욕스러운 불길을 받아들여 쇠약: 착화의 피해가 $[WP_ST_S_BurnDamageUp_DD.tooltip1]% 만큼 증가합니다.",
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_KillByResistanceSkill": "^<c=@SkillTooltipAbnormal>착화^</c> 피해가 ^<c=@SkillTooltipChange>$[WP_ST_S_BurnDamageUp_DD.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_KillByResistanceSkill": "^<c=@SkillTooltipAbnormal>착화^</c> 피해가 ^<c=@SkillTooltipChange>$[WP_ST_S_BurnDamageUp_DD.tooltip1]%^</c> 증가합니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게 스킬 사용 시 ^<c=@SkillTooltipAbnormal>착화^</c> 1중첩 당 강타 적중이 10 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_KillByResistanceSkill": "^<c=@SkillTooltipAbnormal>착화^</c> 피해가 ^<c=@SkillTooltipChange>$[WP_ST_S_BurnDamageUp_DD.tooltip1]%^</c> 증가하며 지속 시간이 ^<c=@SkillTooltipChange>$[WP_ST_S_BurnDamageUp_Duration.tooltip1]초^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_KillByResistanceSkill": "$[WP_ST_S_BurnDamageUp_DD.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_KillByResistanceSkill": "착화 1중첩 당 스킬의 강타 적중 10 증가",
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_KillByResistanceSkill": "착화 지속 시간을 $[WP_ST_S_BurnDamageUp_Duration_Tooltip.tooltip2]초 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_KillByResistanceSkill_BD": "화염 응집술",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_KillByResistanceSkill_Item": "^<c=@SkillTooltipChange>쇠약: 착화^</c>의 피해가 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitCountRewardMana": "제니스의 권능",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_HitCountRewardMana": "제니스의 권능",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_HitCountRewardMana": "제니스의 권능",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_HitCountRewardMana": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n한 번의 공격으로 2명 이상의 대상에게 피해를 입힌 경우 해당 스킬의 재사용 시간을 감소시킵니다. 피해를 입힌 대상이 2명이면 ^<c=@SkillTooltipChange>$[ST_Passive_02_ManaRecovery_by_SkillAttack.tooltip1]%^</c>, 3명이면 ^<c=@SkillTooltipChange>$[ST_Passive_02_ManaRecovery_by_SkillAttack_Tooltip.tooltip1]%^</c>, 4명 이상이면 ^<c=@SkillTooltipChange>$[ST_Passive_02_ManaRecovery_by_SkillAttack_Tooltip.tooltip2]%^</c> 감소시킵니다. 사용 형태가 토글 스킬인 경우에는 적용되지 않습니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_HitCountRewardMana": "스킬로 적중 시킨 대상 1명 당 해당 스킬로 소모된 마나의 ^<c=@SkillTooltipChange>$[ST_Passive_02_ManaRecovery_by_SkillAttack.tooltip1]%^</c>를 회수합니다. 한 번의 공격에 최대 ^<c=@SkillTooltipChange>5명의 대상^</c>에게서 회수할 수 있습니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_HitCountRewardMana": "$[ST_Passive_02_ManaRecovery_by_SkillAttack.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_HitCountRewardMana": "최대 적용 대상이 5명으로 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitCountRewardMana_BD": "제니스의 권능",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_HitCountRewardMana_Item": "한 번의 공격으로 2명 이상의 대상에게 피해를 입힌 경우 해당 스킬의 재사용 시간을 감소시킵니다. 최대 3회 적용됩니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SilenceToleranceBuff": "반향의 장벽",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_SilenceToleranceBuff": "반향의 장벽",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_SilenceToleranceBuff": "반향의 장벽",
+        "TEXT_SKILL_DESC_ST_S_SilenceToleranceBuff": "침묵 효과를 받으면 침묵 시간이 2초 감소합니다. 일정 시간 반향의 장벽을 만들어 $[WP_ST_S_SilenceToleranceBuff_Duration.tooltip1]초 동안 침묵 내성이 $[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1] 증가합니다. 효과가 유지되는 동안 침묵 효과를 받으면 침묵 내성이 $[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp_Add.tooltip1] 추가로 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_SilenceToleranceBuff": "^<c=@SkillTooltipChange>침묵^</c> 효과에 걸렸을 때 지속 시간이 $[WP_ST_S_SilenceToleranceBuff_SilenceDurationDown.tooltip1]초 감소합니다. ^<c=@SkillTooltipChange>침묵, 속박, 수면^</c>에 걸리면 해당하는 상태이상 내성이 $[WP_ST_S_SilenceToleranceBuff_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_SilenceToleranceBuff": "침묵 효과를 받으면 ^<c=@SkillTooltipChange>$[WP_ST_S_SilenceToleranceBuff_Duration.tooltip1]^</c> 초 동안 침묵 내성이 ^<c=@SkillTooltipChange>$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]^</c> 증가합니다. 효과가 유지되는 동안 침묵 효과를 다시 받으면 침묵 내성이 ^<c=@SkillTooltipChange>$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]^</c> 추가로 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_SilenceToleranceBuff": "$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_SilenceToleranceBuff": "지속 시간이 $[WP_ST_S_SilenceToleranceBuff_Duration.tooltip2]초로 증가",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff": "침묵 내성 +$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SilenceToleranceBuff_BD": "반향의 장벽",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_SilenceToleranceBuff_Item": "침묵 효과를 받으면 일정 시간 동안 침묵 내성이 증가합니다. 효과가 유지되는 동안 침묵 효과를 받으면 침묵 내성이 추가로 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_RangeBuff": "초월의 집행자",
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_RangeBuff": "초월의 집행자",
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_RangeBuff": "초월의 집행자",
+        "TEXT_SKILL_DESC_ST_S_RangeBuff": "마법의 성지인 베네룩스에서도 매우 숙련된 자들만 사용 가능한 능력으로 대상과 주변에 효과를 주는 마법의 범위가 $[WP_ST_S_RangeBuff_RangeUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_RangeBuff": "마법의 성지인 베네룩스에서도 매우 숙련된 자들만 사용 가능한 능력으로 대상과 주변에 효과를 주는 마법의 범위가 ^<c=@SkillTooltipChange>$[WP_ST_S_RangeBuff_RangeUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_RangeBuff": "마법의 성지인 베네룩스에서도 매우 숙련된 자들만 사용 가능한 능력으로 대상과 주변에 효과를 주는 마법의 범위가 ^<c=@SkillTooltipChange>$[WP_ST_S_RangeBuff_RangeUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_RangeBuff": "$[WP_ST_S_RangeBuff_RangeUp.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_RangeBuff": "범위 40% 추가 증가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_RangeBuff_BD": "초월의 집행자",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_RangeBuff_Item": "대상과 주변에 효과를 주는 마법의 범위가 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitDamageReductionBuff": "금단의 성역",
+        "TEXT_SKILL_DESC_ST_S_HitDamageReductionBuff": "마나 소모 효율의 총합이 $[WP_ST_S_HitDamageReductionBuff_CostEfficiency.tooltip1]% 감소하는 대신 스킬 피해 증폭 ^<c=@SkillTooltipChange>$[WP_ST_S_HitDamageReductionBuff_SkillAmplification.tooltip1]^</c>, 측방, 후방 치명타가 ^<c=@SkillTooltipChange>$[WP_ST_S_HitDamageReductionBuff_RearSideCriticalDamageUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_AWAKEN_ST_S_HitDamageReductionBuff": "지속 시간이 $[WP_ST_S_HitDamageReductionBuff_Duration.tooltip2]초로 증가",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_HitDamageReductionBuff": "$[WP_ST_S_HitDamageReductionBuff_SkillAmplification.tooltip1]",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_HDR_Buff": "피해량 경감 +$[WP_ST_S_HitDamageReductionBuff_DamageReduction_PerHit.tooltip1]",
+        "TEXT_RES_SKILL_DESC_ST_S_HitDamageReductionBuff_Item": "마나 소모 효율이 감소하는 대신 스킬 피해 증폭이 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SlowDuration": "서리의 주인",
+        "TEXT_SKILL_DESC_ST_S_SlowDuration": "이동 속도 감소 효과를 줄 때 이동 속도가 ^<c=@SkillTooltipChange>$[WP_ST_S_Slow_Weaken_Adder.tooltip1]%^</c> 추가 감소하고, 지속 시간이 ^<c=@SkillTooltipChange>$[WP_ST_S_SlowDuration_Weaken_Multiplier.tooltip1]%^</c> 증가합니다. 기본 공격 적중 시 대상의 3m 범위 내에 3초 동안 ^<c=@SkillTooltipChange>서리^</c> 효과를 부여합니다. ^<c=@SkillTooltipChange>서리^</c> 효과인 대상에게는 중복해서 발동하지 않습니다.",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_SlowDuration": "$[WP_ST_S_SlowDuration_Weaken_Multiplier.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_SlowDuration": "$[WP_ST_S_Slow_Weaken_Adder.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ShieldBuff": "#마나의 갑주",
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_debuff": "지속 피해",
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Stackbuff_Rare": "마나 재생 +$[CM_ST_CounterMove_StackBuff_CostRegen.tooltip1]\n스킬 사용 시 해제",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze_NPC": "$[ST_IceFreeze_Freeze_Time.tooltip1]초",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_ManaRegenBuff_Hero": "마나 재생 +$[ST_Passive_01_ManaRegen_Low.tooltip1]\n근거리, 원거리, 마법 강타 적중 +$[ST_Passive_01_ManaRegen_Double.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_ST_S_MaxManaUp": "$[WP_ST_S_MaxManaUp_HpMaxUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff_1": "속박 내성 +$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff_2": "수면 내성 +$[WP_ST_S_SilenceToleranceBuff_SilenceToleranceUp.tooltip1]",
+        "TEXT_RES_SKILL_NAME_abn_WP_ST_S_SlowDuration_IceWet": "서리",
+        "TEXT_RES_SKILL_DESC_abn_WP_ST_S_SlowDuration_IceWet": "번개 스킬의 광역 효과를 유발합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_BringSkill": "구원의 사슬",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_BringSkill": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n거리 내의 파티원을 자신의 앞으로 당겨옵니다.",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_BringSkill": "$[ST_BringSkill_Cooldown.tooltip1]초",
+        "TEXT_RES_NAME_abn_WP_ST_S_CounterMove_Ice_Slow": "얼음",
+        "TEXT_RES_DESC_abn_WP_ST_S_CounterMove_Ice_Slow": "이동 속도 -$[CM_ST_CounterMove_Projectile_Ice_Slow.tooltip1]%",
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill_Lightning": "$[CM_ST_CounterMove_Projectile_Damage.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage.tooltip2]",
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill_Fire": "$[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip2]",
+        "TEXT_SKILL_NAME_CM_ST_CounterMove_Fire": "작열구",
+        "TEXT_SKILL_NAME_CM_ST_CounterMove_Lightning": "전격 송곳",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_Fire": "기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage_Fire.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 3중첩 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다.",
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_Lightning": "기본 피해의 ^<c=@SkillTooltipChange>$[CM_ST_CounterMove_Projectile_Damage.tooltip1]% + $[CM_ST_CounterMove_Projectile_Damage.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 대상에게는 ^<c=@SkillTooltipChange>1중첩^</c> 당 ^<c=@SkillTooltipChange>$[ST_MainAttack_ToBurn_ADD_DD_01.tooltip1]%^</c> 만큼 피해량이 증폭됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 3회까지 피해가 전이 됩니다. 전이 될 때마다 피해가 20%씩 감소하며 한번 전이된 대상에게는 다시 전이되지 않습니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_Firecombo": "화염구 난사",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_Firecombo": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_FireCombo_DD.tooltip1]% + $[ST_FireCombo_DD.tooltip2]^</c> 만큼 10회 피해를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 측방, 후방에서 대상 적중 시 피해량이 $[ST_FireCombo_DD_SideRear_Tooltip.tooltip1]% 증폭합니다. 사용 후 행동이 가능합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_FireCombo_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_WideAreaDebuffAttack": "$[ST_WideAreaDebuffAttack_ToBurn_ADD_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_AddProjectile": "$[ST_Passive_03_AdditionalAttack_DD.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_FireCombo": "$[ST_FireCombo_DD.tooltip1]% + $[ST_FireCombo_DD.tooltip2]",
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_1": "작열 연막진",
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_2": "지정 위치 사용",
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_3": "추가 피해",
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_1": "구원의 결계",
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_2": "도약의 사슬",
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_3": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_1": "화염구 폭주",
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_2": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_3": "마나 연소",
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": "사용 대상 확장",
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": "기본 피해 증폭",
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": "필승의 패기",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_1": "빙결 갑옷",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_2": "속박",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_3": "빙결 수렁",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_1": "얼음창 폭격",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_2": "속박",
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_3": "피해 증가",
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_1": "사슬 뇌전",
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_2": "확정 피해 전이",
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_3": "연쇄 피해",
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_1": "천둥의 가호",
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_2": "상태 이상 면역",
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_3": "효과 시간 증가",
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_1": "확정 연속 사용",
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_2": "확정 피해 전이",
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_3": "연쇄 피해",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_1": "응집 불꽃탄",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_2": "이동 사용 가능",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_3": "범위 증가",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_4": "발사체 속도 증가",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_5": "즉시 발동",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": "폭뢰의 파장",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": "연속 사용",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": "착화",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": "지옥불 폭우",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": "재사용 시간 감소",
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": "치유량 감소",
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_1": "^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 반경 4m의 영역을 생성하고 $[ST_AoeTeleport_Fixed_Distance.tooltip1]m 지정한 방향으로 순간이동하는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 1초마다 부여합니다. 최대 2회까지 사용 가능합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_2": "시전 시간이 추가되며, 순간이동하지 않고 지정한 위치에 사용하도록 변경됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_3": "영역 내 1초마다 기본 피해의 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_DD_trait3.tooltip1]%^</c> 만큼 피해가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_1": "^<c=@SkillTooltipChange>$[ST_BringSkill_trait1_Duration.tooltip1]초^</c> 동안 유지되는 보호막을 생성해 자신의 생명력 대신 마나가 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_2": "자신이 거리 내의 파티원에게 이동합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_3": "재사용 대기시간이 5초 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_1": "내가 ^<c=@SkillTooltipAbnormal>착화^</c>시킨 적에게 사용하면 중첩 당 화염구가 1회 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_2": "재사용 대기시간이 5초 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_3": "화염구 1회 당 대상의 마나가 100 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": "효과가 감소하고, 적용 대상이 공격 거리 내에 존재하는 모든 파티원으로 변경됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": "최대 피해가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2.tooltip1]^</c> 증가하는 효과가 추가됩니다. 사용 대상 확장 특화가 활성화된 경우에는 최대 피해가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2_party.tooltip1]^</c> 증가하는 효과가 추가됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": "$[WP_ST_S_GlobalCoolDownBuff_Duration.tooltip1]초 동안 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3.tooltip1]^</c>, 근거리, 마법 회피가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3.tooltip1]^</c> 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_1": "자신을 $[ST_IceFreeze_Freeze_Time_Self.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>석화: 동결^</c>시켜 대인 공격으로부터 보호하며, 우호 대상에게 선택되지 않고 회복 효과가 적용되지 않습니다. 자신의 반경 3m 내에 $[ST_IceFreeze_Freeze_Rate.tooltip1]% 확률로 $[ST_IceFreeze_Freeze_Slow_Time.tooltip1]초 동안 이동 속도가 $[ST_IceFreeze_Freeze_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. ",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_2": "이동 속도가 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 부여되면 ^<c=@SkillTooltipAbnormal>속박^</c>으로 변경됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_3": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_IceFreeze_DD.tooltip1]% + $[ST_IceFreeze_DD.tooltip2]^</c> 만큼 피해를 주고 $[ST_IceFreeze_Freeze_Time_PVP.tooltip1]초(몬스터에게는 $[ST_IceFreeze_Freeze_Time.tooltip1]초) 동안 대상의 이동속도가 $[ST_IceFreeze_Freeze_Slow.tooltip1]% 감소하고 근거리, 원거리, 마법 회피가 ^<c=@SkillTooltipAbnormal>$[ST_IceFreeze_Evasion_trait3.tooltip1]^</c> 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 대상의 반경 3m 내에 $[ST_IceFreeze_Freeze_Rate.tooltip1]% 확률로 $[ST_IceFreeze_Freeze_Slow_Time.tooltip1]초 동안 이동 속도가 $[ST_IceFreeze_Freeze_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_1": "대상에게 얼음창을 8개 소환해 1개 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_IceSpear_DD_Onetarget_trait1.tooltip1]% + $[ST_IceSpear_DD_Onetarget_trait1.tooltip2]^</c> 만큼 피해를 주고 대상에게 $[ST_IceSpear_Spear_Slow_Rate.tooltip1]% 확률로 $[ST_IceSpear_Spear_Slow_Time.tooltip1]초 동안 이동 속도가 $[ST_IceSpear_Spear_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 후방에서 스킬 적중 시 대상의 막기 확률을 무시합니다.\r\n",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_2": "이동 속도가 감소하는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 부여되면 ^<c=@SkillTooltipAbnormal>속박^</c>으로 변경됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_3": "피해량이 ^<c=@SkillTooltipChange>$[ST_IceSpear_Trait3.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_1": "대상에게 $[ST_MainAttack_trait1_Area_time.tooltip1]초 동안 유지되는 반경 3m의 영역이 생성됩니다. 영역 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_trait1.tooltip1]% + $[ST_MainAttack_DD_trait1.tooltip2]^</c> 만큼 초당 피해를 줍니다. 몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_MainAttack_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_2": "젖음 / 서리 상태가 아닌 적에게 사슬 벼락을 사용해도 피해가 전이됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_3": "사슬 벼락 전이 시 피해가 감소하지 않습니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_1": "내 주변에 번개를 떨어뜨리는 반경 5m의 원형 영역이 생성되며, 영역 내 임의의 적에게 초당 5회 번개를 떨어뜨립니다. 전방의 적에게는 더 많은 번개가 떨어지며, 명중할 때마다 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 줍니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_2": "내면의 평정을 사용하는 동안 ^<c=@SkillTooltipChange>기절, 석화, 속박, 침묵, 수면^</c>에 걸리면 1회 동안 면역됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_3": "내면의 평정 유지 시간이 3초 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_1": "시전 시간이 추가되며, 100% 확률로 시전 시간이 없는 심판의 낙뢰를 추가 사용할 수 있고, 적중 시 $[ST_PowerAttack_trait1_debuff_Rate.tooltip1]% 확률로 막기 확률이 $[ST_PowerAttack_trait1_debuff.tooltip1]% 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_2": "젖음 / 서리 상태가 아닌 적에게 심판의 낙뢰를 사용해도 피해가 전이됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_3": "심판의 낙뢰 전이 시 피해가 감소하지 않습니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_1": "기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Charge_Trait1_DD.tooltip1]% + $[ST_WideAreaAttack_DD_Charge_Trait1_DD.tooltip2]^</c> 만큼 피해를 주고 대상의 반경 3m 내의 모든 적에게 $[ST_WideAreaAttack_trait1_HealTakenModifier_Rate.tooltip1]% 확률로 $[ST_WideAreaAttack_trait1_HealTakenModifier_Duration.tooltip1]초 동안 $[ST_WideAreaAttack_trait1_HealTakenModifier.tooltip1]% 만큼 받는 회복 효과를 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 주고, $[ST_WideAreaAttack_Burn_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>쇠약: 착화^</c> 효과를 2중첩 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 모으기 시간에 비례하여 피해량이 최대 120%까지 증폭하고, 착화가 5중첩까지 증가합니다.착화는 $[ST_WideAreaAttack_Burn_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Burn_Area.tooltip1]% + $[ST_WideAreaAttack_DD_Burn_Area.tooltip2]^</c> 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaAttack_DD_Charge_Trait1_DD_Boss.tooltip1]%^</c> 증폭됩니다. ",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_2": "이동하며 스킬 사용이 가능합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_3": "대상 반경 3m 범위에도 동일한 피해를 줍니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_4": "불꽃탄의 속도가 200% 증가합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_5": "시전 시간이 사라집니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": "대상의 반경 3m 내의 모든 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaDebuffAttack_DD_trait1.tooltip1]% + $[ST_WideAreaDebuffAttack_DD_trait1.tooltip2]^</c> 만큼 피해를 주는 ^<c=@SkillTooltipChange>번개 스킬^</c>입니다. 반경 5m 내의 다른 적들에게 1회 전이되어 동일한 피해를 줍니다. 전이된 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 1회 더 전이되어 동일한 피해를 줍니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": "재사용 대기시간이 3초 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": "$[ST_WideAreaDebuffAttack_Trait3_Rate.tooltip1]% 확률로 2회까지 사용할 수 있습니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": "폭염의 파장으로 착화 부여 시 착화 3중첩이 추가로 부여됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": "반경 4m 내의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_trait1_Area_DD.tooltip1]% + $[ST_WideAreaPowerAttack_trait1_Area_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 줍니다. 이후 임의의 위치에 작은 운석을 12개 떨어트려 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_trait1_DD.tooltip1]% + $[ST_WideAreaPowerAttack_trait1_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": "재사용 대기시간이 9초 감소합니다.",
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": "$[ST_WideAreaPowerAttack_trait3_Rate.tooltip1]% 확률로 $[ST_WideAreaPowerAttack_trait3_Duration.tooltip1]초 동안 받는 회복 효과를 $[ST_WideAreaPowerAttack_trait3_HealTakenModifier.tooltip1]% 감소시킵니다.",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_1": "작열 연막진으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_2": "시전 시간 추가, 위치 지정 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_3": "영역 내 피해 추가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_1": "구원의 결계 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_2": "내가 파티원에게 이동",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_3": "재사용 대기시간 5초 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_1": "착화 중첩 당 1회 화염구 추가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_2": "재사용 대기시간 5초 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_3": "화염구 1회 당 대상 마나 100 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": "능력 감소, 파티원 대상으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": "기본 피해 증가 추가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": "명중/회피 증가로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_1": "적 대신 자신을 $[ST_IceFreeze_Freeze_Time_Self.tooltip1]초 동안 동결시켜 보호",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_2": "이동속도 감소가 속박으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_3": "동결되지 않고 이동속도/회피 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_1": "얼음창 폭격으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_2": "이동속도 감소가 속박으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_3": "40% 피해 증가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_1": "대상 기준 3m 뇌전 영역 부여",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_2": "젖음 / 서리와 무관하게 전이",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_3": "전이 시 피해 감소하지 않음",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_1": "자신 5m 주변에 번개 피해",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_2": "기절/석화/속박/침묵/수면 1회 면역",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_3": "유지 시간 3초 증가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_1": "시전 시간 추가, 100% 추가 사용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_2": "젖음 / 서리와 무관하게 전이",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_3": "전이 시 피해 감소하지 않음",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_1": "응집 불꽃탄으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_2": "이동 시전 가능",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_3": "3m 범위 피해",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_4": "발사체 속도 200% 증가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_5": "시전 시간이 없어짐",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": "폭뢰의 파장으로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": "재사용 대기시간 3초 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": "50% 확률로 추가 사용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": "착화 부여 시 3중첩 추가",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": "지옥불 폭우 스킬로 변경",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": "재사용 대기시간 9초 감소",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": "받는 회복 효과 $[ST_WideAreaPowerAttack_trait3_HealTakenModifier.tooltip1]% 감소",
+        "TEXT_SKILL_DESC_WP_ST_S_AoeTeleport_FieldArea": "반경 4m 내의 대상에게 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 영역을 생성하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.",
+        "TEXT_SKILL_DESC_WP_ST_S_AoeTeleport_FieldArea_trait1": "반경 4m 내의 대상에게 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 영역을 생성하는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 1초마다 부여합니다. 최대 2회까지 사용 가능합니다.",
+        "TEXT_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_trait3_1": "$[WP_ST_S_GlobalCoolDownBuff_Duration.tooltip1]초 동안 공격 거리 내 존재하는 모든 파티원들의 근거리, 원거리, 마법 명중이 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3_Party.tooltip1]^</c>, 근거리, 마법 회피가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3_Party.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_trait1": "$[WP_ST_S_GlobalCoolDownBuff_Duration.tooltip1]초 동안 공격 거리 내 존재하는 모든 파티원들의 스킬 재사용 속도가 ^<c=@SkillTooltipChange>$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier_trait1.tooltip1]%^</c>, 이동 속도가 $[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier_trait1.tooltip1]% 증가합니다.",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_WideAreaPowerAttack_healdebuff": "받는 회복 효과 -$[ST_WideAreaPowerAttack_trait3_HealTakenModifier.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_BringSkill_Shield_Manashield": "생명력 대신 마나 감소",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3": "근거리, 원거리, 마법 명중 +$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3.tooltip1]\n근거리, 마법 회피 +$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_party": "근거리, 원거리, 마법 명중 +$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3_Party.tooltip1]\n근거리, 마법 회피 +$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3_Party.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait2": "스킬 재사용 속도 +$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier.tooltip1]%\n이동 속도 +$[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier.tooltip1]%\n최대 피해 +$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait2_Party": "스킬 재사용 속도 +$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier_trait1.tooltip1]%\n이동 속도 +$[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier_trait1.tooltip1]%\n최대 피해 +$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2_party.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait1": "스킬 재사용 속도 +$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier_trait1.tooltip1]%\n이동 속도 +$[WP_ST_S_GlobalCoolDownBuff_MoveSpeedModifier_trait1.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_WideAreaAttack_trait1": "$[ST_WideAreaAttack_DD_Charge_Trait1_DD.tooltip1]% + $[ST_WideAreaAttack_DD_Charge_Trait1_DD.tooltip2]",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_WideAreaDebuffAttack_trait1": "$[ST_WideAreaDebuffAttack_DD_trait1.tooltip1]% + $[ST_WideAreaDebuffAttack_DD_trait1.tooltip2]",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_IceSpear_trait1": "$[ST_IceSpear_DD_Onetarget_trait1.tooltip1]% + $[ST_IceSpear_DD_Onetarget_trait1.tooltip2]",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_GlobalCoolDownBuff_trait1": "$[WP_ST_S_GlobalCoolDownBuff_SkillCooldownModifier_trait1.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_GlobalCoolDownBuff_trait3": "$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_GlobalCoolDownBuff_trait3": " $[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_GlobalCoolDownBuff_trait3_1": "$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3_Party.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_GlobalCoolDownBuff_trait3_1": "$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3_Party.tooltip1]",
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_WideAreaPowerAttack_trait1": "$[ST_WideAreaPowerAttack_trait1_DD.tooltip1]% + $[ST_WideAreaPowerAttack_trait1_DD.tooltip2]",
+        "TEXT_SKILL_DESC_WP_ST_S_ManaRengeUp_trait1": "초당 5회 번개를 떨어뜨리는 반경 5m의 원형 및 전방 부채꼴 영역이 생성됩니다. 영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 줍니다. 이동하면 스킬이 해제됩니다.\r\n$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다.",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_2": "근거리, 원거리, 마법 명중 +$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3.tooltip1]\n근거리, 마법 회피 +$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3.tooltip1]\n최대 피해 +$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2.tooltip1]",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_2_Party": "근거리, 원거리, 마법 명중 +$[WP_ST_S_GlobalCoolDownBuff_Accuracy_trait3_Party.tooltip1]\n근거리, 마법 회피 +$[WP_ST_S_GlobalCoolDownBuff_Evasion_trait3_Party.tooltip1]\n최대 피해 +$[WP_ST_S_GlobalCoolDownBuff_AttackPower_trait2_party.tooltip1]",
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_AoeTeleport": "$[ST_AoeTeleport_CoolDown.tooltip1]초",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_BringSkill_trait1": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n^<c=@SkillTooltipChange>$[ST_BringSkill_trait1_Duration.tooltip1]초^</c> 동안 유지되는 보호막을 생성해 자신의 생명력 대신 마나가 감소합니다.",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaPowerAttack_trait1": "^<c=@SkillTooltipChange>진귀한 사용스킬 성장서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n반경 4m 내의 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_trait1_Area_DD.tooltip1]% + $[ST_WideAreaPowerAttack_trait1_Area_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 줍니다. 이후 임의의 위치에 작은 운석을 12개 떨어트려 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_trait1_DD.tooltip1]% + $[ST_WideAreaPowerAttack_trait1_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>쇠약: 착화^</c> 효과를 주는 ^<c=@SkillTooltipChange>화염 스킬^</c>입니다. 대상의 막기 확률을 무시합니다.\r\n\r\n몬스터에게는 피해가 ^<c=@SkillTooltipChange>$[ST_WideAreaPowerAttack_DD_PVE.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_ABNORMAL_NAME_abn_WP_ST_S_PowerAttack_trait1_debuff": "막기 확률 감소",
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_PowerAttack_trait1_debuff": "막기 확률 감소 -$[ST_PowerAttack_trait1_debuff.tooltip1]%",
+        "TEXT_DESC_abn_WP_ST_S_PowerAttack_trait1_debuff": "받는 회복 효과 -$[ST_WideAreaAttack_trait1_HealTakenModifier.tooltip1]%",
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze_Self": "$[ST_IceFreeze_Cooldown_Self_trait1.tooltip1]초",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceFreeze_Dispel": "동결 해제",
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceFreeze_Dispel": "대상이 ^<c=@SkillTooltipAbnormal>석화: 동결^</c>되면, 추가 사용하여 동결을 즉시 해제할 수 있습니다.",
+        "TEXT_NAME_WM_ST_Normal_ATK": "마나구 폭발",
+        "TEXT_DESC_WM_ST_Normal_ATK": "마나구 분출 발동 시 주변 3m 대상에게 동일한 피해를 줍니다.",
+        "TEXT_NAME_WM_ST_Normal_DEF": "체력 증폭술",
+        "TEXT_DESC_WM_ST_Normal_DEF": "마나 증폭술의 최대 마나 증가량이 $[WM_ST_Normal_DEF_Tooltip.tooltip1]% 감소합니다. 마나 증폭술의 최대 생명력 증가량이 $[WM_ST_Normal_DEF_Tooltip.tooltip2]% 증가합니다.",
+        "TEXT_NAME_WM_ST_Normal_SUB": "열화의 술책",
+        "TEXT_DESC_WM_ST_Normal_SUB": "스킬 사용 후 10초 동안 고행의 술책의 제자리 효과가 있으면 1초마다 5m 이내의 임의의 5대상에게 기본 피해의 $[WM_ST_Normal_SUB_DAMAGE.tooltip1]%의 피해를 주는 화염구가 발사됩니다.\n\n^<c=@UI_TXT_Red_Disable>화염구로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_NAME_WM_ST_Normal_TAC": "금단의 계약",
+        "TEXT_DESC_WM_ST_Normal_TAC": "금단의 성역의 마나 소모 효율의 총합이 $[WM_ST_Normal_TAC_CostEfficiency.tooltip2]% 추가 감소합니다. 스킬 피해 증폭이 $[WM_ST_Normal_TAC_SkillAmplification.tooltip2] 추가 증가합니다.",
+        "TEXT_NAME_WM_ST_HIGH_ATK": "우레의 주인",
+        "TEXT_DESC_WM_ST_HIGH_ATK": "서리의 주인을 활성화한 경우 서리 효과 부여 시 $[WM_ST_HIGH_ATK_Duration.tooltip1]초 동안 자신의 지팡이 번개 스킬 피해가 $[WM_ST_HIGH_ATK_Lightning.tooltip1]% 증폭합니다.",
+        "TEXT_NAME_WM_ST_HIGH_DEF": "극복의 정신",
+        "TEXT_DESC_WM_ST_HIGH_DEF": "최대 마나 30000까지 100당 약화 지속 시간이 $[WM_ST_HIGH_DEF_Debuffduration.tooltip1,0.1]% 감소합니다.",
+        "TEXT_NAME_WM_ST_HIGH_SUB": "반향의 철벽",
+        "TEXT_DESC_WM_ST_HIGH_SUB": "반향의 장벽의 침묵 지속시간 감소 효과가 침묵에 걸리면 1회 면역하는 효과로 변경됩니다. 면역 시 $[WM_ST_HIGH_SUB_Cool.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "TEXT_NAME_WM_ST_HIGH_TAC": "화염 폭파술",
+        "TEXT_DESC_WM_ST_HIGH_TAC": "화염 응집술을 활성화한 경우 내가 지팡이 스킬로 착화시킨 대상이 사망하면 폭염의 파장을 발동시킵니다. 폭염의 파장 스킬과 피해량은 동일하며, 특화, 전문화 효과는 적용되지 않습니다.",
+        "TEXT_NAME_WM_ST_RARE_ATK": "파장 증폭식",
+        "TEXT_DESC_WM_ST_RARE_ATK": "연발 불꽃탄, 폭염의 파장의 범위가 5m로 증가합니다.",
+        "TEXT_NAME_WM_ST_RARE_DEF": "마나의 가호",
+        "TEXT_DESC_WM_ST_RARE_DEF": "마나가 15000 이상이면, 최대 생명력이 $[WM_ST_RARE_DEF_HP.tooltip1] 증가합니다.",
+        "TEXT_NAME_WM_ST_RARE_SUB": "마나구 난사",
+        "TEXT_DESC_WM_ST_RARE_SUB": "지팡이의 마나구가 $[WM_ST_RARE_SUB_DD.tooltip1]% 피해로 감소하는 대신 2회 발사됩니다. 대상 주변 3m 이내에 다른 대상이 있다면, 대상과 임의의 대상에게 공격합니다.",
+        "TEXT_NAME_WM_ST_RARE_TAC": "착화 폭발",
+        "TEXT_DESC_WM_ST_RARE_TAC": "착화 지속시간이 $[WM_ST_RARE_TAC_BurnDuration.tooltip1]초 증가합니다. 얼음창 폭격이 기폭뢰 폭격으로 변경됩니다.",
+        "TEXT_NAME_WM_ST_HERO_ATK": "심판자",
+        "TEXT_DESC_WM_ST_HERO_ATK": "최대 마나 30000까지 1000당 최대 피해가 ^<c=@SkillTooltipChange>$[WM_ST_HERO_ATK_Damage.tooltip1,0.01]%^</c> 증가합니다.",
+        "TEXT_NAME_WM_ST_HERO_DEF": "영겁의 기도",
+        "TEXT_DESC_WM_ST_HERO_DEF": "마나 재생 최대 3500까지 마나 재생의 ^<c=@SkillTooltipChange>$[WM_ST_HERO_DEF_Armor.tooltip1]% + $[WM_ST_HERO_DEF_Armor.tooltip2]^</c> 만큼 방어가 증가합니다.",
+        "TEXT_NAME_WM_ST_HERO_SUB": "용암구",
+        "TEXT_DESC_WM_ST_HERO_SUB": "내가 착화시킨 대상에게 공격 시 ^<c=@SkillTooltipChange>$[WM_ST_HERO_SUB_BurnRate.tooltip1]%^</c> 확률로 대상 주변 3m에 착화를 발동시킵니다.",
+        "TEXT_NAME_WM_ST_HERO_TAC": "마나샘",
+        "TEXT_DESC_WM_ST_HERO_TAC": "내 마나가 30% 이하면 마나 재생이 ^<c=@SkillTooltipChange>$[WM_ST_HERO_TAC_ManaRegenUp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_NAME_WM_ST_STAT_HIGH_BURNDAMAGE": "착화 피해 증가",
+        "TEXT_DESC_WM_ST_STAT_HIGH_BURNDAMAGE": "착화 피해가 $[WM_ST_STAT_HIGH_BURNDAMAGE.tooltip1]% 증가합니다.",
+        "TEXT_NAME_WM_ST_STAT_RARE_DOTDAMAGE": "지속 피해 증가",
+        "TEXT_DESC_WM_ST_STAT_RARE_DOTDAMAGE": "지속 피해가 $[WM_ST_STAT_RARE_DOTDAMAGE.tooltip1]% 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceSpear_Onetarget_Mastery": "기폭뢰 폭격",
+        "TEXT_RES_SKILL_DESC_WP_ST_S_IceSpear_Onetarget_Mastery": "대상에게 번개창을 10개 소환해 1개 당 기본 피해의 ^<c=@SkillTooltipChange>$[ST_IceSpear_DD_Onetarget_Mastery_trait1.tooltip1]% + $[ST_IceSpear_DD_Onetarget_Mastery_trait1.tooltip2]^</c> 만큼 피해를 줍니다. 내가 건 ^<c=@SkillTooltipAbnormal>착화^</c> 가 있는 경우 1개 당 남은 지속 피해의 $[WM_ST_RARE_TAC_BurnDamage.tooltip1]%를 즉시 입히고 착화를 1중첩 감소시킵니다.",
+        "TEXT_NAME_WM_ST_STAT_HIGH_BURNCHANCE": "착화 확률 증가",
+        "TEXT_DESC_WM_ST_STAT_HIGH_BURNCHANCE": "착화 확률이 $[WM_ST_STAT_HIGH_BURNCHANCE.tooltip1]% 증가합니다.",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_BasicAttack": "마나구",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1": "대상 5m 주변에 번개 피해\n번개 피격당 쇠약: 뇌운 적용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1and2": "대상 2.5m 주변에 증가된 번개 피해\n번개 피격당 쇠약: 뇌운 적용 및 중첩 수만큼 추가 피해 적용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1and3": "대상 5m 주변에 광역 번개 피해\n번개 피격당 쇠약: 뇌운 적용 및 몬스터 추가 피해 적용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_2": "자신 2.5m 주변에 증가된 번개 피해\n쇠약: 뇌운 중첩 수만큼 추가 피해 적용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_2and3": "자신 2.5m 주변에 증가된 광역 번개 피해\n쇠약: 뇌운 중첩 수만큼 추가 피해 적용 및 몬스터 추가 피해 적용",
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_3": "자신 5m 주변에 광역 번개 피해\n몬스터 추가 피해 적용",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Gear_ST_02_1": "이동 속도 -$[WP_Item_Gear_ST_02_1_Slow_Rate.tooltip1]%",
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Stack_Gear_ST_02_1": "이동 불가",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_debuff_Gear_ST_02_1": "동상",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_debuff_Stack_Gear_ST_02_1": "빙결",
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_Hide_Gear_ST_02_3": "빙무",
+        "TEXT_RES_SKILL_Desc_WP_ST_S_AoeTeleport_Hide_Gear_ST_02_3": "은신 상태\n[스킬, 변신, 은신 사용 시 효과 해제]",
+        "TEXT_RES_SKILL_Desc_WP_ST_S_AoeTeleport_HideCool_Gear_ST_02_3": "지속 시간 동안 빙무 속에서 은신할 수 없습니다.",
+        "abn_WP_ST_Firecombo_Trait5_Debuff_UIName": "꿰뚫는 화염",
+        "abn_WP_ST_Firecombo_Trait5_Debuff_RankDescription_ValueIndex0": "중첩 당 피해량 경감 -$[ST_FireCombo_Trait5_Debuff.tooltip1]\r\n최대 10중첩",
+        "SkillSet_WP_ST_FireCombo_trait_5_UIName": "꿰뚫는 화염",
+        "SkillSet_WP_ST_FireCombo_trait_5_RankDescription_ValueIndex0": "재사용 시간이 $[ST_FireCombo_Trait5_Cooldown_DynamicStat.tooltip1]초 증가하지만, 공격 시 $[ST_FireCombo_Trait5_Rate.tooltip1]% 확률로 $[ST_FireCombo_Trait5_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>쇠약: 꿰뚫는 화염^</c> 효과를 줍니다. 중첩 당 피해량 경감이 ^<c=@SkillTooltipChange>$[ST_FireCombo_Trait5_Debuff.tooltip1]^</c> 씩 감소하며 최대 10회까지 중첩됩니다.",
+        "SkillSet_WP_ST_FireCombo_trait_5_SkillTraitDescription": "쇠약: 꿰뚫는 화염 효과 추가",
+        "WP_ST_S_WideAreaAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": "$[ST_WideAreaAttack_DD_Boss.tooltip1]%",
+        "WP_ST_S_WideAreaAttack_Charge_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": "$[ST_WideAreaAttack_DD_Charge_Trait1_DD_Boss.tooltip1]%",
+        "WP_ST_S_MainAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[ST_MainAttack_DD_Boss.tooltip1]%",
+        "WP_ST_S_FireCombo_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[ST_FireCombo_DD_Boss.tooltip1]%",
+        "WP_ST_S_PowerAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": "$[ST_PowerAttack_DD_Boss.tooltip1]%",
+        "WP_ST_S_Meteor_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[ST_WideAreaPowerAttack_DD_PVE.tooltip1]%",
+        "abn_Gear_ST_SlowDuration_DynamicStat_Lightning_RankDescription_ValueIndex0": "지팡이 번개 스킬 피해 +$[WP_Item_Gear_ST_08_LightningDamage_DynamicStat.tooltip1]%",
+        "abn_Gear_ST_SlowDuration_DynamicStat_Ice_RankDescription_ValueIndex0": "지팡이 빙결 스킬 피해 +$[WP_Item_Gear_ST_08_IceDamage_DynamicStat.tooltip1]%",
+        "WP_ST_S_ElementalSkillCooldown_UIName": "원소 각성",
+        "WP_ST_S_ElementalSkillCooldown_RankDescription_ValueIndex0": "지팡이 속성 스킬 사용 시 속성별 원소가 일정 개수 되었을 때 ^<c=@SkillTooltipChange>$[ST_ElementalSkill_Buff_Duration.tooltip1]초^</c> 동안 종족 피해 증폭이 ^<c=@SkillTooltipChange>$[ST_ElementalSkill_Buff.tooltip1]^</c> 증가하고, 다른 지팡이 속성 스킬의 남은 재사용 대기 시간이 감소합니다. 연속 사용 스킬의 경우 첫 사용 시에만 원소를 획득합니다. 각 효과가 적용되면 ^<c=@SkillTooltipChange>$[ST_ElementalCooldown_CoolCheck.tooltip1]초^</c> 동안 원소가 쌓이지 않습니다.\r\n\r\n화염 원소 ^<c=@SkillTooltipChange>5개^</c> = 빙결 스킬 남은 재사용 대기 시간 ^<c=@SkillTooltipChange>-$[ST_ElementalCooldown_Reduction.tooltip1]%^</c>\r\n빙결 원소 ^<c=@SkillTooltipChange>2개^</c> = 번개 스킬 남은 재사용 대기 시간 ^<c=@SkillTooltipChange>-$[ST_ElementalCooldown_Reduction.tooltip1]%^</c>\r\n번개 원소 ^<c=@SkillTooltipChange>7개^</c> = 화염 스킬 남은 재사용 대기 시간 ^<c=@SkillTooltipChange>-$[ST_ElementalCooldown_Reduction.tooltip1]%^</c>",
+        "WP_ST_S_ElementalSkillCooldown_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "재사용 대기 시간 감소",
+        "WP_ST_S_ElementalSkillCooldown_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[ST_ElementalCooldown_Reduction.tooltip1]%",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Fire_UIName": "화염 원소",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Fire_RankDescription_ValueIndex0": "3중첩 시 지팡이 빙결 스킬 재사용 대기 시간 -$[ST_ElementalCooldown_Reduction.tooltip1]%",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Ice_UIName": "빙결 원소",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Ice_RankDescription_ValueIndex0": "3중첩 시 지팡이 번개 스킬 재사용 대기 시간 -$[ST_ElementalCooldown_Reduction.tooltip1]%",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Lightning_UIName": "번개 원소",
+        "abn_WP_ST_S_ElementalCooldown_Stack_Lightning_RankDescription_ValueIndex0": "3중첩 시 지팡이 화염 스킬 재사용 대기 시간 -$[ST_ElementalCooldown_Reduction.tooltip1]%",
+        "abn_WP_Item_Nix_FieldBoss_ST_01_debuff_UIName": "빙결 송곳",
+        "abn_WP_Item_Nix_FieldBoss_ST_01_debuff_RankDescription_ValueIndex0": "받는 피해 증가 -$[WP_Item_Nix_FieldBoss_ST_01_Debuff.tooltip1]%",
+        "abn_WP_Item_Nix_Field_ST_02_BringOn_UIName": "당겨짐",
+        "abn_WP_Item_Nix_Field_ST_02_BringOn_RankDescription_ValueIndex0": "당겨집니다.",
+        "abn_WP_Item_Nix_Field_ST_02_Temptation_UIName": "망자의 갑옷",
+        "abn_WP_Item_Nix_Field_ST_02_Temptation_RankDescription_ValueIndex0": "공포: 끌려옴 상태",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_UIName": "빙결 폭발",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_RankDescription_ValueIndex0": "서리 연막진 특화 2번 [지정 위치 사용] 스킬이 [빙결 폭발] 스킬로 변경됩니다.\r\n반경 4m 내의 대상에게 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 영역을 생성하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.\r\n이동 속도 감소, 쇠약: 동상을 걸 때 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_02_2_DD_PC.tooltip1]% + $[WP_Item_Gear_ST_02_2_DD_PC.tooltip2]^</c> 만큼 단일 피해를 줍니다. [절대 영도] 스킬의 속박: 빙결이 해제될 때 1.5m 반경 내 최대 6명에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_02_2_DD_Area_PC.tooltip1]% + $[WP_Item_Gear_ST_02_2_DD_Area_PC.tooltip2]^</c> 만큼 광역 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>대인 피해량이 $[WP_Item_Gear_PVP_DamageDown.tooltip1]% 감소, 몬스터 피해량이 $[WP_Item_Gear_ST_02_2_NPC.tooltip1]% 증폭합니다.^</c>",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "단일 피해",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[WP_Item_Gear_ST_02_2_DD_PC.tooltip1]% + $[WP_Item_Gear_ST_02_2_DD_PC.tooltip2]",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": "광역 피해",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[WP_Item_Gear_ST_02_2_DD_Area_PC.tooltip1]% + $[WP_Item_Gear_ST_02_2_DD_Area_PC.tooltip2]",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index1_UIName": "빙무",
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index1_RankDescription_ValueIndex0": "서리 연막진 특화 2번 [지정 위치 사용] 스킬이 [빙무] 스킬로 변경됩니다.\r\n반경 4m 내의 대상에게 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 영역을 생성하는 ^<c=@SkillTooltipChange>얼음 스킬^</c>입니다. 영역 내 모든 적의 이동 속도를 ^<c=@SkillTooltipChange>$[ST_AoeTeleport_CD_Rare_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.\r\n해당 영역 내에 시전자는 1회 은신해 나를 공격할 수 없게 하며, 속박이나 이동 속도 감소 효과를 해제합니다. 적을 공격 또는 변신하거나 충돌, 수면, 기절에 적중당하면 은신이 해제됩니다. 은신이 해제되거나 해당 범위를 나갔다오면 더 이상 은신되지 않습니다. 단, 은신의 망토, 시공 도약과 재사용 시간을 공유하지 않습니다.",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_UIName": "절대 영도",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_RankDescription_ValueIndex0": "서리 연막진 특화 2번 [지정 위치 사용] 스킬이 [절대 영도] 스킬로 변경됩니다.\r\n반경이 6m로 증가하고, ^<c=@SkillTooltipChange>$[ST_AoeTeleport_Area_Duration.tooltip1]초^</c> 동안 유지되는 영역 내 적에게 0.5초 간격으로 $[WP_Item_Gear_ST_02_1_Slow_Duration.tooltip1]초간 ^<c=@SkillTooltipChange>쇠약: 동상^</c>을 적용합니다. ^<c=@SkillTooltipChange>쇠약: 동상^</c>에 걸린 대상은 1중첩 당 이동 속도가 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_02_1_Slow_Rate.tooltip1]%^</c> 감소하며, 5중첩 시 $[WP_Item_Gear_ST_02_1_Bind_Duration.tooltip1]초간 ^<c=@SkillTooltipChange>속박: 빙결^</c>됩니다. ^<c=@SkillTooltipAbnormal>서리^</c> 효과가 적용됩니다. 최대 2회까지 사용 가능합니다.",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "쇠약: 동상 지속 시간",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[WP_Item_Gear_ST_02_1_Slow_Duration.tooltip1]초",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": "속박: 빙결 지속 시간",
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[WP_Item_Gear_ST_02_1_Bind_Duration.tooltip1]초",
+        "WP_ST_S_ManaRengeUp_Hero_Gear_ST_01_1_UIName": "암운",
+        "WP_ST_S_ManaRengeUp_Hero_Gear_ST_01_1_RankDescription_ValueIndex0": "내면의 평정 특화 1번 [천둥의 가호] 스킬이 적 대상에게 드리워지는 [암운] 스킬로 변경됩니다.\r\n영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>쇠약: 뇌운^</c>을 적용합니다.\r\n$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다.",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_UIName": "번개 응축",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_RankDescription_ValueIndex0": "초당 5회 번개를 떨어뜨리는 반경 2.5m의 원형 및 전방 부채꼴 영역이 생성됩니다. 영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_01_2_DD.tooltip1]%^</c> 만큼 피해를 주고, 적 대상이 가진 ^<c=@SkillTooltipChange>쇠약: 뇌운^</c>의 중첩에 비례하여 추가 피해를 줍니다. 이동하면 스킬이 해제됩니다.\r\n$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다. 특화 3번 [효과 시간 증가] 적용 시 지속 시간은 $[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초로 증가합니다.",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "피해량 증가",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_01_2_DD.tooltip1]%^",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_UIName": "뇌운 폭발",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_RankDescription_ValueIndex0": "초당 2회 번개를 떨어뜨리는 반경 5m의 원형 및 전방 부채꼴 영역이 생성됩니다. 영역 내 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 1m 반경 내 최대 3명에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_ST_01_3_DD_BOSS.tooltip1]%^</c> 만큼 광역 피해를 줍니다. 이동하면 스킬이 해제됩니다.\r\n$[WP_ST_S_ManaRengeUp_Duration.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다. 특화 3번 [효과 시간 증가] 적용 시 지속 시간은 $[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초로 증가합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>대인 피해량이 $[WP_Item_Gear_PVP_DamageDown.tooltip1]% 감소, 몬스터 피해량이 $[WP_Item_Gear_ST_01_3_NPC.tooltip1]% 증폭합니다.^</c>",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "피해량 증가",
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[WP_Item_Gear_ST_01_3_DD_BOSS.tooltip1]%",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_DustDebuff_UIName": "용암 먼지",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_DustDebuff_RankDescription_ValueIndex0": "4스택 시 석화",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_Dust_Pertrifaction_UIName": "석화",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_MagneticDebuff_UIName": "자기장",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_MagneticDebuff_RankDescription_ValueIndex0": "이동 속도 -$[WP_Item_Nix_ArchBoss_ST_01_MagneticField_Slow.tooltip1]%",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_Dust_UIName": "용암 먼지",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_Dust_RankDescription_ValueIndex0": "용암 먼지를 일으켜 범위 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_Dust_DD.tooltip1]% + $[WP_Item_Nix_ArchBoss_ST_01_Dust_DD.tooltip2]^</c> 만큼 초당 피해를 주고, ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_Dust_Debuff_Duration.tooltip1]초^</c>간 ^<c=@SkillTooltipChange>쇠약: 용암 먼지^</c>를 적용합니다. ^<c=@SkillTooltipChange>쇠약: 용암 먼지가 ^<c=@SkillTooltipChange>4개^</c> 중첩되면 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_Dust_Petrifaction_Duration.tooltip1]초^</c>간 ^<c=@SkillTooltipChange>석화^</c>됩니다.",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_MagneticField_UIName": "자기장",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_MagneticField_RankDescription_ValueIndex0": "자기장 구체에 적중한 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_MagneticField_DD.tooltip1]% + $[WP_Item_Nix_ArchBoss_ST_01_MagneticField_DD.tooltip2]^</c> 만큼 번개 피해를 주고 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_MagneticField_Duration.tooltip1]초^</c>간 이동 속도를 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_MagneticField_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipChange>쇠약: 자기장^</c>을 적용합니다. 자기장은 주변 5m 내 적에게 2회 전이되며 대상이 ^<c=@SkillTooltipChange>젖음^</c> 또는 자신이 건 ^<c=@SkillTooltipChange>서리^</c> 효과일 경우 1회 추가로 전이됩니다.",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_FireStorm_UIName": "화염 폭풍",
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_FireStorm_RankDescription_ValueIndex0": "대상 적을 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_FireStorm_AOE_Duration.tooltip1]초^</c>간 따라다니는 화염 폭풍이 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Nix_ArchBoss_ST_01_FireStorm_DD.tooltip1]% + $[WP_Item_Nix_ArchBoss_ST_01_FireStorm_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipChange>쇠약: 착화^</c>를 적용합니다.",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_FireStorm_AoeProjecitle_UIName": "화염 폭풍",
+        "abn_WP_Item_Nix_ArchBoss_ST_01_FireStorm_AoeProjecitle_RankDescription_ValueIndex0": "대상을 따라다니며 쇠약: 착화 적용",
+        "abn_WP_ST_S_ElementalSkill_Buff_UIName": "원소 각성",
+        "abn_WP_ST_S_ElementalSkill_Buff_RankDescription_ValueIndex0": "종족 피해 증폭 +$[ST_ElementalSkill_Buff.tooltip1]",
+        "WP_ST_S_ElementalSkill_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": "종족 피해 증폭",
+        "WP_ST_S_ElementalSkill_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[ST_ElementalSkill_Buff.tooltip1]",
+        "WP_ST_S_HitDamageReductionBuff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": "측방, 후방 치명타",
+        "WP_ST_S_HitDamageReductionBuff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[WP_ST_S_HitDamageReductionBuff_RearSideCriticalDamageUp.tooltip1]",
+        "WP_ST_S_ManaRegenBuff_Hero_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index2_OptionName": "강타 적중 증가",
+        "WP_ST_S_ManaRegenBuff_Hero_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index2_OptionParameter": "$[ST_Passive_01_ManaRegen_Double.tooltip1]",
+        "WP_ST_S_KillByResistanceSkill_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index1_OptionName": "강타 적중 증가",
+        "WP_ST_S_KillByResistanceSkill_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index1_OptionParameter": "$[WP_ST_S_BurnDamageUp_Double.tooltip1]",
+        "WP_ST_S_ManaRengeUp_Legend_Gear_ST_01_1_RankDescription_ValueIndex0": "내면의 평정 특화 1번 [천둥의 가호] 스킬이 적 대상에게 드리워지는 [암운] 스킬로 변경됩니다.\r\n영역 내의 임의의 적에게 $[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초 동안 1회당 기본 피해의 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_trait1_DD.tooltip1]%^</c> 만큼 피해를 주고, ^<c=@SkillTooltipChange>쇠약: 뇌운^</c>을 적용합니다.\r\n$[WP_ST_S_ManaRengeUp_Duration_trait3.tooltip1]초 동안 마나 재생이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CostRegenUp.tooltip1]%^</c> 증가하고, 내가 ^<c=@SkillTooltipAbnormal>젖음^</c> 상태면 증가량이 2배로 적용되고, 젖음 상태가 아니면 스킬이 해제된 후 $[WP_ST_S_ManaRengeUp_CosModifier_Buff_Time.tooltip1]초 동안 마나 소모 효율이 ^<c=@SkillTooltipChange>$[WP_ST_S_ManaRengeUp_CosModifier_Buff.tooltip1]%^</c> 증가합니다."
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AddProjectile_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_AddProjectile_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MaxManaUp_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_MaxManaUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_KillByResistanceSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_KillByResistanceSkill_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_KillByResistanceSkill_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_HitCountRewardMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitCountRewardMana_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_HitCountRewardMana_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SilenceToleranceBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_SilenceToleranceBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_RangeBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_RangeBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_RangeBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_HitDamageReductionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_HitDamageReductionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_ST_S_HitDamageReductionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_HitDamageReductionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_HDR_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_ST_S_HitDamageReductionBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_SlowDuration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_SlowDuration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_SlowDuration": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_SlowDuration": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ShieldBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Stackbuff_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze_NPC": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_ManaRegenBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_ST_S_MaxManaUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_SilenceToleranceBuff_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_abn_WP_ST_S_SlowDuration_IceWet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_abn_WP_ST_S_SlowDuration_IceWet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_BringSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_BringSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_BringSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_NAME_abn_WP_ST_S_CounterMove_Ice_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_DESC_abn_WP_ST_S_CounterMove_Ice_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill_Lightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill_Fire": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_CM_ST_CounterMove_Fire": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_CM_ST_CounterMove_Lightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_Fire": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_Lightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_Firecombo": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_Firecombo": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_FireCombo": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_AoeTeleport_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_BringSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_FireCombo_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceFreeze_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_IceSpear_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_MainAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_ManaRengeUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_PowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaAttack_trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_AoeTeleport_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_BringSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_FireCombo_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceFreeze_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_IceSpear_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_MainAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_ManaRengeUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_PowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaAttack_trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_AoeTeleport_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_BringSkill_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_FireCombo_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_GlobalCoolDownBuff_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceFreeze_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_IceSpear_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_MainAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_PowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaAttack_trait_5": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaDebuffAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_WideAreaPowerAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_AoeTeleport_FieldArea": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_AoeTeleport_FieldArea_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_trait3_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_WideAreaPowerAttack_healdebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_BringSkill_Shield_Manashield": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_party": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait2_Party": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_WideAreaAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_WideAreaDebuffAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_IceSpear_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_GlobalCoolDownBuff_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_GlobalCoolDownBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_GlobalCoolDownBuff_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_GlobalCoolDownBuff_trait3_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_WP_ST_S_GlobalCoolDownBuff_trait3_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_WP_ST_S_WideAreaPowerAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_ManaRengeUp_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_trait3_2_Party": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_BringSkill_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaPowerAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_abn_WP_ST_S_PowerAttack_trait1_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_PowerAttack_trait1_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_abn_WP_ST_S_PowerAttack_trait1_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze_Self": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceFreeze_Dispel": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceFreeze_Dispel": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HIGH_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HIGH_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HIGH_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HIGH_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HIGH_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HIGH_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HIGH_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HIGH_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_RARE_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_RARE_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_RARE_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_RARE_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_RARE_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_RARE_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_RARE_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_RARE_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HERO_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HERO_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HERO_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HERO_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HERO_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HERO_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_HERO_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_HERO_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_STAT_HIGH_BURNDAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_STAT_HIGH_BURNDAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_STAT_RARE_DOTDAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_STAT_RARE_DOTDAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceSpear_Onetarget_Mastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_IceSpear_Onetarget_Mastery": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_ST_STAT_HIGH_BURNCHANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_WM_ST_STAT_HIGH_BURNCHANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1and2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_1and3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_2and3": {
+          "MetaInfo": ""
+        },
+        "TEXT_DESC_S_SkillSet_WP_ST_S_ManaRengeUp_Gear_01_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Gear_ST_02_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Stack_Gear_ST_02_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_debuff_Gear_ST_02_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_debuff_Stack_Gear_ST_02_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport_Hide_Gear_ST_02_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_WP_ST_S_AoeTeleport_Hide_Gear_ST_02_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_WP_ST_S_AoeTeleport_HideCool_Gear_ST_02_3": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_Firecombo_Trait5_Debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_Firecombo_Trait5_Debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_ST_FireCombo_trait_5_UIName": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_ST_FireCombo_trait_5_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_ST_FireCombo_trait_5_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_WideAreaAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_WideAreaAttack_Charge_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_MainAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_FireCombo_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_PowerAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index2_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_Meteor_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "abn_Gear_ST_SlowDuration_DynamicStat_Lightning_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Gear_ST_SlowDuration_DynamicStat_Ice_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Fire_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Fire_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Ice_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Ice_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Lightning_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalCooldown_Stack_Lightning_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_FieldBoss_ST_01_debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_FieldBoss_ST_01_debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_Field_ST_02_BringOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_Field_ST_02_BringOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_Field_ST_02_Temptation_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_Field_ST_02_Temptation_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_SkillPcLooksByAbnormalState_Index1_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Item": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_Damage_CM_ST_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_CM_ST_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_AoeTeleport_FieldArea_Gear_ST_02_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_Gear_ST_01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_Stackbuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index0_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRengeUp_Hero_SkillPcLooksByAbnormalState_Index1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_DustDebuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_DustDebuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_Dust_Pertrifaction_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_MagneticDebuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_MagneticDebuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_Dust_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_Dust_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_MagneticField_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_MagneticField_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_FireStorm_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkillCooldown_Nix_ArchBoss_ST_01_FireStorm_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_FireStorm_AoeProjecitle_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Nix_ArchBoss_ST_01_FireStorm_AoeProjecitle_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalSkill_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_ElementalSkill_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkill_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ElementalSkill_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_HitDamageReductionBuff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_HitDamageReductionBuff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRegenBuff_Hero_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index2_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_ManaRegenBuff_Hero_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index2_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_KillByResistanceSkill_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index1_OptionName": {
+          "MetaInfo": ""
+        },
+        "WP_ST_S_KillByResistanceSkill_SkillLevelUpOptionList_ValueIndex1_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_AddProjectile": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_ManaRegenBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRegenBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_ManaRegenBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_Ice": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Name_abn_WP_ST_S_Ice": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_IceFreeze_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceFreeze": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceFreeze": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceFreeze": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_IceSpear_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_IceSpear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_IceSpear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_IceSpear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_WideAreaPowerAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaPowerAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaPowerAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_HERO_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaPowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_PowerAttack_Wet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_PowerAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_PowerAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_PowerAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_GlobalCoolDownBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_GlobalCoolDownBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_LEGEND_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_HERO_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_GlobalCoolDownBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaDebuffAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaDebuffAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaDebuffAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_ManaRengeUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRengeUp_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp_Cost": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_abn_WP_ST_ManaRengeUp_Add": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_LEGEND_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_HERO_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_RARE_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_RARE_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_ManaRengeUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_AoeTeleport_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_AoeTeleport_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_LEGEND_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_HERO_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_RARE_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_AoeTeleport": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_WideAreaAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_02_ADVANCE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_WideAreaAttack_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_WideAreaAttack_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_WideAreaAttack_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_LEGEND_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_HERO_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_WideAreaAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_WP_ST_S_MainAttack_debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_DESC_WP_ST_S_MainAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MainAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_03_LEGEND_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVELUP_01_ADVANCE_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_LEGEND_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_HERO_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_RARE_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_ADVANCE_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_RARE_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_ST_S_MainAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Stackbuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_Countermove_Shockdebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_Countermove_Shockdebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_Desc_abn_CM_ST_CounterMove_SkillPowerAmplification": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_abn_CM_ST_CounterMove_SkillPowerAmplification": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_02_HERO_CM_ST_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_01_RARE_CM_ST_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_ST_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_CM_ST_CounterMove_ActionSkill_slot": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_ST_S_BasicAttack": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

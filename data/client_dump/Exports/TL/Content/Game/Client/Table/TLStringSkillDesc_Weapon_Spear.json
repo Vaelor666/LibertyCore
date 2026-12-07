@@ -1,0 +1,1461 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Spear",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Spear",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_NAME_WP_SP_BasicAttack": "휘두르기",
+        "TEXT_SKILL_DESC_WP_SP_BasicAttack": "기본 피해의 ^<c=@SkillTooltipChange>$[SP_PrimeAttack_DD.tooltip1]%^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_NAME_WP_SP_CounterMove_ActionSkill": "창날 막기",
+        "TEXT_SKILL_DESC_WP_SP_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 공격 거리 이내의 대상의 경우 기본 피해의 ^<c=@SkillTooltipChange>$[CM_SP_CounterMove_DD.tooltip1]% + $[CM_SP_CounterMove_DD.tooltip2]^</c> 만큼 피해를 주고 $[CM_SP_ContextSkill_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>창날 막기^</c>가 ^<c=@SkillTooltipChange>섬광 방벽^</c> 스킬로 전환됩니다. 0.5초 이내에 ^<c=@SkillTooltipChange>격노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_SP_CounterMove_CriticalDamageUp_Duration.tooltip1]^</c>초 동안 치명타 피해가 ^<c=@SkillTooltipChange>$[CM_SP_CounterMove_CriticalDamageUp.tooltip1]%^</c> 증가합니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\r\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 $[CM_SP_ContextSkill_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>창날 막기^</c>가 ^<c=@SkillTooltipChange>섬광 투창^</c>으로 전환됩니다.\r\n\r\n^<c=@SkillTooltipChange>노련한 대처^</c>\r\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\r\n재사용 대기 시간 30초",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_CounterMove_ActionSkill": "$[CM_SP_CounterMove_DD.tooltip1]% + $[CM_SP_CounterMove_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_CounterMove_ActionSkill": "$[SP_DefenceAction_WindmillBuff_DD.tooltip1]% + $[SP_DefenceAction_WindmillBuff_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_CounterMove_ActionSkill": "$[SP_DefenceAction_SpearThrower_DD.tooltip1]% + $[SP_DefenceAction_SpearThrower_DD.tooltip2]",
+        "TEXT_ABNORMAL_DESC_WP_SP_CounterMove_ActionSkill": "치명타 피해 +$[CM_SP_CounterMove_CriticalDamageUp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_Windmill": "섬광 방벽",
+        "TEXT_SKILL_DESC_WP_SP_Windmill": "$[SP_DefenceAction_WindmillBuff_Duration.tooltip1]초 동안 원거리, 마법 발사체를 회피하며 공격 거리 4배 이내 대상에게 회피 시 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAction_WindmillBuff_DD.tooltip1]% + $[SP_DefenceAction_WindmillBuff_DD.tooltip2]^</c> 만큼 반격 피해를 줍니다.",
+        "TEXT_ABNORMAL_DESC_WP_SP_Windmill": "원거리, 마법 발사체 회피, 회피 시 반격",
+        "TEXT_SKILL_NAME_WP_SP_ContextSkill_SpearThrower": "섬광 투창",
+        "TEXT_SKILL_DESC_WP_SP_ContextSkill_SpearThrower": "지정한 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAction_SpearThrower_DD.tooltip1]% + $[SP_DefenceAction_SpearThrower_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_SpearThrower_Mark_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>쇠약: 낙인^</c>을 남깁니다. ^<c=@SkillTooltipAbnormal>낙인^</c>은 ^<c=@SkillTooltipChange>^<c=@SkillTooltipAbnormal>낙인 투창^</c>과 동일한 효과를 가집니다",
+        "TEXT_SKILL_NAME_WP_SP_ThrustPull": "절개날",
+        "TEXT_SKILL_NAME_WP_SP_SpinAttack": "나선 베기",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull": "창으로 찌르고 뽑아 2회 공격합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_ThrustPull_DD.tooltip1]% + $[SP_ThrustPull_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과를 줍니다. 파열 5중첩 대상에게는 피해량이 $[SP_ThrustPull_AddDD_ToolTip.tooltip1]% 증폭합니다. 파열은 $[SP_ArmorDown_Debuff_Duration.tooltip1]초 동안 지속되며 1중첩 당 대상의 모든 상태이상 내성을 $[SP_ArmorDown_Debuff.tooltip1] 만큼 감소시킵니다. 최대 5회까지 중첩되며 5중첩 시 갱신되지 않습니다. 모든 스킬의 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과는 절개날과 동일합니다. 사용 후 ^<c=@SkillTooltipChange>나선 베기^</c>를 추가로 사용할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>나선 베기^</c>\r\n회전하며 대상과 공격 거리 내 대상에게 2회 공격합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_SpinAttack_DD.tooltip1]% + $[SP_SpinAttack_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과를 줍니다. 파열 5중첩 대상에게는 피해량이 $[SP_SpinAttack_AddDD_ToolTip.tooltip1]% 증폭합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_ThrustPull_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ThrustPull": "$[SP_ThrustPull_DD.tooltip1]% + $[SP_ThrustPull_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_ThrustPull": "$[SP_ThrustPull_DD_Debuff.tooltip1]% + $[SP_ThrustPull_DD_Debuff.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_ThrustPull": "$[SP_SpinAttack_DD.tooltip1]% + $[SP_SpinAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_SP_ThrustPull": "$[SP_SpinAttack_DD_Debuff.tooltip1]% + $[SP_SpinAttack_DD_Debuff.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ThrustPull_trait": "$[SP_ThrustPull_Triat1_DD.tooltip1]% + $[SP_ThrustPull_Triat1_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_ThrustPull_trait": "$[SP_ThrustPull_Trait1_DD_Debuff.tooltip1]% + $[SP_ThrustPull_Trait1_DD_Debuff.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_ThrustPull_trait": "$[SP_SpinAttack_Trait1_DD.tooltip1]% + $[SP_SpinAttack_Trait1_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_SP_ThrustPull_trait": "$[SP_SpinAttack_Trait1_DD_Debuff.tooltip1]% + $[SP_SpinAttack_Trait1_DD_Debuff.tooltip2]",
+        "TEXT_SKILL_NAME_WP_SP_DashAttack": "질풍 쇄도",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack": "지정한 대상에게 돌진하며 기본 피해의 $[SP_DashAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과를 줍니다. 대상이 ^<c=@SkillTooltipAbnormal>기절, 속박, 수면, 충돌, 공포^</c>, 내가 건 ^<c=@SkillTooltipAbnormal>쇠약^</c> 상태일 경우 $[SP_DashAttack_ContextSkill_Duration.tooltip1]초 내 최대 2회 추가 사용할 수 있습니다. 돌진할 때마다 ^<c=@SkillTooltipChange>$[SP_DashAttack_AttackSpeedUp_Duration.tooltip1]초^</c> 동안 공격 속도가 ^<c=@SkillTooltipChange>$[SP_DashAttack_AttackSpeedUp.tooltip1]%^</c> 증가하고 최대 3회까지 중첩됩니다. 한 번 사용한 대상에게는 $[SP_DashAttack_NotUse_Duration.tooltip1]초 동안 재사용할 수 없습니다.\r\n\r\n^<c=@SkillTooltipChange>질풍 쇄도^</c>를 파티원에게 사용하면 파티원에게 이동 후 창을 휘둘러 공격 거리 내 적에게 기본 피해의 $[SP_DashAttack_DD.tooltip1]% 만큼 피해를 주고 $[SP_DashAttack_Stun_Rate.tooltip1]% 확률로 $[SP_DashAttack_Stun_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 파티원에게 사용할 경우 공격 속도 증가 효과와 추가 사용 효과가 적용되지 않습니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DashAttack": "$[SP_DashAttack_AttackSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_DashAttack": "$[SP_DashAttack_Stun_Duration.tooltip1]초",
+        "TEXT_ABNORMAL_DESC_WP_SP_DashAttack": "공격 속도 +$[SP_DashAttack_AttackSpeedUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_DashAttack_Debuff": "질풍 쇄도 사용 불가",
+        "TEXT_ABNORMAL_DESC_WP_SP_Stun": "기절",
+        "TEXT_SKILL_NAME_WP_SP_SpearThrower": "낙인 투창",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower": "대상에게 창을 던져 기본 피해의 ^<c=@SkillTooltipChange>$[SP_SpearThrower_DD.tooltip1]% + $[SP_SpearThrower_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_SpearThrower_Mark_Rate.tooltip1]% 확률로 $[SP_SpearThrower_Mark_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>쇠약: 낙인^</c>을 남깁니다. 대상과의 거리 차이 1m 당 $[SP_SpearThrower_DD_ToolTip.tooltip1]% 만큼 피해가 증가합니다. ^<c=@SkillTooltipAbnormal>낙인^</c> 대상을 공격할 때 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[SP_SpearThrower_SkillAmplificationUp.tooltip1]^</c> 증가됩니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_SpearThrower_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower": "$[SP_SpearThrower_DD.tooltip1]% + $[SP_SpearThrower_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower": "$[SP_SpearThrower_SkillAmplificationUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_trait": "$[SP_SpearThrower_Trait1_DD.tooltip1]% + $[SP_SpearThrower_Trait1_DD.tooltip2]",
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower": "낙인 대상을 공격할 때 스킬 피해 증폭 +$[SP_SpearThrower_SkillAmplificationUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_Slow": "이동 속도 -$[SP_SpearThrower_Slow.tooltip1]%",
+        "TEXT_ABNORMAL_NAME_WP_SP_SpearThrower_SP": "불씨",
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_SP": "불꽃 투창을 사용할 수 있는 자원",
+        "TEXT_SKILL_NAME_WP_SP_StunAttack": "나락 가르기",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack": "지정한 방향으로 창을 내리쳐 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 $[SP_StunAttack_Stun_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과로 1m 밀어내며 ^<c=@SkillTooltipChange>$[SP_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 밀어낸 적은 이동방향으로 방향이 전환됩니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SP_StunAttack_Shock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_StunAttack": "$[SP_StunAttack_Stun_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_StunAttack": "$[SP_StunAttack_Shock_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_StunAttack_trait": "$[SP_StunAttack_Down_Duration.tooltip1]초",
+        "TEXT_ABNORMAL_DESC_WP_SP_StunAttack": "5초 이내 사용하는 다음 스킬 치명타 +$[SP_StunAttack_CriticalUp.tooltip1], 치명타 피해 +$[SP_StunAttack_CriticalDamageUp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_RapidThrust": "연쇄참",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust": "지정한 대상과 폭 1.5m, 공격 거리 내 적에게 3연속 찌르기 공격으로 기본 피해의 ^<c=@SkillTooltipChange>$[SP_RapidThrust_DD.tooltip1]% + $[SP_RapidThrust_DD.tooltip2]^</c> 만큼 3회 피해를 줍니다. 지정한 대상이 파열 5중첩 상태면 $[SP_RapidThrust_ContextSkill_Duration.tooltip1]초 내에 최대 2회까지 추가로 사용할 수 있습니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_RapidThrust_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust": "$[SP_RapidThrust_DD.tooltip1]% + $[SP_RapidThrust_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust_trait": "$[SP_RapidThrust_SP_Debuff_DD.tooltip1]% + $[SP_RapidThrust_SP_Debuff_DD.tooltip2]",
+        "TEXT_SKILL_NAME_WP_SP_AbnormalTolerance": "투혼 폭주",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance": "$[SP_AbnormalTolerance_ToleranceUp_Duration.tooltip1]초 동안 모든 상태이상 내성을 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_ToleranceUp.tooltip1]^</c> 증가시킵니다. 3초 후 반경 $[SP_AbnormalTolerance_Range.tooltip1]m 내 대상의 수에 따라 $[SP_AbnormalTolerance_DoubleUp_Duration.tooltip1]초 동안 1명 당 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_DoubleUp_1.tooltip1]^</c> 증가합니다.(최대 5명)\r\n상태이상 내성 증가 효과는 공격을 받을 때마다 최대 15회까지 남은 시간이 $[SP_AbnormalTolerance_AdjustStatDurationAdd.tooltip1]초씩 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance": "$[SP_AbnormalTolerance_ToleranceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AbnormalTolerance": "$[SP_AbnormalTolerance_DoubleUp_1.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance_trait": "$[SP_AbnormalTolerance_DoubleUp_Party.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance_trait4": "$[SP_AbnormalTolerance_AccuracyUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AbnormalTolerance_trait4": "$[SP_AbnormalTolerance_CCAccuracyUp_1.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance": "모든 상태이상 내성 +$[SP_AbnormalTolerance_ToleranceUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Double": "근거리, 원거리, 마법 강타 적중 +$[SP_AbnormalTolerance_DoubleUp_1.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Shield": "생명력 $[SP_AbnormalTolerance_Shield.tooltip1] 보호막",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Party": "근거리, 원거리, 마법 강타 적중 +$[SP_AbnormalTolerance_DoubleUp_Party.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Accuracy": "근거리, 원거리, 마법 명중 +$[SP_AbnormalTolerance_CCAccuracyUp_1.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_CCAccuracy": "모든 상태이상 적중 +$[SP_AbnormalTolerance_CCAccuracyUp_1.tooltip1]",
+        "TEXT_SKILL_NAME_WP_SP_CrossAttack": "십자 베기",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack": "지정한 대상에게 돌진하며 3회 공격합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD.tooltip1]% + $[SP_CrossAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. $[SP_CrossAttack_ContextSkill_Duration.tooltip1]초 내 1회 추가 사용할 수 있습니다. 추가 사용 시 마지막 피해는 대상에게 내가 건 ^<c=@SkillTooltipAbnormal>파열, 발화^</c>를 폭파시켜 ^<c=@SkillTooltipAbnormal>파열, 발화^</c> 1중첩 당 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD_Debuff1_bp.tooltip1]%^</c> 증폭된 피해를 주고 제거시킵니다. 추가 사용 시 적의 후방을 향해 사용할 경우 치명타가 $[SP_CrossAttack_CriticalUp.tooltip1] 증가합니다. 피해 대상이 ^<c=@SkillTooltipChange>쇠약: 낙인^</c> 보유 시, 재사용 대기 시간이 $[SP_CrossAttack_Mark_Cooldown.tooltip1]초 감소합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_CrossAttack": "$[SP_CrossAttack_DD.tooltip1]% + $[SP_CrossAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_CrossAttack": "$[SP_CrossAttack_DD_Debuff1_bp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_PushAttack": "돌풍 가르기",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack": "제자리에서 창을 휘둘러 공격 거리 내 적에게 기본 피해의 $[SP_PushAttack_DD.tooltip1]% 만큼 피해와 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과를 주고 $[SP_PushAttack_Knockback_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과를 줍니다. 밀어낸 적은 이동방향으로 방향이 전환되고 $[SP_PushAttack_Stun_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 밀어낸 적이 벽에 충돌하면 ^<c=@SkillTooltipChange>$[SP_PushAttack_WallStun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.\r\n\r\n^<c=@SkillTooltipChange>돌풍 가르기^</c>가 ^<c=@SkillTooltipAbnormal>기절, 속박, 수면, 공포^</c> 내가 건 ^<c=@SkillTooltipAbnormal>낙인^</c> 대상에게 적중 시 $[SP_PushAttack_Knockdown_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_PushAttack_Knockdown_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c> 효과를 줍니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_PushAttack": "$[SP_PushAttack_WallStun_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_PushAttack": "$[SP_PushAttack_Knockdown_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_PushAttack_trait": "$[SP_PushAttack_AccuracyDown.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_PushAttack_trait": "$[SP_PushAttack_Bind_Duration.tooltip1]초",
+        "TEXT_ABNORMAL_NAME_WP_SP_KnockBack": "밀려남",
+        "TEXT_ABNORMAL_NAME_WP_SP_KnockDown": "넘어짐",
+        "TEXT_ABNORMAL_NAME_WP_SP_BringOn": "당겨옴",
+        "TEXT_ABNORMAL_DESC_WP_SP_PushAttack_SP": "근거리, 원거리, 마법 명중 -$[SP_PushAttack_AccuracyDown.tooltip1]\r\n제한 시간 내 시전자와의 영역을 벗어나지 못하면 끌려갑니다.",
+        "TEXT_SKILL_NAME_WP_SP_RapidAttack": "산산조각",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack": "제자리에서 창을 빠르게 휘둘러 지정한 대상과 폭 4m, 공격 거리 내 대상에게 5회에 걸쳐 기본 피해의 ^<c=@SkillTooltipChange>$[SP_RapidAttack_DD.tooltip1]% + $[SP_RapidAttack_DD.tooltip2]^</c> 만큼 피해를 주고 ^<c=@SkillTooltipAbnormal>쇠약: 파열^</c> 효과를 줍니다. 피해 대상이 ^<c=@SkillTooltipChange>쇠약: 낙인^</c> 보유 시, 재사용 대기 시간이 $[SP_RapidAttack_Mark_Cooldown.tooltip1]초 감소합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_RapidAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidAttack": "$[SP_RapidAttack_DD.tooltip1]% + $[SP_RapidAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidAttack_trait": "$[SP_RapidAttack_SP_DD.tooltip1]% + $[SP_RapidAttack_SP_DD.tooltip2]",
+        "TEXT_ABNORMAL_DESC_WP_SP_RapidAttack_CriDamage": "치명타 피해 +$[SP_RapidAttack_CriticalDamageUp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_DefenceAttack": "분쇄날",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n지정한 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DD.tooltip1]% + $[SP_DefenceAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_DefenceAttack_DefenceBlock_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DefenceBlock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>쇠약: 방어 스킬 사용 불가^</c> 효과를 줍니다. 몬스터에게는 피해만 줍니다.",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_trait1": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n지정한 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DD.tooltip1]% + $[SP_DefenceAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_DefenceAttack_DefenceBlock_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DefenceBlock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>쇠약: 방어 스킬 사용 불가^</c> 효과를 줍니다. 몬스터에게는 피해만 줍니다. ^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상은 $[SP_DefenceAttack_Stun_Rate.tooltip1]%의 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_trait1_2": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n지정한 대상에게 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DD.tooltip1]% + $[SP_DefenceAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_DefenceAttack_DefenceBlock_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DefenceBlock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>쇠약: 방어 스킬 사용 불가^</c> 효과를 줍니다. 몬스터에게는 피해만 줍니다. ^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상은 $[SP_DefenceAttack_Stun_Rate.tooltip1]%의 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DefenceAttack": "$[SP_DefenceAttack_DD.tooltip1]% + $[SP_DefenceAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_DefenceAttack": "$[SP_DefenceAttack_DD_PVE.tooltip1]% + $[SP_DefenceAttack_DD_PVE.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_DefenceAttack": "$[SP_DefenceAttack_DefenceBlock_Duration.tooltip1]초",
+        "TEXT_ABNORMAL_DESC_WP_SP_DefenceAttack": "방어 스킬 사용 불가",
+        "TEXT_SKILL_NAME_WP_SP_DropAttack": "망령 폭풍",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n^<c=@SkillTooltipChange>진노 공격^</c>\r\n\r\n일정 시간 캐스팅 후 지정한 대상을 향해 날아올라 낙하하여 반경 5m 내 7명의 적에게 기본 피해의 $[SP_DropAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SP_DropAttack_Fear_Rate.tooltip1]%^</c> 확률로 $[SP_DropAttack_Fear_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>공포^</c> 효과를 줍니다. 추가로 $[SP_DropAttack_Fear_Duration.tooltip1]초 동안 이동 속도가 $[SP_DropAttack_Slow.tooltip1]% 감소하는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 줍니다. 공중으로 올라간 뒤에는 다른 스킬로 취소할 수 없으며, 낙하 직전까지 타깃 받지 않고 모든 상태이상에 면역 상태가 됩니다. 대상의 막기 확률을 무시합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DropAttack": "$[SP_DropAttack_Fear_Rate.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_DropAttack_Slow": "이동 속도 -$[SP_DropAttack_Slow.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_DropAttack_Triat": "스킬 피해 증폭 +$[SP_DropAttack_SkillAmplification.tooltip1]",
+        "TEXT_ABNORMAL_NAME_WP_SP_Fear": "공포",
+        "TEXT_SKILL_NAME_WP_SP_BloodAura": "포식자",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura": "$[SP_BloodAura_Aura_Duration.tooltip1]초 동안 내 주변 공격 거리 반경에 1초마다 기본 피해의 ^<c=@SkillTooltipChange>$[SP_BloodAura_DD.tooltip1]% + $[SP_BloodAura_DD.tooltip2]^</c>의 피해를 주는 영역을 생성합니다. 입힌 피해의 ^<c=@SkillTooltipChange>$[SP_BloodAura_DD_Heal.tooltip1]%^</c> 만큼 체력을 회복합니다.\r\n적중 시마다 플레이어 스킬에 의해 적용된 지속 회복 효과를 최근에 적용된 효과부터 1중첩씩 해제시킵니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_BloodAura": "$[SP_BloodAura_DD.tooltip1]% + $[SP_BloodAura_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_BloodAura": "$[SP_BloodAura_DD_Heal.tooltip1]%",
+        "TEXT_ABNORMAL_NAME_WP_SP_ArmorDown_Debuff": "파열",
+        "TEXT_ABNORMAL_DESC_WP_SP_ArmorDown_Debuff": "모든 상태이상 내성 -$[SP_ArmorDown_Debuff.tooltip1]",
+        "TEXT_ABNORMAL_NAME_WP_SP_Embers_Debuff": "발화",
+        "TEXT_ABNORMAL_DESC_WP_SP_Embers_Debuff": "지속 피해",
+        "TEXT_SKILL_NAME_WP_SP_Passive_AttackedBuff": "가학의 분노",
+        "TEXT_SKILL_DESC_WP_SP_Passive_AttackedBuff": "피해를 입으면 $[SP_AttackedBuff_DoubleUp_Rate.tooltip1]% 확률로 $[SP_AttackedBuff_DoubleUp_Duration.tooltip1]초 동안 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SP_AttackedBuff_DoubleUp.tooltip1]^</c> 증가하고, 후방 강타 적중이 ^<c=@SkillTooltipChange>$[SP_AttackedBuff_DoubleUp_Rear.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AttackedBuff": "$[SP_AttackedBuff_DoubleUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AttackedBuff": "$[SP_AttackedBuff_DoubleUp_Rear.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AttackedBuff": "근거리, 원거리, 마법 강타 적중 +$[SP_AttackedBuff_DoubleUp.tooltip1]\r\n후방 강타 적중 +$[SP_AttackedBuff_DoubleUp_Rear.tooltip1]",
+        "TEXT_SKILL_NAME_WP_SP_Passive_ComboBuff": "노련한 난타",
+        "TEXT_SKILL_DESC_WP_SP_Passive_ComboBuff": "사용 스킬로 3회 피해를 입히면 $[SP_ComboBuff_CriticalUp_USEDuration.tooltip1]초 내 다음 사용하는 스킬의 치명타가 ^<c=@SkillTooltipChange>$[SP_ComboBuff_CriticalUp.tooltip1]^</c> 증가합니다. 스킬 1회 당 1회만 중첩됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령, 재앙의 광선^</c>",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ComboBuff": "$[SP_ComboBuff_CriticalUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_ComboBuff_Stack": "노련한 난타 효과 충전",
+        "TEXT_ABNORMAL_DESC_WP_SP_ComboBuff": "다음 사용하는 스킬의 치명타 +$[SP_ComboBuff_CriticalUp.tooltip1]",
+        "TEXT_SKILL_NAME_WP_SP_Passive_KillBonus": "전장의 질주",
+        "TEXT_SKILL_DESC_WP_SP_Passive_KillBonus": "내가 ^<c=@SkillTooltipChange>쇠약^</c>을 건 대상이 10초 내 사망할 경우 $[SP_KillBonus_PVP_Rate.tooltip1]% 확률로 $[SP_KillBonus_AttackSpeedUp_Duration.tooltip1]초 동안 공격 속도가 ^<c=@SkillTooltipChange>$[SP_KillBonus_AttackSpeedUp.tooltip1]%^</c> 증가합니다. 몬스터에게는 $[SP_KillBonus_PVE_Rate.tooltip1]% 확률이 적용됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_KillBonus": "$[SP_KillBonus_AttackSpeedUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_KillBonus": "공격 속도 +$[SP_KillBonus_AttackSpeedUp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_Passive_LowHPAttack": "필살 결정타",
+        "TEXT_SKILL_DESC_WP_SP_Passive_LowHPAttack": "대상의 측방, 후방에 사용 스킬이 강타로 적중 시 $[SP_LowHPAttack_SideRear_Rate.tooltip1]% 확률로 기본 피해의 ^<c=@SkillTooltipChange>$[SP_LowHPAttack_DD.tooltip1]% + $[SP_LowHPAttack_DD.tooltip2]^</c> 만큼 추가 피해를 줍니다. 생명력이 30% 이하인 대상은 확률과 방향에 관계없이 강타 적중 시 발동됩니다. 스킬 1회 당 최대 3회까지 발동할 수 있습니다.\r\n\r\n^<c=@UI_TXT_Red_Disable> 해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령, 재앙의 광선^</c>",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_LowHPAttack": "$[SP_LowHPAttack_DD.tooltip1]% + $[SP_LowHPAttack_DD.tooltip2]",
+        "TEXT_SKILL_NAME_WP_SP_Passive_TwoHandWeaponBonus": "극한의 악력",
+        "TEXT_SKILL_DESC_WP_SP_Passive_TwoHandWeaponBonus": "창, 양손검, 지팡이, 장궁 사용 스킬로 적에게 피해를 줄 때 $[SP_TwoHandWeaponBonus_Rate.tooltip1]% 확률로 $[SP_TwoHandWeaponBonus_Duration.tooltip1]초 동안 스킬 피해 증폭이 ^<c=@SkillTooltipChange>$[SP_TwoHandWeaponBonus_SkillAmplificationUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_TwoHandWeaponBonus": "$[SP_TwoHandWeaponBonus_SkillAmplificationUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_TwoHandWeaponBonus": "스킬 피해 증폭 +$[SP_TwoHandWeaponBonus_SkillAmplificationUp.tooltip1]",
+        "TEXT_SKILL_NAME_WP_SP_Passive_WeakenkBonus": "탄력 증폭술",
+        "TEXT_SKILL_DESC_WP_SP_Passive_WeakenkBonus": "^<c=@SkillTooltipChange>쇠약^</c>을 적중시킬 때마다 $[SP_WeakenkBonus_AttackSpeedUp_Duration.tooltip1]초 동안 공격 속도가 ^<c=@SkillTooltipChange>$[SP_WeakenkBonus_AttackSpeedUp.tooltip1]%^</c> 증가합니다. 최대 5회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_WeakenkBonus": "$[SP_WeakenkBonus_AttackSpeedUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_WeakenkBonus": "공격 속도 +$[SP_WeakenkBonus_AttackSpeedUp.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_Passive_MoveBuff": "만반의 태세",
+        "TEXT_SKILL_DESC_WP_SP_Passive_MoveBuff": "내 위치를 이동하는 스킬 사용 시 $[SP_WeakenkBonus_AttackSpeedUp_Duration.tooltip1]초 동안 ^<c=@SkillTooltipAbnormal>충돌, 속박^</c> 상태이상 내성이 ^<c=@SkillTooltipChange>$[SP_MoveBuff_ToleranceUp_Collide.tooltip1]^</c> 증가하고, 원거리 회피가 ^<c=@SkillTooltipChange>$[SP_MoveBuff_RangeEvasion.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_MoveBuff": "$[SP_MoveBuff_ToleranceUp_Collide.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_MoveBuff": "$[SP_MoveBuff_RangeEvasion.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_MoveBuff": "충돌, 속박 상태이상 내성 +$[SP_MoveBuff_ToleranceUp_Collide.tooltip1]\r\n원거리 회피 +$[SP_MoveBuff_RangeEvasion.tooltip1]",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Name": "화염날",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Name": "재사용 시간 감소",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Name": "피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Name": "파열",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Simple_Desc": "화염날로 변경",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Simple_Desc": "파열 5중첩 대상에게 적중 시 스킬 재사용 시간 감소",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Simple_Desc": "파열 5중첩 대상 피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Simple_Desc": "절개날 치명타 시 파열 추가 1중첩",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Desc": "창으로 찌르고 뽑아 2회 공격합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_ThrustPull_Triat1_DD.tooltip1]% + $[SP_ThrustPull_Triat1_DD.tooltip2]^</c> 만큼 피해를 주고 치명타 시 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과를 줍니다. 파열 5중첩 대상에게는 피해량이 $[SP_ThrustPull_AddDD_ToolTip.tooltip1]% 증폭합니다. 발화는 $[SP_Embers_Debuff_Duration.tooltip1]초 동안 지속되며 1중첩 당 기본 피해의 $[SP_Embers_Debuff.tooltip1]% + $[SP_Embers_Debuff.tooltip2] 만큼 초당 피해를 주고 최대 10회까지 중첩됩니다. 발화 피해는 대인 대상의 보호막 생명력을 무시합니다. 10중첩 시 폭발하여 반경 3m 내 대상에게 기본 피해의 $[SP_Embers_Debuff_Explosion_DD.tooltip1]% + $[SP_Embers_Debuff_Explosion_DD.tooltip2] 만큼 피해를 줍니다. 모든 스킬의 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과는 화염날과 동일합니다. 사용 후 ^<c=@SkillTooltipChange>나선 베기^</c>를 추가로 사용할 수 있습니다.\r\n\r\n^<c=@SkillTooltipChange>나선 베기^</c>\r\n회전하며 대상과 공격 거리 내 대상에게 2회 공격합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_SpinAttack_Trait1_DD.tooltip1]% + $[SP_SpinAttack_Trait1_DD.tooltip2]^</c> 만큼 피해를 주고 치명타 시 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과를 줍니다. 파열 5중첩 대상에게는 피해량이 $[SP_SpinAttack_AddDD_ToolTip.tooltip1]% 증폭합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_ThrustPull_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Desc": "^<c=@SkillTooltipChange>절개날, 화염날^</c>을 파열 5중첩 대상에게 적중 시마다 스킬 재사용 시간이 $[SP_ThrustPull_CoolDown_Reduction.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Desc": "파열 5중첩 대상에게 피해량이 $[SP_ThrustPull_DD_Debuff_Trait_DynamicStat.tooltip1]% 추가 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Desc": "^<c=@SkillTooltipChange>절개날^</c> 치명타 시 파열을 추가로 1중첩 시킵니다.",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Name": "조건 해제",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Name": "효과 시간 증가",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Name": "상태이상 해제",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Name": "추가 사용",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Simple_Desc": "보스에게 사용 시 효과 최대로 증가",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Simple_Desc": "공격 속도 효과 지속 시간 $[SP_DashAttack_Buff_Trait_DynamicStat.tooltip1]초 증가",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Simple_Desc": "파티원에게 적용된 특정 상태이상 해제",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Simple_Desc": "조건과 관계없이 1회 추가 사용",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Desc": "첫 번째 ^<c=@SkillTooltipChange>질풍 쇄도^</c>를 보스에게 사용 시 공격 속도 중첩이 최대로 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Desc": "공격 속도 효과 지속 시간이 $[SP_DashAttack_Buff_Trait_DynamicStat.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Desc": "파티원에게 사용 시 파티원에게 적용된 ^<c=@SkillTooltipAbnormal>기절, 수면, 속박^</c> 상태이상을 해제합니다.",
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Desc": "첫 번째 ^<c=@SkillTooltipChange>질풍 쇄도^</c> 사용 시 대상의 조건과 관계없이 추가 사용할 수 있습니다.",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Name": "재사용 시간 감소",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Name": "효과 증폭",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Name": "효과 증폭",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Simple_Desc": "스킬 재사용 시간 $[SP_BloodAura_Cooldown_Trait_DynamicStat.tooltip1]초 감소",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Simple_Desc": "흡혈량 $[SP_BloodAura_DamageHeal_Trait_DynamicStat.tooltip1]% 증폭",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Simple_Desc": "효과 증폭",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Desc": "스킬 재사용 시간이 $[SP_BloodAura_Cooldown_Trait_DynamicStat.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Desc": "흡혈량이 $[SP_BloodAura_DamageHeal_Trait_DynamicStat.tooltip1]% 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Desc": "피흡량 증폭",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Name": "불꽃 투창",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Name": "이동 속도 감소",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Name": "종족 피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Simple_Desc": "불꽃 투창으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Simple_Desc": "이동 속도 $[SP_SpearThrower_Slow.tooltip1]% 감소",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Simple_Desc": "낙인 적중 시 종족 피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Desc": "지정한 대상에게 창을 던져 기본 피해의 ^<c=@SkillTooltipChange>$[SP_SpearThrower_Trait1_DD.tooltip1]% + $[SP_SpearThrower_Trait1_DD.tooltip2]^</c> 만큼 피해를 주고 반경 4m 내 무작위 대상 2명에게 최대 3회까지 연쇄로 전이 됩니다. 치명타 시 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과를 줍니다.\r\n^<c=@SkillTooltipChange>불꽃 투창^</c>은 ^<c=@SkillTooltipAbnormal>불씨^</c> 효과를 얻었을 때만 사용할 수 있습니다. ^<c=@SkillTooltipAbnormal>불씨^</c>는 ^<c=@SkillTooltipChange>불꽃 투창^</c> 등록 후 창으로 적을 처치하거나 ^<c=@SkillTooltipChange>연쇄 폭열참^</c> 스킬로 적에게 피해를 주었을 때 얻을 수 있습니다. 불씨 효과는 최대 5회까지 중첩됩니다. 사용 시 불씨 1중첩을 소모합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_SpearThrower_Trait1_NPC_DD.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Desc": "$[SP_SpearThrower_Rate.tooltip1]% 확률로 $[SP_SpearThrower_Mark_Duration.tooltip1]초 동안 이동 속도를 $[SP_SpearThrower_Slow.tooltip1]% 감소시키는 ^<c=@SkillTooltipAbnormal>쇠약^</c> 효과가 추가됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Desc": "낙인 투창으로 ^<c=@SkillTooltipChange>쇠약: 낙인^</c> 적중 시, $[SP_SpearThrower_Mark_Duration.tooltip1]초 동안 모든 종족 피해 증폭이 $[SP_SpearThrower_Trait3_Species_DamageUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Name": "승천 가르기",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Name": "효과 시간 증가",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Name": "치명타, 치명타 피해 추가",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Simple_Desc": "승천 가르기로 변경",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Simple_Desc": "기절, 넘어짐 지속 시간 $[SP_StunAttack_CC_Duration_Trait_DynamicStat.tooltip1]초 증가",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Simple_Desc": "다음 스킬 치명타, 치명타 피해 증가",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Desc": "점프 상태에서 사용하면 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SP_StunAttack_Down_Duration.tooltip1]초^</c> 동안 $[SP_StunAttack_Down_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 효과를 줍니다. 제자리에서 사용하면 ^<c=@SkillTooltipChange>나락 가르기^</c>와 동일한 효과를 줍니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Desc": "^<c=@SkillTooltipAbnormal>기절, 넘어짐^</c> 지속 시간이 $[SP_StunAttack_CC_Duration_Trait_DynamicStat.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Desc": "5초 이내 사용하는 다음 스킬의 치명타가 $[SP_StunAttack_CriticalUp.tooltip1] 증가하고 치명타 피해가 $[SP_StunAttack_CriticalDamageUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Name": "맹격참",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Name": "연쇄 폭열참",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Name": "조건 추가",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Name": "피해 증가",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Simple_Desc": "맹격참으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Simple_Desc": "연쇄 폭열참으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Simple_Desc": "추가 사용 조건 추가",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Simple_Desc": "파열 5중첩 대상 피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Desc": "지정한 대상과 폭 1.5m, 공격 거리 내 적에게 5연속 찌르기 공격으로 기본 피해의 ^<c=@SkillTooltipChange>$[SP_RapidThrust_DD.tooltip1]% + $[SP_RapidThrust_DD.tooltip2]^</c> 만큼 5회 피해를 줍니다. 지정한 대상이 파열 5중첩 상태면 $[SP_RapidThrust_ContextSkill_Duration.tooltip1]초 내에 최대 2회까지 추가로 사용할 수 있습니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_RapidThrust_DD_NPC.tooltip1]%^</c> 증폭됩니다. ",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Desc": "지정한 대상에게 창을 휘둘러 폭 2m, 공격 거리 $[SP_RapidAttack_SP_Range.tooltip1]배 영역 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[SP_RapidThrust_SP_DD.tooltip1]% + $[SP_RapidThrust_SP_DD.tooltip2]^</c> 만큼 피해를 주고 치명타 시 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과를 줍니다. 연속으로 최대 5회까지 사용할 수 있으며 적에게 피해를 줄 때 ^<c=@SkillTooltipAbnormal>불씨^</c> 효과를 얻을 수 있습니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_RapidThrust_SP_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Desc": "지정한 대상이 ^<c=@SkillTooltipAbnormal>기절, 수면, 속박, 충돌, 충격, 억압, 공포^</c> 상태일 때도 ^<c=@SkillTooltipChange>연쇄참, 맹격참^</c> 스킬을 추가 사용할 수 있습니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Desc": "파열 5중첩 대상에게 피해량이 $[SP_RapidThrust_Trait_Damage_DynamicStat.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Name": "투혼의 성역",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Name": "범위 증가",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Name": "보호막 추가",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Name": "집행자",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Simple_Desc": "투혼의 성역으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Simple_Desc": "스킬 영역 $[SP_AbnormalTolerance_Range_Trait_DynamicStat.tooltip1]m 증가",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Simple_Desc": "생명력 $[SP_AbnormalTolerance_Shield.tooltip1]의 보호막 생성",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Simple_Desc": "집행자로 변경",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Desc": "^<c=@SkillTooltipChange>투혼의 성역^</c> 스킬로 변경됩니다. 변경 시 기본 재사용 시간이 $[SP_AbnormalTolerance_CoolDown.tooltip1]초로 적용됩니다.\r\n$[SP_AbnormalTolerance_DoubleUp_Party_Duration.tooltip1]초 동안 반경 $[SP_AbnormalTolerance_Party_Range.tooltip1]m 내 파티원의 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_DoubleUp_Party.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Desc": "스킬의 영역이 $[SP_AbnormalTolerance_Range_Trait_DynamicStat.tooltip1]m 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Desc": "사용 시 $[SP_AbnormalTolerance_Shield_Duration.tooltip1]초 동안 지속되는 생명력 $[SP_AbnormalTolerance_Shield.tooltip1]의 보호막을 생성합니다.",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Desc": "$[SP_AbnormalTolerance_ToleranceUp_Duration.tooltip1]초 동안 근거리, 원거리, 마법 명중을 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_AccuracyUp.tooltip1]^</c> 증가시킵니다. 3초 후 반경 $[SP_AbnormalTolerance_Range.tooltip1]m 내 대상의 수에 따라 $[SP_AbnormalTolerance_DoubleUp_Duration.tooltip1]초 동안 1명 당 모든 상태이상 적중이 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_CCAccuracyUp_1.tooltip1]^</c> 증가합니다.(최대 5명)",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_SkillDesc": "$[SP_AbnormalTolerance_DoubleUp_Party_Duration.tooltip1]초 동안 반경 $[SP_AbnormalTolerance_Party_Range.tooltip1]m 내 파티원의 근거리, 원거리, 마법 강타 적중이 ^<c=@SkillTooltipChange>$[SP_AbnormalTolerance_DoubleUp_Party.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Name": "범위 증가",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Name": "거리 증가",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Name": "피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Name": "학살 베기",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Simple_Desc": "반경 3m 범위 피해",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Simple_Desc": "공격 거리 $[SP_CrossAttack_Range_Trait_DynamicStat.tooltip1]% 증가",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Simple_Desc": "1중첩 당 폭파 피해 $[SP_CrossAttack_Damagebp_Trait_DynamicStat.tooltip1]% 증가",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Simple_Desc": "학살 베기로 변경",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Desc": "폭파 시 반경 3m 내 적에게 동일한 피해를 줍니다.",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Desc": "공격 거리가 $[SP_CrossAttack_Range_Trait_DynamicStat.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Desc": "폭파 시 1중첩 당 피해가 $[SP_CrossAttack_Damagebp_Trait_DynamicStat.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Desc": "지정한 대상에게 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD.tooltip1]% + $[SP_CrossAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 6회 공격하고, 공격 시 마다 6m 범위 내 다른 대상이 있을 경우 공격을 분산합니다. 각 공격 마다 대상에게 내가 건 ^<c=@SkillTooltipAbnormal>파열, 발화^</c>를 폭파시켜 ^<c=@SkillTooltipAbnormal>파열, 발화^</c> 1중첩 당 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD_Debuff1_bp.tooltip1]%^</c> 증폭된 피해를 주고 제거시킵니다. 피해 대상이 ^<c=@SkillTooltipChange>쇠약: 낙인^</c> 보유 시, 재사용 대기 시간이 $[SP_CrossAttack_Mark_Cooldown.tooltip1]초 감소합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_CrossAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Name": "돌풍 사슬",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Name": "효과 시간 증가",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Name": "이동 사용 가능",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Simple_Desc": "돌풍 사슬로 변경",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Simple_Desc": "기절, 넘어짐, 속박 지속 시간 $[SP_PushAttack_CC_Duration_Trait_DynamicStat.tooltip1]초 증가",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Simple_Desc": "지정한 방향으로 이동 후 사용",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Desc": "지정한 적에게 $[SP_PushAttack_SP_Debuff_Duration.tooltip1]초 동안 유지되는 사슬을 연결시킵니다. 사슬은 근거리, 원거리, 마법 명중을 ^<c=@SkillTooltipChange>$[SP_PushAttack_AccuracyDown.tooltip1]^</c> 감소시킵니다. 사슬이 끝날 때 $[SP_PushAttack_BringOn_Rate.tooltip1]%의 확률로 ^<c=@SkillTooltipAbnormal>충돌: 당겨옴^</c> 효과를 주고 ^<c=@SkillTooltipChange>$[SP_PushAttack_Bind_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>속박^</c>시킵니다. 사슬은 대상이 16m 밖으로 벗어나면 해제됩니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Desc": "^<c=@SkillTooltipAbnormal>기절, 넘어짐, 속박^</c> 지속 시간이 $[SP_PushAttack_CC_Duration_Trait_DynamicStat.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Desc": "방향키를 입력하며 사용하면 지정한 방향으로 8m 이동한 후 사용합니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Name": "열화섬",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Name": "피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Name": "치명타 피해 추가",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Simple_Desc": "염화섬으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Simple_Desc": "특정 상태 이상 대상 피해 증폭",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Simple_Desc": "$[SP_RapidAttack_CriticalDamageUp_Duration.tooltip1]초 동안 치명타 피해 $[SP_RapidAttack_CriticalDamageUp.tooltip1]% 증가",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Desc": "지정한 방향으로 50도, 공격 거리 $[SP_RapidAttack_SP_Range.tooltip1]배의 부채꼴 영역 내 대상에게 10연속 찌르기 공격을 합니다. 각 공격은 기본 피해의 ^<c=@SkillTooltipChange>$[SP_RapidAttack_SP_DD.tooltip1]% + $[SP_RapidAttack_SP_DD.tooltip2]^</c> 만큼 피해를 주고 치명타 시 ^<c=@SkillTooltipAbnormal>쇠약: 발화^</c> 효과를 줍니다. 피해 대상이 ^<c=@SkillTooltipChange>쇠약: 낙인^</c> 보유 시, 재사용 대기 시간이 $[SP_RapidAttack_Mark_Cooldown.tooltip1]초 감소합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_RapidAttack_SP_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Desc": "^<c=@SkillTooltipAbnormal>기절, 수면, 속박, 충돌, 충격, 억압, 공포^</c> 대상에게 피해량이 $[SP_RapidAttack_Trait_Damage_DynamicStat.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Desc": "사용 시 $[SP_RapidAttack_CriticalDamageUp_Duration.tooltip1]초 동안 치명타 피해가 $[SP_RapidAttack_CriticalDamageUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Name": "진노 공격",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Name": "분쇄 돌진",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Simple_Desc": "진노 공격 스킬로 변경",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Simple_Desc": "분쇄 돌진으로 변경",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Desc": "^<c=@SkillTooltipChange>진노 공격^</c> 스킬로 변경됩니다.\r\n^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상에게는 추가로 $[SP_DefenceAttack_Stun_Rate.tooltip1]%의 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다.",
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Desc": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n지정한 대상에게 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DD.tooltip1]% + $[SP_DefenceAttack_DD.tooltip2]^</c> 만큼 피해를 주고 $[SP_DefenceAttack_DefenceBlock_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_DefenceAttack_DefenceBlock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>쇠약: 방어 스킬 사용 불가^</c> 효과를 줍니다. 몬스터에게는 피해만 줍니다.",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Name": "피해 증폭 추가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Name": "효과 대상 증가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Name": "효과 확률 증가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Simple_Desc": "스킬 피해 증폭 추가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Simple_Desc": "효과 대상 증가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Simple_Desc": "효과 확률 증가",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Desc": "^<c=@SkillTooltipAbnormal>공포^</c>에 적중 된 적 수만큼 $[SP_DropAttack_SkillAmplification_Duration.tooltip1]초 동안 스킬 피해 증폭이 $[SP_DropAttack_SkillAmplification.tooltip1] 증가 합니다. 최대 5회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Desc": "망령 폭풍의 최대 대상이 5명 증가합니다.",
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Desc": "^<c=@SkillTooltipAbnormal>공포^</c> 적중 확률이 $[SP_DropAttack_Fear_Rate_Trait_DynamicStat.tooltip1]% 증가합니다.",
+        "TEXT_ABNORMAL_DESC_WP_SP_T1_03": "모든 상태이상 내성 +$[WP_Item_Boss_T1_SP_03_AbnToleranceUp.tooltip1]",
+        "TEXT_NAME_WM_SP_Normal_ATK": "만반의 공세",
+        "TEXT_NAME_WM_SP_Normal_SUB": "잔혹한 난타",
+        "TEXT_NAME_WM_SP_Normal_DEF": "탄력 방어술",
+        "TEXT_NAME_WM_SP_Normal_TAC": "광분의 질주",
+        "TEXT_NAME_WM_SP_High_ATK": "필살 승부수",
+        "TEXT_NAME_WM_SP_High_SUB": "무한의 악력",
+        "TEXT_NAME_WM_SP_High_DEF": "흡혈 결정타",
+        "TEXT_NAME_WM_SP_High_TAC": "가학의 광기",
+        "TEXT_NAME_WM_SP_Rare_ATK": "대파열",
+        "TEXT_NAME_WM_SP_Rare_SUB": "반발력",
+        "TEXT_NAME_WM_SP_Rare_DEF": "극기 보법",
+        "TEXT_NAME_WM_SP_Rare_TAC": "급소 관통",
+        "TEXT_NAME_WM_SP_Hero_ATK": "폭렬",
+        "TEXT_NAME_WM_SP_Hero_SUB": "투쟁심",
+        "TEXT_NAME_WM_SP_Hero_DEF": "패기",
+        "TEXT_NAME_WM_SP_Hero_TAC": "무자비",
+        "TEXT_ABNORMAL_WM_SP_Nomal_ATK": "근거리 명중 +$[WM_SP_Normal_ATK_MoveBuff_MeleeAccuracy.tooltip1]\r\n공격 속도 +$[WM_SP_Normal_ATK_MoveBuff_AttackSpeed.tooltip1]%",
+        "TEXT_ABNORMAL_WM_SP_Nomal_SUB": "다음 사용하는 스킬의 치명타 +$[SP_ComboBuff_CriticalUp.tooltip2]\r\n다음 사용하는 스킬의 치명타 피해 +$[WM_SP_Normal_SUB_ComboBuff_CriticalDamage.tooltip1]%",
+        "TEXT_ABNORMAL_WM_SP_Nomal_DEF": "근거리, 원거리, 마법 방어 +$[WM_SP_Normal_DEF_WeakenBonus.tooltip1]",
+        "TEXT_ABNORMAL_WM_SP_Nomal_TAC": "스킬 재사용 속도 +$[WM_SP_Normal_TAC_KillBonus.tooltip1]%",
+        "TEXT_ABNORMAL_WM_SP_High_ATK": "필살 결정타를 활성화한 경우 스킬 1회 당 발동 횟수가 최대 1회로 변경되며 피해가 $[WM_SP_High_ATK_LowHPAttack_DD.tooltip1]% 증폭\r\n근거리, 원거리, 마법 방어 -$[WM_SP_High_ATK_LowHPAttack_Armor.tooltip1]",
+        "TEXT_ABNORMAL_WM_SP_Rare_DEF": "근거리, 원거리, 마법 인내력 +$[WM_SP_Rare_DEF_Armor.tooltip1]",
+        "TEXT_ABNORMAL_WM_SP_Hero_ATK": "낙인 대상을 공격할 때 스킬 피해 증폭 +$[SP_SpearThrower_SkillAmplificationUp.tooltip1]\r\n피해가 축적되고 낙인이 종료될 때 축적된 피해의 $[WM_SP_Hero_ATK_AccumulatedBp.tooltip1]% 추가 피해",
+        "TEXT_ABNORMAL_WM_SP_Hero_DEF": "생명력 $[WM_SP_Hero_DEF_Shield.tooltip1] 보호막\r\n재발동 시간 25초",
+        "TEXT_SKILL_DESC_WM_SP_Normal_ATK": "만반의 태세를 활성화한 경우 상태이상 내성, 원거리 회피 효과가 근거리 명중, 공격 속도로 변경되고 만반의 태세 성장 단계에 비례하여 각각 최대 $[WM_SP_Normal_ATK_MoveBuff_MeleeAccuracy_tooltip.tooltip1], $[WM_SP_Normal_ATK_MoveBuff_AttackSpeed_tooltip.tooltip1]%까지 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Normal_SUB": "노련한 난타를 활성화한 경우 증가하는 치명타가 $[WM_SP_Normal_SUB_ComboBuff_Critical.tooltip1]% 감소하고 성장 단계에 비례하여 치명타 피해가 최대 $[WM_SP_Normal_SUB_ComboBuff_CriticalDamage_tooltip.tooltip1]%까지 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Normal_DEF": "탄력 증폭술을 활성화한 경우 공격 속도 증가 효과가 근거리, 원거리, 마법 방어 증가로 변경되고 탄력 증폭술 성장 단계에 비례하여 최대 $[WM_SP_Normal_DEF_WeakenBonus_tooltip.tooltip1]까지 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Normal_TAC": "전장의 질주를 활성화한 경우 성장 단계에 비례하여 추가로 스킬 재사용 속도가 최대 $[WM_SP_Normal_TAC_KillBonus_tootip.tooltip1]%까지 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_High_ATK": "근거리, 원거리, 마법 방어가 $[WM_SP_High_ATK_LowHPAttack_Armor.tooltip1] 감소하고 필살 결정타를 활성화한 경우 스킬 1회 당 발동 횟수가 최대 1회로 변경되며 피해가 $[WM_SP_High_ATK_LowHPAttack_DD.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_High_SUB": "극한의 악력을 활성화한 경우 발동 확률이 $[WM_SP_High_SUB_TwoHandWeaponBonus.tooltip1]%로 변경되고 모든 무기에 발동되도록 변경됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_High_DEF": "필살 결정타를 활성화한 경우 피해가 $[WM_SP_High_DEF_LowHPAttack_DD.tooltip1]% 감소하고, 성장 단계에 비례하여 기본 피해의 $[WM_SP_High_DEF_LowHPAttack_Heal_tooltip.tooltip1]% + $[WM_SP_High_DEF_LowHPAttack_Heal_tooltip.tooltip2]만큼 체력을 회복하는 효과로 변경됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_High_TAC": "가학의 분노를 활성화한 경우 발동 확률이 $[WM_SP_High_TAC_AttackedBuff.tooltip1]%로 변경됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_Rare_ATK": "파열 5중첩 대상에게 피해 증폭하는 효과가 $[WM_SP_Rare_ATK_DebuffDamage.tooltip1]% 추가 증폭됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_Rare_SUB": "창날 막기로 0.5초 내 격노 공격 방어 성공 시 최대 1회까지 창의 모든 스킬 재사용 시간이 $[WM_SP_Rare_SUB_CoolDown.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Rare_DEF": "내 위치를 이동하는 스킬 사용 시 $[SP_WeakenkBonus_AttackSpeedUp_Duration.tooltip1]초 동안 근거리, 원거리, 마법 인내력이 $[WM_SP_Rare_DEF_Armor.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Rare_TAC": "창 제어 스킬 사용 시 해당 스킬의 명중이 $[WM_SP_Rare_TAC_Accuracy.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Hero_ATK": "십자 베기, 학살 베기로 파열, 발화를 폭파시킬 때 1중첩 당 폭파 피해가 ^<c=@SkillTooltipChange>$[WM_SP_Hero_ATK_ExplosionBp.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Hero_SUB": "불굴이 50 이상인 경우 스킬 재사용 속도가 ^<c=@SkillTooltipChange>$[WM_SP_Hero_SUB_CoolDownModifier.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WM_SP_Hero_DEF": "창으로 적 처치 시 3초 동안 지속되는 생명력 ^<c=@SkillTooltipChange>$[WM_SP_Hero_DEF_Shield.tooltip1]^</c> 보호막이 생성됩니다. 25초의 재발동 제한 시간이 적용됩니다.",
+        "TEXT_SKILL_DESC_WM_SP_Hero_TAC": "불굴 10 당 기절, 충돌, 공포 적중이 ^<c=@SkillTooltipChange>$[WM_SP_Hero_TAC_Accuracy.tooltip1]^</c> 증가합니다.",
+        "TEXT_NAME_WM_SP_STAT_Ignite": "발화 피해 증가",
+        "TEXT_SKILL_DESC_WM_SP_STAT_Ignite": "발화 지속 피해가 ^<c=@SkillTooltipChange>$[WM_SP_STAT_IgniteDamage.tooltip1]%^</c> 증가합니다.",
+        "TEXT_SKILL_NAME_WP_SP_CrossAttack_ArchBoss_T2_SP_02_Debuff": "분노한 델루즈 노아의 파도",
+        "TEXT_ABNORMAL_DESC_WP_SP_CrossAttack_ArchBoss_T2_SP_02_Debuff": "강타 피해 저항 $[WP_Item_ArchBoss_T2_SP_02_Debuff.tooltip1]% 감소",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Desc": "점프 상태에서 사용하면 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SP_StunAttack_Down_Duration.tooltip1]초^</c> 동안 100% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 효과를 줍니다. 제자리에서 사용하면 ^<c=@SkillTooltipChange>나락 가르기^</c>와 동일한 효과를 줍니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n^<c=@SkillTooltipChange>충돌: 넘어짐, 밀어냄, 기절^</c> 효과는 몬스터에게만 적용되고 해당 상태 이상 적중 시 ^<c=@SkillTooltipChange>승천 가르기^</c>의 재사용 대기 시간이 $[WP_Item_Gear_SP_04_CoolDownReduction.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Desc": "지정한 방향으로 창을 내리쳐 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 100% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과로 1m 밀어내며 ^<c=@SkillTooltipChange>$[SP_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 밀어낸 적은 이동방향으로 방향이 전환됩니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SP_StunAttack_Shock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n충돌: 밀어냄, 기절 효과는 몬스터에게만 적용됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_5_WP_SP_ThrustPull": "$[SP_ThrustPull_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust_trait": "$[SP_RapidThrust_SP_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_CrossAttack": "$[SP_CrossAttack_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidAttack": "$[SP_RapidAttack_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidAttack_trait": "$[SP_RapidAttack_SP_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust": "$[SP_RapidThrust_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_trait": "$[SP_SpearThrower_Trait1_NPC_DD.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Name": "연쇄 뇌전참",
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Desc": "지정한 대상에게 창을 휘둘러 폭 2m, 공격 거리 $[SP_RapidAttack_SP_Range.tooltip1]배 영역 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD.tooltip1]% + $[WP_Item_Gear_SP_01_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 최대 3회까지 사용할 수 있으며 적에게 피해를 줄 때 ^<c=@SkillTooltipAbnormal>뇌전^</c> 효과를 얻을 수 있습니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_ABNORMAL_NAME_WP_SP_SpearThrower_SP_Gear": "뇌전",
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_SP_Gear": "뇌전 투창을 사용할 수 있는 자원",
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Name": "뇌전 투창",
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Desc": "지정한 대상에게 창을 던져 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD_SpearThrower.tooltip1]% + $[WP_Item_Gear_SP_01_DD_SpearThrower.tooltip2]^</c> 만큼 피해를 주고 반경 4m 내 무작위 대상 4명에게 최대 3회까지 연쇄로 전이 됩니다.\r\n\r\n뇌전 투창은 ^<c=@SkillTooltipAbnormal>뇌전^</c> 효과를 얻었을 때만 사용할 수 있습니다. ^<c=@SkillTooltipAbnormal>뇌전^</c>은 뇌전 투창 등록 후 창으로 적을 처치하거나 ^<c=@SkillTooltipChange>연쇄 뇌전참^</c> 스킬로 적에게 피해를 주었을 때 얻을 수 있습니다. 뇌전 효과는 최대 3~5회까지 중첩됩니다. 사용 시 뇌전 1중첩을 소모합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_SpearThrower_Trait1_NPC_DD.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Name": "보호막 약화",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Desc": "$[SP_RapidAttack_ShieldTaken_Rate.tooltip1]% 확률로 ^<c=@SkillTooltipChange>$[SP_RapidAttack_ShieldTaken_Duration.tooltip1]초^</c> 동안 받는 보호막 생명력이 $[SP_RapidAttack_ShieldTaken.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Simple_Desc": "받는 보호막 생명력 $[SP_RapidAttack_ShieldTaken.tooltip1]% 감소",
+        "TEXT_SKILL_NAME_WP_SP_RapidAttack_tarit4": "산산조각",
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Upgrade_Desc": "지정한 방향으로 공격 거리의 3.43배까지 창 5개를 던져 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD_SpearThrower_Upgrade.tooltip1]% + $[WP_Item_Gear_SP_01_DD_SpearThrower_Upgrade.tooltip2]^</c> 만큼 피해를 주고 반경 4m 내 무작위 대상 3명에게 최대 3회까지 연쇄로 전이 됩니다.\r\n\r\n뇌전 투창은 ^<c=@SkillTooltipAbnormal>뇌전^</c> 효과를 얻었을 때만 사용할 수 있습니다. ^<c=@SkillTooltipAbnormal>뇌전^</c>은 뇌전 투창 등록 후 창으로 적을 처치하거나 ^<c=@SkillTooltipChange>연쇄 뇌전참^</c> 스킬로 적에게 피해를 주었을 때 얻을 수 있습니다. 뇌전 효과는 최대 3~5회까지 중첩됩니다. 사용 시 뇌전 1중첩을 소모합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[SP_SpearThrower_Trait1_NPC_DD.tooltip1]%^</c> 증폭됩니다.",
+        "WP_SP_S_BasicAttack_1_Gladiator_UIName": "휘두르기",
+        "WP_SP_S_BasicAttack_2_Gladiator_UIName": "휘두르기",
+        "WP_SP_S_BasicAttack_3_Gladiator_UIName": "휘두르기",
+        "WP_SP_S_BasicAttack_4_Gladiator_UIName": "휘두르기",
+        "WP_SP_S_Windmill_Gladiator_UIName": "섬광 방벽",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_Gear": "$[WP_Item_Gear_SP_01_DD_SpearThrower.tooltip1]% + $[WP_Item_Gear_SP_01_DD_SpearThrower.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_Gear": "$[WP_Item_Gear_SP_01_DD_NPC_SpearThrower.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust_Gear": "$[WP_Item_Gear_SP_01_DD.tooltip1]% + $[WP_Item_Gear_SP_01_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust_Gear": "$[WP_Item_Gear_SP_01_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_Gear_Upgrade": "$[WP_Item_Gear_SP_01_DD_SpearThrower_Upgrade.tooltip1]% + [WP_Item_Gear_SP_01_DD_SpearThrower_Upgrade.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_Gear_Upgrade": "$[WP_Item_Gear_SP_01_DD_NPC_SpearThrower_Upgrade.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_SP_AuraBuff_Solo_Name": "전장의 고동",
+        "TEXT_SKILL_DESC_WP_SP_AuraBuff_Party_Name": "전장의 고동",
+        "TEXT_ABNORMAL_DESC_WP_SP_AuraBuff_Party": "아군의 근거리 강타 적중 +$[SP_AuraBuff_DoubleAttackUp.tooltip1] 및 강타 피해 +$[SP_AuraBuff_DoubleDamageDealtUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_AuraBuff_Solo": "강타 피해 +$[SP_AuraBuff_DoubleDamageDealtUp_Self.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_SP_Passive_AuraBuff": "전장의 고동",
+        "TEXT_SKILL_DESC_WP_SP_Passive_AuraBuff": "창의 제어 스킬로 ^<c=@SkillTooltipChange>충돌, 속박, 기절, 공포^</c> 효과 적중 시 ^<c=@SkillTooltipChange>$[SP_AuraBuff_Duration.tooltip1]^</c>초 간 8m 이내 파티원 및 자신의 근거리 강타가 ^<c=@SkillTooltipChange>$[SP_AuraBuff_DoubleAttackUp.tooltip1]^</c> 및 강타 피해가 ^<c=@SkillTooltipChange>$[SP_AuraBuff_DoubleDamageDealtUp.tooltip1]%^</c> 증가합니다.\r\n\r\n2m 이내에 파티원이 존재하지 않는다면, 추가로 자신의 강타 피해가 ^<c=@SkillTooltipChange>$[SP_AuraBuff_DoubleDamageDealtUp_Self.tooltip1]%^</c> 증가합니다.\r\n\r\n$[SP_AuraBuff_CoolDown.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AuraBuff": "$[SP_AuraBuff_DoubleDamageDealtUp_Self.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AuraBuff": "$[SP_AuraBuff_DoubleAttackUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_AuraBuff": "$[SP_AuraBuff_DoubleDamageDealtUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_T2_Debuff": "강타 피해 저항 -$[WP_Item_SP_T2_DoubleTakenDown.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Name": "관통 투창",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Name": "미정",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Desc": "낙인 투창이 적을 관통하도록 변경됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Desc": "미정",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Simple_Desc": "관통 스킬로 변경",
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Simple_Desc": "미정",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_trait3": "모든 종족 피해 증폭 +$[SP_SpearThrower_Trait3_Species_DamageUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_SpearThrower": "$[SP_SpearThrower_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Upgrade_Desc": "지정한 대상에게 창을 휘둘러 폭 2m, 공격 거리 $[SP_RapidAttack_SP_Range.tooltip1]배 영역 내 적에게 기본 피해의 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD.tooltip1]% + $[WP_Item_Gear_SP_01_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 최대 5회까지 사용할 수 있으며 적에게 피해를 줄 때 ^<c=@SkillTooltipAbnormal>뇌전^</c> 효과를 얻을 수 있습니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[WP_Item_Gear_SP_01_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Upgrade_Desc": "점프 상태에서 사용하면 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SP_StunAttack_Down_Duration.tooltip1]초^</c> 동안 100% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 효과를 줍니다. 제자리에서 사용하면 ^<c=@SkillTooltipChange>나락 가르기^</c>와 동일한 효과를 줍니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n^<c=@SkillTooltipChange>충돌: 넘어짐, 밀어냄, 기절^</c> 효과는 몬스터에게만 적용되고 해당 상태 이상 적중 시 ^<c=@SkillTooltipChange>승천 가르기^</c>의 재사용 대기 시간이 $[WP_Item_Gear_SP_04_CoolDownReduction.tooltip1]초 감소합니다.\r\n\r\n승천 가르기의 대인 피해량이 $[WP_Item_Gear_PVP_DamageDown.tooltip1]% 감소하고, 몬스터 피해량이 $[WP_Item_Gear_SP_05_DamageUp.tooltip1]% 증폭됩니다. 몬스터에게 충돌: 넘어짐, 기절 효과 적중 시 대상 기준으로 반경 5m 내 6명에게 기본 피해의 $[WP_Item_Gear_SP_05_DD.tooltip1]% 만큼 피해를 주는 파장을 생성합니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Upgrade_Desc": "지정한 방향으로 창을 내리쳐 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 100% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과로 1m 밀어내며 ^<c=@SkillTooltipChange>$[SP_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 밀어낸 적은 이동방향으로 방향이 전환됩니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SP_StunAttack_Shock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n승천 가르기의 대인 피해량이 $[WP_Item_Gear_PVP_DamageDown.tooltip1]% 감소하고, 몬스터 피해량이 $[WP_Item_Gear_SP_05_DamageUp.tooltip1]% 증폭됩니다. 몬스터에게 충돌: 넘어짐, 기절 효과 적중 시 대상 기준으로 반경 5m 내 6명에게 기본 피해의 $[WP_Item_Gear_SP_05_DD.tooltip1]% 만큼 피해를 주는 파장을 생성합니다.\r\n\r\n충돌: 밀어냄, 기절 효과는 몬스터에게만 적용됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Upgrade2_Desc": "지정한 방향으로 창을 내리쳐 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 100% 확률로 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과로 1m 밀어내며 ^<c=@SkillTooltipChange>$[SP_StunAttack_Stun_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>기절^</c>시킵니다. 밀어낸 적은 이동방향으로 방향이 전환됩니다. ^<c=@SkillTooltipAbnormal>기절^</c> 면역인 대상은 ^<c=@SkillTooltipChange>$[SP_StunAttack_Shock_Duration.tooltip1]초^</c> 동안 ^<c=@SkillTooltipAbnormal>충격^</c> 상태가 됩니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n스킬 종료 후, $[WP_Item_Gear_SP_12_Buff_Duration.tooltip1]초 동안 대인 근거리 강타 적중이 $[WP_Item_Gear_SP_12_PcDoubleMelee_Buff.tooltip1] 증가하고, 강타 피해가 $[WP_Item_Gear_SP_12_DoubleDealt_Buff.tooltip1]% 증가합니다.\r\n\r\n충돌: 밀어냄, 기절 효과는 몬스터에게만 적용됩니다.",
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Upgrade2_Desc": "점프 상태에서 사용하면 폭 2m, 공격 거리 내 적에게 기본 피해의 $[SP_StunAttack_DD.tooltip1]% 만큼 피해를 주고 ^<c=@SkillTooltipChange>$[SP_StunAttack_Down_Duration.tooltip1]초^</c> 동안 100% 확률로 ^<c=@SkillTooltipAbnormal>충돌: 넘어짐^</c> 효과를 줍니다. 제자리에서 사용하면 ^<c=@SkillTooltipChange>나락 가르기^</c>와 동일한 효과를 줍니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다. \r\n\r\n^<c=@SkillTooltipChange>충돌: 넘어짐, 밀어냄, 기절^</c> 효과는 몬스터에게만 적용되고 해당 효과 적중 시 ^<c=@SkillTooltipChange>승천 가르기^</c>의 재사용 대기 시간이 $[WP_Item_Gear_SP_04_CoolDownReduction.tooltip1]초 감소합니다.\r\n\r\n승천 가르기 스킬 종료 후, $[WP_Item_Gear_SP_12_Buff_Duration.tooltip1]초 동안 대인 근거리 강타 적중이 $[WP_Item_Gear_SP_12_PcDoubleMelee_Buff.tooltip1] 증가하고, 강타 피해가 $[WP_Item_Gear_SP_12_DoubleDealt_Buff.tooltip1]% 증가합니다.",
+        "TEXT_ABNORMAL_DESC_WP_SP_T1_UPGRADE_01": "모든 상태이상 내성 +$[WP_Item_Boss_T2_Upgrade_SP_01_AbnToleranceUp.tooltip1]",
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Nix_Field_Name": "학살 집행",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Accuracy_Nix_Field_02": "근거리, 원거리, 마법 명중 +$[WP_Item_Nix_Field_SP_02_AccuracyUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_CCAccuracy_Nix_Field_02_1": "모든 상태이상 적중 +$[WP_Item_Nix_Field_SP_02_CCAccuracyUp_1.tooltip1]",
+        "WP_SP_S_BasicAttack_1_Gladiator_RankDescription_ValueIndex0": "타우르크 영웅의 창을 휘둘러 4미터 이내의 적에게 피해를 줍니다.",
+        "WP_SP_S_BasicAttack_2_Gladiator_RankDescription_ValueIndex0": "타우르크 영웅의 창을 휘둘러 4미터 이내의 적에게 피해를 줍니다.",
+        "WP_SP_S_BasicAttack_3_Gladiator_RankDescription_ValueIndex0": "타우르크 영웅의 창을 휘둘러 4미터 이내의 적에게 피해를 줍니다.",
+        "WP_SP_S_BasicAttack_4_Gladiator_RankDescription_ValueIndex0": "타우르크 영웅의 창을 휘둘러 4미터 이내의 적에게 피해를 줍니다."
+      },
+      "KeysToMetaData": {
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Trait_1_SkillDesc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_1_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack_Trait_3_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_T1_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_SP_ThrustPull_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_High_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_High_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_High_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_High_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Rare_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Rare_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Rare_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Rare_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Hero_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Hero_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Hero_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_Hero_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Nomal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Nomal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Nomal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Nomal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_High_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Rare_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Hero_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_WM_SP_Hero_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Normal_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Normal_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Normal_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Normal_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_High_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_High_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_High_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_High_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Rare_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Rare_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Rare_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Rare_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Hero_ATK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Hero_SUB": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Hero_DEF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_Hero_TAC": {
+          "MetaInfo": ""
+        },
+        "TEXT_NAME_WM_SP_STAT_Ignite": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WM_SP_STAT_Ignite": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_CrossAttack_ArchBoss_T2_SP_02_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_CrossAttack_ArchBoss_T2_SP_02_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_5_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidAttack_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_SpearThrower_SP_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_SP_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_RapidAttack_tarit4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_SpearThrower_Gear_Upgrade_Desc": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_1_Gladiator_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_2_Gladiator_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_3_Gladiator_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_4_Gladiator_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_Windmill_Gladiator_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_RapidThrust_Gear": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_Gear_Upgrade": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower_Gear_Upgrade": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AuraBuff_Solo_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AuraBuff_Party_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AuraBuff_Party": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AuraBuff_Solo": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_AuraBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_AuraBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AuraBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AuraBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_AuraBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_T2_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_SpearThrower_Trait_5_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_trait3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_S_RapidThrust_SP_Gear_Upgrade_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Upgrade_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Upgrade_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack_Trait_1_Gear_Jump_Upgrade2_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_T1_UPGRADE_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance_Nix_Field_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Accuracy_Nix_Field_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_CCAccuracy_Nix_Field_02_1": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_1_Gladiator_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AbnormalTolerance": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_2_Gladiator_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance_trait": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_3_Gladiator_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Shield": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_trait1": {
+          "MetaInfo": ""
+        },
+        "WP_SP_S_BasicAttack_4_Gladiator_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_4_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Simple_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull_Trait_1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_WeakenkBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_WeakenkBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_WeakenkBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_WeakenkBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_TwoHandWeaponBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_TwoHandWeaponBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_TwoHandWeaponBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_TwoHandWeaponBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_LowHPAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_LowHPAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_LowHPAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_KillBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_KillBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_KillBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_KillBonus": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_ComboBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_ComboBuff_Stack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ComboBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_ComboBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_ComboBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AttackedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AttackedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AttackedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Passive_AttackedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Passive_AttackedBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_Embers_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_Embers_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_ThrustPull_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_ArmorDown_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_ArmorDown_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_BloodAura": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_BloodAura": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BloodAura": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_BloodAura": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_Fear": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_DropAttack_Triat": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_DropAttack_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DropAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DropAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_DropAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_DefenceAttack_trait1_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_RapidAttack_CriDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidAttack_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_RapidAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_PushAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_BringOn": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_KnockDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_KnockBack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_PushAttack_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_PushAttack_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_CCAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Accuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Party": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance_Double": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_AbnormalTolerance": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_AbnormalTolerance_trait4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance_trait4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_AbnormalTolerance": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_AbnormalTolerance": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_AbnormalTolerance": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_RapidThrust": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_RapidThrust": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_RapidThrust": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_StunAttack_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_StunAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_SP_SpearThrower_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_SpearThrower_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_Stun": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_DashAttack_Debuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_DashAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_ThrustPull_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ThrustPull_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_ContextSkill_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_ContextSkill_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_Windmill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_Windmill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_Windmill": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_SP_BasicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_SP_BasicAttack": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

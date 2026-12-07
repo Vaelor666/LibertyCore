@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="964954003" id="Polymorph_Field_Item_Skill_Set_003" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="필드 아이템 스킬 세트 3">
+  <skill_complex_list>
+    <skill_complex guid="965019539" id="SkillSet_Field_Item_PhaseEntry" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="급상승">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965347219" description="급상승">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_AirBorne" skill_id_disable="false" description="급상승" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965982584" id="SkillSet_Field_Item_Perceive" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="간파">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965785976" description="간파">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Perceive" skill_id_disable="false" description="간파" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965855063" id="SkillSet_Field_Item_Perceive_copied" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="채굴">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="966182743" description="채굴">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Mining_Polymorph" skill_id_disable="false" description="채굴" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965952002" id="SkillSet_Field_Item_Perceive_copied_copied" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="탐색자">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965755394" description="탐색자">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Explorer" skill_id_disable="false" description="탐색자" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="966840338" id="SkillSet_Field_Item_Cleanse_Field" skill_slot_affinity="kButton05" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kAttack" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="정화의 성소 소환" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="967037022" description="정화의 성소 소환">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="Skill_Field_Item_Cleanse_Field" skill_id_disable="false" description="정화의 성소 소환" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

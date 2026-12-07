@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="963827806" id="CP_BO_Plt_001" revision="0" description="전투 변신체 - 장궁" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="963807114" id="SkillSet_CP_BO_Plt_001_Passive_Polymorph_2" is_basic_attack="false" is_for_polymorphed_only="true" description="변신 패시브 스킬_2" skill_enchant_category="kNone" unlock_condition="kPolymorphLevel" unlock_level="1" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="963741578">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_WideBind" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_WideBind" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="944918235">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_WideBind" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_WideBind" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="944852815">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_WideBind" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_WideBind" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="944787329">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_WideBind" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_WideBind" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="944721831">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_WideBind" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_WideBind" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="945700724" id="SkillSet_CP_BO_Plt_001_Stat" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" is_for_polymorphed_only="false" unlock_condition="kPolymorphLevel" unlock_level="1" description="서약 스탯" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" description="1레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="945570186">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="945504891">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="945439465">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="945374004">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="945308523">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="945635201" id="SkillSet_CP_BO_Plt_001_Stat_Summon" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" is_for_polymorphed_only="true" unlock_condition="kPolymorphLevel" unlock_level="1" description="소환 스탯" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" description="1레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="945243046">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="945177602">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="945112114">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="945046611">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="944981110">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Plt_001_Vow_Stat_Summon" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Plt_001_Vow_Stat_Summon" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

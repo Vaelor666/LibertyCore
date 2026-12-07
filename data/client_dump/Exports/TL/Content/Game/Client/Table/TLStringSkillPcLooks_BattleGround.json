@@ -1,0 +1,176 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillPcLooks_BattleGround",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillPcLooks_BattleGround",
+    "StringTable": {
+      "TableNamespace": "TLSkillPcLooks_Common",
+      "KeysToEntries": {
+        "Skill_BG_SW_RockBreaker_BadBreath_UIName": "용암구 발포",
+        "Skill_BG_SW_RockBreaker_BadBreath_RankDescription_ValueIndex0": "지정 위치를 향해 불덩어리를 발사합니다. 불덩어리가 폭발할 때, 주변 적군에게 피해를 줍니다.",
+        "Skill_BG_SW_RockBreaker_CrashExplosion_A_UIName": "폭발의 망치",
+        "Skill_BG_SW_RockBreaker_CrashExplosion_A_RankDescription_ValueIndex0": "바라보는 방향을 향해 돌진하여 큰 폭발을 일으킵니다. 주변 적군에게 피해를 준 후, 뒤로 점프하여 원래 자리로 돌아옵니다.",
+        "Skill_BG_SW_RockBreaker_CrashExplosion_B_UIName": "폭발의 망치",
+        "Skill_BG_SW_RockBreaker_CrashExplosion_B_RankDescription_ValueIndex0": "(체인스킬/노출없음)",
+        "Skill_BG_SW_RockBreaker_InnerFire_UIName": "화염의 분노",
+        "Skill_BG_SW_RockBreaker_InnerFire_RankDescription_ValueIndex0": "자신과 주변 아군에게 주는 피해가 10초 동안 증가합니다.",
+        "Skill_BG_SW_ThunderBreaker_DoubleAttack_UIName": "광분의 주먹",
+        "Skill_BG_SW_ThunderBreaker_DoubleAttack_RankDescription_ValueIndex0": "주먹을 연속으로 내리쳐 주변 적군에게 피해를 줍니다. 체력 10%이하인 적은 바로 처치 됩니다.",
+        "Skill_BG_SW_ThunderBreaker_EvadeMagic_UIName": "섬광의 성역",
+        "Skill_BG_SW_ThunderBreaker_EvadeMagic_RankDescription_ValueIndex0": "자신과 주변 아군에게 10초 동안 받는 피해가 크게 감소하고 주는 피해가 크게 증가합니다.",
+        "Skill_BG_SW_ThunderBreaker_ThunderErruption_UIName": "번개의 파도",
+        "Skill_BG_SW_ThunderBreaker_ThunderErruption_RankDescription_ValueIndex0": "주먹으로 자신이 서있는 지면을 내리쳐 번개 영역을 생성하며 영역 내 적군에게 피해를 줍니다. 체력 10%이하인 적은 바로 처치 됩니다.",
+        "Skill_BG_Shadow_DarkBall_On_UIName": "암흑 구체 던지기",
+        "Skill_BG_Shadow_DarkBall_On_RankDescription_ValueIndex0": "지정 위치를 향해 암흑 구체를 던집니다. 구체가 지면에 닿을 때, 주변 적군에게 피해를 줍니다. 만약 점령석이 있을 경우 잠시동안 기능이 정지됩니다. 최대 2회 사용 가능합니다.",
+        "Skill_BG_Shadow_Bind_UIName": "암흑 속박",
+        "Skill_BG_Shadow_Bind_RankDescription_ValueIndex0": "영역 내 적군을 속박 시킵니다. 락 브레이커와 썬더 브레이커는 영향 받지 않습니다.",
+        "Skill_BG_Solar_LightBall_On_UIName": "빛 구체 던지기",
+        "Skill_BG_Solar_LightBall_On_RankDescription_ValueIndex0": "지정 위치를 향해 빛 구체를 던집니다. 구체가 지면에 닿을 때, 주변 적군에게 피해를 주며 빛의 영역을 생성합니다. 빛의 영역에 들어간 적군은 은신 상태가 해제됩니다.",
+        "Skill_BG_Solar_LightStun_UIName": "빛 폭발",
+        "Skill_BG_Solar_LightStun_RankDescription_ValueIndex0": "빛을 폭발 시키며 영역 내 적군에게 스턴 효과를 부여합니다.",
+        "Skill_BG_Sylva_Entangle_UIName": "자연의 구속",
+        "Skill_BG_Sylva_ForestGuard_Throw_UIName": "숲의 보호",
+        "AT_Skill_BG_Pyro_FireFist_UIName": "염화불길",
+        "AT_Skill_BG_Pyro_FireDash_UIName": "불의 길",
+        "AT_Skill_BG_Pyro_DragonFlame_UIName": "용의 불꽃",
+        "Skill_BG_Sylvan_Entangle_RankDescription_ValueIndex0": "영역 내 적을 일정시간 속박 시킵니다. ",
+        "Skill_BG_Sylvan_ForestGuard_Throw_RankDescription_ValueIndex0": "지정 위치에 구체를 던져, 지면에 닿으면 보호 영역을 생성합니다. 영역 내 아군의 스태미나와 마나가 회복되며, 점령석 효과가 최대 5배까지 상승합니다. ",
+        "Skill_BG_Pylro_FireFist_RankDescription_ValueIndex0": "불길을 내뿜어 주변 적에게 피해를 줍니다. 건설물에는 더 강력한 피해를 줍니다.",
+        "Skill_BG_Pylro_FireDash_RankDescription_ValueIndex0": "바라보는 방향으로 이동하며, 이동 경로에 불의 길을 남깁니다. 불의 길 위의 적은 지속 피해를 받습니다.",
+        "Skill_BG_Pylro_DragonFlame_RankDescription_ValueIndex0": "지정 위치에 용의 불꽃을 소환합니다. 소환된 용은 영역에 강력한 불길을 내뿜어 적에게 피해를 줍니다.",
+        "Skill_BG_Blitz_ChainBringOn_UIName": "사슬 당기기",
+        "Skill_BG_Blitz_ChainBringOn_RankDescription_ValueIndex0": "영역 내 적들에게 사슬을 던져 당겨옵니다.",
+        "Skill_BG_Blitz_Tackle_UIName": "어깨 돌진",
+        "Skill_BG_Blitz_Tackle_RankDescription_ValueIndex0": "지정 방향으로 돌진 하여 영역 내 적대 대상들을 피해를 주며 밀어냅니다. 유물을 들고 있던 적대 대상은 피격 위치에 유물을 떨어트립니다.",
+        "Skill_BG_Blitz_Tornado_UIName": "토네이도",
+        "Skill_BG_Blitz_Tornado_RankDescription_ValueIndex0": "일정 시간 동안 힘을 모으며 영역 내 적대 대상을 끌어당깁니다. 모은 시간에 비례하여 피해를 줍니다. 최대로 모았다면 추가로 기절을 부여합니다.",
+        "Skill_BG_AirRaid_LeapAttack_UIName": "내달아 뛰기",
+        "Skill_BG_AirRaid_LeapAttack_RankDescription_ValueIndex0": "반경 최대 20m 내에 지정 위치로 빠르게 도약합니다. 도착 시 영역 내 적대 대상을 밀어냅니다.",
+        "Skill_BG_AirRaid_WindyWay_UIName": "바람길",
+        "Skill_BG_AirRaid_WindyWay_RankDescription_ValueIndex0": "전방에 10초 동안 이동 속도가 증가하는 영역을 생성합니다.",
+        "Skill_BG_AirRaid_BackStep_UIName": "후방 도약",
+        "Skill_BG_AirRaid_BackStep_RankDescription_ValueIndex0": "분신을 생성하며 후방으로 빠르게 이동합니다. 이후 위치 교환 스킬로 변경 됩니다.",
+        "Skill_BG_AirRaid_ChangePosition_UIName": "위치 교환",
+        "Skill_BG_AirRaid_ChangePosition_RankDescription_ValueIndex0": "분신과 나의 위치를 바꿉니다."
+      },
+      "KeysToMetaData": {
+        "AT_Skill_BG_Pyro_FireFist_UIName": {
+          "MetaInfo": ""
+        },
+        "AT_Skill_BG_Pyro_FireDash_UIName": {
+          "MetaInfo": ""
+        },
+        "AT_Skill_BG_Pyro_DragonFlame_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Sylvan_Entangle_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Sylvan_ForestGuard_Throw_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Pylro_FireFist_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Pylro_FireDash_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Pylro_DragonFlame_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_ChainBringOn_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_ChainBringOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_Tackle_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_Tackle_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_Tornado_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Blitz_Tornado_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Sylva_ForestGuard_Throw_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Sylva_Entangle_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Solar_LightStun_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Solar_LightStun_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Solar_LightBall_On_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Solar_LightBall_On_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Shadow_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Shadow_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Shadow_DarkBall_On_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_Shadow_DarkBall_On_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_ThunderErruption_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_ThunderErruption_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_EvadeMagic_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_EvadeMagic_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_DoubleAttack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_ThunderBreaker_DoubleAttack_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_InnerFire_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_InnerFire_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_CrashExplosion_B_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_CrashExplosion_B_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_CrashExplosion_A_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_CrashExplosion_A_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_BadBreath_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_BG_SW_RockBreaker_BadBreath_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

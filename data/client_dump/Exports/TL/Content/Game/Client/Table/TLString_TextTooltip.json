@@ -1,0 +1,1923 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLString_TextTooltip",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLString_TextTooltip",
+    "StringTable": {
+      "TableNamespace": "TLStringTextTooltip",
+      "KeysToEntries": {
+        "TEXT_TOOLTIP_RESTORATION_GOLD_DESC": "솔란트를 사용해 손실을 복구합니다.",
+        "TEXT_TOOLTIP_RESTORATION_EINHASAD_TOKEN_DESC": "복구주화를 사용해 손실을 복구합니다.",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_RECRUITMENT_CHANGES": "모집 변경",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_RECRUITMENT_CANCELED": "등록 취소",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_SEARCH_REFRESH": "새로고침",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_TIMEATTACKDUNGEON_TITLE": "무한의 관문",
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_ENTRUST": "파티장 위임",
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_KICK": "파티 추방",
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_KICK_VOTE": "파티 추방 제안",
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_WITHDRAW": "파티 탈퇴",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_TIMEATTACKDUNGEON_DESCRIPTION": "50레벨 이후 이용할 수 있습니다.",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME": "파티 모집 시간 연장",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME_DESC": "파티 모집 유효 시간을 연장합니다.",
+        "TEXT_TOOLTIP_GUILD_CONTRACT_CONTRIBUTION_REWAD": "길드 의뢰 완료 시 획득 기여도 ^<c=@Notification_Highlight>1%^</c>마다 보상을 추가로 획득 합니다.",
+        "TEXT_TOOLTIP_GUILD_DONATE_DESC": "보유한 자원을 길드에 기부할 때마다 보상을 받을 수 있습니다. \n기부로 쌓인 자원은 길드가 활동하는 데 필요한 비용으로 사용합니다.",
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME_REMAINING": "파티 모집 유효 시간",
+        "TEXT_TOOLTIP_REQUEST_STACK_UI_CANCEL": "{0}님이 요청한 {1}|hpp(을,를) 거절합니다.",
+        "TEXT_TOOLTIP_REQUEST_STACK_UI_ACEEPT": "{0}님이 요청한 {1}|hpp(을,를) 수락합니다.",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_TOTAL_DESC": "스톤가드 성에 쌓인 세금입니다.",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_VIENTA_DESC": "비엔타 마을에 쌓인 세금입니다.",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_CASTLE_EXPECT_DESC": "예상 성 세금",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_DELIVERY_DESC": "군단 길드가 비엔타 마을에 쌓인 세금을 스톤가드 성으로 수송할 수 있습니다.\n수송에 성공한 세금은 공성 보상에 더해집니다.",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_CASTLE_OWNER_REWARD_DESC": "공성전 당일 공성전 준비 단계에서 스톤가드 성 금고의 지정 비율만큼 공성 보상으로 책정됩니다.\n책정된 공성 보상은 동일 비율로 공성 금고와 약탈지에 나뉘게 됩니다.",
+        "TEXT_TOOLTIP_SIEGE_REWARD_DISTRIBUTION_RATIO_GUIDE_DESC": "입력한 길드 전체 금액에 따라 대략적인 비율을 보여줍니다.",
+        "TEXT_TOOLTIP_TAXRATE_CHANGE_TOOLTIP": "성의 세율은 다음 공성전 전에 2회 변경할 수 있습니다.\n변경 후에는 24시간 내에 다시 변경할 수 없습니다.",
+        "TEXT_TOOLTIP_TAXRATE_CHANGE": "세율 변경",
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_DESC": "캐릭터 이름 변경",
+        "TEXT_TOOLTIP_GUILDNAME_CHANGE_BUTTON_DESC": "길드 이름 변경",
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_FAIL_ITEM_DESC": "{0}|hpp(이,가) 필요합니다. 특수 상점에서 구매할 수 있습니다.",
+        "TEXT_TOOLTIP_GUILDNAME_CHANGE_BUTTON_FAIL_ITEM_DESC": "{0}|hpp(이,가) 필요합니다. 특수 상점에서 구매할 수 있습니다.",
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_FAIL_LEVEL_DESC": "{0}레벨에 캐릭터 이름을 변경할 수 있습니다.",
+        "TEXT_TOOLTIP_STAT_STR": "육체적 능력의 근간으로, 튼튼한 방어력은 물론 최대 생명력과 생명력 재생 속도와 최대 피해와 최소 피해도 증가합니다.\n\n달성 효과\n투지 30: 최대 생명력 750\n투지 40: 피해량 경감 15\n투지 50: 강타 적중 100\n투지 60: 최대 생명력 900",
+        "TEXT_TOOLTIP_STAT_DEX": "능숙함의 근간이 되는 능력으로, 빠르고 치명적인 공격은 물론 회피와 최대 피해도 증가합니다.\n\n달성 효과\n기량 30: 치명타 100\n기량 40: 추가 피해량 15\n기량 50: 이동 속도 +5%\n기량 60: 치명타 120",
+        "TEXT_TOOLTIP_STAT_INT": "정신적 능력의 근간으로, 최대 마나와 마나 재생은 물론 스킬 재사용 능력과 최대 피해도 증가합니다.\n\n달성 효과\n지혜 30: 최대 마나 750\n지혜 40: 약화 지속 시간 -5%\n지혜 50: 스킬 재사용 속도 +5%\n지혜 60: 최대 마나 900",
+        "TEXT_TOOLTIP_STAT_PER": "감각의 근간이 되는 능력으로, 공격과 상태이상의 정확한 명중은 물론 강화 시간 증폭 능력과 최대 피해와 최소 피해도 증가합니다.\n\n달성 효과\n통찰 30: 명중 100\n통찰 40: 강화 지속 시간 +5%\n통찰 50: 공격 거리 증가 +7.5%\n통찰 60: 명중 120",
+        "TEXT_TOOLTIP_SERVER_TRANSFER_SERVER_REFRESH_DESC": "서버 새로고침",
+        "TEXT_TOOLTIP_OPTION_EMERGENCY_EXIT_BTN_TITLE": "탈출",
+        "TEXT_TOOLTIP_OPTION_EMERGENCY_EXIT_BTN_DESC": "진행 가능한 지점으로 순간이동합니다. 채팅에서 \"/탈출\"을 입력해서 사용할 수도 있습니다.",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_INTERSERVER_OCCUPATION": "인터서버 길드전의 서버 간 매칭이 확정되면, 스톤가드 성 세금에서 '각 인터서버 길드전(지역 이벤트, 차원 보스) 개수 x 지정 비율'만큼 인터서버 길드전 보상이 책정됩니다.\n인터서버 길드전 보상은 매칭되는 서버에 따라 달라집니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_ADENA": "솔리시움의 통용 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_ADENA_LIMIT": "솔리시움의 통용 재화입니다.\n\n^<imgf=Adena>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_GUILDCOIN": "길드 상점에서 사용되는 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_GUILDCOIN_LIMIT": "길드 상점에서 사용되는 재화입니다.\n\n^<imgf=Guildcoin>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_DIAMOND": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_DIAMOND_LIMIT": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.\n\n^<imgf=IMG_BMCoin_Gold>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_BMCOIN": "이벤트용으로 사용되는 특별한 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_BMCOIN_LIMIT": "이벤트용으로 사용되는 특별한 재화입니다.\n\n^<imgf=IMG_Laslancoin_001>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_SOCIALCOIN": "특수 상점에서 사용되는 소셜 구매 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_SOCIALCOIN_LIMIT": "특수 상점에서 사용되는 소셜 구매 재화입니다.\n\n^<imgf=SocialCoin>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_CONTRACTCOIN": "의뢰주화 상점에서 사용되는 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_CONTRACTCOIN_LIMIT": "의뢰주화 상점에서 사용되는 재화입니다.\n\n^<imgf=Contractcoin>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_LOSTANDFOUND_COIN": "심각한 사망 후유증 치료 시 솔란트를 대체하여 사용할 수 있는 재화입니다.",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_LOSTANDFOUND_COIN_LIMIT": "심각한 사망 후유증 치료 시 솔란트를 대체하여 사용할 수 있는 재화입니다.\n\n^<imgf=LostandFoundCoin>{0}",
+        "TEXT_STRING_TOOLTIP_REWARD_RANKING_ACTIVITY": "활동 랭킹을 산정하기 위한 점수입니다.",
+        "TEXT_TOOLTIP_WC_BOOSTFEST_FORMER": "2024-03-13 부터 2024-04-03 3주간 차원진 기존 던전을 클리어할 경우, ^<c=@Notification_Highlight>차원의 영혼석^</c>을 기존 지급량 대비 ^<c=@Notification_Highlight>1.5배^</c> 지급합니다. 일반 모드는 4개, 하드 모드는 6개를 지급합니다.\n\n2024-03-13 부터 2024-04-17 5주간 차원진 기존 던전을 클리어할 경우, ^<c=@Notification_Highlight>차원의 결정^</c>을 기존 지급량 대비 ^<c=@Notification_Highlight>2배^</c> 지급합니다. 일반 모드는 2개, 하드 모드는 2개를 지급합니다.\n\n출시 이후 2024-03-13 까지의 던전 공략 성공 횟수를 카운트하여 ^<c=@Notification_Highlight>차원의 영혼석^</c>을 2024-03-22에 지급합니다.\n\n더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요.",
+        "TEXT_TOOLTIP_WC_BOOSTFEST_NEW": "2024-03-13 부터 2024-04-17 5주간 매 주 특정 던전에서 ^<c=@Notification_Highlight>계약의 증표: 차원^</c> 소모량이 할인됩니다.\n\n주차 별 계약의 증표: 차원 소모량이 할인되는 던전은 아래와 같습니다.\n\n2024-03-13 06:00 ~ 2024-03-20 06:00\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight><공포의 섬>^</c> 소모 차원 포인트 300으로 할인\n2024-03-20 06:00 ~ 2024-03-27 06:00\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight><학살자의 협곡>^</c> 소모 차원 포인트 300으로 할인\n2024-03-27 06:00 ~ 2024-04-03 06:00\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight><공허의 황무지>^</c> 소모 차원 포인트 300으로 할인\n2024-04-03 06:00 ~ 2024-04-10 06:00\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight><핏빛 분노의 섬>^</c> 소모 차원 포인트 300으로 할인\n2024-04-10 06:00 ~ 2024-04-17 06:00\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight><비명의 고문실>^</c> 소모 차원 포인트 300으로 할인\n\n2024-03-13 부터 2024-04-17 5주간 매 주 ^<c=@Notification_Highlight>계약의 증표: 차원^</c>  포인트를 추가 지급합니다. 금, 토, 일 3일간 매주 지급될 예정이며 ^<c=@Notification_Highlight>900포인트^</c>  씩 우편으로 지급합니다.\n\n더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요.",
+        "TEXT_TOOTIP_STAT_PER": "감각의 근간이 되는 능력으로, 공격과 상태이상의 정확한 명중은 물론 강화 시간 증폭 능력과 최대 피해와 최소 피해도 증가합니다.\n\n달성 효과\n통찰 30: 명중 100\n통찰 40: 강화 지속 시간 +5%\n통찰 50: 공격 거리 증가 +7.5%\n통찰 60: 명중 120",
+        "TEXT_TOOLTIP_WC_100DFEST": "솔리시움 대륙 모험 100일의 여정을 축하하기 위한, 아이나르 100일 축제가 시작되었어요! 저희 아이나르 교단에서 준비한 이번 축제의 혜택을 안내해 드리니 많은 관심 부탁드려요.\n\n첫째! 마을의 ^<c=@Notification_Highlight>축제 물품 교환원^</c> 을 찾아가시면 ^<c=@Notification_Highlight>100솔란트^</c> 로 다양한 물건을 구매할 수 있어요.\n둘째! 마을의 ^<c=@Notification_Highlight>축제 물품 제작자^</c> 를 찾아가시면 ^<c=@Notification_Highlight>진귀한 물건들^</c> 을 제작할 수 있어요.\n셋째! ^<c=@Notification_Highlight>순간이동 비용^</c> 이 모두 ^<c=@Notification_Highlight>100솔란트^</c> 로 할인되니, 솔리시움 대륙 어디든 부담 없이 탐험하실 수 있어요.\n넷째! 스킬 단련서, 연마서와 장비 성장 재료의 ^<c=@Notification_Highlight>제작 비용^</c> 도 ^<c=@Notification_Highlight>100 솔란트^</c> 예요.\n다섯째! ^<c=@Notification_Highlight>100일^</c> 이 되는 날부터 ^<c=@Notification_Highlight>출석부^</c> 와 ^<c=@Notification_Highlight>우편^</c> 으로 추가 보상을 드려요!\n\n ^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요. ^</c>",
+        "TEXT_TOOLTIP_WC_007_DESC": "파티에 도움을 주는 신규/복귀 전용 던전 버프! \n \n2024-03-13 부터 2024-04-24 6주간 신규 / 복귀 유저는차원진 안에 있는 ^<c=@Notification_Highlight>보바^</c>에게 ^<c=@Notification_Highlight>보바꿀^</c>을 주고 던전 공략에 도움이 되는 버프를 받을 수 있습니다.\n\n버프는 주위 파티원에게도 효과가 적용됩니다. \n함께 던전을 공략해 보세요!\n\n ^<c=@Notification_Highlight>WELCOME 버프는 기존 던전에서만 적용됩니다. ^</c>\n \n[WELCOME 버프]\n^<imgf=IMG_Help_Dot_Markup_01> 최대 생명력 1000\n^<imgf=IMG_Help_Dot_Markup_01> 방어 100\n^<imgf=IMG_Help_Dot_Markup_01> 명중 100\n^<imgf=IMG_Help_Dot_Markup_01> 치명타 100\n^<imgf=IMG_Help_Dot_Markup_01> 강타 적중 100\n^<imgf=IMG_Help_Dot_Markup_01> 마나 재생 100\n\n ^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요. ^</c>",
+        "TEXT_TOOLTIP_MASTER_ALARM_ICON_INFO_DESC": "즐겨찾기를 한 항목은 콘텐츠 알리미에 노출됩니다.\n최대 {0}개 항목까지 등록이 가능합니다.",
+        "TEXT_TOOLTIP_MASTER_ALARM_ICON_INFO_COUNT_DESC": "즐겨찾기를 한 항목은 콘텐츠 알리미에 노출됩니다.\n최대 {0}개 항목까지 등록이 가능합니다.",
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_TITLE": "콘텐츠 알리미 ^[Action.ToggleContentsAlarmManager]",
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_DESC": "진행 가능한 콘텐츠를 관리할 수 있습니다.\n즐겨찾기를 한 항목은 콘텐츠 알리미에 상시 표시됩니다.",
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_COUNT_TITLE": "콘텐츠 알리미 ^[Action.ToggleContentsAlarmManager]",
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_COUNT_DESC": "진행 가능한 콘텐츠를 관리할 수 있습니다.\n즐겨찾기를 한 항목은 콘텐츠 알리미에 상시 표시됩니다.",
+        "TEXT_TOOLTIP_HUD_CONTENTESALARM_OPEN_DESC": "콘텐츠 알리미 보기",
+        "TEXT_TOOLTIP_HUD_CONTENTESALARM_CLOSE_DESC": "콘텐츠 알리미 숨기기",
+        "TEXT_TOOLTIP_BASICSTATBONUS_TITLE": "달성 효과",
+        "TEXT_TOOLTIP_WC_008_DESC": "보드라운 바람이 살랑살랑 불어오는 화창한 봄날!\n꽃 향기 가득한 화사한 의상으로 봄의 전령이 되어보세요.\n분홍빛으로 곱게 물든 숲의 사랑꾼 새로기가\n당신을 애타게 기다리고 있답니다!\n\n^<c=@Notification_Highlight>봄의 전령^</c> 의상 패키지 또는 ^<c=@Notification_Highlight>플로렌사^</c> 무기 외형을 구입하시면\n고운 빛깔의 ^<c=@Notification_Highlight>벚꽃주화^</c>를 함께 드려요!\n\n^<c=@Notification_Highlight>벚꽃주화 5개^</c>를 모아 마을의 ^<c=@Notification_Highlight>벚꽃주화 교환원^</c>을 찾아가시면\n^<c=@Notification_Highlight>숲의 사랑꾼 새로기^</c>와 교환하실 수 있습니다.\n\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요.^</c>",
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_EXP": "캐릭터 레벨을 올리는데 필요한 경험치입니다.",
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_DESC": "메모 입력",
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_OK_DESC": "적용",
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_CANCEL_DESC": "취소",
+        "TEXT_STRING_TOOLTIP_REQUEST_STACK_UI_CONTRACT_ACEEPT": "{0}님이 공유한 의뢰를 확인합니다.",
+        "TEXT_STRING_TOOLTIP_REQUEST_STACK_UI_CONTRACT_CANCEL": "{0}님이 공유한 의뢰를 거절합니다.",
+        "TEXT_TOOLTIP_WC_009_DESC": "가온 상단에서는 동방의 문화에 깊은 관심을 보여주신 여러분과 또 한 번 의미 깊은 교류를 함께 하고자 합니다.\n \n^<c=@Notification_Highlight>여명의 여행자 패키지^</c> 또는 ^<c=@Notification_Highlight>에오신^</c> 무기 외형을\n구입하셨다면, 함께 받으신 ^<c=@Notification_Highlight>동방 애호가 증표^</c>를 모아\n각 마을의 ^<c=@Notification_Highlight>동방 애호가 증표 교환원^</c>을 찾아주세요.\n \n가온 상단 호위 무사에게만 전승되는 특별한 ^<c=@Notification_Highlight>검무^</c>와\n^<c=@Notification_Highlight>여행자의 필수품 상자^</c>로 교환하실 수 있습니다.\n \n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요.^</c>",
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_WARCHEST_DESCRIPTION": "공성전 승리 한 길드가 분배할 수 있는 보상입니다.\n\n^<imgf=IMG_Help_Arrow_Markup_01> 세금 수송으로 세금을 안전하게 성으로 운반했을 때, 공성 금고에 보관됩니다.\n^<imgf=IMG_Help_Arrow_Markup_01> 공성전이 시작하면, 성에 보관된 세금의 일부가 공성 금고로 이체됩니다.\n^<imgf=IMG_Help_Arrow_Markup_01> 공성전이 종료되면, 남아있는 약탈지의 세금이 모두 공성 금고로 이체됩니다.",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_COUNT_TITLE": "점령전 선포 방법",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_COUNT_DESC": "^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>점령전 선포 기간^</c> 동안 우호 길드 소유가 아닌 기원석, 차원석에 점령전 ^<c=@Notification_Highlight>선포^</c>를 할 수 있습니다. \n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>길드 랭킹이 높은 순서^</c>대로 1, 2, 3지망순서로 하나의 점령전에 매칭됩니다.\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>길드 랭킹^</c>이 선포한 다른 길드보다  ^<c=@Notification_Highlight>낮을 경우^</c> 점령전 매칭에 ^<c=@Notification_Highlight>실패^</c>할 수 있습니다.\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>소유 길드가 있는^</c> 기원석, 차원석은 선포한 길드 중 길드 랭킹이 ^<c=@Notification_Highlight>가장 높은 길드 1개 길드^</c>가 매칭 됩니다.\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>소유 길드가 없는^</c> 기원석, 차원석은 선포한 길드 중 길드 랭킹이 ^<c=@Notification_Highlight>높은 순으로 2개 길드^</c>가 매칭 됩니다.\n^<imgf=IMG_Help_Dot_Markup_01> 기원석, 차원석 소유 길드는 ^<c=@Notification_Highlight>보호^</c> 상태일 때에만 ^<c=@Notification_Highlight>소유권 포기^</c>가 가능합니다.",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARE_CHOICE_RESET": "선포 대상에서 제외합니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_TEAMBATTLE_TITLE": "^<c=@Dynamic_Event>진영전 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_TEAMBATTLE_DESC": "콘텐츠 별 규칙에 따른 팀에 소속됩니다.\n같은 팀이 아닌 모든 플레이어를 적대합니다.\n플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 시 페널티를 받습니다.\n단, 모의 전장에서는 사망 페널티를 받지 않습니다.",
+        "TEXT_TOOLTIP_GEARSCORE_TITLE": "전투력",
+        "TEXT_TOOLTIP_GEARSCORE_DESC": "레벨, 스킬, 숙련도, 장비 등의 상태를 종합하여 나타낸 수치입니다.",
+        "TEXT_TOOLTIP_GUILD_INFO_MASTER_DELEGATE_DETAIL_DESCRIPTION": "길드장 위임을 요청하면, 3일 뒤 길드장 선정 조건에 따라 다른 길드원에게 길드장이 위임됩니다. \n개인 활동 점수나 길드 공헌도가 0인 길드원은 선정 대상에서 제외됩니다.\n모든 길드원의 활동 점수가 0일 경우엔 위임이 취소됩니다.\n\n^<c=@Notification_Highlight>위임 길드장 선정 조건^</c>\n1. 길드원 등급 순\n2. 길드 공헌도가 높은 순\n3. 길드 가입 순서가 빠른 순",
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_REGIONSTONE_VICTORY_TITLE": "인터서버 지역 이벤트 승리",
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_BOSSSTONE_VICTORY_TITLE": "인터서버 차원 보스 승리",
+        "TEXT_STRING_TOOLTIP_HUD_PCINFO_SOCIALCOIN_LIMIT": "특수 상점에서 사용되는 소셜 구매 재화입니다. \n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>수집 코덱스^</c>\n\n^<imgf=SocialCoin>{0}",
+        "TEXT_STRING_TOOLTIP_HUD_PCINFO_SOCIALCOIN": "특수 상점에서 사용되는 소셜 구매 재화입니다. \n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>수집 코덱스^</c>",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_ARENA_TITLE": "투기장",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_ARENA_DESCRIPTION": "50레벨 이후 이용할 수 있습니다.",
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_INCUBATING_TITLE": "신규 (하이퍼 부스팅) 서버",
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_INCUBATING_DESC": "^<imgf=IMG_Help_Dot_Markup_01> 신규 캐릭터 전용 서버입니다.\n^<imgf=IMG_Help_Dot_Markup_01> 더 풍부한 보상을 제공하는 강화된 성장 시스템이 적용됩니다. (기존 서버를 포함한 모든 서버에 적용됩니다.)\n^<imgf=IMG_Help_Dot_Markup_01> 경매장이 기존 서버와 분리되어 있으며 캐릭터 이전이 제한됩니다.\n^<imgf=IMG_Help_Dot_Markup_01> 향후 경매장이 기존 서버와 통합되고 서버 이전도 가능해질 예정입니다.",
+        "TEXT_TOOLTIP_CHARACTER_POPUP_LIFELEVEL": "생활 레벨",
+        "TEXT_TOOLTIP_CHARACTER_SLOT_FISHINGROD_DESC": "낚싯대",
+        "TEXT_TOOLTIP_CHARACTER_STATEDIT_POPUP_STATPOINT": "스탯",
+        "TEXT_TOOLTIP_GUILD_MEMBER_REPUTATION_DESC": "최근 7일 기여도가 합산되어 표시됩니다.",
+        "TEXT_RES_SIEGE_INFO_STATUS_BOARD_OPEN_TOOLTIP": "공성전 현황 상세보기",
+        "TEXT_RES_TOOLTIP_FISHING_BAIT_DEFAULT_DESC": "낚시를 위해 필요한 미끼를 장착해야 합니다.",
+        "TEXT_RES_TOOLTIP_FISHING_BAIT_DEFAULT_TITLE": "미끼",
+        "TEXT_TOOLTIP_BUFF_TAB_DEATHPENALTY": "사망 후유증",
+        "TEXT_TOOLTIP_ARENA_WEEK_MISSION": "투기장 주간 목표\n^<imgf=IMG_Help_Arrow_Markup_01>투기장 주간 목표는 매주 수요일 초기화 됩니다.",
+        "TEXT_RES_TOOLTIP_MAINMENU_EDIT_AUTO_END_TITLE": "메뉴 자동 종료",
+        "TEXT_RES_TOOLTIP_MAINMENU_EDIT_AUTO_END_DESC": "메인 메뉴에서 기능을 실행하면, 메인 메뉴를 자동으로 종료합니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_COMBAT_TITLE": "^<c=@CombatZone>전투 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_CONFLICT_TITLE": "^<c=@ConflictZone>분쟁 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_DUEL_TITLE": "^<c=@FreeDuelZone>결투 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_PEACE_TITLE": "^<c=@PeaceZone>평화 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_SAFETY_TITLE": "^<c=@SafeZone>안전 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_WAR_TITLE": "^<c=@WarZone>전쟁 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_COMBAT_DESC": "플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 시 페널티가 발생하지 않습니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_CONFLICT_DESC": "플레이어 간 전투가 가능합니다.\n플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 시 페널티가 발생할 수 있습니다. ",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_DUEL_DESC": "같은 파티원이 아닌 캐릭터와 적대합니다.\n플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 했을 때 페널티가 발생하지 않습니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_PEACE_DESC": "플레이어 간 전투가 불가능합니다.\n사망 했을 때 페널티가 발생하지 않습니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_SAFETY_DESC": "플레이어 간 전투가 불가능합니다.\n사망 시 페널티가 발생하지 않습니다.\n생명력과 마나가 빠르게 회복됩니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_WAR_DESC": "같은 파티, 길드 또는 우호 길드가 아닌 캐릭터를 적대합니다.\n플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 시 페널티가 발생할 수 있습니다. ",
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_TITLE": "복구주화",
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_DESC": "심각한 사망 후유증 치료 시 솔란트를 대체하여 사용할 수 있는 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>길드 의뢰^</c>\n^<c=@Notification_Highlight>인터서버 지역 이벤트^</c>\n^<c=@Notification_Highlight>인터서버 차원 보스^</c>\n^<c=@Notification_Highlight>무한의 관문^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_LIMIT_DESC": "심각한 사망 후유증 치료 시 솔란트를 대체하여 사용할 수 있는 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>길드 의뢰^</c>\n^<c=@Notification_Highlight>인터서버 지역 이벤트^</c>\n^<c=@Notification_Highlight>인터서버 차원 보스^</c>\n^<c=@Notification_Highlight>무한의 관문^</c>\n\n^<imgf=LostandFoundCoin>{0}",
+        "TEXT_TOOLTIP_RESTORATION_HELP_TITLE": "복구",
+        "TEXT_TOOLTIP_RESTORATION_HELP_DESC": "사망 후유증을 치료할 수 있습니다.",
+        "TEXT_TOOLTIP_AGIDLINKING_TITLE": "계정 연동",
+        "TEXT_TOOLTIP_AGIDLINKING_DESC": "Amazon 계정을 연동하면 론칭 시 특별한 혜택을 받을 수 있습니다.",
+        "TEXT_RES_TOOLTIP_FISHINGMODE_OFF_DESC": "낚싯대 들기 / 해제",
+        "TEXT_RES_TOOLTIP_FISHINGMODE_ON_DESC": "낚싯대 들기 / 해제",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_JP_TITLE": "루센트",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_JP_DESC": "사용 가능 루센트(총 루센트)\n거래소에서 즉시 사용 가능한 루센트 입니다.\n\n총 루센트\n사용 가능 루센트와 사용 대기 루센트의 합입니다.\n\n사용 대기 루센트\n획득 3일 후 , 사용 가능한 루센트입니다.\n{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_JP_DESC": "사용 가능 루센트 (총 루센트)\n\n사용 가능 루센트\n거래소에서 즉시 사용 가능한 루센트 입니다.\n\n총 루센트\n사용 가능 루센트와 사용 대기 루센트의 합입니다.\n\n사용 대기 루센트\n획득 3일 후 , 사용 가능한 루센트입니다.\n\n^<imgf=IMG_BMCoin_Gold>{0}\n{1}",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_JP_TITLE": "루센트",
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_PLAYSTATION_DESC": "PlayStation™Network 전용 서버\n^<imgf=IMG_Help_Dot_Markup_01> PlayStation™Network 사용자만 접속할 수 있습니다.\n^<imgf=IMG_Help_Dot_Markup_01> 크로스플레이가 비활성화 되어 있습니다.",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_JP_TITLE": "루센트",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_JP_DESC": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.\n\n{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_JP_TITLE": "루센트",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_JP_DESC": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>특수 상점^</c>\n^<c=@Notification_Highlight>거래소^</c>\n\n^<imgf=IMG_BMCoin_Gold>{0}\n{1}",
+        "TEXT_TOOLTIP_GROWTHPASS_APPLIED_DESC": "{0}차 성장 패스권이 적용중입니다.\n{1}~{2}레벨 구간의 캐릭터 성장 보상을 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_GROWTHPASS_BUY_DESC": "{0}차 성장 패스권 구매가 필요합니다. {1}~{2}레벨 구간의 캐릭터 성장 보상을 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_GROWTHPASS_BUY_UNDERLEVEL_DESC": "{1}레벨 달성 이후 {0}차 성장 패스권 구매가 필요합니다. {1}~{2}레벨 구간의 캐릭터 성장 보상을 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_INDICATOR_TITLE": "{0}차 성장 일지 선택",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_INDICATOR_DESC": "{0}차 성장 일지를 선택합니다.\n{0}차 성장 일지 구간은 {1}~{2}레벨 입니다.",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_PREV_TITLE": "이전 성장 일지 선택",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_PREV_DESC": "이전 성장 일지 구간을 선택합니다.\n첫 패스가 선택된 상태에서는 더 이상 선택 패스가 변경되지 않습니다.",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_NEXT_TITLE": "다음 성장 일지 선택",
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_NEXT_DESC": "다음 성장 일지 구간을 선택합니다.\n마지막 패스가 선택된 상태에서는 더 이상 선택 패스가 변경되지 않습니다.",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_1_DESC": "1지망 선포",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_2_DESC": "2지망 선포",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_3_DESC": "3지망 선포",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_WAITING_DESC": "선포 대기",
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_MATCHING_WAITING_DESC": "매칭 공개",
+        "TEXT_RES_TOOLTIP_REPORT_POPUP_SCREENSHOT_UPLOAD_BTN": "열기",
+        "TEXT_TOOLTIP_EVENTBOARD_DESC": "솔리시움 게시판",
+        "TEXT_TOOLTIP_EXPEDITION_CATEGORY_BENEFIT": "원정 지역과 아미토이의 속성이 동일한 경우 보상을 1개 더 획득합니다\n다만, 주머니는 해당하지 않습니다",
+        "TEXT_TOOLTIP_EVENT_MODE_WEEK_LIMIT": "매주 획득 가능한 최대 보상량 입니다.",
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_ALL": "모든 물고기",
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_FRESHWATER": "민물, 늪지, 용암에 서식하는 물고기",
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_SEA": "바다에 서식하는 물고기",
+        "TEXT_TOOLTIP_FISHBOOK_REGION_ACHIEVEMENTREWARD_TITLE": "전체 서식지 달성 보상",
+        "TEXT_TOOLTIP_FISHBOOK_REGION_ACHIEVEMENTREWARD_MESSAGE": "서식지 달성도에 따라 보상을 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_FISHBOOK_ACHIEVEMENTREWARD_TITLE": "전체 서식지 달성 보상",
+        "TEXT_TOOLTIP_FISHBOOK_ACHIEVEMENTREWARD_MESSAGE": "^<c=@Notification_Highlight>서식지 달성도^</c>\n- 각 물고기의 모든 서식지를 발견할 경우 서식지 달성도 1점 제공\n\n^<c=@Notification_Highlight>전체 서식지 달성 보상^</c>\n- 각 점수 구간 도달 시 보상 획득 가능",
+        "TEXT_TOOLTIP_INVENTORY_FISHBOOK": "어류 도감",
+        "TEXT_TOOLTIP_FISHRALLY_FISH_SCORE_TITLE": "점수 획득 종류와 방식",
+        "TEXT_TOOLTIP_FISHRALLY_FISH_SCORE_MESSAGE": "^<c=@Notification_Highlight>최초 획득 점수^</c>\n- 대회 시작 이후 지정 물고기를 최초로 포획한 경우 점수 제공\n\n^<c=@Notification_Highlight>최소 크기 경신 점수^</c>\n- 대회에 지정된 각 물고기의 최소 크기를 경신 할 경우 점수 제공\n- 기록된 최소 크기를 경신하지 못한 경우 점수 제공 없음\n\n^<c=@Notification_Highlight>최대 크기 경신 점수^</c>\n- 대회에 지정된 각 물고기의 최대 크기를 경신 할 경우 점수 제공\n- 기록된 최대 크기를 경신하지 못한 경우 점수 제공 없음",
+        "TEXT_TOOLTIP_FISHRALLY_MYPC_SCORE_TITLE": "낚시 대회 보상",
+        "TEXT_TOOLTIP_FISHRALLY_MYPC_SCORE_MESSAGE": "^<c=@Notification_Highlight>순위 보상^</c>\n- 획득한 점수의 총합에 따라 지급되는 보상\n- 동점인 경우 해당 점수에 먼저 도달한 캐릭터가 더 높은 순위로 배정됩니다.\n\n^<c=@Notification_Highlight>노력 보상^</c>\n- 대회에서 요구하는 점수를 충족한 경우 제공하는 보상\n- 요구 점수를 충족하지 못한 경우 보상이 제공되지 않습니다.",
+        "TEXT_TOOLTIP_FISHRALLY_REWARD_BTN_TITLE": "낚시 대회 보상",
+        "TEXT_TOOLTIP_FISHRALLY_REWARD_BTN_MESSAGE": "낚시 대회의 순위 보상 및 노력 보상 정보를 확인 할 수 있습니다.",
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_RULE_DESC": "자동 충전 주기가 되면, 자동 충전 최대시간 까지 충전 됩니다. 네뷸라 섬 플레이 가능 시간은 자동 충전 시간부터 소모 됩니다. 아이템 충전으로 최대 시간이 넘어가면 더이상 충전할 수 없습니다.",
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_ALTERNATIVE_ITEM_TITLE": "대체 아이템",
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_ALTERNATIVE_ITEM_DESC": "시간을 충전할 수 있는 다른 아이템 목록입니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_CONTEXT_MENU_TITLE": "권한자별 역할과 사용 가능한 기능",
+        "TEXT_TOOLTIP_CUSTOMGAME_CONTEXT_MENU_DESC": "^<imgf=IMG_CustomGame_RoomManager>^<c=@UI_TXT_Normal>방장^</c>\r\n팀으로 이동: 선택한 캐릭터들을 팀으로 이동합니다.\r\n관전자로 이동: 선택한 캐릭터들을 관전 영역으로 이동합니다.\r\n방장 권한 위임: 선택한 캐릭터에게 방장 권한을 위임합니다.\r\n팀장 임명: 선택한 캐릭터를 팀장으로 임명합니다.\r\n팀수호대 임명: 선택한 캐릭터를 팀수호대로 임명합니다.\r\n추방하기: 선택한 캐릭터를 추방합니다.\r\n \r\n모든 팀원과 관전자들을 이동할 수 있으며, 게임 설정을 변경하고 게임을 시작할 수 있습니다. 단, 점령석 점령 권한은 주어지지 않습니다.\r\n\r\n^<imgf=IMG_CustomGame_TeamManager>^<c=@UI_TXT_Normal>팀장^</c>\r\n팀으로 이동: 선택한 캐릭터들을 자신의 팀으로 이동합니다.\r\n관전자로 이동: 선택한 캐릭터들을 관전 영역으로 이동합니다.\r\n팀수호대 임명: 선택한 캐릭터를 팀수호대로 임명합니다.\r\n\r\n자신의 팀원과 관전자들만 이동할 수 있으며, 점령전 진행시 점령석을 점령할 수 있습니다.\r\n전장 참여 시 공격대장으로 임명됩니다.\r\n\r\n^<imgf=IMG_CustomGame_TeamGuardian>^<c=@UI_TXT_Normal>팀수호대^</c>\r\n점령전 진행시 점령석을 점령할 수 있습니다.\r\n전장 참여 시 공격대 파티장으로 임명됩니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAMADD_TITLE": "팀원 추가",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAMADD_DESC": "선택한 캐릭터를 팀에 추가합니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_RESET_TITLE": "팀 초기화",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_RESET_DESC": "팀원 모두를 관전자 영역으로 이동시킵니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_COMBAT_ALLOW_DESC": "^<imgf=IMG_CustomGame_WatcherMode>^<c=@UI_TXT_Normal>설정^</c>\n방장과 팀장이 당신을 팀에 추가할 수 없습니다.\n팀에 속한 상태에서 설정하면 그 즉시 팀에서 제외됩니다.\n\n^<imgf=IMG_CustomGame_WatcherMode>^<c=@UI_TXT_Normal>설정 안함^</c>\n방장과 팀장이 당신을 팀에 추가할 수 있습니다.",
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_TITLE": "최대 크기 달성",
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_MESSAGE": "물고기의 최대 크기를 포획하여 뱃지를 획득하였습니다.",
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_TITLE": "최소 크기 달성",
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_MESSAGE": "물고기의 최소 크기를 포획하여 뱃지를 획득하였습니다.",
+        "TEXT_TOOLTIP_WORLDMAP_ICON_FISHINGSPOT_TITLE": "낚시 명소 출현 중",
+        "TEXT_TOOLTIP_WORLDMAP_ICON_FISHINGSPOT_MESSAGE": "남은 시간 : {0}",
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_SECURE_DESC": "이번 주 보상을 {0}회 더 받을 수 있습니다.\n\n보상 카운트를 보유하고 있어서 중간 순위 보상을 확보했습니다. 이벤트가 종료되고 보상을 받는 시점에 보상 카운트가 1 차감됩니다.",
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_NO_COUNT_DESC": "보상 카운트를 모두 소진하여 더 이상 보상을 받을 수 없습니다.",
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_COUNT_DESC": "이번 주 보상을 {0}회 더 받을 수 있습니다.\n\n보상 카운트는 지역 이벤트에서 보상을 받을 때 마다 1씩 소진되며, 0이 되면 해당 주간에 더 이상 보상을 받을 수 없습니다.",
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_COUNT_TITLE": "보상 카운트",
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_NO_SECURE_DESC": "보상 카운트를 모두 소진하여 중간 순위 보상을 확보할 수 없습니다.",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_BATTLEFILED_DESCRIPTION": "55레벨 이후 이용할 수 있습니다.",
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_BATTLEFIELD_TITLE": "무법 지대",
+        "TEXT_RES_TOTALSETTING_PRESET_TITLE": "전투 설정 프리셋",
+        "TEXT_RES_TOTALSETTING_PRESET_MESSAGE": "전투와 관련된 다양한 옵션을 일괄 적용할 수 있는 프리셋입니다.",
+        "TEXT_RES_TOTALSETTING_PRESETNAME_MODIFY": "프리셋 이름 수정",
+        "TEXT_RES_TOTALSETTING_PRESETNAME_REVERT": "프리셋 이름 복구",
+        "TEXT_RES_TOTALSETTING_PRESETNAME_FIX": "프리셋 이름 결정",
+        "TEXT_RES_TOTALSETTING_OPTION_EQUIPSTAT": "캐릭터 정보 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_SKILL": "스킬 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_WARDEN": "수호자 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_ASTRALVISION": "스텔라 비전 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_APPLYNAMEPLATERULE": "환경 설정 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_TABTARGETOPTION": "환경 설정 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_AUTOTARGETOPTION": "환경 설정 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_VIEWDISTANCEQUALITY": "환경 설정 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_NUMBEROFCHARACTERSQUALITY": "환경 설정 바로가기",
+        "TEXT_RES_TOTALSETTING_OPTION_LEVELOFWEAPON": "스킬 바로가기",
+        "TEXT_RES_MAPWEATHER_INFO_SHOW_TITLE": "펼치기",
+        "TEXT_RES_MAPWEATHER_INFO_SHOW_MESSAGE": "다른 영지의 날씨 정보를 확인할 수 있습니다.",
+        "TEXT_RES_MAPWEATHER_INFO_HIDE_TITLE": "접기",
+        "TEXT_RES_MAPWEATHER_INFO_HIDE_MESSAGE": "다른 영지의 날씨 정보를 숨깁니다.",
+        "TEXT_TOOLTIP_SAGE_TOOLTIP_TITLE": "솔리시움 현자",
+        "TEXT_TOOLTIP_SAGE_TOOLTIP_DESCRIPTION": "솔리시움 현자 자격을 획득하여 초심자에게 지식을 공유해보세요. 현자 마크와 칭호가 적용되며, 근처에 있는 초심자가 현자의 위치를 확인할 수 있습니다. 초심자 전용 채팅 채널에 입장하여 초심자를 도울 수 있습니다.\n\n^<c=@Weight_Normal>현자 달성 조건^</c>\n아래 조건을 모두 달성하면 현자 자격을 획득합니다.",
+        "TEXT_TOOLTIP_NAMECARD_SAGE_LIKES_TITLE": "좋아요",
+        "TEXT_TOOLTIP_NAMECARD_SAGE_LIKES_DESCRIPTION": "최근 30일 동안 초심자에게 받은 좋아요",
+        "TEXT_TOOLTIP_SAGE_NOVICE_TOOLTIP_TITLE": "솔리시움 초심자",
+        "TEXT_TOOLTIP_SAGE_NOVICE_TOOLTIP_DESCRIPTION": "초심자가 되면 전용 채팅 채널에 입장하여 솔리시움에서 활동하는 현자들에게 조언을 구할 수 있습니다. 초심자 마크와 칭호가 적용되며, 근처에 있는 현자가 초심자의 위치를 확인할 수 있습니다. 도움을 받은 현자에게 좋아요를 전송할 수 있습니다.\n\n^<c=@Weight_Normal>초심자 종료 조건^</c>\n아래 조건을 모두 달성하면 초심자 활동이 종료되고, 현자 자격에 도전할 수 있습니다.",
+        "TEXT_TOOLTIP_SAGE_CONDITION_LEVEL": "55레벨 달성",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_PARTYDUNGEON": "차원진 완료",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_CODEX": "모험 코덱스 14막 완료",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_LEVEL": "55레벨 달성",
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEX": "모험 코덱스 14막 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEXGROUP": "라슬란, 스톤가드, 톨랜드 탐사 코덱스 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON": "차원진 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_EVENT": "지역 이벤트 참여 보상 획득",
+        "TEXT_TOOLTIP_SAGE_CONDITION_FIELDBOSS": "필드 보스 처치",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_LEADER_DESC": "게임을 시작하기 위해서는 팀장 임명이 필요합니다.\r\n\r\n^<imgf=IMG_CustomGame_TeamManager>^<c=@UI_TXT_Normal>팀장^</c>\r\n소속 팀 구성원을 조정할 수 있습니다.\r\n팀수호대 임명 및 변경 권한을 가지고 있습니다.\r\n점령전 진행시 점령석을 점령할 수 있습니다.\r\n전장 참여 시 공격대장으로 임명됩니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_LEADER_TITLE": "팀장 임명 상태",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_GUARDIAN_TITLE": "팀수호대 임명 상태",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_GUARDIAN_DESC": "팀수호대 임명은 필수가 아니지만, 팀수호대가 많을수록 더 유리하게 진행할 수 있습니다.\r\n\r\n^<imgf=IMG_CustomGame_TeamGuardian>^<c=@UI_TXT_Normal>팀수호대^</c>\r\n점령전 진행시 점령석을 점령할 수 있습니다.\r\n전장 참여 시 공격대 파티장으로 임명됩니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_CHANGE_TITLE": "게임 설정 변경",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_CHANGE_DESC": "게임의 설정을 변경합니다.",
+        "TEXT_MEMORIAL_HELP_RANKING_CHARACTER_DESC": "성장 확정 랭킹을 기준으로 순위가 매겨집니다.\n매일 정해진 시각에 랭킹이 확정됩니다.",
+        "TEXT_MEMORIAL_HELP_RANKING_GUILD_DESC": "길드 확정 랭킹을 기준으로 순위가 매겨집니다.\n매일 정해진 시각에 랭킹이 확정됩니다.",
+        "TEXT_TOOLTIP_HUD_MAINMENU_RANKING_DESC": "랭킹 ^[Action.ToggleRanking]",
+        "TEXT_TOOLTIP_PVPBOOK_BUTTON_RANKING_LEVEL_DESC": "10레벨 달성 시 사용할 수 있습니다.",
+        "TEXT_TOOLTIP_RANKING_ACTIVITY_TITLE": "활동 점수",
+        "TEXT_TOOLTIP_RANKING_ACTIVITY_DESC": "활동 랭킹을 산정하기 위한 점수입니다.\n\n^<c=@Notification_Highlight>활동 점수 획득 방법^</c>\n- 의뢰 완료\n- 길드 의뢰 완료\n- 지역 이벤트 참여\n- 아크 보스 이벤트 참여\n- 필드 보스 처치\n- 미스틱 포탈, 미스틱 글로브 개봉\n- 차원진 처치 보상 획득",
+        "TEXT_TOOLTIP_RANKING_GUILD_TITLE": "길드 활동 점수",
+        "TEXT_TOOLTIP_RANKING_GUILD_DESC": "길드 랭킹을 산정하기 위한 점수입니다.\n획득한 ^<imgf=GuildRankPoint>길드 활동 점수와 ^<imgf=ActiveRankPoint>길드원의 활동 점수를 합산하여 길드 랭킹이 정해집니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>길드 기부^</c>\n^<c=@Notification_Highlight>기원석/차원석 점령^</c>\n^<c=@Notification_Highlight>성 점령^</c>\n^<c=@Notification_Highlight>길드 레이드^</c>",
+        "TEXT_TOOLTIP_RANKING_HELP_TITLE": "성장 랭킹 산정 방식",
+        "TEXT_TOOLTIP_RANKING_HELP_DESC": "^<c=@Notification_Highlight>성장 랭킹^</c>\n- 서버 내 레벨 순위\n\n^<c=@Notification_Highlight>확정 랭킹^</c>\n- 매일 정해진 시각에 랭킹 확정\n\n^<c=@Notification_Highlight>실시간 랭킹^</c>\n- 현재 순위 확인 가능",
+        "TEXT_TOOLTIP_RANKING_HELP_ACTIVITY_TITLE": "활동 랭킹 산정 방식",
+        "TEXT_TOOLTIP_RANKING_HELP_ACTIVITY_DESC": "^<c=@Notification_Highlight>활동 랭킹^</c>\n- 서버 내 ^<imgf=ActiveRankPoint>활동 점수 순위\n\n^<c=@Notification_Highlight>확정 랭킹^</c>\n- 매일 정해진 시각에 랭킹 확정 및 혜택 지급\n- 지급된 혜택은 하루 동안 적용\n\n^<c=@Notification_Highlight>실시간 랭킹^</c>\n- 현재 순위 확인 가능\n- 확정 랭킹 점수의 일부 + 오늘 누적 점수로 산정\n\n^<c=@Notification_Highlight>활동 점수 획득 방법^</c>\n- 의뢰 완료\n- 길드 의뢰 완료\n- 지역 이벤트 참여\n- 아크 보스 이벤트 참여\n- 필드 보스 처치\n- 미스틱 포탈, 미스틱 글로브 개봉\n- 차원진 처치 보상 획득",
+        "TEXT_TOOLTIP_RANKING_HELP_GUILD_TITLE": "길드 랭킹 산정 방식",
+        "TEXT_TOOLTIP_RANKING_HELP_GUILD_DESC": "^<c=@Notification_Highlight>길드 랭킹^</c>\n- 서버 내 길드 점수 순위\n- 길드 점수: ^<imgf=GuildRankPoint>길드 활동 점수 + ^<imgf=ActiveRankPoint>길드원 활동 점수\n\n^<c=@Notification_Highlight>확정 랭킹^</c>\n- 매일 정해진 시각에 랭킹 확정 및 혜택 지급\n- 지급된 혜택은 하루 동안 적용\n\n^<c=@Notification_Highlight>실시간 랭킹^</c>\n- 현재 순위 확인 가능\n\n^<c=@Notification_Highlight>길드 활동 점수 획득 방법^</c>\n- 길드 기부\n- 기원석/차원석 점령\n- 성 점령\n- 길드 레이드 보스 처치",
+        "TEXT_TOOLTIP_RANKING_HELP_PVP_TITLE": "처치 랭킹 산정 방식",
+        "TEXT_TOOLTIP_RANKING_HELP_PVP_DESC": "^<c=@Notification_Highlight>처치 랭킹^</c>\n- 서버 내 처치 점수 순위\n\n^<c=@Notification_Highlight>확정 랭킹^</c>\n- 매일 정해진 시각에 랭킹 확정 및 혜택 지급\n- 지급된 혜택은 하루 동안 적용\n\n^<c=@Notification_Highlight>실시간 랭킹^</c>\n- 현재 순위 확인 가능\n- 확정 랭킹 점수의 일부 + 오늘 누적 점수로 산정\n\n^<c=@Notification_Highlight>처치 랭킹 점수 규칙^</c>\n- 상대방을 직접 처치하면 점수를 획득합니다.\n- 피해 순위가 3등 이내이면 순위에 따라 점수를 획득합니다.\n- 처치자와 사망자의 레벨 차이에 따라 획득 점수가 달라집니다.\n- 동일한 유저를 반복해서 처치/도움 시, 획득 점수가 감소합니다.\n- 처치 점수는 처치, 사망자가 모두 11레벨 이상일 때에만 계산됩니다.\n- 상대방이 1분 내에 반격하지 않는다면, 점수가 계산되지 않습니다.",
+        "TEXT_TOOLTIP_REWARD_RANKING_ACTIVITY_TITLE": "활동 점수",
+        "TEXT_TOOLTIP_REWARD_RANKING_ACTIVITY_DESC": "활동 랭킹을 산정하기 위한 점수입니다.",
+        "TEXT_TOOLTIP_FISH_COLLECTION_CONTEXT_MESSAGE": "어류 도감",
+        "TEXT_RES_TOTALSETTING_PRESET_RESET_TITLE": "되돌리기",
+        "TEXT_RES_TOTALSETTING_PRESET_RESET_MESSAGE": "마지막으로 저장한 옵션으로 되돌립니다.",
+        "TEXT_TOOLTIP_SAGE_CONDITION_LEVEL_AGS": "60레벨 달성",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_CODEX_AGS": "모험 코덱스 3부 6막 완료",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_LEVEL_AGS": "60레벨 달성",
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEX_AGS": "모험 코덱스 10막 완료",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_NUNBER_TITLE": "팀 인원 정보",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_NUNBER_DESC": "현재 팀에 배치된 인원과 배치 가능한 최대 인원을 표시합니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_WAITING_STATUS_BTN_TITLE": "모의 전장",
+        "TEXT_TOOLTIP_CUSTOMGAME_WAITING_STATUS_BTN_DESC": "모의 전장 진행 상황을 확인할 수 있습니다.",
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_NOTENOUGH_TITLE": "최소 크기 미달성",
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_NOTENOUGH_MESSAGE": "물고기의 최소 크기를 포획 시 뱃지를 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_NOTENOUGH_TITLE": "최대 크기 미달성",
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_NOTENOUGH_MESSAGE": "물고기의 최대 크기를 포획 시 뱃지를 획득할 수 있습니다.",
+        "TEXT_TOOLTIP_GUILD_TAB_DISTRIBUTION_TEMPORARY_DETAIL_OWN_SELECT_TITLE": "소유권 결정",
+        "TEXT_TOOLTIP_GUILD_TAB_DISTRIBUTION_TEMPORARY_DETAIL_OWN_SELECT_DESC": "아이템의 최초 획득자가 24시간 안에 소유권을 결정할 수 있습니다. 소유권을 결정하지 않을 경우 자동으로 길드로 획득됩니다.\n\n^<c=@Notification_Highlight>본인 획득^</c>\n- 최초 획득자가 아이템 획득\n\n^<c=@Notification_Highlight>길드 획득^</c>\n- 아이템을 길드 보관함에 7일간 보관\n- 길드 관리자가 길드원에게 판매하거나 거래소에 판매 가능",
+        "TEXT_TOOLTIP_FISHBOOK_NOTSUPPORT_LINK": "위치를 제공하지 않는 지역입니다.",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_1": "밝음",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_2": "화려함",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_3": "어두움",
+        "TEXT_RES_TOOLTIP_ACQUISITION_INFO_ARENA": "획득처 확인 : 투기장",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_EVENT": "지역 이벤트 참여 보상 획득",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_DUNGEONPOINT": "계약의 증표: 심연 사용",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_FIELDBOSS": "필드 보스 처치",
+        "TEXT_TOOLTIP_SAGE_CONDITION_DUNGEONPOINT": "계약의 증표: 심연 사용",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_01": "차원진 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_02": "저주받은 황무지 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_03": "살육의 사원 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_04": "도살자의 협곡 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_05": "폭군의 섬 완료",
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_06": "파멸의 지하 동굴 완료",
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_WEEKLYREWARD": "주간 보상 획득",
+        "TEXT_TOOLTIP_SAGE_CONDITION_CONTRACT": "저항군 의뢰 완료",
+        "TEXT_TOOLTIP_ARENA_EVENT_SCHEDULE_TITLE": "이벤트 기간",
+        "TEXT_TOOLTIP_ARENA_EVENT_SCHEDULE_DESC": "^<c=@Notification_Highlight>이벤트 기간^</c>\n이벤트 시작과 종료 일정을 확인할 수 있습니다.",
+        "TEXT_TOOLTIP_MANOR_TAX_TOTAL_INFO_DESC": "성 세율에 따라 징수된 세금의 90%는 스톤가드 성으로 쌓이게 됩니다. \n공성전이 시작되면 성에 쌓인 세금 중 20%는 공성 보상으로 할당됩니다.",
+        "TEXT_TOOLTIP_MANOR_TAX_TOTAL_INFO_TITLE": "세금 정보",
+        "TEXT_TOOLTIP_WORLDMAP_BTN_INDOOR": "입구로 이동",
+        "TEXT_TOOLTIP_GUILD_REWARD_LIMITED_PLAYER_1": "보상 획득이 제한된 길드원이므로 선택할 수 없습니다.\r\n\r\n- 아이템, 수익을 획득 후 가입한 길드원\r\n- 다른 길드에서 길드 레이드에 참여하여 보상 획득을 할 수 없는 상태의 길드원\r\n- 제재를 받아, 루센트가 음수 상태인 길드원",
+        "TEXT_RES_TOTALSETTING_OPTION_WEAPONMASTERY": "무기 전문화 바로가기",
+        "TEXT_TOOLTIP_SIEGE_EQUALDISTRIBUTION_GUILD_BTN": "길드",
+        "TEXT_TOOLTIP_SIEGE_EQUALDISTRIBUTION_PARTICIPANTS_BTN": "참가자",
+        "TEXT_RES_SINGLEDUNGEON_WEEKLY_REWARD_COUNT_GUIDE": "보상은 매주 {0}회만 수령할 수 있습니다.",
+        "TEXT_TOOLTIP_GUILD_CONTEXT_BTN_TITLE": "길드 기능",
+        "TEXT_TOOLTIP_GUILD_CONTEXT_BTN_DESC": "해당 구성원에게 권한 기능을 이용할 수 있습니다.",
+        "TEXT_RES_RENEW_WEEKLYREWARD_BTN_TITLE": "주간 미션",
+        "TEXT_RES_RENEW_WEEKLYREWARD_BTN_DESC": "주 단위로 진행 가능한 미션과 획득 가능 보상을 확인할 수 있습니다.",
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_ON_TITLE": "상단 고정",
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_ON_DESC": "미완료된 미션을 리스트 상단으로 고정할 수 있습니다.",
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_OFF_TITLE": "상단 고정 해제",
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_OFF_DESC": "상단으로 고정된 미션을 고정 해제할 수 있습니다.",
+        "TEXT_RES_TOOLTIP_PARTYDUNGEON_GUIDE_BTN": "공략 보기",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_WEAPON_COUNT_TITLE": "착용 무기 정보",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_WEAPON_COUNT_DESC": "{0}: {1}개\n팀 소속 캐릭터가 착용중인 주/부무기를 합산한 수 입니다.",
+        "TEXT_TOOLTIP_INTER_SIEGE_SCHEDULE_TITLE": "인터서버 공성전 일정",
+        "TEXT_TOOLTIP_INTER_SIEGE_SCHEDULE_DESC": "신청 시작: {0}\n신청 마감: {1}\n매칭 발표: {2}\n입장 시작: {3}",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_GUILD_TITLE": "오픈 리그 길드 신청",
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_FEDERATION_DESC": "모든 우호 길드가 참가비 이상의 길드 솔란트를 보유해야 합니다.",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_PREMIUM_DESC": "홈서버 성을 소유한 길드의 길드장만 신청할 수 있습니다. 우호 길드는 자동으로  신청 됩니다. 연합 전투력 순위에 따라 리그 매칭에서 탈락할 수 있습니다.",
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_GUILD_DESC": "설정한 인원에 따라 참가비가 증가합니다.\n참가비 이상의 길드 솔란트를 보유해야 합니다.",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_PREMIUM_TITLE": "프리미엄 리그 연합 신청",
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_PERSON_DESC": "참가비 이상의 개인 솔란트를 보유해야 합니다.",
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_SIEGE_VICTORY_TITLE": "인터서버 공성전 승리",
+        "TEXT_TOOLTIP_HUD_PCINFO_ADENA_DESC": "솔리시움의 통용 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>각종 콘텐츠^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_DESC": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>특수 상점^</c>\n^<c=@Notification_Highlight>거래소^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_DESC": "사용 가능 루센트(총 루센트)\n거래소에서 즉시 사용 가능한 루센트 입니다.\n\n총 루센트\n사용 가능 루센트와 사용 대기 루센트의 합입니다.\n\n사용 대기 루센트\n획득 3일 후 , 사용 가능한 루센트입니다.",
+        "TEXT_TOOLTIP_HUD_PCINFO_MILEAGE_DESC": "특수 상점에서 특정 상품을 구매시 획득할 수 있는 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>특수 상점^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_DESC": "사용 가능 루센트 (총 루센트)\n\n사용 가능 루센트\n거래소에서 즉시 사용 가능한 루센트 입니다.\n\n총 루센트\n사용 가능 루센트와 사용 대기 루센트의 합입니다.\n\n사용 대기 루센트\n획득 3일 후 , 사용 가능한 루센트입니다.\n^<imgf=IMG_BMCoin_Gold>{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_ADENA_LIMIT_DESC": "솔리시움의 통용 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>각종 콘텐츠^</c>\n\n^<imgf=Adena>{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_BMCOIN_LIMIT_DESC": "이벤트용으로 사용되는 특별한 재화입니다.\n\n^<imgf=IMG_Laslancoin_001>{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_BMCOIN_DESC": "이벤트용으로 사용되는 특별한 재화입니다.",
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTRACTCOIN_LIMIT_DESC": "의뢰주화 상점에서 사용되는 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>저항군 의뢰^</c>\n\n^<imgf=Contractcoin>{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTRACTCOIN_DESC": "의뢰주화 상점에서 사용되는 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>저항군 의뢰^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_GUILDCOIN_LIMIT_DESC": "길드 상점에서 사용되는 재화입니다.\n\n^<c=@UI_TXT_White>주요 획득처^</c>\n^<c=@Notification_Highlight>길드 기부^</c>\n^<c=@Notification_Highlight>길드 의뢰^</c>\n^<c=@Notification_Highlight>길드 지역 이벤트^</c>\n\n^<imgf=Guildcoin>{0}",
+        "TEXT_TOOLTIP_HUD_PCINFO_GUILDCOIN_DESC": "길드 상점에서 사용되는 재화입니다.\n\n^<c=@UI_TXT_White>주요 획득처^</c>\n^<c=@Notification_Highlight>길드 기부^</c>\n^<c=@Notification_Highlight>길드 의뢰^</c>\n^<c=@Notification_Highlight>길드 지역 이벤트^</c>",
+        "TEXT_TOOLTIP_TREASURE_BOX_KEY_HUD_DESC": "미스틱 글로브를 개봉할 수 있는 열쇠입니다.\r\n획득 시점부터 7일 동안 유지됩니다.\r\n\r\n^<c=@UI_TXT_Normal>주요 획득처^</c>\r\n^<c=@Notification_Highlight>의뢰주화 상인^</c>\r\n\r\n3일 내 소멸 예정 수량: {0}개\r\n\r\n^<c=@Enchant_Warning>가장 빠른 소멸 예정 시간: {1}^</c>",
+        "TEXT_TOOLTIP_TREASURE_BOX_KEY_NOLIMIT_HUD_DESC": "미스틱 글로브를 개봉할 수 있는 열쇠입니다.\r\n획득 시점부터 7일 동안 유지됩니다.\r\n\r\n^<c=@UI_TXT_Normal>주요 획득처^</c>\r\n^<c=@Notification_Highlight>의뢰주화 상인^</c>",
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_DESC": "특수 상점 및 거래소에서 사용되는 유료 재화입니다.\n\n^<c=@UI_TXT_Normal>주요 획득처^</c>\n^<c=@Notification_Highlight>특수 상점^</c>\n^<c=@Notification_Highlight>거래소^</c>\n\n^<imgf=IMG_BMCoin_Gold>{0}",
+        "TEXT_TOOLTIP_PING_TITLE": "네트워크 상태",
+        "TEXT_TOOLTIP_PING_DESC": "현재 네트워크 상태를 표시합니다.\n수치가 낮을수록 반응 속도가 좋아집니다.",
+        "TEXT_RES_TOOLTIP_EDITMODE_HUD_MENU_BTN": "부가 기능",
+        "TEXT_RES_TOOLTIP_SHOP_ALL_BUY_DESC": "여러 상품을 미리 설정한 수량과 방식에 맞춰서 구매합니다.\n\n기본적으로 지정한 수량을 추가로 구매하지만, ^<c=@Notification_Highlight>채우기^</c> 선택을 한 상품은 가방에 있는 동일 상품의 수량을 비교해서 부족한 만큼 구매합니다.",
+        "TEXT_RES_TOOLTIP_SHOP_ALL_BUY_TITLE": "일괄 구매",
+        "TEXT_TOOLTIP_HUD_PCINFO_COIN_ALL_TITLE": "모든 재화 보기 / 닫기",
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTENTCHANCE_ALL": "모든 콘텐츠 포인트 보기 / 닫기",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_GUILD_DESC": "길드 단위로 공성전 매칭이 진행 됩니다.\n길드장만 신청할 수 있습니다.",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_PERSONAL_TITLE": "오픈 리그 개인 신청",
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_PERSONAL_DESC": "개인 단위로 신청하고 매칭이 진행 됩니다.\n길드 단위 매칭에 참가하면 개인 신청은 취소 됩니다.",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_GUILDWAR_TITLE": "^<c=@FreeDuelZone>길드전 지역^</c>",
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_GUILDWAR_DESC": "같은 파티, 길드가 아닌 캐릭터를 적대합니다.\n플레이어 캐릭터 간에 충돌이 발생합니다.\n사망 시 페널티가 발생할 수 있습니다. ",
+        "TEXT_RES_POLYMORPHFESTA_REWARD_TITLE": "특별 보상 수령 가능 횟수",
+        "TEXT_RES_POLYMORPHFESTA_REWARD_DESC": "주간 단위로 ^<c=@Notification_Highlight>특별 보상^</c>을 수령할 수 있는 횟수입니다.\n특별 보상 수령 횟수를 모두 소진한 경우 ^<c=@Notification_Highlight>일반 보상^</c>이 지급됩니다.",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_AVAILABLE_TITLE": "외형 추출 가능",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_AVAILABLE_DESC": "장비의 외형을 추출할 수 있습니다.",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_DISABLE_TITLE": "외형 추출 불가",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_DISABLE_DESC": "외형을 추출할 수 없는 장비입니다.",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_ACQUIRED_TITLE": "외형 보유",
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_ACQUIRED_DESC": "해당 장비의 외형을 보유하고 있습니다.",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_HEAD": "투구",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_CHEST": "상의",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_LEGS": "하의",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_HANDS": "장갑",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_FEET": "신발",
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_CLOAK": "망토",
+        "TEXT_RES_COSTUME_EXTRACT_MSGBOX_SAVE_DELETE": "항목 제외",
+        "TEXT_TOOLTIP_SERVERTRANSFER_BUTTON_DESC": "서버 이전",
+        "TEXT_TOOLTIP_SKILL_BUTTON_DESC": "스킬",
+        "TEXT_TOOLTIP_CHRACTER_BUTTON_DESC": "캐릭터 정보",
+        "TEXT_TOOLTIP_DE_POINT_HUD_DESC": "지역 공헌 증서를 가지고 지역 이벤트에 참여하면 공헌 보상을 획득할 수 있습니다. 매주 일정량이 지급되며, 최대치 이상으로는 지급되지 않습니다.\n\n^<c=@UI_TXT_Normal>다음 충전 일자^</c>\n^<c=@Notification_Highlight>매주 수요일, ^<imgf=IMG_DeEventBenefit_Point_MK> {1} 충전^</c>",
+        "TEXT_TOOLTIP_DE_POINT_HUD_TITLE": "지역 공헌 증서",
+        "TEXT_TOOLTIP_DE_POINT_HUD_DESC_02": "지역 공헌 증서를 가지고 지역 이벤트에 참여하면 공헌 보상을 획득할 수 있습니다. 매주 일정량이 지급되며, 최대치 이상으로는 지급되지 않습니다.\n\n^<c=@UI_TXT_Normal>다음 충전까지 남은 시간^</c>\n^<c=@Notification_Highlight>{0} 후, ^<imgf=IMG_DeEventBenefit_Point_MK> {1} 충전^</c>",
+        "TEXT_TOOLTIP_GUILD_CONQUEST_WARP_DESC": "순간 이동",
+        "TEXT_TOOLTIP_WORLDMAP_PIN_RENAME": "이름 변경",
+        "TEXT_TOOLTIP_WORLDMAP_PIN_DELETE": "삭제",
+        "TEXT_TOOLTIP_WORLDMAP_PIN_DELETE_ALL": "일괄 삭제",
+        "TEXT_TOOLTIP_WORLDMAP_PIN_CANCEL": "취소",
+        "TEXT_TOOLTIP_WORLDMAP_PIN_CONFIRM": "확인",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_RANKING_DESC": "순위를 기준으로 정렬되었습니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_KILL_DESC": "처치 수 기준으로 정렬 되었습니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_ASSIST_DESC": "도움 수 기준으로 정렬 되었습니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_DAMAGE_GIVEN_DESC": "준 피해량 기준으로 정렬 되었습니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_DAMAGE_TAKEN_DESC": "받은 피해량 기준으로 정렬 되었습니다.",
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_HEALING_AMAUNT_DESC": "치유량 기준으로 정렬 되었습니다.",
+        "TEXT_TOOLTIP_PCCARD_NAME_LINK": "채팅 공유",
+        "TEXT_TOOLTIP_PCCARD_NAME_COPY": "이름 복사",
+        "TEXT_TOOLTIP_GUILD_NAME_COPY": "이름 복사",
+        "TEXT_TOOLTIP_GUILD_NAME_LINK": "채팅 공유",
+        "TEXT_RES_ITEM_NAME_GROWTH_BUFF": "진귀한 성장의 영약",
+        "TEXT_RES_ITEM_TOOLTIP_GROWTH_BUFF": "어느 대마법사가 만들어낸 특별한 영약. 사용하면 계약의 증표: 심연의 소모 효율이 10%, 계약의 증표:심연을 소모하여 획득하는 전문화 경험치가 75%, 사냥으로 획득하는 솔란트가 50% 증가하며, 30분간 효과가 지속된다",
+        "TEXT_TOOLTIP_CPD_MATCHING_PARTY_ADD_REWARD": "파티 매칭을 통해 최초 입장한 도전 차원진에 한하여 처치 보상 획득 시 추가 보상을 획득할 수 있습니다.",
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_PD": "차원진",
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_CPD": "도전 차원진",
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_ABYSS_DUNGEON": "심연 던전",
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_WAR_DUNGEON": "격전지",
+        "TEXT_TOOLTIP_CONTRACT_POINT_HUD_TITLE": "의뢰 계약권",
+        "TEXT_TOOLTIP_CONTRACT_POINT_HUD_DESC": "마을에 있는 의뢰 관리인을 통해서 의뢰를 계약할 수 있습니다. 매일 일정량이 지급되며, 최대치 이상으로는 지급되지 않습니다.\n\n^<c=@UI_TXT_Normal>다음 충전까지 남은 시간^</c>\n^<c=@Notification_Highlight>{0} 후, ^<imgf=Tex_MarkUp_ConAlarm_Contract> {1} 충전^</c>",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_COSTUME_PREVIEW_TITLE": "코스튬 보기",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_COSTUME_PREVIEW_DESC": "현재 장착 중인 코스튬을 잠시 확인할 수 있습니다.\n현재 장착 중인 코스튬이 있을 경우에만 동작합니다.",
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_EVENT_DESC": "^<imgf=Tex_MarkUp_Dungeon_Event> 이벤트",
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_1": "차원진 ^<imgf=IMG_PartyDungeon_Tier>",
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_2": "차원진 ^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>",
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_3": "차원진 ^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>",
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_4": "차원진 ^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>^<imgf=IMG_PartyDungeon_Tier>",
+        "TEXT_TOOLTIP_PARTY_ORDER_HELP": "파티장이 파티원 순서를 변경할 수 있습니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CHARACTER_CAMERA_TITLE": "대상 카메라",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CHARACTER_CAMERA_DESC": "^<keyicon=LeftControl> + ^<keyicon=One> ~ ^<keyicon=Zero>으로 대상을 저장합니다.\n^<keyicon=One> ~ ^<keyicon=Zero>으로 저장한 대상을 호출합니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_BASIC_CAMERA_TITLE": "기본 카메라",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_BASIC_CAMERA_DESC": "^<keyicon=LeftShift> + ^<keyicon=F1> ~ ^<keyicon=F8>로 카메라 위치를 호출합니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CUSTOM_CAMERA_TITLE": "커스텀 카메라",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CUSTOM_CAMERA_DESC": "^<keyicon=LeftControl> + ^<keyicon=F1> ~ ^<keyicon=F8>로 현재 위치를 저장합니다.\n^<keyicon=F1> ~ ^<keyicon=F8>로 저장한 위치를 호출합니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_OPEN_DESC": "관전 카메라 설정 보기",
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_CLOSE_DESC": "관전 카메라 설정 숨기기",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_PARTS_CHECK": "부위 확인",
+        "TEXT_TOOLTIP_ALCHEMY_AUTO_SETTING_Title": "환경설정",
+        "TEXT_TOOLTIP_ALCHEMY_AUTO_SETTING_Desc": "자동 물질변환 옵션으로 이동",
+        "TEXT_TOOLTIP_MAINMENU_RENAME": "이름 변경",
+        "TEXT_TOOLTIP_MAINMENU_RENAME_CANCEL": "취소",
+        "TEXT_TOOLTIP_MAINMENU_RENAME_CONFORM": "확인",
+        "TEXT_TOOLTIP_MAP_CATEGORY_TAXINFO": "세금 현황",
+        "TEXT_TOOLTIP_MAP_CATEGORY_TAXINFO_DESC": "성에 누적된 세금을 확인할 수 있습니다.\n세금을 상금으로 제공하는 콘텐츠에서 세금 분배량을 확인할 수 있습니다.",
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME": "주택 이름 변경",
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME_OK": "확인",
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME_CANCEL": "취소",
+        "TEXT_TOOLTIP_HOUSING_SETTINGINVITE_DESC": "내 대표 주택에 방문할 수 있는 캐릭터를 설정합니다.\n조건이 하나라도 만족하는 캐릭터는 내 주택에 입장할 수 있습니다.",
+        "TEXT_TOOLTIP_HOUSING_SETTINGHOUSE_DESC": "내가 가진 주택을 확인할 수 있고, 다른 캐릭터가 방문할 수 있는 대표 주택을 선택할 수 있습니다.",
+        "TEXT_TOOLTIP_INVEN_FILTER_LIFTBAG_DESC": "생활 가방",
+        "TEXT_TOOLTIP_CHAT_FUNCTION_OPEN": "채팅 기능 열기",
+        "TEXT_TOOLTIP_CHAT_FUNCTION_CLOSE": "채팅 기능 닫기",
+        "TEXT_TOOLTIP_CHAT_SETTING_UI": "채팅 UI 편집",
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_EXPEL_TITLE": "관전자 제거",
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_EXPEL_DESC": "대상 캐릭터를 관전자에서 제외합니다. 권한자만 제외할 수 있습니다.",
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_INVITE_TITLE": "관전자 초대",
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_INVITE_DESC": "대상 캐릭터를 관전자로 초대합니다. 제외되었던 캐릭터는 권한자만 초대할 수 있습니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_MOVE_TO_RANDOM_TARGET_DESC": "무작위 캐릭터에게 대상 카메라 이동",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVE_TITLE": "PVE 무덤 외형",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVE_DESC": "몬스터에게 처치당하거나 낙사 등의 상황 발생 시 적용될 나의 무덤 외형을 변경합니다.",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVP_TITLE": "PVP 무덤 외형",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVP_DESC": "내가 처치한 상대방의 무덤 외형을 변경합니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_TOGGLE_HUD_CAMERA_UI_TITLE": "조작 도움말 UI 표시 상태 변경",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_TOGGLE_HUD_CAMERA_UI_DESC": "조작 도움말 UI를 표시하거나 숨깁니다.",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_FRIENDLY_GROUP_SELECT_TITLE": "우호 그룹 선택",
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_FRIENDLY_GROUP_SELECT_DESC": "PvP 콘텐츠를 관전할 때 우호 관계로 표시할 그룹을 선택합니다.",
+        "TEXT_TOOLTIP_BENEFIT_PARTY_DUNGEON_REWARD": "솔리시움의 축복 플러스\n^<c=@Notification_Highlight>차원진 처치 보상 오픈 횟수 {0}회 증가^</c>",
+        "TEXT_TOOLTIP_BENEFIT_PARTY_DUNGEON_REWARD_DEACTIVE": "솔리시움의 축복 플러스 적용 시 \n^<c=@Notification_Highlight>차원진 처치 보상을 추가로 오픈^</c> 할 수 있습니다.",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_ALL": "전체",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_PC_GRAVE": "무덤 외형",
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_1": "기본",
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_2": "모던",
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_3": "세피아",
+        "TEXT_TOOLTIP_BOUTIQUE_COST_INFO_CUSTOMIZING_BENEFIT_Description": "미러 부티크에서 캐릭터의 외형을 변경할 수 있는 이용권입니다.\n^<imgf=IMG_Membership>^<c=@Notification_Highlight>솔리시움 혜택^</c> 적용 중",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_VIEW_SETTING_SLOT_FACE_TITLE": "얼굴 보기",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_VIEW_SETTING_SLOT_FACE_DESC": "캐릭터 얼굴을 확인할 수 있습니다. 장착 중인 코스튬 머리장식 또는 투구가 있을 경우에만 동작합니다. \n일체형 코스튬을 장착 중일 경우 코스튬이 모두 해제됩니다.",
+        "TEXT_TOOLTIP_COOKINGRECIPE_COLLECTION_BTN_MESSAGE": "요리 레시피",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_4": "특별함",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_TITLE": "세부 내용",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_LEVEL": "레벨",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_SKILL": "스킬",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_WEAPONMASTERY": "무기 전문화",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_WEAPON": "무기",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ARMOR": "방어구",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ACCESSORY": "장신구",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ARTIFACT": "아티팩트",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_RUNE": "룬",
+        "TEXT_TOOLTIP_GUILD_EMBLUM_LIMITED_TIME": "일정 기간 동안 사용이 가능하며, 만료 시 사라집니다.",
+        "TEXT_RES_HOUSING_FURNITURECOLOR_RESET_TITLE": "저장된 상태로 되돌리기",
+        "TEXT_RES_HOUSING_FURNITURECOLOR_RESET_DESC": "선택한 가구에 저장된 값으로 되돌립니다. 지금까지의 변경 사항이 초기화됩니다.",
+        "TEXT_RES_HOUSING_FURNITURECOLOR_MSGBOX_SAVE_DELETE": "항목 제외",
+        "TEXT_TOOLTIP_GUILD_REWARD_LIMITED_EXCHANGE_PLAYER": "거래소 이용 조건 미충족 시 거래소 판매와 분배 및 입찰 참여가 불가하며, 조건 충족 전 획득한 아이템은 이후에도 참여 할 수 없습니다.",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_ARMOR_COSTUME_TAB_BODYACC": "의상장식",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_ARMOR_COSTUME_TAB_HEADACC": "얼굴장식",
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_AVAILABLE_TITLE": "가구 염색 가능",
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_AVAILABLE_DESC": "색상을 변경할 수 있습니다.",
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_DISABLE_TITLE": "가구 염색 불가",
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_DISABLE_DESC": "색상을 변경할 수 없습니다.",
+        "TEXT_TOOLTIP_HOUSING_HOUSE_COLLABORATOR_CAN_PLACING_Title": "협력자",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_TELEPORTHOME": "순간이동 연출",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_FOOTSETP": "발자국",
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_TRANSFROM_POLYMORPH": "야성 변신 연출",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TELEPORTHOME_TITLE": "순간이동 연출",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TELEPORTHOME_DESC": "순간이동 연출을 적용합니다.",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_FOOTSETP_TITLE": "발자국",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_FOOTSETP_DESC": "캐릭터 발자국 효과를 적용합니다.",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TRANSFROM_POLYMORPH_TITLE": "야성 변신 연출",
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TRANSFROM_POLYMORPH_DESC": "야성 변신 가속 시 연출을 출력합니다.",
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_STARJOURNEY": "별의 여정",
+        "TEXT_RES_TOOLTIP_OWNED_JUMPINGPOINT_TITLE": "보유 점핑권 ^<c=@Notification_Highlight>{0}개^</c>",
+        "TEXT_RES_TOOLTIP_OWNED_JUMPINGPOINT_DESC": "점핑권을 소모하여 점핑 캐릭터를 생성할 수 있습니다.\r\n\r\n^<c=@UI_TXT_Normal>주요 획득처^</c>\r\n^<c=@Notification_Highlight>웹 상점, 특수 상점^</c>",
+        "TEXT_RES_TOOLTIP_JUMPINGPOINT_AVAILABLE_SERVERS_TITLE": "점핑 캐릭터 생성 가능",
+        "TEXT_RES_TOOLTIP_JUMPINGPOINT_AVAILABLE_SERVERS_DESC": "점핑권을 소모하여 점핑 캐릭터를 생성할 수 있습니다.",
+        "TEXT_RES_TOOLTIP_HUD_PCINFO_JUMPINGPOINT_TITLE": "점핑권",
+        "TEXT_RES_TOOLTIP_HUD_PCINFO_JUMPINGPOINT_DESC": "점핑권을 소모하여 점핑 캐릭터를 생성할 수 있습니다.\r\n\r\n^<c=@UI_TXT_Normal>주요 획득처^</c>\r\n^<c=@Notification_Highlight>웹 상점, 특수 상점^</c>"
+      },
+      "KeysToMetaData": {
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_LOSTANDFOUND_COIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_LOSTANDFOUND_COIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_RANKING_ACTIVITY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_BOOSTFEST_FORMER": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_BOOSTFEST_NEW": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOTIP_STAT_PER": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_100DFEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_007_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MASTER_ALARM_ICON_INFO_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MASTER_ALARM_ICON_INFO_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_COUNT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_BUTTON_CONTENTSALARM_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_CONTENTESALARM_OPEN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_CONTENTESALARM_CLOSE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_BASICSTATBONUS_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_008_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_EXP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_OK_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_MEMBER_MEMO_EDIT_CANCEL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REQUEST_STACK_UI_CONTRACT_ACEEPT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REQUEST_STACK_UI_CONTRACT_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WC_009_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_WARCHEST_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_COUNT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARE_CHOICE_RESET": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_TEAMBATTLE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_TEAMBATTLE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_INFO_MASTER_DELEGATE_DETAIL_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_REGIONSTONE_VICTORY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_BOSSSTONE_VICTORY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_HUD_PCINFO_SOCIALCOIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_HUD_PCINFO_SOCIALCOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_ARENA_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_ARENA_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_INCUBATING_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_INCUBATING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHARACTER_POPUP_LIFELEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHARACTER_SLOT_FISHINGROD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHARACTER_STATEDIT_POPUP_STATPOINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_MEMBER_REPUTATION_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SIEGE_INFO_STATUS_BOARD_OPEN_TOOLTIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_FISHING_BAIT_DEFAULT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_FISHING_BAIT_DEFAULT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_BUFF_TAB_DEATHPENALTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_ARENA_WEEK_MISSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_MAINMENU_EDIT_AUTO_END_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_MAINMENU_EDIT_AUTO_END_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_COMBAT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_CONFLICT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_DUEL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_PEACE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_SAFETY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_WAR_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_COMBAT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_CONFLICT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_DUEL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_PEACE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_SAFETY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_WAR_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_LOSTANDFOUND_COIN_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RESTORATION_HELP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RESTORATION_HELP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_AGIDLINKING_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_AGIDLINKING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_FISHINGMODE_OFF_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_FISHINGMODE_ON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_JP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_JP_DESC": {
+          "MetaInfo": "0 : TEXT_RES_DIAMOND_EXPIRING_CURRENCY"
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_JP_DESC": {
+          "MetaInfo": "0 :루센트 / 1 : 0 : TEXT_RES_DIAMOND_EXPIRING_CURRENCY"
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_JP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_SERVER_STATE_DESC_PLAYSTATION_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_JP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_JP_DESC": {
+          "MetaInfo": "0 : TEXT_RES_DIAMOND_EXPIRING_CURRENCY"
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_JP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_JP_DESC": {
+          "MetaInfo": "0 :루센트 / 1 : 0 : TEXT_RES_DIAMOND_EXPIRING_CURRENCY"
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_APPLIED_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUY_UNDERLEVEL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_INDICATOR_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_INDICATOR_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_PREV_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_PREV_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_NEXT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GROWTHPASS_BUTTON_NEXT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_1_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_2_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_CHOICE_3_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_DECLARED_WAITING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_OCCUPATION_MATCHING_WAITING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_REPORT_POPUP_SCREENSHOT_UPLOAD_BTN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_EVENTBOARD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_EXPEDITION_CATEGORY_BENEFIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_EVENT_MODE_WEEK_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_FRESHWATER": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_CATEGORY_SEA": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_REGION_ACHIEVEMENTREWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_REGION_ACHIEVEMENTREWARD_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_ACHIEVEMENTREWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_ACHIEVEMENTREWARD_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INVENTORY_FISHBOOK": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_FISH_SCORE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_FISH_SCORE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_MYPC_SCORE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_MYPC_SCORE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_REWARD_BTN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHRALLY_REWARD_BTN_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_RULE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_ALTERNATIVE_ITEM_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TIME_LIMIT_DUNGEON_CHARGE_ALTERNATIVE_ITEM_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_CONTEXT_MENU_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_CONTEXT_MENU_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAMADD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAMADD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_RESET_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_RESET_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_COMBAT_ALLOW_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_ICON_FISHINGSPOT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_ICON_FISHINGSPOT_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_SECURE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_NO_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_COUNT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DYNAMICEVENT_REWARD_NO_SECURE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_BATTLEFILED_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_BATTLEFIELD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESET_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESET_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESETNAME_MODIFY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESETNAME_REVERT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESETNAME_FIX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_EQUIPSTAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_SKILL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_WARDEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_ASTRALVISION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_APPLYNAMEPLATERULE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_TABTARGETOPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_AUTOTARGETOPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_VIEWDISTANCEQUALITY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_NUMBEROFCHARACTERSQUALITY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_LEVELOFWEAPON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MAPWEATHER_INFO_SHOW_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MAPWEATHER_INFO_SHOW_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MAPWEATHER_INFO_HIDE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MAPWEATHER_INFO_HIDE_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_TOOLTIP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_TOOLTIP_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_NAMECARD_SAGE_LIKES_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_NAMECARD_SAGE_LIKES_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_TOOLTIP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_TOOLTIP_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_PARTYDUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEXGROUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_FIELDBOSS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_LEADER_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_LEADER_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_GUARDIAN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_GUARDIAN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_CHANGE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_SETTING_CHANGE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_MEMORIAL_HELP_RANKING_CHARACTER_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_MEMORIAL_HELP_RANKING_GUILD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_MAINMENU_RANKING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PVPBOOK_BUTTON_RANKING_LEVEL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_ACTIVITY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_ACTIVITY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_GUILD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_GUILD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_ACTIVITY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_ACTIVITY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_GUILD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_GUILD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_PVP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RANKING_HELP_PVP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_REWARD_RANKING_ACTIVITY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_REWARD_RANKING_ACTIVITY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISH_COLLECTION_CONTEXT_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESET_RESET_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_PRESET_RESET_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_LEVEL_AGS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_CODEX_AGS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_LEVEL_AGS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_CODEX_AGS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_NUNBER_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_NUNBER_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_WAITING_STATUS_BTN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_WAITING_STATUS_BTN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_NOTENOUGH_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MINSIZE_NOTENOUGH_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_NOTENOUGH_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_MAXSIZE_NOTENOUGH_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_TAB_DISTRIBUTION_TEMPORARY_DETAIL_OWN_SELECT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_TAB_DISTRIBUTION_TEMPORARY_DETAIL_OWN_SELECT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_FISHBOOK_NOTSUPPORT_LINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_ACQUISITION_INFO_ARENA": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_EVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_DUNGEONPOINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_FIELDBOSS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_DUNGEONPOINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_PARTYDUNGEON_AGS_06": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_NOVICE_CONDITION_WEEKLYREWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SAGE_CONDITION_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_ARENA_EVENT_SCHEDULE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_ARENA_EVENT_SCHEDULE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MANOR_TAX_TOTAL_INFO_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MANOR_TAX_TOTAL_INFO_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_BTN_INDOOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_REWARD_LIMITED_PLAYER_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOTALSETTING_OPTION_WEAPONMASTERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SIEGE_EQUALDISTRIBUTION_GUILD_BTN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SIEGE_EQUALDISTRIBUTION_PARTICIPANTS_BTN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SINGLEDUNGEON_WEEKLY_REWARD_COUNT_GUIDE": {
+          "MetaInfo": "0: 최대 카운트"
+        },
+        "TEXT_TOOLTIP_GUILD_CONTEXT_BTN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_CONTEXT_BTN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_BTN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_BTN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_ON_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_ON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_OFF_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_RENEW_WEEKLYREWARD_FIX_OFF_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PARTYDUNGEON_GUIDE_BTN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_WEAPON_COUNT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_TEAM_WEAPON_COUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_SCHEDULE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_SCHEDULE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_GUILD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_FEDERATION_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_PREMIUM_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_GUILD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_PREMIUM_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_APPLICATION_FEE_PERSON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_INFO_INTERSERVER_SIEGE_VICTORY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_ADENA_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_AGS_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_MILEAGE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_AGS_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_ADENA_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_BMCOIN_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_BMCOIN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTRACTCOIN_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTRACTCOIN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_GUILDCOIN_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_GUILDCOIN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_DIAMOND_LIMIT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PING_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_EDITMODE_HUD_MENU_BTN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_SHOP_ALL_BUY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_SHOP_ALL_BUY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_COIN_ALL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_PCINFO_CONTENTCHANCE_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_GUILD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_PERSONAL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INTER_SIEGE_LEAGUE_APPLICATION_TYPE_OPEN_PERSONAL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_GUILDWAR_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HUD_ZONE_TYPE_GUILDWAR_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_POLYMORPHFESTA_REWARD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_POLYMORPHFESTA_REWARD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_AVAILABLE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_AVAILABLE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_DISABLE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_DISABLE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_ACQUIRED_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_COSTUME_EXTRACT_ACQUIRED_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_HEAD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_CHEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_LEGS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_HANDS": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_FEET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_LEFTTAB_CATEGORY_CLOAK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_COSTUME_EXTRACT_MSGBOX_SAVE_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SERVERTRANSFER_BUTTON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SKILL_BUTTON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHRACTER_BUTTON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DE_POINT_HUD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DE_POINT_HUD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_DE_POINT_HUD_DESC_02": {
+          "MetaInfo": "{0} = ContentsDailyResetHourUTC / {1} = MaxDynamicEventPoint"
+        },
+        "TEXT_TOOLTIP_GUILD_CONQUEST_WARP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_PIN_RENAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_PIN_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_PIN_DELETE_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_PIN_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WORLDMAP_PIN_CONFIRM": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_RANKING_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_KILL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_ASSIST_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_DAMAGE_GIVEN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_DAMAGE_TAKEN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CUSTOMGAME_GAMEROOM_COLUMN_NAME_HEALING_AMAUNT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PCCARD_NAME_LINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PCCARD_NAME_COPY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_NAME_COPY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_NAME_LINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_NAME_GROWTH_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_ITEM_TOOLTIP_GROWTH_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CPD_MATCHING_PARTY_ADD_REWARD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_PD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_CPD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_ABYSS_DUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PARTY_RECRUITMENT_BOARD_TAB_WAR_DUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTRACT_POINT_HUD_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTRACT_POINT_HUD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_COSTUME_PREVIEW_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_COSTUME_PREVIEW_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_EVENT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTYDUNGEON_SUB_CATEGORY_TIER_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_ORDER_HELP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CHARACTER_CAMERA_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CHARACTER_CAMERA_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_BASIC_CAMERA_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_BASIC_CAMERA_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CUSTOM_CAMERA_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_CUSTOM_CAMERA_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_OPEN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_CLOSE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_BTN_PARTS_CHECK": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_ALCHEMY_AUTO_SETTING_Title": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_ALCHEMY_AUTO_SETTING_Desc": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MAINMENU_RENAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MAINMENU_RENAME_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MAINMENU_RENAME_CONFORM": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MAP_CATEGORY_TAXINFO": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_MAP_CATEGORY_TAXINFO_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME_OK": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_CHANGE_NAME_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_SETTINGINVITE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_SETTINGHOUSE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_INVEN_FILTER_LIFTBAG_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHAT_FUNCTION_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHAT_FUNCTION_CLOSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHAT_SETTING_UI": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_EXPEL_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_EXPEL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_INVITE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_WATCHMODE_BUTTON_INVITE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_HUD_CAMERA_UI_MOVE_TO_RANDOM_TARGET_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_PVP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_TOGGLE_HUD_CAMERA_UI_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_TOGGLE_HUD_CAMERA_UI_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_FRIENDLY_GROUP_SELECT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SPECTATORMODE_LABEL_FRIENDLY_GROUP_SELECT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_BENEFIT_PARTY_DUNGEON_REWARD": {
+          "MetaInfo": "{0}: 해당 던전의?Add Max Party Dungeon Reward Repetition Count 값"
+        },
+        "TEXT_TOOLTIP_BENEFIT_PARTY_DUNGEON_REWARD_DEACTIVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_PC_GRAVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_LOBBY_CUSTOMIZING_LIGHTING_TYPE_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_BOUTIQUE_COST_INFO_CUSTOMIZING_BENEFIT_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_VIEW_SETTING_SLOT_FACE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_VIEW_SETTING_SLOT_FACE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_COOKINGRECIPE_COLLECTION_BTN_MESSAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_LIGHTING_TYPE_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_LEVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_SKILL": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_WEAPONMASTERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_WEAPON": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ARMOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ACCESSORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_ARTIFACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_RUNE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_EMBLUM_LIMITED_TIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_HOUSING_FURNITURECOLOR_RESET_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_HOUSING_FURNITURECOLOR_RESET_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_HOUSING_FURNITURECOLOR_MSGBOX_SAVE_DELETE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_REWARD_LIMITED_EXCHANGE_PLAYER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_ARMOR_COSTUME_TAB_BODYACC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_ARMOR_COSTUME_TAB_HEADACC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_AVAILABLE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_AVAILABLE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_DISABLE_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_ITEM_TOOLTIP_HOUSING_FURNITURE_DYECOLOR_DISABLE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_HOUSING_HOUSE_COLLABORATOR_CAN_PLACING_Title": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_TELEPORTHOME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_FOOTSETP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_BOUTIQUE_TAB_TRANSFROM_POLYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TELEPORTHOME_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TELEPORTHOME_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_FOOTSETP_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_FOOTSETP_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TRANSFROM_POLYMORPH_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_APPEARANCE_COSTUME_SLOT_TRANSFROM_POLYMORPH_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GEARSCORE_CATEGORY_STARJOURNEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_OWNED_JUMPINGPOINT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_OWNED_JUMPINGPOINT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_JUMPINGPOINT_AVAILABLE_SERVERS_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_JUMPINGPOINT_AVAILABLE_SERVERS_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_HUD_PCINFO_JUMPINGPOINT_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_CONTRACTCOIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_CONTRACTCOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_SOCIALCOIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_SOCIALCOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_BMCOIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_BMCOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_DIAMOND_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_DIAMOND": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_GUILDCOIN_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_GUILDCOIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_ADENA_LIMIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_STRING_TOOLTIP_REWARD_PCINFO_ADENA": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_INTERSERVER_OCCUPATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_OPTION_EMERGENCY_EXIT_BTN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_OPTION_EMERGENCY_EXIT_BTN_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SERVER_TRANSFER_SERVER_REFRESH_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_STAT_PER": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_STAT_INT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_STAT_DEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_STAT_STR": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_FAIL_LEVEL_DESC": {
+          "MetaInfo": "0: 캐릭터 이름 변경 레벨 조건"
+        },
+        "TEXT_TOOLTIP_GUILDNAME_CHANGE_BUTTON_FAIL_ITEM_DESC": {
+          "MetaInfo": "0: 길드 이름 변경 아이템 이름"
+        },
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_FAIL_ITEM_DESC": {
+          "MetaInfo": "0: 캐릭터 이름 변경 아이템 이름"
+        },
+        "TEXT_TOOLTIP_GUILDNAME_CHANGE_BUTTON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CHARACTERNAME_CHANGE_BUTTON_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAXRATE_CHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAXRATE_CHANGE_TOOLTIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_SIEGE_REWARD_DISTRIBUTION_RATIO_GUIDE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_CASTLE_OWNER_REWARD_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_DELIVERY_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_CASTLE_EXPECT_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_VIENTA_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_TAX_INFO_GUIDE_TAX_TOTAL_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_REQUEST_STACK_UI_ACEEPT": {
+          "MetaInfo": "0 요청자 이름 1 요청 내용 (ex. ABCD님이 요청한 파티 요청을 수락합니다.)"
+        },
+        "TEXT_TOOLTIP_REQUEST_STACK_UI_CANCEL": {
+          "MetaInfo": "0 요청자 이름 1 요청 내용 (ex. ABCD님이 요청한 파티 요청을 거절합니다.)"
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME_REMAINING": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_DONATE_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_GUILD_CONTRACT_CONTRIBUTION_REWAD": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_VALIDTIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_TIMEATTACKDUNGEON_DESCRIPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_WITHDRAW": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_KICK_VOTE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_KICK": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTEXTMENU_PC_PARTY_ENTRUST": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_CONTETNSOPEN_CO_TIMEATTACKDUNGEON_TITLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_SEARCH_REFRESH": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_RECRUITMENT_CANCELED": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_PARTY_FINDBOARD_RECRUITMENT_CHANGES": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RESTORATION_EINHASAD_TOKEN_DESC": {
+          "MetaInfo": ""
+        },
+        "TEXT_TOOLTIP_RESTORATION_GOLD_DESC": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

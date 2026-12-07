@@ -1,0 +1,391 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLString_Community",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLString_Community",
+    "StringTable": {
+      "TableNamespace": "TLStringCommunity",
+      "KeysToEntries": {
+        "TEXT_RES_GUILD_MEMBER_BUTTON_CONTRIBUTE_WEEK": "최근 공헌도",
+        "TEXT_RES_CHAT_INPUT_NORMAL": "^<imgf=IMG_ChatInput_Normal> 일반",
+        "TEXT_RES_CHAT_INPUT_WORLD": "^<imgf=IMG_ChatInput_World> 월드",
+        "TEXT_RES_CHAT_INPUT_GUILD": "^<imgf=IMG_ChatInput_Guild> 길드",
+        "TEXT_RES_CHAT_INPUT_GUILD_NOTICE": "^<imgf=IMG_ChatInput_GuildNotice> 길드알림",
+        "TEXT_RES_CHAT_INPUT_ALLIANCE": "^<imgf=IMG_ChatInput_Alliance> 우호길드",
+        "TEXT_RES_CHAT_INPUT_ALLIANCE_NOTICE": "^<imgf=IMG_ChatInput_AllianceNotice> 우호알림",
+        "TEXT_RES_CHAT_INPUT_PARTY": "^<imgf=IMG_ChatInput_Party> 파티",
+        "TEXT_RES_CHAT_HELP_CHAT_INSTANT": "/{0}, /{1}: 팀 채팅으로 전환합니다3",
+        "TEXT_RES_CHAT_INPUT_INSTANT": "^<imgf=IMG_ChatInput_Instant> 팀",
+        "TEXT_RES_CHAT_INPUT_GROUP_01": "^<imgf=IMG_ChatInput_Group1> 그룹 1",
+        "TEXT_RES_CHAT_INPUT_GROUP_02": "^<imgf=IMG_ChatInput_Group2> 그룹 2",
+        "TEXT_RES_CHAT_HELP_CHAT_PARTYFIND": "/{0}, /{1}: 파티 찾기 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_GROUP_03": "^<imgf=IMG_ChatInput_Group3> 그룹 3",
+        "TEXT_RES_CHAT_HELP_CHAT_PARTY": "/{0}, /{1}: 파티 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_GROUP_04": "^<imgf=IMG_ChatInput_Group4> 그룹 4",
+        "TEXT_RES_CHAT_HELP_CHAT_WORLD": "/{0}, /{1}: 월드 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_GROUP_05": "^<imgf=IMG_ChatInput_Group5> 그룹 5",
+        "TEXT_RES_CHAT_HELP_CHAT_NORMAL": "/{0}, /{1}: 일반 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_WHISPER": "^<imgf=IMG_ChatInput_Whisper> 귓속말",
+        "TEXT_RES_CHAT_INPUT_HELP": "^<imgf=IMG_ChatInput_Help> 도움말",
+        "TEXT_RES_CHAT_INPUT_PARTYFIND": "^<imgf=IMG_ChatInput_PartyFinder> 파티찾기",
+        "TEXT_RES_CHAT_HELP_CHAT_GUILD": "/{0}, /{1}: 길드 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_HELP_CHAT_GUILD_NOTICE": "/{0}, /{1}: 길드 알림 채팅으로 전환합니다. (길드장, 참모관 한정)",
+        "TEXT_RES_CHAT_HELP_CHAT_ALLIANCE": "/{0}, /{1}: 우호 길드 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_HELP_CHAT_ALLIANCE_NOTICE": "/{0}, /{1}: 우호 길드 알림 채팅으로 전환합니다. (길드장, 참모관 한정)",
+        "TEXT_RES_CHAT_HELP_CHAT_WHISPER": "/{0}, /{1} 캐릭터명: 대상에게 귓속말을 전송합니다.",
+        "TEXT_RES_CHAT_HELP_ACTION_POLYMORPH": "/{0} 위장 변신 이름 또는 유희 변신 이름: 위장 또는 유희 변신으로 변신합니다.",
+        "TEXT_RES_CHAT_HELP_CHAT_REPLY": "/{0}, /{1}: 가장 최근에 귓속말을 보내온 대상에게 귓속말로 응답합니다.",
+        "TEXT_RES_CHAT_HELP_CHAT_GROUP": "/{0}, /{1}: 숫자에 맞는 그룹 채팅으로 전환합니다.",
+        "TEXT_RES_CHAT_HELP_CHAT_GROUP_NOTICE": "/{0}, /{1}: 숫자에 맞는 그룹 알림 채팅으로 전환합니다. (그룹장 한정)",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_INVITE": "/{0} 캐릭터명: 대상을 파티에 초대합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_RECRUIT": "/{0}: 파티 초대 링크를 생성합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_WITHDRAW": "/{0}: 파티에서 탈퇴합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_KICK": "/{0} 캐릭터명: 대상을 파티에서 추방합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_CHANGE_LEADER": "/{0} 캐릭터명: 대상에게 파티장을 위임합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_KICK_VOTE": "/{0} 캐릭터명: 대상을 추방 제안합니다.",
+        "TEXT_RES_CHAT_HELP_COMMUNITY_GUILD_INVITE": "/{0} 캐릭터명: 대상을 길드에 초대합니다.",
+        "TEXT_RES_CHAT_HELP_ACTION_DICE": "/{0}: 무작위로 0~100의 숫자를 출력합니다. 주위에 있는 대상에게 공유됩니다.",
+        "TEXT_RES_CHAT_HELP_ACTION_HELP": "/{0}: 채팅 도움말을 출력합니다.",
+        "TEXT_RES_CHAT_HELP_ACTION_EXIT": "/{0}: 현재 위치에서 탈출합니다.",
+        "TEXT_RES_CHAT_CATEGORY_SYS_INFO": "^<imgf=IMG_ChatCategory_Info> 정보",
+        "TEXT_RES_CHAT_CATEGORY_SYS_DATE": "날짜",
+        "TEXT_RES_CHAT_CATEGORY_SYS_OPERATION": "^<imgf=IMG_ChatCategory_Operation> 운영",
+        "TEXT_RES_CHAT_CATEGORY_SYS_WORLD": "월드",
+        "TEXT_RES_CHAT_CATEGORY_SYS_NORMAL": "^<imgf=IMG_ChatCategory_System> 시스템",
+        "TEXT_RES_CHAT_CATEGORY_SYS_NOTICE": "^<imgf=IMG_ChatCategory_Info> 알림",
+        "TEXT_RES_CHAT_CATEGORY_SYS_WARNING": "^<imgf=IMG_ChatCategory_Warning> 주의",
+        "TEXT_RES_CHAT_CATEGORY_SYS_TIP": "^<imgf=IMG_ChatCategory_Tip> 팁",
+        "TEXT_RES_CHAT_CATEGORY_SYS_SIEGE": "^<imgf=IMG_ChatCategory_Siege> 공성",
+        "TEXT_RES_CHAT_CATEGORY_SYS_DICE": "^<imgf=IMG_ChatCategory_Dice> 주사위",
+        "TEXT_RES_CHAT_CATEGORY_SYS_EXP": "^<imgf=IMG_ChatCategory_Reward> 경험치",
+        "TEXT_RES_CHAT_CATEGORY_SYS_MONEY": "^<imgf=IMG_ChatCategory_Reward> 재화",
+        "TEXT_RES_CHAT_CATEGORY_SYS_ITEM": "^<imgf=IMG_ChatCategory_Reward> 아이템",
+        "TEXT_RES_CHAT_CATEGORY_SYS_BROADCAST": "^<imgf=IMG_ChatCategory_Broadcast> 월드",
+        "TEXT_RES_CHAT_CATEGORY_CONT_SHOUT": "^<imgf=IMG_ChatCategory_Event> 지역 이벤트",
+        "TEXT_RES_CHAT_CATEGORY_CONT_DIALOGUE": "^<imgf=IMG_ChatInput_Contents> 모험 코덱스",
+        "TEXT_RES_CHAT_CATEGORY_CONT_MONOLOGUE": "^<imgf=IMG_ChatInput_Contents_Normal> 혼잣말",
+        "TEXT_RES_CHAT_CATEGORY_CONT_CODEX": "^<imgf=IMG_ChatInput_Contents_Normal> 조각 지식",
+        "TEXT_RES_CHAT_CATEGORY_CONT_SPEECH": "^<imgf=IMG_ChatInput_Contents_Normal> 이야기",
+        "TEXT_RES_CHAT_CATEGORY_SYS_FISHING": "^<imgf=IMG_Life_Fishing> 낚시 경험치",
+        "TEXT_RES_CHAT_CATEGORY_CONT_TALK": "잡담",
+        "TEXT_RES_CHAT_HELP_CHAT_SAGE": "/{0}, /{1}: 초심자 채팅 채널로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_SAGE": "^<imgf=IMG_ChatInput_Sage> 초심자",
+        "TEXT_RES_CHAT_CATEGORY_SYS_FISHGET": "^<imgf=IMG_Life_Fishing> 낚시",
+        "TEXT_RES_CHAT_CATEGORY_ALLIANCE_NOTICE": "우호 알림",
+        "TEXT_RES_CHAT_INPUT_WARGAME": "^<imgf=IMG_ChatType_CustomGame> 모의전장",
+        "TEXT_RES_CHAT_HELP_CHAT_WARGAME": "/{0}, /{1}: 모의전장 채팅 채널로 전환합니다. 모의 전장 내 모든 팀이 참가하는 채팅 채널입니다.",
+        "TEXT_RES_CHAT_TAB_NAME_WARGAME": "모의전장",
+        "TEXT_RES_CHAT_INPUT_MULTIPARTY": "^<imgf=IMG_ChatType_Multiparty> 공격대",
+        "TEXT_RES_CHAT_TAB_NAME_MULTIPARTY": "공격대",
+        "TEXT_RES_CHAT_HELP_CHAT_MULTIPARTY": "/{0}, /{1}: 공격대 채팅 채널로 전환합니다.",
+        "TEXT_RES_CHAT_INPUT_NONE": "미설정",
+        "TEXT_RES_CHAT_CATEGORY_SYS_ALL": "^<imgf=IMG_ChatInput_All> 미설정",
+        "TEXT_RES_CHAT_CATEGORY_ADVENTURE": "^<imgf=IMG_ChatCategory_Adventure> 모험 코덱스",
+        "TEXT_RES_CHAT_CATEGORY_EXPLORE": "^<imgf=IMG_ChatCategory_Explore> 탐사 코덱스",
+        "TEXT_RES_CHAT_CATEGORY_SPINOFF": "^<imgf=IMG_ChatCategory_SpinOff> 외전 코덱스",
+        "TEXT_RES_CHAT_CATEGORY_CONTRACT": "^<imgf=IMG_ChatCategory_Contract> 저항군 의뢰",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_01": "안녕하세요.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_02": "고맙습니다.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_03": "축하합니다!",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_04": "죄송합니다.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_05": "괜찮습니다.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_06": "알겠습니다.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_07": "화이팅!",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_08": "이쪽으로 오세요.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_09": "도와주세요.",
+        "TEXT_RES_CHAT_MACRO_DEFAULT_10": "또 만나요.",
+        "TEXT_RES_CHAT_UI_EDIT": "채팅 UI 편집",
+        "TEXT_RES_CHAT_UI_EDIT_EXIT": "저장 및 종료",
+        "TEXT_RES_CHAT_MENU": "채팅 메뉴",
+        "TEXT_RES_CHAT_UI_EDIT_CANCEL": "변경 취소",
+        "TEXT_RES_CHAT_INPUT_MULTIPARTY_NOTICE": "^<imgf=IMG_ChatInput_MultiPartyNotice> 공격대 알림",
+        "TEXT_RES_CHAT_HELP_CHAT_MULTIPARTY_NOTICE": "/{0}, /{1}: 공격대 알림 채널로 전환합니다. (공격대장, 파티장 한정)",
+        "TEXT_RES_CHAT_TAB_NAME_MULTIPARTY_NOTICE": "공격대알림",
+        "TEXT_RES_CHAT_GREETING_ARGUMENT_USERNAME": "[**]"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_CHAT_UI_EDIT_CANCEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MENU": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_UI_EDIT_EXIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_UI_EDIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_10": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_09": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_08": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_07": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_06": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_MACRO_DEFAULT_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SPINOFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_EXPLORE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_ADVENTURE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_ALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_NONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_MULTIPARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_TAB_NAME_MULTIPARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_MULTIPARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_ALLIANCE_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_FISHGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_SAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_SAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_TALK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_FISHING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_SPEECH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_CODEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_MONOLOGUE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_DIALOGUE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_CONT_SHOUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_BROADCAST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_MONEY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_EXP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_DICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_SIEGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_TIP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_WARNING": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_NORMAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_WORLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_OPERATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_DATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_CATEGORY_SYS_INFO": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_ACTION_EXIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_ACTION_HELP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_ACTION_DICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_GUILD_INVITE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_KICK_VOTE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_CHANGE_LEADER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_KICK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_WITHDRAW": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_RECRUIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_COMMUNITY_PARTY_INVITE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_GROUP_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_GROUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_REPLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_ACTION_POLYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_WHISPER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_ALLIANCE_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_ALLIANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_GUILD_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_PARTYFIND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_HELP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_WHISPER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_NORMAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GROUP_05": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_WORLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GROUP_04": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GROUP_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_PARTYFIND": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GROUP_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GROUP_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_INSTANT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_INSTANT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_ALLIANCE_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_ALLIANCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GUILD_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_WORLD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_NORMAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_GUILD_MEMBER_BUTTON_CONTRIBUTE_WEEK": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_INPUT_MULTIPARTY_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_HELP_CHAT_MULTIPARTY_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_TAB_NAME_MULTIPARTY_NOTICE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_CHAT_GREETING_ARGUMENT_USERNAME": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

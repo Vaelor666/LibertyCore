@@ -1,0 +1,395 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLPassiveSkillLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLPassiveSkillLooks",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLInfoPassiveSkillLooks'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Passive_NPC_Make_Wet": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NPC_Make_Wet_UIName",
+          "SourceString": "물결의 은총",
+          "LocalizedString": "물결의 은총"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NPC_Make_Wet_UIDescription",
+          "SourceString": "젖음 상태가 됩니다.",
+          "LocalizedString": "젖음 상태가 됩니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_ForceMovement_Immune": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_ForceMovement_Immune_UIName",
+          "SourceString": "굳건한 자세",
+          "LocalizedString": "굳건한 자세"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_ForceMovement_Immune_UIDescription",
+          "SourceString": "강제 이동 상태에 면역이 됩니다",
+          "LocalizedString": "강제 이동 상태에 면역이 됩니다"
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_Boss_CCImmune": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Boss_CCImmune_UIName",
+          "SourceString": "강인한 의지",
+          "LocalizedString": "강인한 의지"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Boss_CCImmune_UIDescription",
+          "SourceString": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다.",
+          "LocalizedString": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_Boss_CCImmune_NoBlockAllPenetration": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Boss_CCImmune_NoBlockAllPenetration_UIName",
+          "SourceString": "강인한 의지",
+          "LocalizedString": "강인한 의지"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Boss_CCImmune_NoBlockAllPenetration_UIDescription",
+          "SourceString": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다.",
+          "LocalizedString": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_Npc_BindImmune": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Npc_BindImmune_UIName",
+          "SourceString": "도주의 대가",
+          "LocalizedString": "도주의 대가"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_Npc_BindImmune_UIDescription",
+          "SourceString": "속박 상태에 면역이 됩니다.",
+          "LocalizedString": "속박 상태에 면역이 됩니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_01": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_01_UIName",
+          "SourceString": "반전의 후퇴",
+          "LocalizedString": "반전의 후퇴"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_01_UIDescription",
+          "SourceString": "생명력 50% 이하 시 도망친 후 아군 1명을 불러옵니다.",
+          "LocalizedString": "생명력 50% 이하 시 도망친 후 아군 1명을 불러옵니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_02": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_02_UIName",
+          "SourceString": "필사의 분노",
+          "LocalizedString": "필사의 분노"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_02_UIDescription",
+          "SourceString": "생명력 50% 이하 시 주는 피해가 증가합니다.",
+          "LocalizedString": "생명력 50% 이하 시 주는 피해가 증가합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_03": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_03_UIName",
+          "SourceString": "기만의 전술",
+          "LocalizedString": "기만의 전술"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_03_UIDescription",
+          "SourceString": "생명력 10% 이하 시 죽은채하고 생명력을 회복합니다.",
+          "LocalizedString": "생명력 10% 이하 시 죽은채하고 생명력을 회복합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_04": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_04_UIName",
+          "SourceString": "윤회의 고리",
+          "LocalizedString": "윤회의 고리"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_04_UIDescription",
+          "SourceString": "죽기 전에 알을 낳습니다. 알은 5초 후에 부화합니다.",
+          "LocalizedString": "죽기 전에 알을 낳습니다. 알은 5초 후에 부화합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_05": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_05_UIName",
+          "SourceString": "처절한 흡혈",
+          "LocalizedString": "처절한 흡혈"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_05_UIDescription",
+          "SourceString": "생명력 50% 이하 시 대상의 생명력을 흡수합니다.",
+          "LocalizedString": "생명력 50% 이하 시 대상의 생명력을 흡수합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_06": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_06_UIName",
+          "SourceString": "무리의 격노",
+          "LocalizedString": "무리의 격노"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_06_UIDescription",
+          "SourceString": "동료와 함께 싸울때 공격 속도가 증가합니다.",
+          "LocalizedString": "동료와 함께 싸울때 공격 속도가 증가합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_07": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_07_UIName",
+          "SourceString": "복수의 분노",
+          "LocalizedString": "복수의 분노"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_07_UIDescription",
+          "SourceString": "동료가 사망하면 주는 피해가 증가합니다.",
+          "LocalizedString": "동료가 사망하면 주는 피해가 증가합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_08": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_08_UIName",
+          "SourceString": "최후의 폭발",
+          "LocalizedString": "최후의 폭발"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_08_UIDescription",
+          "SourceString": "사망 직전에 자폭해 큰 피해를 줍니다.",
+          "LocalizedString": "사망 직전에 자폭해 큰 피해를 줍니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_10": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_10_UIName",
+          "SourceString": "비열한 선공",
+          "LocalizedString": "비열한 선공"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_10_UIDescription",
+          "SourceString": "자신보다 약한 상대를 발견했을 때만 선제 공격을 합니다.",
+          "LocalizedString": "자신보다 약한 상대를 발견했을 때만 선제 공격을 합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_11": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_11_UIName",
+          "SourceString": "무정한 일격",
+          "LocalizedString": "무정한 일격"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_11_UIDescription",
+          "SourceString": "출혈에 걸린 대상에게 치명타를 가합니다.",
+          "LocalizedString": "출혈에 걸린 대상에게 치명타를 가합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_12": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_12_UIName",
+          "SourceString": "그림자 절도",
+          "LocalizedString": "그림자 절도"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_12_UIDescription",
+          "SourceString": "공격 시 대상의 공격 속도 또는 이동 속도 증가 효과를 빼앗아 옵니다.",
+          "LocalizedString": "공격 시 대상의 공격 속도 또는 이동 속도 증가 효과를 빼앗아 옵니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_13": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_13_UIName",
+          "SourceString": "보호의 본능",
+          "LocalizedString": "보호의 본능"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_13_UIDescription",
+          "SourceString": "알을 파괴한 대상을 우선 공격합니다.",
+          "LocalizedString": "알을 파괴한 대상을 우선 공격합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_14": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_14_UIName",
+          "SourceString": "최후의 절규",
+          "LocalizedString": "최후의 절규"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_14_UIDescription",
+          "SourceString": "사망 시 소리를 내어 주변에 죽음을 알립니다. ",
+          "LocalizedString": "사망 시 소리를 내어 주변에 죽음을 알립니다. "
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_15": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_15_UIName",
+          "SourceString": "암연의 폭우",
+          "LocalizedString": "암연의 폭우"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_15_UIDescription",
+          "SourceString": "비가 오면 마법 명중이 감소합니다.",
+          "LocalizedString": "비가 오면 마법 명중이 감소합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_NpcTrait_15.S_B_NpcTrait_15",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_16": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_16_UIName",
+          "SourceString": "용갑의 저항",
+          "LocalizedString": "용갑의 저항"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_16_UIDescription",
+          "SourceString": "강제 이동, 이동 불가 효과에 대해 면역 상태가 됩니다.",
+          "LocalizedString": "강제 이동, 이동 불가 효과에 대해 면역 상태가 됩니다."
+        },
+        "IconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_NpcTrait_16.S_B_NpcTrait_16",
+          "SubPathString": ""
+        }
+      },
+      "Passive_NpcTrait_17": {
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_17_UIName",
+          "SourceString": "뇌우의 구속",
+          "LocalizedString": "뇌우의 구속"
+        },
+        "UIDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringPassiveSkillLooks.TLStringPassiveSkillLooks",
+          "Key": "Passive_NpcTrait_17_UIDescription",
+          "SourceString": "비가 오면 모든 회피가 감소합니다.",
+          "LocalizedString": "비가 오면 모든 회피가 감소합니다."
+        },
+        "IconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_NpcTrait_17.S_B_NpcTrait_17",
+          "SubPathString": ""
+        }
+      }
+    }
+  }
+]

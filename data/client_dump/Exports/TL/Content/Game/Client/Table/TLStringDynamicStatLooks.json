@@ -1,0 +1,112 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDynamicStatLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDynamicStatLooks",
+    "StringTable": {
+      "TableNamespace": "TLDynamicStatLooks",
+      "KeysToEntries": {
+        "CurseDuration_Weaken_StatName": "저주 지속 시간",
+        "StunDuration_StatName": "기절 지속 시간",
+        "BindDuration_StatName": "속박 지속 시간",
+        "BurnDuration_StatName": "착화 지속 시간",
+        "PoisonDuration_StatName": "독 지속 시간",
+        "CurseDamage_StatName": "저주 피해량",
+        "BurnDamage_StatName": "착화 피해량",
+        "PoisonDamage_StatName": "독 피해량",
+        "HealEffect_StatName": "스킬 회복량",
+        "SkillAreaWiden_StatName": "광역 스킬 범위 증가",
+        "CurseAttackRange_StatName": "저주 스킬 사거리 증가",
+        "HealAttackRange_StatName": "회복 스킬 사거리 증가",
+        "CurseEffectRate_StatName": "저주 발동 확률",
+        "DeathResistChance_StatName": "죽음 저항 발동 확률",
+        "WeakenDuration_StatName": "쇠약 지속 시간",
+        "SprintStaminaConsumption_StatName": "질주 가속 스태미나 소모 효율 증가",
+        "SprintStaminaConsumption_MultiplyFormulaValueFormat": "{0}%",
+        "SprintStaminaConsumption_AddFormulaValueFormat": "{0}%p",
+        "SwimmingStaminaConsumption_StatName": "수영 가속 스태미나 소모 효율 증가",
+        "SwimmingStaminaConsumption_MultiplyFormulaValueFormat": "{0}%",
+        "SwimmingStaminaConsumption_AddFormulaValueFormat": "{0}%p",
+        "GlidingStaminaConsumption_StatName": "활공 가속 스태미나 소모 효율 증가",
+        "GlidingStaminaConsumption_MultiplyFormulaValueFormat": "{0}%",
+        "GlidingStaminaConsumption_AddFormulaValueFormat": "{0}%p"
+      },
+      "KeysToMetaData": {
+        "GlidingStaminaConsumption_AddFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "GlidingStaminaConsumption_MultiplyFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "GlidingStaminaConsumption_StatName": {
+          "MetaInfo": ""
+        },
+        "SwimmingStaminaConsumption_AddFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "SwimmingStaminaConsumption_MultiplyFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "SwimmingStaminaConsumption_StatName": {
+          "MetaInfo": ""
+        },
+        "SprintStaminaConsumption_AddFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "SprintStaminaConsumption_MultiplyFormulaValueFormat": {
+          "MetaInfo": ""
+        },
+        "SprintStaminaConsumption_StatName": {
+          "MetaInfo": ""
+        },
+        "WeakenDuration_StatName": {
+          "MetaInfo": ""
+        },
+        "DeathResistChance_StatName": {
+          "MetaInfo": ""
+        },
+        "CurseEffectRate_StatName": {
+          "MetaInfo": ""
+        },
+        "HealAttackRange_StatName": {
+          "MetaInfo": ""
+        },
+        "CurseAttackRange_StatName": {
+          "MetaInfo": ""
+        },
+        "SkillAreaWiden_StatName": {
+          "MetaInfo": ""
+        },
+        "HealEffect_StatName": {
+          "MetaInfo": ""
+        },
+        "PoisonDamage_StatName": {
+          "MetaInfo": ""
+        },
+        "BurnDamage_StatName": {
+          "MetaInfo": ""
+        },
+        "CurseDamage_StatName": {
+          "MetaInfo": ""
+        },
+        "PoisonDuration_StatName": {
+          "MetaInfo": ""
+        },
+        "BurnDuration_StatName": {
+          "MetaInfo": ""
+        },
+        "BindDuration_StatName": {
+          "MetaInfo": ""
+        },
+        "StunDuration_StatName": {
+          "MetaInfo": ""
+        },
+        "CurseDuration_Weaken_StatName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringWelcomeBenefit",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringWelcomeBenefit",
+    "StringTable": {
+      "TableNamespace": "TLWelcomeBenefit",
+      "KeysToEntries": {
+        "BattlePass_Title": "전용 패스 이용 가능",
+        "BattlePass_ContextTitle": "전용 패스 이용 가능",
+        "Attendance_Title": "전용 출석부 이용 가능",
+        "Attendance_ContextTitle": "전용 출석부 이용 가능",
+        "Guild_ContextTitle": "전용 길드 혜택 적용"
+      },
+      "KeysToMetaData": {
+        "Guild_ContextTitle": {
+          "MetaInfo": ""
+        },
+        "Attendance_ContextTitle": {
+          "MetaInfo": ""
+        },
+        "Attendance_Title": {
+          "MetaInfo": ""
+        },
+        "BattlePass_ContextTitle": {
+          "MetaInfo": ""
+        },
+        "BattlePass_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

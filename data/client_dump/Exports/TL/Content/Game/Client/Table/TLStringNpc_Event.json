@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringNpc_Event",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringNpc_Event",
+    "StringTable": {
+      "TableNamespace": "TLNpc_Event",
+      "KeysToEntries": {
+        "FD_CT_Named_Brump_UIName": "브럼프",
+        "FD_CT_Named_RaceOremong_UIName": "오레몽"
+      },
+      "KeysToMetaData": {
+        "FD_CT_Named_RaceOremong_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Named_Brump_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillPcLooks_Weapon_Dagger",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillPcLooks_Weapon_Dagger",
+    "StringTable": {
+      "TableNamespace": "TLSkillPcLooks_Weapon_Dagger",
+      "KeysToEntries": {
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_4_SkillTraitDescription": "주위 3m 광역 피해",
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_3_SkillTraitDescription": "시전 거리 3.43배 증폭",
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_1_SkillTraitDescription": "시전 위치로 이동",
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_2_SkillTraitDescription": "공격 거리 $[DA_BlinkStrike_Trait_2_Distance.tooltip1]% 증가",
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_3_SkillTraitDescription": "속박 지속 시간 $[DA_BlinkStrike_Trait_3_Bind_Duration.tooltip1]초 증가",
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_4_SkillTraitDescription": "적중 시 쇠약: 뇌운 적용",
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_1_SkillTraitDescription": "추가 타격 1회 발생",
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_2_SkillTraitDescription": "흡혈량 $[DA_BloodStrike_Trait_2.tooltip1]% 증가",
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_1_SkillTraitDescription": "추가 스킬 발동",
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_2_SkillTraitDescription": "적중 시 쇠약: 뇌운 적용",
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_3_SkillTraitDescription": "공격 속도 $[DA_CriticalStrike_Trait_3_AttackSpeed.tooltip1]% 증가",
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_4_SkillTraitDescription": "중독 대상에게 추가 피해 발생",
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_1_SkillTraitDescription": "뇌운 스택에 비례한 추가 피해 발생",
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_2_SkillTraitDescription": "독 대상에게 피해량 증폭",
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_3_SkillTraitDescription": "재사용 시간 $[DA_DeadlyStrike_Trait_3.tooltip1]% 감소",
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_1_SkillTraitDescription": "주위 3m 광역 피해",
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_2_SkillTraitDescription": "대상 사망 시 재사용 시간 초기화",
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_4_SkillTraitDescription": "대상 잃은 생명력에 비례하여 피해량 증가",
+        "SkillSet_WP_DA_DA_S_LegAttack_trait_1_SkillTraitDescription": "효과 적용 대상 증가",
+        "SkillSet_WP_DA_DA_S_LegAttack_trait_2_SkillTraitDescription": "부무기 발동 확률 증가",
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_1_SkillTraitDescription": "전격참 날리기로 변경",
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_2_SkillTraitDescription": "재사용 시간 $[DA_PoisonDagger_Trait_2.tooltip1]초 감소",
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_3_SkillTraitDescription": "효과 유지 시간 $[DA_PoisonDagger_Trait_3.tooltip1]초 증가",
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_4_SkillTraitDescription": "비수 개수 1개 증가",
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_1_SkillTraitDescription": "번개 주입으로 변경",
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_2_SkillTraitDescription": "마나 소모량 $[DA_PoisonEnchant_Trait_2_DynamicStat_CostRate.tooltip1]% 감소",
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_3_SkillTraitDescription": "재사용 시간 $[DA_PoisonEnchant_Trait_3_DynamicStat_CooldownReduction.tooltip1]초 감소",
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_4_SkillTraitDescription": "효과 지속 시간 $[DA_PoisonEnchant_Trait_4_DynamicStat_Duration.tooltip1] 초 증가",
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_1_SkillTraitDescription": "천둥령으로 변경",
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_2_SkillTraitDescription": "피해량 강화",
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_3_SkillTraitDescription": "지속 시간 증가",
+        "SkillSet_WP_DA_DA_S_Smoke_trait_1_SkillTraitDescription": "효과 강화",
+        "SkillSet_WP_DA_DA_S_Smoke_trait_2_SkillTraitDescription": "지속 시간 $[DA_Smoke_Trait_2.tooltip1]초 증가",
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_1_SkillTraitDescription": "맹폭의 칼춤으로 변경",
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_2_SkillTraitDescription": "적중 시 쇠약: 뇌운 적용",
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_3_SkillTraitDescription": "재사용 시간 $[DA_SonicAttack_Trait_3.tooltip1]% 감소",
+        "SkillSet_WP_DA_DA_S_Stealth_trait_1_SkillTraitDescription": "상태이상 면역 효과 추가",
+        "SkillSet_WP_DA_DA_S_Stealth_trait_2_SkillTraitDescription": "재사용 시간 $[DA_Stealth_Trait_2.tooltip1]% 감소",
+        "SkillSet_WP_DA_DA_S_Stealth_trait_3_SkillTraitDescription": "지속 시간 $[DA_Stealth_Trait_3.tooltip1]초 증가",
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_3_SkillTraitDescription": "보호막 생명력 $[DA_BloodStrike_Trait_3.tooltip1]% 감소"
+      },
+      "KeysToMetaData": {
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_Stealth_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_Stealth_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_Stealth_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_Smoke_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_Smoke_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_ShadowChaser_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonEnchant_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_PoisonDagger_Trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_LegAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_LegAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DeadlyStrike_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_CriticalStrike_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BloodStrike_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_BlinkStrike_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_DelayDamage_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_DA_DA_S_SonicAttacka_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

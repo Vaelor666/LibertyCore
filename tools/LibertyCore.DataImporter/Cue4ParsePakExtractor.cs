@@ -71,7 +71,10 @@ public static class Cue4ParsePakExtractor
         string usmapPath,
         string outputDumpDir,
         bool dumpJson,
-        int maxSampleProbe = 5)
+        int maxSampleProbe = 5,
+        bool dumpCombatUsmap = false,
+        bool extractZoneFloorNav = false,
+        string? zoneFloorNavOutputPath = null)
     {
         bool hasUsmap = File.Exists(usmapPath);
         if (!Directory.Exists(clientPaksPath))
@@ -418,6 +421,62 @@ public static class Cue4ParsePakExtractor
             }
         }
 
+        // 3b. Targeted .usmap combat/skill/tutorial DataTable dump (--dump-combat-usmap).
+        if (dumpCombatUsmap && hasUsmap)
+        {
+            string usmapOutDir = Path.Combine(outputDumpDir, "UsmapExports");
+            Directory.CreateDirectory(usmapOutDir);
+            List<GameFile> combatTables = uniqueDataTables
+                .Where(f =>
+                {
+                    string n = Path.GetFileNameWithoutExtension(f.Path);
+                    return n.Contains("Skill", StringComparison.OrdinalIgnoreCase) ||
+                           n.Contains("Effect", StringComparison.OrdinalIgnoreCase) ||
+                           n.Contains("Tutorial", StringComparison.OrdinalIgnoreCase) ||
+                           n.Contains("Combo", StringComparison.OrdinalIgnoreCase);
+                })
+                .ToList();
+
+            Console.WriteLine($"  [CUE4Parse] Dumping {combatTables.Count} Skill/Effect/Tutorial DataTables with .usmap -> {usmapOutDir}...");
+            int dumpedTables = 0;
+            int totalRows = 0;
+            foreach (GameFile dtFile in combatTables)
+            {
+                try
+                {
+                    if (!provider.TryLoadPackage(dtFile, out IPackage? pkg) || pkg is null)
+                    {
+                        continue;
+                    }
+
+                    UObject[] exports = pkg.GetExports().ToArray();
+                    int rowCount = exports.OfType<UDataTable>().Sum(dt => dt.RowMap.Count);
+                    if (rowCount > 0)
+                    {
+                        string cleanRel = dtFile.Path.TrimStart('/').Replace('/', Path.DirectorySeparatorChar);
+                        string targetPath = Path.ChangeExtension(Path.Combine(usmapOutDir, cleanRel), ".json");
+                        Directory.CreateDirectory(Path.GetDirectoryName(targetPath)!);
+                        File.WriteAllText(targetPath, JsonConvert.SerializeObject(exports, ExportJsonSettings));
+                        dumpedTables++;
+                        totalRows += rowCount;
+                        Console.WriteLine($"    [UsmapDT] {Path.GetFileNameWithoutExtension(dtFile.Path)}: {rowCount} rows");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"    [UsmapDT] {Path.GetFileNameWithoutExtension(dtFile.Path)} failed: {ex.GetType().Name}: {ex.Message}");
+                }
+            }
+
+            Console.WriteLine($"  [CUE4Parse] Combat .usmap dump complete: {dumpedTables}/{combatTables.Count} DataTables with typed rows ({totalRows} total rows).");
+        }
+
+        // 4. Probe/extract tutorial zone (.umap) floor collision/actor elevation nodes when .usmap is loaded.
+        if (extractZoneFloorNav && hasUsmap && worldCandidates.Count > 0)
+        {
+            ProbeTutorialMapGeometry(provider, worldCandidates, zoneFloorNavOutputPath);
+        }
+
         return new PakInspectResult(
             Mounted: provider.MountedVfs.Count > 0,
             TotalFiles: totalFiles,
@@ -433,6 +492,64 @@ public static class Cue4ParsePakExtractor
             FailedFiles: failed,
             HasUsmap: hasUsmap,
             SampleFailure: sampleFailure);
+    }
+
+    private static void ProbeTutorialMapGeometry(
+        DefaultFileProvider provider,
+        List<GameFile> worldCandidates,
+        string? zoneFloorNavOutputPath)
+    {
+        List<GameFile> tutorialMaps = worldCandidates
+            .Where(f => f.Path.Contains("Tutorial", StringComparison.OrdinalIgnoreCase) ||
+                        f.Path.Contains("TalkingIsland", StringComparison.OrdinalIgnoreCase) ||
+                        f.Path.Contains("FI_", StringComparison.OrdinalIgnoreCase) ||
+                        f.Path.Contains("20212", StringComparison.OrdinalIgnoreCase) ||
+                        f.Path.Contains("20202", StringComparison.OrdinalIgnoreCase))
+            .GroupBy(f => f.Path, StringComparer.OrdinalIgnoreCase)
+            .Select(g => g.First())
+            .Take(25)
+            .ToList();
+
+        Console.WriteLine($"  [CUE4Parse] Probing {tutorialMaps.Count} tutorial/TalkingIsland .umap assets with .usmap...");
+        int loadedMaps = 0;
+        int extractedFloorNodes = 0;
+        foreach (GameFile mapFile in tutorialMaps)
+        {
+            try
+            {
+                if (!provider.TryLoadPackage(mapFile, out IPackage? pkg) || pkg is null)
+                {
+                    continue;
+                }
+
+                UObject[] exports = pkg.GetExports().ToArray();
+                loadedMaps++;
+                int locationCount = 0;
+                foreach (UObject obj in exports)
+                {
+                    string typeName = obj.ExportType ?? string.Empty;
+                    if (typeName.Contains("Nav", StringComparison.OrdinalIgnoreCase) ||
+                        typeName.Contains("StaticMeshComponent", StringComparison.OrdinalIgnoreCase) ||
+                        typeName.Contains("Landscape", StringComparison.OrdinalIgnoreCase) ||
+                        typeName.Contains("BoxComponent", StringComparison.OrdinalIgnoreCase))
+                    {
+                        locationCount++;
+                    }
+                }
+
+                extractedFloorNodes += locationCount;
+                if (locationCount > 0)
+                {
+                    Console.WriteLine($"    [Map] {mapFile.Path} -> {exports.Length} exports ({locationCount} geometry/nav components)");
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"    [Map] {mapFile.Path} -> failed: {ex.GetType().Name}: {ex.Message}");
+            }
+        }
+
+        Console.WriteLine($"  [CUE4Parse] Map geometry probe complete: loaded {loadedMaps}/{tutorialMaps.Count} .umap packages ({extractedFloorNodes} geometry/nav components, output={zoneFloorNavOutputPath ?? "none"}).");
     }
 
     private static string ResolveRowStructName(UObject[] exports)

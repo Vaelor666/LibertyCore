@@ -1,0 +1,1582 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTerritory",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTerritory",
+    "StringTable": {
+      "TableNamespace": "TLTerritory",
+      "KeysToEntries": {
+        "Territory_Base_GD_B01_0_UIName": "캐슬러 마을",
+        "Territory_Base_GD_B03_0_UIName": "정화의 탑 입구",
+        "Territory_Base_GD_B04_UIName": "무너진 별빛 천문대",
+        "Territory_Base_GD_B04_0_UIName": "무너진 별빛 천문대",
+        "Territory_Base_GD_B05_UIName": "감시대 주둔지",
+        "Territory_Field_GD_A06_UIName": "금빛호밀 농장",
+        "Territory_Field_GD_A06_0_UIName": "금빛호밀 농장",
+        "Territory_Field_GD_A10_UIName": "바람언덕 해안",
+        "Territory_Field_GD_A10_0_UIName": "바람언덕 해안",
+        "Territory_Field_GD_A07_UIName": "흰곰자리 들판",
+        "Territory_Field_GD_A07_0_UIName": "흰곰자리 들판",
+        "Territory_Field_GD_A04_UIName": "검은 울음 평원",
+        "Territory_Field_GD_A04_0_UIName": "검은 울음 평원",
+        "Territory_Field_GD_A08_UIName": "정화의 언덕",
+        "Territory_Field_GD_A05_UIName": "포노스 분지",
+        "Territory_Field_GD_A05_0_UIName": "포노스 분지",
+        "Territory_Field_GD_A03_UIName": "검붉은 숲",
+        "Territory_Field_GD_A03_0_UIName": "검붉은 숲",
+        "Territory_Field_GD_A02_UIName": "파괴된 신전",
+        "Territory_Field_GD_A02_0_UIName": "파괴된 신전",
+        "Territory_Field_GD_A01_UIName": "투라네 폐허",
+        "Territory_Field_GD_A01_0_UIName": "투라네 폐허",
+        "Territory_Dungeon_GD_C09_0_UIName": "암흑 납골당 입구",
+        "Territory_Dungeon_GD_C09_UIName": "암흑 납골당",
+        "Territory_Field_GD_A11_UIName": "둥지 초원",
+        "Territory_Dungeon_GD_C0_UIName": "실레우스의 심연 입구",
+        "Territory_Dungeon_GD_C00_UIName": "실레우스의 심연",
+        "Territory_Dungeon_GD_C00_0_UIName": "실레우스의 심연",
+        "Territory_Base_WD_B01_UIName": "비엔타 마을",
+        "Territory_Base_WD_B01_0_UIName": "비엔타 마을",
+        "Territory_Base_WD_B01_1_UIName": "비엔타 마을",
+        "Territory_Base_WD_B02_UIName": "성소 발굴지",
+        "Territory_Base_WD_B03_UIName": "송곳니 마을",
+        "Territory_Base_WD_B03_0_UIName": "송곳니 마을",
+        "Territory_Castle_WD_D01_UIName": "스톤가드 성",
+        "Territory_Castle_WD_D01_0_UIName": "스톤가드성",
+        "Territory_Base_MH_A01_UIName": "아미토이 하우스",
+        "Territory_Field_WD_A01_UIName": "쐐기 사막",
+        "Territory_Field_WD_A01_0_UIName": "쐐기 사막",
+        "Territory_Field_WD_A09_UIName": "버려진 석공 마을",
+        "Territory_Field_WD_A09_0_UIName": "버려진 석공 마을",
+        "Territory_Ruin_WD_F01_UIName": "거인의 유적",
+        "Territory_Field_WD_A03_UIName": "달빛 사막",
+        "Territory_Field_WD_A03_0_UIName": "달빛 사막",
+        "Territory_Field_WD_A08_UIName": "여명 해안",
+        "Territory_Field_WD_A02_UIName": "샌드웜 은신처",
+        "Territory_Field_WD_A02_0_UIName": "샌드웜 은신처",
+        "Territory_Field_WD_A04_UIName": "성난 나무 황야",
+        "Territory_Field_WD_A04_0_UIName": "성난 나무 황야",
+        "Territory_Field_WD_A04_1_UIName": "성난 나무 황야",
+        "Territory_Field_WD_A07_UIName": "마력의 황무지",
+        "Territory_Field_WD_A07_0_UIName": "마력의 황무지",
+        "Territory_Field_WD_A06_UIName": "아키두 협곡",
+        "Territory_Field_WD_A06_0_UIName": "아키두 협곡",
+        "Territory_Field_WD_A05_UIName": "회색발톱 숲",
+        "Territory_Field_WD_A05_0_UIName": "회색발톱 숲",
+        "Territory_Field_WD_E01_UIName": "스톤가드 연안",
+        "Territory_Field_WD_E02_UIName": "솔리시움 산맥",
+        "Territory_Field_WD_E03_UIName": "고행의 길",
+        "Territory_Field_GD_E01_UIName": "라슬란 연안",
+        "Territory_Field_GD_E02_UIName": "라슬란 산맥",
+        "Territory_Dungeon_WD_C01_0_UIName": "개미굴 입구",
+        "Territory_Dungeon_WD_C01_UIName": "개미굴",
+        "Territory_Dungeon_WD_C02_0_UIName": "욕망의 성소 입구",
+        "Territory_Dungeon_WD_C02_UIName": "욕망의 성소",
+        "Territory_Dungeon_WD_C03_0_UIName": "실라베스 사원 입구",
+        "Territory_Dungeon_WD_C03_UIName": "실라베스 사원",
+        "Territory_Dungeon_WD_C03_INS_UIName": "서약의 전당",
+        "Territory_Dungeon_WD_C04_UIName": "리자드 섬",
+        "Territory_Field_FI_A00_UIName": "???",
+        "Territory_Base_FI_B01_UIName": "다빈치 요새",
+        "Territory_Base_FI_B01_1_UIName": "군수 관리소",
+        "Territory_Base_FI_B02_UIName": "위스페리온",
+        "Territory_Field_FI_A01_UIName": "속삭임의 평원",
+        "Territory_Field_FI_A03_UIName": "그믐달 마을",
+        "Territory_Base_FI_B03_UIName": "시작의 첨탑",
+        "Territory_Base_L04_B01_UIName": "헤르바 마을",
+        "Territory_Base_L04_B01_0_UIName": "헤르바 마을",
+        "Territory_Field_L04_A01_UIName": "퀴티스 정복지",
+        "Territory_Field_L04_A01_0_UIName": "퀴티스 정복지",
+        "Territory_Field_L04_A01_1_UIName": "퀴티스 정복지",
+        "Territory_Field_L04_A02_UIName": "거목의 숲",
+        "Territory_Field_L04_A02_0_UIName": "거목의 숲",
+        "Territory_Field_L04_A03_UIName": "침묵의 습지",
+        "Territory_GuildRaid_L04_A03_UIName": "레비아탄 레이드",
+        "Territory_Field_L04_A03_0_UIName": "침묵의 습지",
+        "Territory_Field_L04_A04_UIName": "검은 모루 주둔지",
+        "Territory_Field_L04_A04_0_UIName": "검은 모루 주둔지",
+        "Territory_Field_L04_A05_UIName": "베르칸트 장원",
+        "Territory_Field_L04_A05_0_UIName": "베르칸트 장원",
+        "Territory_Field_L04_A05_1_UIName": "베르칸트 장원",
+        "Territory_Field_L04_A05_2_UIName": "베르칸트 장원",
+        "Territory_Field_L04_A05_3_UIName": "베르칸트 장원",
+        "Territory_Field_L04_A06_UIName": "크림슨 장원",
+        "Territory_GuildRaid_L04_A06_UIName": "만티쿠스 길드 레이드",
+        "Territory_Dungeon_L04_C01_0_UIName": "진리의 신전 입구",
+        "Territory_Dungeon_L04_C01_UIName": "진리의 신전",
+        "Territory_Dungeon_L04_C01_1_UIName": "진리의 신전",
+        "Territory_Dungeon_L04_C02_0_UIName": "베르칸트 대저택 입구",
+        "Territory_Dungeon_L04_C02_UIName": "베르칸트 대저택",
+        "Territory_Dungeon_L04_C03_0_UIName": "크림슨 대저택 입구",
+        "Territory_Dungeon_L04_C03_UIName": "크림슨 대저택",
+        "Territory_SpecialDungeon_TL_A00_UIName": "타이달의 탑",
+        "Territory_SpecialDungeon_TAD_A00_UIName": "무한의 관문",
+        "Territory_Codex9_Nightmare_INS_A00_UIName": "???",
+        "Territory_SideEpisode_SpearGuardian_Vision_UIName": "아란카의 심상",
+        "Territory_Base_ALL_UIName": "솔리시움",
+        "Territory_SpecialDungeon_L07_P01_UIName": "악령의 심연",
+        "Territory_SpecialDungeon_L07_P02_UIName": "포효의 사원",
+        "Territory_SpecialDungeon_L07_P03_UIName": "절망의 지하 동굴",
+        "Territory_SpecialDungeon_L07_P04_UIName": "사신의 심연",
+        "Territory_SpecialDungeon_L07_P05_UIName": "살육의 사원",
+        "Territory_SpecialDungeon_L07_P06_UIName": "파멸의 지하 동굴",
+        "Territory_SpecialDungeon_L07_P07_UIName": "저주받은 황무지",
+        "Territory_SpecialDungeon_L07_P08_UIName": "도살자의 협곡",
+        "Territory_SpecialDungeon_L07_P09_UIName": "폭군의 섬",
+        "Territory_SpecialDungeon_L07_P10_UIName": "비명의 고문실",
+        "Territory_SpecialDungeon_L07_P11_UIName": "핏빛 분노의 섬",
+        "Territory_SpecialDungeon_L07_P12_UIName": "공포의 섬",
+        "Territory_SpecialDungeon_L07_P13_UIName": "공허의 황무지",
+        "Territory_SpecialDungeon_L07_P14_UIName": "학살자의 협곡",
+        "Territory_SpecialDungeon_L07_P15_UIName": "원한의 숲",
+        "Territory_SpecialDungeon_L07_P16_UIName": "비극의 대저택",
+        "Territory_SpecialDungeon_L07_P17_UIName": "광기의 예배당",
+        "Territory_SpecialDungeon_L07_P18_UIName": "잔혹한 마녀의 정원",
+        "Territory_SpecialDungeon_L07_P19_UIName": "암살자의 실험실",
+        "Territory_SpecialDungeon_L07_P20_UIName": "악몽의 호박밭",
+        "Territory_SpecialDungeon_L07_P22_UIName": "타락의 심연",
+        "Territory_SpecialDungeon_L13_P01_UIName": "공허의 황무지",
+        "Territory_PeaceFieldBoss_L02_A03_UIName": "검붉은 숲",
+        "Territory_PeaceFieldBoss_L02_A08_UIName": "정화의 언덕",
+        "Territory_PeaceFieldBoss_L02_A02_UIName": "파괴된 신전",
+        "Territory_PeaceFieldBoss_L02_A01_UIName": "투라네 폐허",
+        "Territory_PeaceFieldBoss_L02_C09_UIName": "암흑 납골당",
+        "Territory_PeaceFieldBoss_L02_C03_UIName": "실레우스의 심연",
+        "Territory_PeaceFieldBoss_L02_C05_UIName": "실레우스의 심연",
+        "Territory_PeaceFieldBoss_L02_C06_UIName": "실레우스의 심연",
+        "Territory_PeaceFieldBoss_L03_A01_UIName": "쐐기 사막",
+        "Territory_PeaceFieldBoss_L03_A09_UIName": "버려진 석공 마을",
+        "Territory_PeaceFieldBoss_L03_A04_UIName": "성난 나무 황야",
+        "Territory_PeaceFieldBoss_L03_A07_UIName": "마력의 황무지",
+        "Territory_PeaceFieldBoss_L03_A05_UIName": "회색발톱 숲",
+        "Territory_PeaceFieldBoss_L03_C02_UIName": "욕망의 성소",
+        "Territory_PeaceArchBoss_L02_A01_UIName": "투라네 폐허",
+        "Territory_PeaceBlazeArchBoss_L02_A01_UIName": "투라네 폐허",
+        "Territory_PeaceArchBoss_L03_A02_UIName": "샌드웜 은신처",
+        "Territory_PeaceBlazeArchBoss_L03_A02_UIName": "샌드웜 은신처",
+        "Territory_PeaceArchBoss_L04_A01_UIName": "퀴티스 정복지",
+        "Territory_PeaceArchBoss_L04_A06_UIName": "크림슨 장원",
+        "Territory_PeaceFieldBoss_L04_A01_UIName": "퀴티스 정복지",
+        "Territory_PeaceFieldBoss_L04_A03_UIName": "침묵의 습지",
+        "Territory_PeaceFieldBoss_L04_A04_UIName": "검은 모루 주둔지",
+        "Territory_PeaceFieldBoss_L04_A06_UIName": "크림슨 장원",
+        "Territory_EventMod_L09_S01_UIName": "악마의 생존 시합장",
+        "Territory_Arena_02_UIName": "뒤틀린 실험실",
+        "Territory_ServerTransfer_UIName": "서버 이전",
+        "Territory_CalanthiaRaid_L11_A03_SideEpisode_UIName": "???",
+        "Territory_BS_GD_A01_UIName": "아덴투스 차원 공간",
+        "Territory_BS_GD_A02_UIName": "아즈라엘 차원 공간",
+        "Territory_BS_GD_A03_UIName": "모르쿠스 차원 공간",
+        "Territory_BS_GD_A08_UIName": "그랜드엘론 차원 공간",
+        "Territory_GuildRaid_GD_A01_UIName": "아덴투스 레이드 [일반]",
+        "Territory_GuildRaid_GD_A02_UIName": "아즈라엘 레이드 [일반]",
+        "Territory_GuildRaid_GD_A03_UIName": "모르쿠스 레이드 [일반]",
+        "Territory_GuildRaid_GD_A08_UIName": "그랜드엘론 레이드 [일반]",
+        "Territory_GuildRaid_GD_A06_UIName": "코넬루스 레이드 [일반]",
+        "Territory_GuildRaid_GD_A10_UIName": "마인제로크 레이드 [일반]",
+        "Territory_GuildRaid_GD_A13_UIName": "아리두스 레이드 [일반]",
+        "Territory_GuildRaid_GD_A14_UIName": "니르마 레이드 [일반]",
+        "Territory_GuildRaid_GD_A15_UIName": "테벤트 레이드",
+        "Territory_GuildRaid_GD_A22_UIName": "모르쿠스 레이드 [미사용]",
+        "Territory_GuildRaid_GD_A23_UIName": "모르쿠스 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A24_UIName": "니르마 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A25_UIName": "그랜드엘론 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A26_UIName": "마인제로크 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A27_UIName": "아덴투스 레이드 [어려움]",
+        "Territory_BS_WD_A04_UIName": "탈루스 차원 공간",
+        "Territory_BS_WD_A05_UIName": "코완주키 차원 공간",
+        "Territory_BS_WD_A07_UIName": "말라카 차원 공간",
+        "Territory_BS_WD_A09_UIName": "케르노보그 차원 공간",
+        "Territory_BS_WD_A01_UIName": "킹 마인붐 차원 공간",
+        "Territory_GuildRaid_WD_A04_UIName": "탈루스 레이드 [일반]",
+        "Territory_GuildRaid_WD_A05_UIName": "코완주키 레이드 [일반]",
+        "Territory_GuildRaid_WD_A07_UIName": "말라카 레이드 [일반]",
+        "Territory_GuildRaid_WD_A07_G3_UIName": "말라카 레이드 [어려움]",
+        "Territory_GuildRaid_WD_A09_UIName": "케르노보그 레이드 [일반]",
+        "Territory_GuildRaid_WD_A17_UIName": "쥬노보트 레이드 [일반]",
+        "Territory_GuildRaid_WD_A19_UIName": "킹 마인붐-09 레이드 [일반]",
+        "Territory_GuildRaid_WD_A20_UIName": "퀸 블렌디 레이드",
+        "Territory_GuildRaid_WD_A24_UIName": "케르노보그 레이드 [미사용]",
+        "Territory_GuildRaid_WD_A25_UIName": "케르노보그 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A28_UIName": "아즈라엘 레이드 [어려움]",
+        "Territory_GuildRaid_GD_A06_G3_UIName": "코넬루스 레이드 [어려움]",
+        "Territory_GuildRaid_WD_A04_G3_UIName": "탈루스 레이드 [어려움]",
+        "Territory_GuildRaid_WD_A28_UIName": "킹 마인붐-09 레이드 [어려움]",
+        "Territory_BS_L04_A01_UIName": "데이곤 차원 공간",
+        "Territory_BS_L04_A02_UIName": "킹칸자이진 차원 공간",
+        "Territory_BS_L04_A03_UIName": "레비아탄 차원 공간",
+        "Territory_BS_L04_A04_UIName": "파킬로 나루 차원 공간",
+        "Territory_BS_L04_A05_UIName": "노온 베르칸트 차원 공간",
+        "Territory_BS_L04_A06_UIName": "만티쿠스 차원 공간",
+        "Territory_InterServer_Origin_L02_A01_UIName": "투라네 폐허",
+        "Territory_InterServer_Origin_L02_A02_UIName": "파괴된 신전",
+        "Territory_InterServer_Origin_L02_A04_UIName": "검은 울음 평원",
+        "Territory_InterServer_Origin_L02_A05_UIName": "포노스 분지",
+        "Territory_InterServer_Origin_L02_A07_UIName": "흰곰자리 들판",
+        "Territory_InterServer_Origin_L02_A11_UIName": "둥지 초원",
+        "Territory_InterServer_Origin_L03_A02_UIName": "샌드웜 은신처",
+        "Territory_InterServer_Origin_L03_A03_UIName": "달빛 사막",
+        "Territory_InterServer_Origin_L03_A05_UIName": "회색발톱 숲",
+        "Territory_InterServer_Origin_L03_A06_UIName": "아키두 협곡",
+        "Territory_InterServer_Origin_L03_A07_UIName": "마력의 황무지",
+        "Territory_InterServer_Origin_L03_A09_UIName": "버려진 석공 마을",
+        "Territory_InterServer_Portal_L02_A01_UIName": "아덴투스 차원 공간",
+        "Territory_InterServer_Portal_L02_A02_UIName": "아즈라엘 차원 공간",
+        "Territory_InterServer_Portal_L02_A03_UIName": "모르쿠스 차원 공간",
+        "Territory_InterServer_Portal_L02_A08_UIName": "그랜드엘론 차원 공간",
+        "Territory_InterServer_Portal_L03_A01_UIName": "킹 마인붐 차원 공간",
+        "Territory_InterServer_Portal_L03_A04_UIName": "탈루스 차원 공간",
+        "Territory_InterServer_Portal_L03_A05_UIName": "코완주키 차원 공간",
+        "Territory_InterServer_Portal_L03_A07_UIName": "말라카 차원 공간",
+        "Territory_InterServer_Portal_L03_A09_UIName": "케르노보그 차원 공간",
+        "Territory_InterServer_Origin_L04_A01_UIName": "퀴티스 정복지",
+        "Territory_InterServer_Origin_L04_A02_UIName": "거목의 숲",
+        "Territory_InterServer_Origin_L04_A04_UIName": "검은 모루 주둔지",
+        "Territory_InterServer_Origin_L04_A05_UIName": "베르칸트 장원",
+        "Territory_InterServer_Origin_L04_A06_UIName": "크림슨 장원",
+        "Territory_InterServer_Portal_L04_A01_UIName": "데이곤 차원 공간",
+        "Territory_InterServer_Portal_L04_A03_UIName": "레비아탄 차원 공간",
+        "Territory_InterServer_Portal_L04_A04_UIName": "파킬로 나루 차원 공간",
+        "Territory_InterServer_Portal_L04_A06_UIName": "만티쿠스 차원 공간",
+        "DM_Territory_Base_GD_B01_UIName": "캐슬러 마을",
+        "DM_Territory_Base_GD_B03_0_UIName": "정화의 탑 입구",
+        "DM_Territory_Base_GD_B04_UIName": "무너진 별빛 천문대",
+        "DM_Territory_Base_GD_B05_UIName": "감시대 주둔지",
+        "DM_Territory_Field_GD_A06_UIName": "금빛호밀 농장",
+        "DM_Territory_Field_GD_A10_UIName": "바람언덕 해안",
+        "DM_Territory_Field_GD_A07_UIName": "흰곰자리 들판",
+        "DM_Territory_Field_GD_A04_UIName": "검은 울음 평원",
+        "DM_Territory_Field_GD_A08_UIName": "정화의 언덕",
+        "DM_Territory_Field_GD_A05_UIName": "포노스 분지",
+        "DM_Territory_Field_GD_A03_UIName": "검붉은 숲",
+        "DM_Territory_Field_GD_A02_UIName": "파괴된 신전",
+        "DM_Territory_Field_GD_A01_UIName": "투라네 폐허",
+        "DM_Territory_Dungeon_GD_C09_UIName": "암흑 납골당",
+        "DM_Territory_Field_GD_A11_UIName": "둥지 초원",
+        "DM_Territory_Dungeon_GD_C00_UIName": "실레우스의 심연",
+        "DM_Territory_Base_WD_B01_UIName": "비엔타 마을",
+        "DM_Territory_Base_WD_B02_UIName": "성소 발굴지",
+        "DM_Territory_Base_WD_B03_UIName": "송곳니 마을",
+        "DM_Territory_Castle_WD_D01_UIName": "스톤가드 성",
+        "DM_Territory_Ruin_WD_F01_UIName": "거인의 유적",
+        "DM_Territory_Field_WD_A01_UIName": "쐐기 사막",
+        "DM_Territory_Field_WD_A09_UIName": "버려진 석공 마을",
+        "DM_Territory_Field_WD_A03_UIName": "달빛 사막",
+        "DM_Territory_Field_WD_A08_UIName": "여명 해안",
+        "DM_Territory_Field_WD_A02_UIName": "샌드웜 은신처",
+        "DM_Territory_Field_WD_A04_UIName": "성난 나무 황야",
+        "DM_Territory_Field_WD_A07_UIName": "마력의 황무지",
+        "DM_Territory_Field_WD_A06_UIName": "아키두 협곡",
+        "DM_Territory_Field_WD_A05_UIName": "회색발톱 숲",
+        "DM_Territory_Field_WD_E01_UIName": "스톤가드",
+        "DM_Territory_Dungeon_WD_C01_UIName": "개미굴",
+        "DM_Territory_Dungeon_WD_C02_UIName": "욕망의 성소",
+        "DM_Territory_Dungeon_WD_C03_UIName": "실라베스 사원",
+        "DM_Territory_Dungeon_WD_C04_UIName": "리자드 섬",
+        "DM_Territory_Base_FI_B01_UIName": "다빈치 요새",
+        "DM_Territory_Base_FI_B01_1_UIName": "군수 관리소",
+        "DM_Territory_Base_FI_B02_UIName": "위스페리온",
+        "DM_Territory_Field_FI_A01_UIName": "속삭임의 평원",
+        "DM_Territory_Field_FI_A02_UIName": "바람의 협곡",
+        "DM_Territory_Field_FI_A03_UIName": "그믐달 마을",
+        "DM_Territory_Base_FI_B03_UIName": "시작의 첨탑",
+        "DM_TerritoryBase_L04_B01_UIName": "헤르바 마을",
+        "DM_TerritoryField_L04_A01_UIName": "퀴티스 정복지",
+        "DM_TerritoryField_L04_A02_UIName": "거목의 숲",
+        "DM_TerritoryField_L04_A03_UIName": "침묵의 습지",
+        "DM_TerritoryField_L04_A04_UIName": "검은 모루 주둔지",
+        "DM_TerritoryField_L04_A05_UIName": "베르칸트 장원",
+        "DM_TerritoryField_L04_A06_UIName": "크림슨 장원",
+        "DM_TerritoryDungeon_L04_C01_UIName": "진리의 신전",
+        "DM_TerritoryDungeon_L04_C02_UIName": "베르칸트 대저택",
+        "DM_TerritoryDungeon_L04_C03_UIName": "크림슨 대저택",
+        "Territory_GuildRaid_GD_A29_UIName": "아리두스 레이드 [어려움]",
+        "Territory_GuildRaid_WD_A05_G3_UIName": "코완주키 레이드 [어려움]",
+        "Territory_CustomGame_RS_GD_A01_UIName": "투라네 폐허 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A02_UIName": "파괴된 신전 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A03_UIName": "검붉은 숲 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A04_UIName": "검은 울음 평원 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A05_UIName": "포노스 분지 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A06_UIName": "금빛호밀 농장 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A07_UIName": "흰곰자리 들판 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A08_UIName": "정화의 언덕 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A10_UIName": "바람언덕 해안 기원석 점령전",
+        "Territory_CustomGame_RS_GD_A11_UIName": "둥지 초원 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A01_UIName": "쐐기 사막 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A02_UIName": "샌드웜 은신처 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A03_UIName": "달빛 사막 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A04_UIName": "성난 나무 황야 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A05_UIName": "회색발톱 숲 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A06_UIName": "아키두 협곡 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A07_UIName": "마력의 황무지 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A08_UIName": "여명 해안 기원석 점령전",
+        "Territory_CustomGame_RS_WD_A09_UIName": "버려진 석공 마을 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A01_UIName": "퀴티스 정복지 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A02_UIName": "거목의 숲 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A03_UIName": "침묵의 습지 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A04_UIName": "검은 모루 주둔지 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A05_UIName": "베르칸트 장원 기원석 점령전",
+        "Territory_CustomGame_RS_L04_A06_UIName": "크림슨 장원 기원석 점령전",
+        "Territory_CustomGame_BS_GD_A01_UIName": "아덴투스 차원석 점령전",
+        "Territory_CustomGame_BS_GD_A02_UIName": "아즈라엘 차원석 점령전",
+        "Territory_CustomGame_BS_GD_A03_UIName": "모르쿠스 차원석 점령전",
+        "Territory_CustomGame_BS_GD_A08_UIName": "그랜드엘론 차원석 점령전",
+        "Territory_CustomGame_BS_WD_A01_UIName": "킹 마인붐 차원석 점령전",
+        "Territory_CustomGame_BS_WD_A04_UIName": "탈루스 차원석 점령전",
+        "Territory_CustomGame_BS_WD_A05_UIName": "코완주키 차원석 점령전",
+        "Territory_CustomGame_BS_WD_A07_UIName": "말라카 차원석 점령전",
+        "Territory_CustomGame_BS_WD_A09_UIName": "케르노보그 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A01_UIName": "데이곤 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A02_UIName": "킹칸자이진 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A03_UIName": "레비아탄 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A04_UIName": "파킬로 나루 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A05_UIName": "노온 베르칸트 차원석 점령전",
+        "Territory_CustomGame_BS_L04_A06_UIName": "만티쿠스 차원석 점령전",
+        "Territory_SprintRace_Event_L02_A06_UIName": "야성의 질주",
+        "Territory_GlideRace_Event_L03_B03_UIName": "창공의 도전",
+        "Territory_SwimRace_Event_L03_A03_UIName": "쾌속의 돌진",
+        "Territory_Battalon_Lab01_UIName": "바탈론 실험실",
+        "Territory_Housing_L02B01_L_01_01_UIName": "캐슬러 3-1 번지",
+        "Territory_Housing_L02B01_L_02_01_UIName": "캐슬러 3-2 번지",
+        "Territory_Housing_L02B01_L_03_01_UIName": "캐슬러 3-3 번지",
+        "Territory_Housing_L02B01_L_04_01_UIName": "캐슬러 3-4 번지",
+        "Territory_Housing_L02B01_M_01_01_UIName": "캐슬러 2-1 번지",
+        "Territory_Housing_L02B01_M_02_01_UIName": "캐슬러 2-2 번지",
+        "Territory_Housing_L02B01_M_03_01_UIName": "캐슬러 2-3 번지",
+        "Territory_Housing_L02B01_M_04_01_UIName": "캐슬러 2-4 번지",
+        "Territory_Housing_L02B01_S_03_01_UIName": "캐슬러 1-1 번지",
+        "Territory_Housing_L02B01_S_05_01_UIName": "캐슬러 1-2 번지",
+        "Territory_Housing_L02B01_U_01_01_UIName": "캐슬러 지하실",
+        "Territory_Housing_L03B01_L_03_01_UIName": "비엔타 3-2 번지",
+        "Territory_Housing_L03B01_L_04_01_UIName": "비엔타 3-3 번지",
+        "Territory_Housing_L03B01_L_06_01_UIName": "비엔타 3-4 번지",
+        "Territory_Housing_L03B01_M_01_01_UIName": "비엔타 2-1 번지",
+        "Territory_Housing_L03B01_M_02_01_UIName": "비엔타 2-2 번지",
+        "Territory_Housing_L03B01_M_03_01_UIName": "비엔타 2-3 번지",
+        "Territory_Housing_L03B01_M_06_01_UIName": "비엔타 2-4 번지",
+        "Territory_Housing_L03B01_M_07_01_UIName": "비엔타 2-5 번지",
+        "Territory_Housing_L03B01_S_01_01_UIName": "비엔타 1-1 번지",
+        "Territory_Housing_L03B01_S_04_01_UIName": "비엔타 1-2 번지",
+        "Territory_Housing_L03B01_U_01_01_UIName": "비엔타 지하실",
+        "Territory_Housing_L03B01_L_01_01_UIName": "비엔타 3-1 번지",
+        "Territory_Housing_L02B01_M_06_01_UIName": "캐슬러 2-5 번지",
+        "Territory_Battleground_Region_01_UIName": "거인의 시가지",
+        "Territory_Battleground_Region_02_UIName": "엘프의 유적지",
+        "Territory_GuildRaid_GD_BFB_A01_UIName": "광성 아덴투스 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A02_UIName": "광성 아즈라엘 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A03_UIName": "광성 모르쿠스 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A04_UIName": "광성 파킬로 나루 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A08_UIName": "광성 그랜드엘론 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A06_UIName": "광성 코넬루스 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A10_UIName": "광성 마인제로크 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A13_UIName": "광성 아리두스 레이드 [일반]",
+        "Territory_GuildRaid_GD_BFB_A14_UIName": "광성 니르마 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A04_UIName": "광성 탈루스 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A05_UIName": "광성 코완주키 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A07_UIName": "광성 말라카 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A09_UIName": "광성 케르노보그 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A17_UIName": "광성 쥬노보트 레이드 [일반]",
+        "Territory_GuildRaid_BFB_WD_A19_UIName": "광성 킹 마인붐-09 레이드 [일반]",
+        "Territory_base_L13_B01_UIName": "에테리온",
+        "Territory_base_L13_B02_UIName": "경계 지구",
+        "Territory_Field_L13_A01_UIName": "설야의 땅",
+        "Territory_Field_L13_A02_UIName": "희생의 상흔",
+        "Territory_Field_L13_A03_UIName": "혼돈의 설원",
+        "Territory_Field_L13_A04_UIName": "툼기르 유적지",
+        "Territory_Field_L13_A05_UIName": "침묵의 동토",
+        "Territory_GuildRaid_L04_A01_UIName": "델루즈 노아 레이드",
+        "Territory_SideEpisode_GrapeyardCrisis_Device_UIName": "정화 장치 내부",
+        "Territory_SideEpisode_GrapeyardCrisis_Room_UIName": "정화 시설",
+        "Territory_Field_L13_AbyssDungeon_UIName": "심연: 툼기르 유적지",
+        "Territory_L13_FieldEvent_CrossRoad_UIName": "희생의 여울",
+        "Territory_Base_GD_B01_UIName": "캐슬러 마을",
+        "Territory_Field_WD_E01_Ins_01_UIName": "스톤가드 상공",
+        "Territory_base_L13_B01_Rift_UIName": "잔영 : 에테리온",
+        "Territory_base_L13_B02_Rift_UIName": "잔영 : 경계 지구",
+        "Territory_Field_L13_A01_Rift_UIName": "잔영 : 설야의 땅",
+        "Territory_Field_L13_A02_Rift_UIName": "잔영 : 희생의 상흔",
+        "Territory_Field_L13_A03_Rift_UIName": "잔영 : 혼돈의 설원",
+        "Territory_Field_L13_A04_Rift_UIName": "잔영 : 툼기르 유적지",
+        "Territory_Field_L13_A05_Rift_UIName": "잔영 : 침묵의 동토",
+        "Territory_Field_L13_A00_UIName": "닉스",
+        "Territory_Field_L13_A00_Rift_UIName": "잔영 : 닉스"
+      },
+      "KeysToMetaData": {
+        "Territory_Field_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A02_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_GD_C09_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_GD_C09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A11_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_GD_C0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_GD_C00_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_GD_C00_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_WD_B03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Castle_WD_D01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Castle_WD_D01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_MH_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A09_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Ruin_WD_F01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A02_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A04_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A04_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A07_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A06_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_A05_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_E01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_E02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_E03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_E01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_E02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C02_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C03_INS_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_WD_C04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_FI_A00_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_FI_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_FI_B01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_FI_B02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_FI_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_FI_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_FI_B03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_L04_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_L04_B01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A02_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A04_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A05_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A05_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A05_2_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A05_3_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C01_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C02_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Dungeon_L04_C03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_TL_A00_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_TAD_A00_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Codex9_Nightmare_INS_A00_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SideEpisode_SpearGuardian_Vision_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_ALL_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P10_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P11_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P12_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P13_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P14_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P15_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P16_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P17_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P18_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P19_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P20_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L07_P22_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SpecialDungeon_L13_P01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_C09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_C03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_C05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L02_C06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L03_C02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceArchBoss_L02_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceBlazeArchBoss_L02_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceArchBoss_L03_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceBlazeArchBoss_L03_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceArchBoss_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceArchBoss_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_PeaceFieldBoss_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_EventMod_L09_S01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Arena_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_ServerTransfer_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CalanthiaRaid_L11_A03_SideEpisode_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A10_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A13_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A14_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A15_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A22_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A23_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A24_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A25_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A26_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A27_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_WD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A07_G3_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A17_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A19_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A20_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A24_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A25_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A28_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A06_G3_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A04_G3_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A28_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_BS_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L02_A11_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L03_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L02_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L02_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L02_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L02_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L03_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L03_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L03_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L03_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L03_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Origin_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_InterServer_Portal_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_GD_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_GD_B03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_GD_B04_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_GD_B05_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A10_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_GD_C09_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_GD_A11_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_GD_C00_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_WD_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_WD_B02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_WD_B03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Castle_WD_D01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Ruin_WD_F01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_WD_E01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_WD_C01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_WD_C02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_WD_C03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Dungeon_WD_C04_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_FI_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_FI_B01_1_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_FI_B02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_FI_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_FI_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Field_FI_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_Territory_Base_FI_B03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryBase_L04_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryField_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryDungeon_L04_C01_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryDungeon_L04_C02_UIName": {
+          "MetaInfo": ""
+        },
+        "DM_TerritoryDungeon_L04_C03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_A29_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_WD_A05_G3_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A10_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_GD_A11_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_RS_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_GD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_GD_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_WD_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_CustomGame_BS_L04_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SprintRace_Event_L02_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GlideRace_Event_L03_B03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SwimRace_Event_L03_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Battalon_Lab01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_S_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_S_05_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_02_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_03_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_M_07_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_S_04_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_U_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L03B01_L_01_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Housing_L02B01_M_06_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Battleground_Region_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Battleground_Region_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A10_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A13_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_GD_BFB_A14_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A09_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A17_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_BFB_WD_A19_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_base_L13_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_base_L13_B02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A02_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_GuildRaid_L04_A01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SideEpisode_GrapeyardCrisis_Device_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_SideEpisode_GrapeyardCrisis_Room_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_AbyssDungeon_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_L13_FieldEvent_CrossRoad_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_WD_E01_Ins_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_base_L13_B01_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_base_L13_B02_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A01_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A02_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A03_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A04_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_L13_A05_Rift_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A04_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A03_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A05_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A08_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A07_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A07_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A10_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A10_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A06_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Field_GD_A06_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B05_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B04_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B04_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B03_0_UIName": {
+          "MetaInfo": ""
+        },
+        "Territory_Base_GD_B01_0_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

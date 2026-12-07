@@ -11,21 +11,28 @@ string repoRoot = ResolveRepoRoot();
 string importerAppSettings = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "appsettings.json"));
 string localAppSettings = Path.GetFullPath(Path.Combine(repoRoot, "tools", "LibertyCore.DataImporter", "appsettings.json"));
 string worldAppSettings = Path.GetFullPath(Path.Combine(repoRoot, "src", "LibertyCore.World", "appsettings.json"));
+string worldDevAppSettings = Path.GetFullPath(Path.Combine(repoRoot, "src", "LibertyCore.World", "appsettings.Development.json"));
+string localDevAppSettings = Path.GetFullPath(Path.Combine(repoRoot, "tools", "LibertyCore.DataImporter", "appsettings.Development.json"));
 
 builder.Configuration.AddJsonFile(worldAppSettings, optional: true, reloadOnChange: false);
 builder.Configuration.AddJsonFile(importerAppSettings, optional: true, reloadOnChange: false);
 builder.Configuration.AddJsonFile(localAppSettings, optional: true, reloadOnChange: false);
+builder.Configuration.AddJsonFile(worldDevAppSettings, optional: true, reloadOnChange: false);
+builder.Configuration.AddJsonFile(localDevAppSettings, optional: true, reloadOnChange: false);
 builder.Configuration.AddUserSecrets<Program>(optional: true);
 
 string? inputDirArg = null;
 string? paksDirArg = null;
 string? aesKeyArg = null;
+string? usmapArg = null;
 string? explicitConnection = null;
 string sourceMode = "auto";
 bool dryRun = false;
 bool inspectOnly = false;
 bool migrateOnly = false;
 bool dumpJson = false;
+bool dumpCombatUsmap = false;
+bool extractNav = false;
 
 for (int i = 0; i < args.Length; i++)
 {
@@ -43,6 +50,9 @@ for (int i = 0; i < args.Length; i++)
         case "--aes" when i + 1 < args.Length:
             aesKeyArg = args[++i];
             break;
+        case "--usmap" when i + 1 < args.Length:
+            usmapArg = args[++i];
+            break;
         case "--connection" when i + 1 < args.Length:
             explicitConnection = args[++i];
             break;
@@ -56,6 +66,12 @@ for (int i = 0; i < args.Length; i++)
         case "--dump-json":
             dumpJson = true;
             break;
+        case "--dump-combat-usmap":
+            dumpCombatUsmap = true;
+            break;
+        case "--extract-nav":
+            extractNav = true;
+            break;
         case "--migrate-only":
             migrateOnly = true;
             break;
@@ -66,8 +82,8 @@ string clientPaksPath = paksDirArg
     ?? builder.Configuration["DataImporter:ClientPaksPath"]
     ?? @"C:\Program Files (x86)\Steam\steamapps\common\Throne and Liberty\TL\Content\Paks";
 string aesKey = aesKeyArg ?? builder.Configuration["DataImporter:AesKey"] ?? string.Empty;
-string usmapPath = ResolveRepoRelative(repoRoot, builder.Configuration["DataImporter:UsmapPath"] ?? "data/mappings/mappings.usmap");
 string primaryDumpDir = ResolveRepoRelative(repoRoot, inputDirArg ?? builder.Configuration["DataImporter:ClientDumpPath"] ?? "data/client_dump");
+string usmapPath = ResolveUsmapPath(repoRoot, primaryDumpDir, usmapArg, builder.Configuration["DataImporter:UsmapPath"]);
 string fmodelExportsDir = ResolveRepoRelative(
     repoRoot,
     inputDirArg is not null
@@ -77,7 +93,8 @@ string legacyDumpDir = ResolveRepoRelative(repoRoot, builder.Configuration["Data
 
 Directory.CreateDirectory(primaryDumpDir);
 Directory.CreateDirectory(fmodelExportsDir);
-Directory.CreateDirectory(Path.GetDirectoryName(usmapPath) ?? Path.Combine(repoRoot, "data", "mappings"));
+Directory.CreateDirectory(Path.Combine(primaryDumpDir, "Mappings"));
+Directory.CreateDirectory(Path.GetDirectoryName(usmapPath) ?? Path.Combine(repoRoot, "data", "client_dump", "Mappings"));
 
 bool isFModelSource = string.Equals(sourceMode, "fmodel", StringComparison.OrdinalIgnoreCase);
 int fmodelJsonCount = Directory.Exists(fmodelExportsDir)
@@ -113,15 +130,18 @@ if (!isFModelSource)
     InspectClientContainerLayout(clientPaksPath, usmapPath, aesKey);
     bool hasManifestAndIndex = File.Exists(Path.Combine(primaryDumpDir, "asset_manifest.json")) &&
                                File.Exists(Path.Combine(primaryDumpDir, "datatables_raw_index.json"));
-    if (inspectOnly || dumpJson || (!migrateOnly && !hasManifestAndIndex && Directory.Exists(clientPaksPath)))
+    if (inspectOnly || dumpJson || dumpCombatUsmap || extractNav || (!migrateOnly && !hasManifestAndIndex && Directory.Exists(clientPaksPath)))
     {
-        bool performDump = dumpJson || (!inspectOnly && !hasManifestAndIndex);
+        bool performDump = dumpJson || (!inspectOnly && !dumpCombatUsmap && !extractNav && !hasManifestAndIndex);
         Cue4ParsePakExtractor.MountAndOptionallyDump(
             clientPaksPath,
             aesKey,
             usmapPath,
             primaryDumpDir,
-            performDump);
+            performDump,
+            dumpCombatUsmap: dumpCombatUsmap,
+            extractZoneFloorNav: extractNav || dumpJson || dumpCombatUsmap,
+            zoneFloorNavOutputPath: Path.Combine(repoRoot, "data", "nav", "zone_20212_floor.json"));
     }
 }
 else
@@ -453,59 +473,144 @@ foreach (SkillTemplateEntity skill in skills.Values)
     }
 }
 
+// Merge .usmap-extracted TLSkill.json / TLSkillOptionalDataForPc.json timings, ClientXml/SkillSet combos,
+// TLTutorial.json + Content/TutorialCondition Blueprints, and retail spawns_20212.json into the normalized catalog.
+string dataRootDir = Path.Combine(repoRoot, "data");
+var rawCatalogRepo = new JsonGameDataRepository(
+    dataRootDir,
+    infoLogger: msg => Console.WriteLine($"  [UsmapMerge] {msg}"),
+    warnLogger: msg => Console.WriteLine($"  [UsmapMerge][Warn] {msg}"));
+WorldTemplateCatalog usmapCatalog = await rawCatalogRepo.LoadWorldCatalogAsync(CancellationToken.None).ConfigureAwait(false);
+
+foreach ((int skillId, SkillTemplateEntity usmapSkill) in usmapCatalog.Skills)
+{
+    if (!skills.TryGetValue(skillId, out SkillTemplateEntity? existing))
+    {
+        skills[skillId] = usmapSkill;
+    }
+    else
+    {
+        // Prefer .usmap TLSkill.json timing & optional PC cost/cooldown metadata when present.
+        if (!string.IsNullOrWhiteSpace(usmapSkill.RawPropertiesJson) &&
+            usmapSkill.RawPropertiesJson.Contains("skill_delay", StringComparison.Ordinal))
+        {
+            existing.RawPropertiesJson = usmapSkill.RawPropertiesJson;
+        }
+        if (usmapSkill.CooldownMs > 0 && existing.CooldownMs <= 0) existing.CooldownMs = usmapSkill.CooldownMs;
+        if (usmapSkill.ManaCost > 0 && existing.ManaCost <= 0) existing.ManaCost = usmapSkill.ManaCost;
+        if (usmapSkill.RangeCm > 0 && existing.RangeCm <= 0) existing.RangeCm = usmapSkill.RangeCm;
+        if (string.IsNullOrWhiteSpace(existing.WeaponType) && !string.IsNullOrWhiteSpace(usmapSkill.WeaponType))
+        {
+            existing.WeaponType = usmapSkill.WeaponType;
+        }
+    }
+}
+
+if (usmapCatalog.SkillEffects is not null)
+{
+    foreach ((int skillId, SkillEffectEntity usmapEffect) in usmapCatalog.SkillEffects)
+    {
+        if (!skillEffects.TryGetValue(skillId, out SkillEffectEntity? existing))
+        {
+            skillEffects[skillId] = usmapEffect;
+        }
+        else if (!string.IsNullOrWhiteSpace(usmapEffect.RawPropertiesJson) &&
+                 usmapEffect.RawPropertiesJson.Contains("skill_delay", StringComparison.Ordinal))
+        {
+            existing.RawPropertiesJson = usmapEffect.RawPropertiesJson;
+            if (usmapEffect.CooldownMs > 0) existing.CooldownMs = usmapEffect.CooldownMs;
+            if (usmapEffect.GlobalCooldownMs > 0) existing.GlobalCooldownMs = usmapEffect.GlobalCooldownMs;
+            if (usmapEffect.MpCost > 0 && existing.MpCost <= 0) existing.MpCost = usmapEffect.MpCost;
+            if (usmapEffect.MaxRangeCm > 0 && existing.MaxRangeCm <= 0) existing.MaxRangeCm = usmapEffect.MaxRangeCm;
+        }
+    }
+}
+
+foreach ((int itemId, ItemTemplateEntity usmapItem) in usmapCatalog.Items)
+{
+    items.TryAdd(itemId, usmapItem);
+}
+
+foreach ((int npcId, NpcTemplateEntity usmapNpc) in usmapCatalog.Npcs)
+{
+    npcTemplates.TryAdd(npcId, usmapNpc);
+}
+
+foreach ((int questId, QuestTemplateEntity usmapQuest) in usmapCatalog.Quests)
+{
+    quests.TryAdd(questId, usmapQuest);
+}
+
+foreach (ZoneSafePointEntity sp in usmapCatalog.SafePoints)
+{
+    safePoints.TryAdd(sp.Id, sp);
+}
+
+foreach (StaticNpcSpawnEntity spawn in usmapCatalog.StaticNpcSpawns)
+{
+    staticNpcSpawns.TryAdd(spawn.Id, spawn);
+}
+
+IReadOnlyList<SkillSetEntity> mergedSkillSets = skillSets.Count > 0
+    ? skillSets.Values.ToArray()
+    : (usmapCatalog.SkillSets ?? []);
+IReadOnlyDictionary<uint, SkillSetComboMetadata> mergedCombos =
+    usmapCatalog.SkillSetCombos ?? new Dictionary<uint, SkillSetComboMetadata>();
+IReadOnlyDictionary<string, TutorialStepDefinition> mergedTutorials =
+    usmapCatalog.TutorialSteps ?? new Dictionary<string, TutorialStepDefinition>();
+IReadOnlyDictionary<string, IReadOnlyList<string>> mergedTutorialBps =
+    usmapCatalog.TutorialConditionBlueprints ?? new Dictionary<string, IReadOnlyList<string>>();
+
 Console.WriteLine();
 Console.WriteLine("Summary Report:");
-Console.WriteLine($"  localization_strings : {localizationEntities.Count}");
-Console.WriteLine($"  item_templates       : {items.Count}");
-Console.WriteLine($"  skill_templates      : {skills.Count}");
+Console.WriteLine($"  localization         : {localizationDict.Count}");
+Console.WriteLine($"  items                : {items.Count}");
+Console.WriteLine($"  skills               : {skills.Count}");
 Console.WriteLine($"  skill_effects        : {skillEffects.Count}");
-Console.WriteLine($"  skill_sets           : {skillSets.Count}");
-Console.WriteLine($"  quest_templates      : {quests.Count}");
-Console.WriteLine($"  npc_templates        : {npcTemplates.Count}");
-Console.WriteLine($"  zone_safe_points     : {safePoints.Count}");
+Console.WriteLine($"  skill_sets           : {mergedSkillSets.Count}");
+Console.WriteLine($"  skillset_combos      : {mergedCombos.Count}");
+Console.WriteLine($"  quests               : {quests.Count}");
+Console.WriteLine($"  npcs                 : {npcTemplates.Count}");
+Console.WriteLine($"  safe_points          : {safePoints.Count}");
 Console.WriteLine($"  static_npc_spawns    : {staticNpcSpawns.Count}");
+Console.WriteLine($"  tutorial_steps       : {mergedTutorials.Count}");
 
 if (dryRun)
 {
-    Console.WriteLine("Dry-run / inspect complete. No database writes were performed.");
+    Console.WriteLine("Dry-run / inspect complete. No files were written.");
     return 0;
 }
 
-string? connStr = PersistenceServiceCollectionExtensions.ResolveConnectionString(builder.Configuration, explicitConnection);
-if (string.IsNullOrWhiteSpace(connStr))
-{
-    Console.Error.WriteLine("Missing PostgreSQL connection string. Configure ConnectionStrings:DefaultConnection via user-secrets or pass --connection.");
-    return 1;
-}
-
-var upserter = new PostgresDataUpsertService(connStr);
+string serverDataDir = Path.Combine(repoRoot, "data", "server_data");
 using var cts = new CancellationTokenSource();
+ServerDataExportSummary summary = await ServerDataJsonExporter.ExportAllAsync(
+    serverDataDir,
+    skills,
+    skillEffects,
+    mergedSkillSets,
+    mergedCombos,
+    npcTemplates,
+    items,
+    quests,
+    safePoints.Values.ToArray(),
+    staticNpcSpawns.Values.ToArray(),
+    mergedTutorials,
+    mergedTutorialBps,
+    localizationDict,
+    cts.Token).ConfigureAwait(false);
 
-await upserter.EnsureMigratedAsync(cts.Token).ConfigureAwait(false);
-IReadOnlyDictionary<string, long> beforeCounts = await upserter.GetTableRowCountsAsync(cts.Token).ConfigureAwait(false);
-int locRows = await upserter.UpsertLocalizationStringsAsync(localizationEntities.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int itemRows = await upserter.UpsertItemsAsync(items.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int skillRows = await upserter.UpsertSkillsAsync(skills.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int skillEffectRows = await upserter.UpsertSkillEffectsAsync(skillEffects.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int skillSetRows = await upserter.UpsertSkillSetsAsync(skillSets.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int questRows = await upserter.UpsertQuestsAsync(quests.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int npcTemplateRows = await upserter.UpsertNpcTemplatesAsync(npcTemplates.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int safePointRows = await upserter.UpsertSafePointsAsync(safePoints.Values.ToArray(), cts.Token).ConfigureAwait(false);
-int spawnRows = await upserter.UpsertStaticNpcSpawnsAsync(staticNpcSpawns.Values.ToArray(), cts.Token).ConfigureAwait(false);
-
-Console.WriteLine(
-    $"PostgreSQL upsert complete — Localization: {locRows}, Items: {itemRows}, Skills: {skillRows}, SkillEffects: {skillEffectRows}, SkillSets: {skillSetRows}, Quests: {questRows}, NpcTemplates: {npcTemplateRows}, SafePoints: {safePointRows}, StaticNpcSpawns: {spawnRows}");
-
-IReadOnlyDictionary<string, long> afterCounts = await upserter.GetTableRowCountsAsync(cts.Token).ConfigureAwait(false);
 Console.WriteLine();
-Console.WriteLine("PostgreSQL Table Row Counts (Before -> After):");
-foreach ((string table, long afterCount) in afterCounts)
-{
-    long beforeCount = beforeCounts.TryGetValue(table, out long b) ? b : 0L;
-    long delta = afterCount - beforeCount;
-    string deltaText = delta >= 0 ? $"+{delta}" : delta.ToString();
-    Console.WriteLine($"  {table,-22} : {beforeCount,8} -> {afterCount,8} ({deltaText})");
-}
+Console.WriteLine($"Normalized JSON catalog exported to '{serverDataDir}':");
+Console.WriteLine($"  skills.json          : {summary.Skills}");
+Console.WriteLine($"  skill_effects.json   : {summary.SkillEffects}");
+Console.WriteLine($"  skill_sets.json      : {summary.SkillSets}");
+Console.WriteLine($"  skillset_combos.json : {summary.SkillSetCombos}");
+Console.WriteLine($"  npcs.json            : {summary.Npcs}");
+Console.WriteLine($"  items.json           : {summary.Items}");
+Console.WriteLine($"  quests.json          : {summary.Quests}");
+Console.WriteLine($"  spawns.json          : {summary.StaticNpcSpawns} spawns, {summary.SafePoints} safe points");
+Console.WriteLine($"  tutorial_steps.json  : {summary.TutorialSteps}");
+Console.WriteLine($"  localization.json    : {summary.Localization} (GmTool display names only)");
 
 return 0;
 
@@ -553,6 +658,74 @@ static void CollectMapped<TKey, TEntity>(
     }
 
     Console.WriteLine($"  [{adapter.DatasetName}] {relativePath}: mapped {count}/{rows.Count} rows");
+}
+
+static string ResolveUsmapPath(string repoRoot, string primaryDumpDir, string? explicitUsmapArg, string? configuredUsmapPath)
+{
+    if (!string.IsNullOrWhiteSpace(explicitUsmapArg))
+    {
+        string explicitResolved = ResolveRepoRelative(repoRoot, explicitUsmapArg);
+        if (File.Exists(explicitResolved))
+        {
+            return explicitResolved;
+        }
+
+        if (Directory.Exists(explicitResolved))
+        {
+            string? newest = Directory.GetFiles(explicitResolved, "*.usmap", SearchOption.TopDirectoryOnly)
+                .OrderByDescending(File.GetLastWriteTimeUtc)
+                .FirstOrDefault();
+            if (newest is not null)
+            {
+                return newest;
+            }
+        }
+    }
+
+    string[] candidateDirs =
+    [
+        Path.Combine(primaryDumpDir, "Mappings"),
+        Path.Combine(repoRoot, "data", "client_dump", "Mappings"),
+        Path.Combine(repoRoot, "data", "mappings")
+    ];
+
+    if (!string.IsNullOrWhiteSpace(configuredUsmapPath))
+    {
+        string configuredResolved = ResolveRepoRelative(repoRoot, configuredUsmapPath);
+        if (File.Exists(configuredResolved))
+        {
+            return configuredResolved;
+        }
+
+        if (Directory.Exists(configuredResolved))
+        {
+            string? newest = Directory.GetFiles(configuredResolved, "*.usmap", SearchOption.TopDirectoryOnly)
+                .OrderByDescending(File.GetLastWriteTimeUtc)
+                .FirstOrDefault();
+            if (newest is not null)
+            {
+                return newest;
+            }
+        }
+    }
+
+    foreach (string dir in candidateDirs.Distinct(StringComparer.OrdinalIgnoreCase))
+    {
+        if (!Directory.Exists(dir))
+        {
+            continue;
+        }
+
+        string? newest = Directory.GetFiles(dir, "*.usmap", SearchOption.TopDirectoryOnly)
+            .OrderByDescending(File.GetLastWriteTimeUtc)
+            .FirstOrDefault();
+        if (newest is not null)
+        {
+            return newest;
+        }
+    }
+
+    return Path.Combine(primaryDumpDir, "Mappings", "mappings.usmap");
 }
 
 static string ResolveRepoRelative(string root, string configuredPath) =>

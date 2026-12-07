@@ -1,0 +1,345 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillPcLooks_Weapon_Sword2h",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillPcLooks_Weapon_Sword2h",
+    "StringTable": {
+      "TableNamespace": "TLSkillPcLooks_Weapon_Sword2h",
+      "KeysToEntries": {
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_1_SkillTraitDescription": "서리 가르기로 변경",
+        "SkillSet_WP_SW2_S_SpinAttack_trait_1_SkillTraitDescription": "빙결 회오리로 변경",
+        "WP_SW2_S_SpinAttack_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "SkillSet_WP_SW2_S_CounterAttack_trait_1_SkillTraitDescription": "모으기 시간 비례 피해 증폭",
+        "SkillSet_WP_SW2_S_CounterAttack_trait_2_SkillTraitDescription": "재사용 시간 $[SW2_CounterAttack_Trait_2_CooldownReduction_DynamicStat.tooltip1]% 감소",
+        "SkillSet_WP_SW2_S_CounterAttack_trait_3_SkillTraitDescription": "넘어짐 대상에게 피해량 증가",
+        "SkillSet_WP_SW2_S_DamageReceive_trait_1_SkillTraitDescription": "헌신의 성역으로 변경",
+        "SkillSet_WP_SW2_S_DamageReceive_trait_2_SkillTraitDescription": "지속 시간 $[SW2_DamageReceive_Trait_2.tooltip1]초 증가",
+        "SkillSet_WP_SW2_S_DamageReceive_trait_3_SkillTraitDescription": "전이로 받는 피해 20% 증가",
+        "SkillSet_WP_SW2_S_DamageReceive_trait_4_SkillTraitDescription": "연결된 대상의 피해 증가",
+        "SkillSet_WP_SW2_S_DamageReceive_trait_5_SkillTraitDescription": "재사용 시간 $[SW2_DamageReceive_Trait_5.tooltip1]초 감소",
+        "SkillSet_WP_SW2_S_DashAttack_trait_1_SkillTraitDescription": "적중 대상 속박",
+        "SkillSet_WP_SW2_S_DashAttack_trait_2_SkillTraitDescription": "공격 거리 $[SW2_DashAttack_Trait_2_Range_DynamicStat.tooltip1]% 증가",
+        "SkillSet_WP_SW2_S_DashAttack_trait_3_SkillTraitDescription": "적중 시 방패 방어 감소",
+        "SkillSet_WP_SW2_S_DashAttack_trait_4_SkillTraitDescription": "지속 시간 $[SW2_DashAttack_Trait_4_Duration_DynamicStat.tooltip1]초 증가",
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_1_SkillTraitDescription": "전방위 영역의 대상 공격",
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_2_SkillTraitDescription": "회피 300 감소 효과 추가",
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_3_SkillTraitDescription": "적중 시 적개심 수치 최대로 증가",
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_2_SkillTraitDescription": "사용 후 공격 속도 증가",
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_3_SkillTraitDescription": "스킬 치명타 $[SW2_GaiaCrash_Trait_3_Critical.tooltip1] 증가",
+        "SkillSet_WP_SW2_S_LeapAttack_trait_1_SkillTraitDescription": "기절 적중 확률 $[SW2_LeapAttack_Trait_1.tooltip1]% 증가",
+        "SkillSet_WP_SW2_S_LeapAttack_trait_2_SkillTraitDescription": "기절 지속 시간 $[SW2_LeapAttack_Trait_2.tooltip1]초 증가",
+        "SkillSet_WP_SW2_S_MainAttack_trait_1_SkillTraitDescription": "포악한 난타로 변경",
+        "SkillSet_WP_SW2_S_MainAttack_trait_2_SkillTraitDescription": "사용 후 피해량 증가",
+        "SkillSet_WP_SW2_S_MainAttack_trait_3_SkillTraitDescription": "적개심 유발 증가",
+        "SkillSet_WP_SW2_S_PowerAttack_trait_1_SkillTraitDescription": "모으기 시간에 비례 피해량 증폭",
+        "SkillSet_WP_SW2_S_PowerAttack_trait_2_SkillTraitDescription": "재사용 시간 $[SW2_PowerAttack_Trait_2.tooltip1]% 감소",
+        "SkillSet_WP_SW2_S_PowerAttack_trait_3_SkillTraitDescription": "주변 3m 범위 피해",
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_1_SkillTraitDescription": "다빈치의 한기로 변경",
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_2_SkillTraitDescription": "지속 시간 $[SW2_ShieldBuff_Trait_2_DynamicStat_BuffDuration.tooltip1]초 증가",
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_3_SkillTraitDescription": "피해량 경감, 전방 피해량 경감 증가",
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_4_SkillTraitDescription": "피해량의 $[SW2_ShieldBuff_Trait_4_Heal.tooltip1]% + $[SW2_ShieldBuff_Trait_4_Heal.tooltip2] 생명력 회복",
+        "SkillSet_WP_SW2_S_SpinAttack_trait_2_SkillTraitDescription": " 모든 상태이상 내성 $[SW2_SpinAttack_trait_2_AllStateUp.tooltip1] 증가",
+        "SkillSet_WP_SW2_S_SpinAttack_trait_3_SkillTraitDescription": "재사용 시간 $[SW2_SpinAttack_Trait_3.tooltip1]초 감소",
+        "SkillSet_WP_SW2_S_SpinAttack_trait_4_SkillTraitDescription": "속박 대상에게 추가 피해 발생",
+        "SkillSet_WP_SW2_S_StunAttack_trait_1_SkillTraitDescription": "재사용 시간 $[SW2_StunAttack_Trait_1_CooldownReduction_DynamicStat.tooltip1]% 감소",
+        "SkillSet_WP_SW2_S_StunAttack_trait_2_SkillTraitDescription": "다음 사용 스킬 피해 증폭",
+        "SkillSet_WP_SW2_S_StunAttack_trait_3_SkillTraitDescription": "적개심 유발 증가",
+        "SkillSet_WP_SW2_S_StunAttack_trait_4_SkillTraitDescription": "스킬의 명중률 증가",
+        "SkillSet_WP_SW2_S_StunAttack_trait_5_SkillTraitDescription": "기절 시간 $[SW2_StunAttack_Trait_5_StunDuration_DynamicStat.tooltip1]초 증가",
+        "SkillSet_WP_SW2_S_UpperAttack_trait_1_SkillTraitDescription": "돌진 베기로 변경",
+        "SkillSet_WP_SW2_S_UpperAttack_trait_2_SkillTraitDescription": "다음 스킬 피해 증폭",
+        "SkillSet_WP_SW2_S_UpperAttack_trait_3_SkillTraitDescription": "재사용 시간 $[SW2_UpperAttack_Trait_3.tooltip1]% 감소",
+        "SkillSet_WP_SW2_S_UpperAttack_trait_4_SkillTraitDescription": "효과 지속 시간 $[SW2_UpperAttack_Trait_4.tooltip1]초 증가",
+        "WP_SW2_S_LeapAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[SW2_LeapAttack_DD.tooltip1]%+$[SW2_LeapAttack_DD.tooltip2]",
+        "WP_SW2_S_LeapAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%",
+        "WP_SW2_S_LeapAttack_SkillTooltipOptionList_Index0_OptionParameter": "$[SW2_LeapAttack_DD.tooltip1]%+$[SW2_LeapAttack_DD.tooltip2]",
+        "WP_SW2_S_LeapAttack_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%",
+        "WP_SW2_S_LeapAttack_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[SW2_LeapAttack_DD.tooltip1]%+$[SW2_LeapAttack_DD.tooltip2]",
+        "WP_SW2_S_LeapAttack_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%",
+        "WP_SW2_S_LeapAttack_Mastery_SkillTooltipOptionList_Index0_OptionParameter": "$[SW2_LeapAttack_DD.tooltip1]%+$[SW2_LeapAttack_DD.tooltip2]",
+        "WP_SW2_S_LeapAttack_Mastery_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_LeapAttack_Stun_Rate_PvP.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_Legend_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_Legend_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_SP_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_1_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_SP_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_2_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_SP_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "WP_SW2_S_SpinAttack_3_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": "$[SW2_SpinAttack_MoveSpeed.tooltip1]%",
+        "SkillSet_WP_SW2_S_MainAttack_trait_4_SkillTraitDescription": "받는 보호막 생명력 $[SW2_MainAttack_Trait4_ShieldTakenModifier.tooltip1]% 감소",
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_4_SkillTraitDescription": "몬스터 적중 시 강타 피해 증가",
+        "SkillSet_WP_SW2_S_DashAttack_trait_5_SkillTraitDescription": "일격필살, 단두대 칼날 피해량 증가",
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_5_SkillTraitDescription": "몬스터 적중 시 대상에 대한 스킬 피해 증폭 증가"
+      },
+      "KeysToMetaData": {
+        "SkillSet_WP_SW2_S_DashAttack_trait_5_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_MainAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_SP_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_3_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_SP_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_2_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SP_Mastery_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SP_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SP_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SP_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_Legend_T2_SW2_02_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_Legend_T2_SW2_02_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_Legend_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_Legend_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_Mastery_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_Mastery_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_Mastery_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_LeapAttack_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_UpperAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_UpperAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_UpperAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_UpperAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_StunAttack_trait_5_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_StunAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_StunAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_StunAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_StunAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_SpinAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_SpinAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_SpinAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_ShieldBuff_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_PowerAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_PowerAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_PowerAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_MainAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_MainAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_MainAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_LeapAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_LeapAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DefenseDebuffAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DashAttack_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DashAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DashAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DashAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DamageReceive_trait_5_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DamageReceive_trait_4_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DamageReceive_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DamageReceive_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_DamageReceive_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_CounterAttack_trait_3_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_CounterAttack_trait_2_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_CounterAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "WP_SW2_S_SpinAttack_1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_SpinAttack_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        },
+        "SkillSet_WP_SW2_S_GaiaCrash_trait_1_SkillTraitDescription": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

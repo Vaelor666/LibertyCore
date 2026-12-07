@@ -1,0 +1,908 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringQuestObjectiveLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringQuestObjectiveLooks",
+    "StringTable": {
+      "TableNamespace": "TLQuestObjectiveLooks",
+      "KeysToEntries": {
+        "T_PD_FB_ElderTurncoat_Objective_Title": "협력 던전 Objective 이름",
+        "RAID_L11_P01_A03_Objective_001_Title": "마력의 샘을 파괴하며 나아가기",
+        "RAID_L11_P01_A03_Objective_002_Title": "드라쿨 무리들을 처치하여 장막을 해제하기",
+        "RAID_L11_P01_A03_Objective_003_Title": "고위 드라쿨 마법사 앞을 지키는 무리 처치",
+        "RAID_L11_P01_A03_Objective_004_Title": "고위 드라쿨 마법사 처치",
+        "RAID_L11_P01_A03_Objective_005_Title": "왕의 처소에 존재하는 마력의 샘 파괴",
+        "RAID_L11_P01_A03_Objective_006_Title": "고위 드라쿨 학살자 처치",
+        "RAID_L11_P01_A03_Objective_007_Title": "문을 열고 칼란시아와 조우",
+        "RAID_L11_P01_A03_Objective_008_Title": "왕의 처소에서 탈출",
+        "RAID_L11_P01_A03_Objective_009_Title": "살육의 칼란시아 처치",
+        "RAID_L11_P01_A03_Objective_010_Title": "혼돈의 칼란시아 처치",
+        "RAID_L11_P01_A03_Objective_011_Title": "칼란시아 처치",
+        "RAID_L11_P01_A03_Objective_012_Title": "균열을 사용하여 마을로 돌아가기",
+        "PD_FB_DarkSpiritShaikal_Objective_001_Title": "블라트 처치",
+        "PD_FB_DarkSpiritShaikal_Objective_002_Title": "벨로그 처치",
+        "PD_FB_DarkSpiritShaikal_Objective_003_Title": "샤이칼 처치",
+        "PD_FB_DarkSpiritShaikal_Objective_003_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/jn0xQ_Oaha8?si=2GzInx6mAW93BGOy",
+        "PD_FB_Magnaduk_Objective_001_Title": "오크 어둠술 장로 처치",
+        "PD_FB_Magnaduk_Objective_002_Title": "제단 비활성화",
+        "PD_FB_Magnaduk_Objective_003_Title": "마그나두크 처치",
+        "PD_FB_Magnaduk_Objective_003_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/3GjRFsFvGKI?si=h4YGwHKAliwRJooU",
+        "PD_L07_P09_Objective_001_Title": "랩틸리언 도살자 처치",
+        "PD_L07_P09_Objective_002_Title": "용암굴로 들어가기",
+        "PD_L07_P09_Objective_003_Title": "납치된 선원 구출하기",
+        "PD_L07_P09_Objective_004_Title": "광폭한 랩틸리언 집행관 처치",
+        "PD_L07_P09_Objective_005_Title": "광폭한 랩틸리언 검투사 처치",
+        "PD_L07_P09_Objective_006_Title": "간헐천을 이용해 나아가기",
+        "PD_L07_P09_Objective_007_Title": "더블키 처치",
+        "PD_L07_P09_Objective_007_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/zMAw5XZzF8E?si=c0Fu3RaXJ_D5VYUD",
+        "PD_L07_P09_Objective_008_Title": "랩틸리언 처치",
+        "PD_L07_P09_Objective_009_Title": "광폭한 랩틸리언 처치",
+        "PD_L07_P12_Objective_001_Title": "발광하는 랩틸리언 도살자 처치",
+        "PD_L07_P12_Objective_002_Title": "더 깊은 용암굴로 들어가기",
+        "PD_L07_P12_Objective_003_Title": "상단원을 공격하는 랩틸리언 무리 처치",
+        "PD_L07_P12_Objective_004_Title": "발광하는 랩틸리언 집행관 처치",
+        "PD_L07_P12_Objective_005_Title": "카라빔 제단으로 이동하기",
+        "PD_L07_P12_Objective_006_Title": "발광하는 랩틸리언 검투사 처치",
+        "PD_L07_P12_Objective_007_Title": "케르타키 처치",
+        "PD_L07_P12_Objective_007_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/wT1MqUtDCwc?si=ZJjzJU2QOR5UKRQK",
+        "PD_L07_P12_Objective_008_Title": "랩틸리언 화로 점화하기",
+        "PD_L07_P01_Objective_001_Title": "어둠술사 처치",
+        "PD_L07_P01_Objective_002_Title": "기동대장 처치",
+        "PD_L07_P01_Objective_003_Title": "헬리버 처치",
+        "PD_L07_P02_Objective_001_Title": "모든 몬스터 처치",
+        "PD_L07_P02_Objective_002_Title": "모든 몬스터 처치",
+        "PD_L07_P02_Objective_003_Title": "첫 번째 마력수 조절기 사용",
+        "PD_L07_P02_Objective_004_Title": "두 번째 마력수 조절기 근처 몬스터 처치",
+        "PD_L07_P02_Objective_005_Title": "두 번째 마력수 조절기 사용",
+        "PD_L07_P02_Objective_006_Title": "고대 광기의 암흑 집행자 처치",
+        "PD_L07_P02_Objective_007_Title": "고대 광기의 어둠 마법사 처치",
+        "PD_L07_P02_Objective_008_Title": "키마 킹 처치",
+        "PD_L07_P04_Objective_001_Title": "어둠술사 처치",
+        "PD_L07_P04_Objective_002_Title": "결계의 회랑으로 이동",
+        "PD_L07_P04_Objective_003_Title": "기동대장 처치",
+        "PD_L07_P04_Objective_004_Title": "카르닉스 처치",
+        "PD_L07_P04_Objective_004_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/_RMKGKHP7O8?si=mhW6cKX2c_deph-y",
+        "PD_L07_P03_Objective_001_Title": "변종 개미 처치",
+        "PD_L07_P03_Objective_002_Title": "변종 공주 개미 처치",
+        "PD_L07_P03_Objective_003_Title": "변종 거대 산성 개미 처치",
+        "PD_L07_P03_Objective_004_Title": "라퀴네 처치",
+        "PD_L07_P05_Objective_001_Title": "키마 렉스 처치",
+        "PD_L07_P05_Objective_001_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/nh_8KX_bZV4?si=9E4VFGLX_Tk6MkRK",
+        "PD_L07_P06_Objective_004_Title": "레퀴루스 처치",
+        "PD_L07_P06_Objective_004_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/mrb7t2tBTuc?si=A8xTiofJAWHWW1G0",
+        "PD_L07_P10_Objective_001_Title": "세뇌된 경비병 처치",
+        "PD_L07_P10_Objective_002_Title": "고문실 간수장 처치",
+        "PD_L07_P10_Objective_003_Title": "영혼이 깃든 간수장의 도끼 확인",
+        "PD_L07_P10_Objective_004_Title": "감옥의 버튼을 눌러 해제 장치 활성화",
+        "PD_L07_P10_Objective_005_Title": "감옥의 암호 해독하기",
+        "PD_L07_P10_Objective_006_Title": "비명의 마법진 사용",
+        "PD_L07_P10_Objective_007_Title": "비명 수집 장치에 좀비의 혼 채우기",
+        "PD_L07_P10_Objective_008_Title": "고문 기술 장인 처치",
+        "PD_L07_P10_Objective_009_Title": "칼리그라스 처치",
+        "PD_L07_P10_Objective_009_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/FxLPVwA33DA?si=F_PQhG1rUNAx81fo",
+        "PD_L07_P11_Objective_001_Title": "해안가의 핏빛 파도 부족 고블린 처치",
+        "PD_L07_P11_Objective_002_Title": "안개 숲으로 들어가기",
+        "PD_L07_P11_Objective_003_Title": "핏빛 파도 부족 고블린 처치",
+        "PD_L07_P11_Objective_004_Title": "안개 속 광기의 원인 찾기",
+        "PD_L07_P11_Objective_005_Title": "안개 숲 정화",
+        "PD_L07_P11_Objective_006_Title": "고블린 폭발광 추적",
+        "PD_L07_P11_Objective_007_Title": "고블린 폭발광 처치",
+        "PD_L07_P11_Objective_008_Title": "가이탄 처치",
+        "PD_L07_P11_Objective_008_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/yZeNlG8GQJY?si=lRC4w8m7EeBHd7d9",
+        "PD_L07_Objective_End_001_Title": "던전 나가기",
+        "PD_L07_P13_Objective_001_Title": "블라트라스 처치",
+        "PD_L07_P13_Objective_002_Title": "벨크로스 처치",
+        "PD_L07_P13_Objective_003_Title": "샤카룩스 처치",
+        "PD_L07_P13_Objective_003_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/IGsz63NYCm8?si=TKlSjgQnAykeLRDK",
+        "PD_L07_P14_Objective_001_Title": "오크 어둠술 장로 처치",
+        "PD_L07_P14_Objective_002_Title": "제단 비활성화",
+        "PD_L07_P14_Objective_003_Title": "투르카 처치",
+        "PD_L07_P14_Objective_003_DungeonGuides_Index0_UrlText": "https://youtube.com/shorts/SXREWFQDE0M?si=QLFu-AISuyX579sC",
+        "PD_L07_P15_Objective_010_Title": "동굴 밖으로 나가기",
+        "PD_L07_P15_Objective_001_Title": "긴팔 오우거 싸움꾼 처치",
+        "PD_L07_P15_Objective_006_Title": "외눈 오우거 곤봉꾼 처치",
+        "PD_L07_P15_Objective_007_Title": "거친 오우거 방패꾼 처치",
+        "PD_L07_P15_Objective_008_Title": "날쌘 오우거 염탐꾼 처치",
+        "PD_L07_P15_Objective_009_Title": "양손 오우거 곤봉꾼 처치",
+        "PD_L07_P15_Objective_011_Title": "광분한 오우거 처치",
+        "PD_L07_P15_Objective_002_Title": "브록토 처치",
+        "PD_L07_P15_Objective_003_Title": "구그바그 처치",
+        "PD_L07_P15_Objective_004_Title": "그록 처치",
+        "PD_L07_P15_Objective_005_Title": "킹 칸자이진 처치",
+        "PD_L07_P15_Objective_005_DungeonGuides_Index0_UrlText": "https://youtu.be/6VGWFWpAec8",
+        "PD_L07_P16_Objective_001_Title": "수목의 기사 처치",
+        "PD_L07_P16_Objective_002_Title": "장미의 기사 처치",
+        "PD_L07_P16_Objective_003_Title": "리무니 베르칸트 처치",
+        "PD_L07_P16_Objective_003_DungeonGuides_Index0_UrlText": "https://youtu.be/6khJvMWzr8k",
+        "PD_L07_P16_Objective_004_Title": "빛나는 거울 조작하기",
+        "PD_L07_P16_Objective_006_Title": "분수대 조작하기",
+        "PD_L07_P16_Objective_007_Title": "가시꽃 근위대 모두 처치",
+        "PD_L07_P17_Objective_001_Title": "예배당 문을 지키는 광신도 마법사 처치",
+        "PD_L07_P17_Objective_002_Title": "예배당 내부 광신도 모두 처치",
+        "PD_L07_P17_Objective_003_Title": "소환 의식 제사장 처치",
+        "PD_L07_P17_Objective_004_Title": "의식의 토템 제거",
+        "PD_L07_P17_Objective_005_Title": "소환 의식 주술사를 처치하여 영혼을 해방",
+        "PD_L07_P17_Objective_006_Title": "그라이아이 처치",
+        "PD_L07_P17_Objective_006_DungeonGuides_Index0_UrlText": "https://youtu.be/JuTwEZw7CrE",
+        "PD_L07_P18_Objective_001_Title": "뚫려있는 벽으로 진입하기",
+        "PD_L07_P18_Objective_002_Title": "가시덩굴 수문장 처치",
+        "PD_L07_P18_Objective_003_Title": "가시덩굴 마녀 처치",
+        "PD_L07_P18_Objective_004_Title": "노온 베르칸트 처치",
+        "PD_L07_P18_Objective_004_DungeonGuides_Index0_UrlText": "https://youtu.be/oZz7sxn_sGE",
+        "PD_L07_P19_Objective_001_Title": "강화 아키움 마법사 처치",
+        "PD_L07_P19_Objective_002_Title": "거대 괴식 요리사 처치",
+        "PD_L07_P19_Objective_003_Title": "지하의 실험실 진입",
+        "PD_L07_P19_Objective_004_Title": "영혼 생성 장치 비활성화",
+        "PD_L07_P19_Objective_005_Title": "거대 괴수 망령 처치",
+        "PD_L07_P19_Objective_006_Title": "카이저 크림슨 처치",
+        "PD_L07_P19_Objective_006_DungeonGuides_Index0_UrlText": "https://youtu.be/abR07PluelU",
+        "PD_L07_P20_Objective_001_Title": "위층으로 이동",
+        "PD_L07_P20_Objective_002_Title": "호박 속 숨겨진 열쇠 찾기",
+        "PD_L07_P20_Objective_002_1_Title": "잠긴 문을 열고 나가기",
+        "PD_L07_P20_Objective_003_Title": "호박 수레를 타고 이동",
+        "PD_L07_P20_Objective_004_Title": "호박 수레로 호박 옮기기",
+        "PD_L07_P20_Objective_004_1_Title": "잠긴 문을 열고 호박밭으로 이동",
+        "PD_L07_P20_Objective_005_Title": "호박 수레를 타고 이동",
+        "PD_L07_P20_Objective_006_Title": "호박 감시대원 처치",
+        "PD_L07_P20_Objective_007_Title": "호박 감시대장 처치",
+        "PD_L07_P20_Objective_008_Title": "거대 호박을 피해 파수꾼의 거처로 이동",
+        "PD_L07_P20_Objective_009_Title": "잭 펌킨 처치",
+        "PD_L07_P20_Objective_010_Title": "마법진을 이용해 나가기",
+        "CSD_L12_S01_Objective_001_Title": "액자 조작하기",
+        "CSD_L12_S01_Objective_002_Title": "액자를 조작하기",
+        "CSD_L12_S01_Normal_001_Title": "균열을 피해 모든 몬스터 처치",
+        "CSD_L12_S01_Normal_002_Title": "비석을 피해 죽음의 소환사 처치",
+        "CSD_L12_S01_Normal_003_Title": "몰려오는 골렘 무리 처치",
+        "CSD_L12_S01_Normal_004_Title": "등장하는 모든 드워프 처치",
+        "CSD_L12_S01_Movement_001_Title": "걸쇠를 이용해 다음으로 이동",
+        "CSD_L12_S01_Movement_002_Title": "증기를 이용해 다음으로 이동",
+        "CSD_L12_S01_Movement_003_Title": "유속과 걸쇠를 이용해 다음으로 이동",
+        "CSD_L12_S01_Movement_004_Title": "녹색 발판을 이용해 다음으로 이동",
+        "CSD_L12_S01_Boss_001_Title": "머독 처치",
+        "CSD_L12_S01_Boss_002_Title": "라이온 헤드 처치",
+        "CSD_L12_S01_Boss_003_Title": "몰그라스 처치",
+        "CSD_L12_S01_Boss_004_Title": "헤일록 처치",
+        "CSD_L12_S01_Boss_005_Title": "베렌스 처치",
+        "CSD_L12_S01_Boss_006_Title": "가우디언 처치",
+        "CSD_L12_S01_Boss_007_Title": "움브라칸 처치",
+        "CSD_L12_S01_Boss_008_Title": "마르타 처치",
+        "PD_L07_P22_Objective_001_Title": "정예 아키움 어둠술사 처치",
+        "PD_L07_P22_Objective_002_Title": "결계의 회랑으로 이동",
+        "PD_L07_P22_Objective_003_Title": "정예 아키움 기동대장 처치",
+        "PD_L07_P22_Objective_004_Title": "루시엔 처치",
+        "RAID_L11_P01_A01_Objective_001_0_Title": "숨겨진 유적지 확인",
+        "RAID_L11_P01_A01_Objective_001_1_Title": "철창 개방하기",
+        "RAID_L11_P01_A01_Objective_001_Title": "추종자의 제단 찾기",
+        "RAID_L11_P01_A01_Objective_002_Title": "아키움 어둠술사 처치",
+        "RAID_L11_P01_A01_Objective_002_1_Title": "암흑 구체로 중앙 결계 열기",
+        "RAID_L11_P01_A01_Objective_003_Title": "중앙 유적지의 골렘 무리 처치",
+        "RAID_L11_P01_A01_Objective_003_1_Title": "우두머리 암석 골렘 처치",
+        "RAID_L11_P01_A01_Objective_004_Title": "드라가일 처치",
+        "RAID_L11_P01_A02_Objective_001_Title": "움직이는 회랑",
+        "RAID_L11_P01_A02_Objective_002_Title": "열쇠를 찾아서",
+        "RAID_L11_P01_A02_Objective_002_1_Title": "그라모트 마법 궁수 처치",
+        "RAID_L11_P01_A02_Objective_003_Title": "그라모트 야만용사 처치",
+        "RAID_L11_P01_A02_Objective_004_Title": "피조물들 처치",
+        "RAID_L11_P01_A03_Objective_013_Title": "칼란시아의 은신처로 이동",
+        "PD_L07_P23_Objective_001_Title": "레버 조작",
+        "PD_L07_P23_Objective_002_Title": "궁전 내부로 이동",
+        "PD_L07_P23_Objective_003_Title": "되살아난 무리 저치",
+        "PD_L07_P23_Objective_004_Title": "침묵의 징벌자 처치",
+        "PD_L07_P23_Objective_005_Title": "나마르크의 공세 견디기",
+        "PD_L07_P23_Objective_006_Title": "마지막 시련을 선택하기",
+        "PD_L07_P23_Objective_007_Title": "마운 처치",
+        "PD_L07_P23_Objective_008_Title": "네르자툼 처치",
+        "ID_TOG_Common_InProgress_Title": "시공의 틈 활성화",
+        "ID_TOG_Common_Complete_Title": "시공의 틈을 통해 이동",
+        "ID_TOG_Corridor_Discover_Title": "시공의 틈에서 누군가의 기억을 확인",
+        "ID_TOG_Corridor_InProgress_Title": "빛을 따라 앞으로 나아가기",
+        "ID_TOG_Eliminate_PutRelic_Title": "혼돈의 이정표에 유물 놓기",
+        "ID_TOG_Eliminate_OpenDoor_Title": "별조각의 힘으로 문 열기",
+        "ID_TOG_Eliminate_GetRelic_Title": "적을 처치하여 유물 획득",
+        "ID_TOG_Eliminate_BarrierStone_OpenDoor_Title": "모든 결계석을 활성화 하여 문 열기",
+        "ID_TOG_Eliminate_BarrierStone_Title": "모든 결계석 활성화",
+        "PD_L07_P24_Objective_003_Title": "키마 데우스 처치",
+        "ID_TOG_Eliminate_OldBarrierStone_OpenDoor_Title": "오래된 결계석을 활성화하여 문 열기",
+        "ID_TOG_Eliminate_OldBarrierStone_Title": "오래된 결계석을 활성화",
+        "ID_TOG_Puzzle_TimeAttack_Title": "연결된 봉인 장치 활성화",
+        "ID_TOG_Eliminate_PutRelic_Choice_Title": "(선택) 혼돈의 이정표에 유물 놓기",
+        "ID_TOG_Eliminate_BarrierStone_Choice_Title": "(선택) 모든 결계석 활성화",
+        "ID_TOG_Eliminate_OldBarrierStone_Choice_Title": "(선택) 오래된 결계석을 활성화",
+        "ID_TOG_Puzzle_IceRelic_Title": "얼음꽃의 유물로 수면 얼리기",
+        "ID_TOG_Common_Find_Activate_Title": "시공의 틈을 찾고 활성화",
+        "ID_TOG_Corridor_Result_Title": "시공의 틈을 통해 앞으로 나아가기",
+        "ID_TOG_Common_Fail_Title": "현재 층의 경계로 돌아가기",
+        "ID_TOG_Eliminate_All_Title": "모든 적 처치",
+        "PD_L07_P25_Objective_004_Title": "레퀴네아스 처치",
+        "PD_FB_Magnaduk_Objective_001_1_Title": "마물 처치하며 앞으로 나아가기",
+        "PD_L07_P27_Objective_002_Title": "벌레 무리 처치",
+        "PD_L07_P27_Objective_003_Title": "서리 딱정벌레 무리 처치",
+        "PD_L07_P27_Objective_004_Title": "얼어붙은 벌레 무리 처치",
+        "PD_L07_P27_Objective_005_Title": "잠자는 벌레 모두 처치",
+        "PD_L07_P27_Objective_006_Title": "철갑충 무리 처치",
+        "PD_L07_P27_Objective_007_Title": "불카누스 처치",
+        "PD_L07_P26_Objective_001_Title": "던전으로 진입하기",
+        "PD_L07_P26_Objective_002_Title": "주변 몬스터 처치하기",
+        "PD_L07_P26_Objective_003_Title": "중앙 장치로 이동",
+        "PD_L07_P26_Objective_004_Title": "툼기르 학살병 처치하기",
+        "PD_L07_P26_Objective_005_Title": "툼기르 심장으로 이동",
+        "PD_L07_P26_Objective_006_Title": "철묘의 비밀통로 찾기",
+        "PD_L07_P26_Objective_007_Title": "펠리넥스 처치",
+        "PD_L07_P26_Objective_003_01_Title": "중앙 장치 해체"
+      },
+      "KeysToMetaData": {
+        "PD_L07_P26_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_Magnaduk_Objective_001_1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P25_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_All_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Common_Fail_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Corridor_Result_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Common_Find_Activate_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Puzzle_IceRelic_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_OldBarrierStone_Choice_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_BarrierStone_Choice_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_PutRelic_Choice_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Puzzle_TimeAttack_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_OldBarrierStone_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_OldBarrierStone_OpenDoor_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P24_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_BarrierStone_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_BarrierStone_OpenDoor_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_GetRelic_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_OpenDoor_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Eliminate_PutRelic_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Corridor_InProgress_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Corridor_Discover_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Common_Complete_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_Common_InProgress_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_013_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_Objective_002_1_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_003_1_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_002_1_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_001_1_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_Objective_001_0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_008_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_007_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_006_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_005_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_004_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_003_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_002_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Boss_001_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Movement_004_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Movement_003_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Movement_002_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Movement_001_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Normal_004_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Normal_003_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Normal_002_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Normal_001_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_S01_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_010_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_009_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_004_1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_002_1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_006_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_Objective_004_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_006_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_003_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_005_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_011_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_009_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_Objective_010_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_Objective_003_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_Objective_003_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_Objective_End_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_008_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_009_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_009_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_Objective_004_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_Objective_001_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_Objective_004_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_007_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_009_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_007_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_Magnaduk_Objective_003_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_FB_Magnaduk_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_Magnaduk_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_Magnaduk_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_DarkSpiritShaikal_Objective_003_DungeonGuides_Index0_UrlText": {
+          "MetaInfo": ""
+        },
+        "PD_FB_DarkSpiritShaikal_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_DarkSpiritShaikal_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "PD_FB_DarkSpiritShaikal_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_012_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_011_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_010_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_009_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_008_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_007_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_006_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_005_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_004_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_003_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_002_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_Objective_001_Title": {
+          "MetaInfo": ""
+        },
+        "T_PD_FB_ElderTurncoat_Objective_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P26_Objective_003_01_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,1261 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillLevelUp",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillLevelUp",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillLevelUp",
+      "KeysToEntries": {
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKSPEED_UP": "공격 속도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEACCURACY_UP": "근거리 명중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEEVASION_UP": "근거리 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTOLERANCE_UP": "기절 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAY_POISONDAMAGE_UP": "낮일 때 독 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICALBYHP": "치명타 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_POISONDAMAGE_UP": "독 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COST_DOWN": "마나 소모 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP": "마나 재생 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTRECOVERY_UP": "마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICATTACKPOWER_UP": "마법 공격력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICACCURACY_UP": "마법 명중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICEVASION_UP": "마법 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DEMONBONUSATTACKPOWER_UP": "마족 추가 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_DOWN": "근거리, 원거리, 마법 명중 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLEVASION_DOWN": "근거리, 원거리, 마법 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLEVASION_UP": "근거리, 원거리, 마법 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_PHYSICALRESISTANCE_DOWN": "물리 속성 저항 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_PHYSICALRESISTANCE_UP": "물리 속성 저항 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONSPEED_UP": "물약 사용 속도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_NIGHT_EFFECTTIME_UP": "밤일 때 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ARMORCLASS_DOWN": "방어 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ARMORCLASS_UP": "방어 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BLOCKCHANCE_UP": "막기 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDRATE_UP": "생명력 회복 전환 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDBONUSTATTACKPOWER_UP": "부무기 공격력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_USEDCOSTRECOVERY_UP": "사용한 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPREGEN_UP": "생명력 재생 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALONTIME_UP": "생명력 지속 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERY_UP": "생명력 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEIGHT_UP": "보유 가능 무게 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SAMALLATTACKPOWER_UP": "소형 공격력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_UNDEADBONUSTATTACKPOWER_UP": "언데드 추가 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEEVASION_UP": "원거리 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_DOWN": "이동 속도 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_UP": "이동 속도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COOLTIME_DOWN": "재사용 대기 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRATE_DOWN": "적중도 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRATE_UP": "적중도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTTIME_UP": "지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOTDAMAGE_UP": "지속 피해량 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXCOST_UP": "최대 마나 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXHP_UP": "최대 생명력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSPROJECTILECHANCE_UP": "추가 발사체 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_UP": "충돌 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_UP": "치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERYBYCRITICAL_UP": "치명타 발생 시 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICALDAMAGE_UP": "치명타 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STIFFTIME_DOWN": "피격 경직 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTIONRATE_UP": "피해량 경감 효율 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTION_UP": "피해량 경감 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGESHIELD_UP": "피해 보호량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP": "피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERYCRITICAL_UP": "회복 스킬 치명타 공격 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTCHANCE_UP": "적용 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNCHANCE_UP": "기절 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TOSTUNDAMAGE_UP": "기절 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERYBYCOST_UP": "마나 1당 생명력 회복량",
+        "TEXT_RES_SKILL_LEVELUP_STAT_LARGEYATTACKPOWER_UP": "대형 공격력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEACCURACYBYHP": "근거리 명중 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDCHANCE_UP": "속박 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLEEPCHANCE_UP": "수면 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTRECOVERY_UP_VENOM": "중독 대상 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTOLERANCE_DOWN": "기절 내성 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCECHANCE_UP": "침묵 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEEVASION_DOWN": "원거리 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKELEMENTALRESIST_DOWN": "가장 약한 속성 저항 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMOD_DOWN": "회복 효과 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_WINDRESISTANCE_DOWN": "바람 속성 저항 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPINFOBLOCK_UP": "생명력 정보 차단 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAY_CRITICAL_UP": "낮일 때 치명타 공격 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_NIGHT_COST_DOWN": "밤일 때 마나 소모 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_DEFENSE": "인내력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AURAEFFECT_BOOST": "오라 효과 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_UP": "근거리, 원거리, 마법 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_DOWN": "근거리, 원거리, 마법 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMOD_UP": "회복 효과 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_UNDEADATTACKPOWER_UP": "언데드 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERY_HP": "생명력 회복",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TURNUNDEAD_FOR_NPC": "NPC 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TURNUNDEAD_FOR_PC": "PC 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CANCELLATION_FOR_HOSTILE": "적대 대상 마법 해제 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CANCELLATION_FOR_FRIENDLY": "아군 대상 마법 해제 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_1_TARGET": "1명일 때 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_2_TARGET": "2명일 때 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_3_TARGET": "3명일 때 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_4_TARGET": "4명일 때 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_5_OVER_TARGET": "5명 이상일 때 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTACTUATION_UP": "발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_10%DOWN_UP": "제자리 유지 시 마나 재생 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RETURNMANA_UP": "마나 회수량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSDAMAGECHANCE_UP": "추가 피해 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_USESKILL_RETURNMANA_UP": "스킬 적중 시 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HIT_RETURNMANA_UP": "치명타 피해 당 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HIT_RETURNREWARD_COOLTIME_DOWN": "피격 당 재사용 대기 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MANAREGEN_EFFECTACTUATION_UP": "마나 재생 1당 발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSDAMAGE_UP": "추가 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_UP_FROM_MANA": "근거리, 원거리, 마법 회피 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPREGEN_UP_FOR_AURA": "생명력 재생 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP_FOR_AURA": "마나 재생 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_UP_FOR_AURA": "이동 속도 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_DOWN_FOR_AURA": "이동 속도 감소 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEACCURACY_UP": "원거리 명중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLREUSESPEED_UP": "스킬 재사용 속도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKENACCURACY_UP": "쇠약 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_ADDICT": "중독 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_WEAKEN": "쇠약 대상 추가 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ElementAmplificationUp": "모든 속성 증폭 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ElementalResistanceUp": "모든 속성 저항 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TELEPORT_FAIL_RATE": "순간이동 실패 확률",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_UP": "근거리, 원거리, 마법 명중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_UP_FOR_AURA": "명중 증가 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEATTACK_UP": "강타 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDACCURACY_UP": "속박 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_UP": "스킬 피해 증폭 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDRATE_TICK_UP": "생명력 지속 회복 전환 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_POISONDURATION_UP": "독 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDATTACKSPEED_UP": "부무기 공격 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DISPELCHANCE_UP": "해제 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDMAXDAMAGE_UP": "부무기 최대 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTIONPENETRATION_UP": "추가 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTION_RATE": "피해량 경감 비율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COST_UP": "마나 회복",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGE": "사거리 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLCRITICALDAMAGEUP": "스킬 치명타 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRECOVERY": "스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BUFFDURATIONUP": "강화 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXDAMAGE": "최대 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CHARISMA": "통솔",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DEX": "기량",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLMEZCHANCE_UP": "모든 상태 이상 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_SKILLRECOVERY_UP": "스킬 증폭, 스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNACCURACY_UP": "기절 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTCONSUMPTIONMODIFIER_UP": "마나 소모 효율 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_REGEN_UP": "재생 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERY_COSTRECOVERY_UP": "생명력과 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_BINDACCURACY_UP": "속박 적중과 충돌 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_AND_OFFHANDATTACKSPEED_UP": "치명과 부무기 공격 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CHARISMA_AND_DEX": "통솔과 기량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNCRITICAL_UP": "기절 치명 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNMINTIME_UP": "기절 최소 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDACCURACY_BINDDOUBLE_UP": "속박 적중, 속박 더블 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_DOWN": "충돌 내성 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDDURATION_UP": "속박 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MANABURN": "현재 마나 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_PCNPCKILL": "NPC 처치시 회복량, 플레이어 처치시 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNMINMAXTIME_UP": "기절 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTIME_UP": "기절 최대 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TUANTTIME_UP": "도발 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_PO_KAAA_ST_SW_03_UP": "마나 재생, 마법 명중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_BINDTOLERANCE_DOWN": "이동 속도 감소, 속박 내성 감소 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_SKILLRECOVERY_UP": "마나 재생, 스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_LOCKDOWN_CHANCE_UP": "강화 속박 발동 확률",
+        "TEXT_RES_SKILL_LEVELUP_HEAL_SKILL_EFFICIENCY_UP": "스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_HEAL_CURSE_RANGE_UP": "회복, 저주 스킬 사거리 증가",
+        "TEXT_RES_SKILL_LEVELUP_CURSE_DURATION_UP": "저주 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_WATER_EARTH_AMPLIFICATION_UP": "물, 땅속성 증폭 증가",
+        "TEXT_RES_SKILL_LEVELUP_EVERY_STATUS_TOLERANCE_UP": "모든 상태이상 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_AURA_SWITCH_EFFICIENCY": "메소드 전환 효율",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKSPEED_DOWN": "공격 속도 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEERANGEEVASION_UP": "원거리 회피와 마법 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLGLOBALREUSESPEED_UP": "전역 스킬 재사용 속도 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP_WET": "마나 소모 효율 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCETOLERANCE_UP": "침묵 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRANGE_UP": "스킬 범위 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AIRBORNE_CHANCE_UP": "띄우기 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_WIND_FIRE_AMPLIFICATION_UP": "불, 전격 속성 증폭 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_EFFICIENCY_UP": "스태미나 소모 효율 증가",
+        "TEXT_RES_SKILL_LEVELUP_ALL_EVASION_UP": "모든 회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STANDING_TIME_DOWN": "대기 시간 감소",
+        "TEXT_RES_SKILL_HEAL_MODIFIER_UP": "스킬 회복량 증가",
+        "TEXT_RES_SKILL_CURSE_DAMAGE_UP": "스킬 지속 피해 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURN_DAMAGE_UP_WEAKEN": "착화 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_HEAL_BY_DAMAGE_DEALT": "피해량 비례 회복 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP": "피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKENDURATION": "쇠약 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACK_MOVESPEED_DOWN": "공격 속도, 이동 속도 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_WET": "젖음 시 주변 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STR": "완력",
+        "TEXT_RES_SKILL_LEVELUP_DEX": "기량",
+        "TEXT_RES_SKILL_LEVELUP_INT": "지식",
+        "TEXT_RES_SKILL_LEVELUP_PER": "통찰",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSATTACKPOWER_UP": "기본 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_UP_BY_COST_MAX": "최대 마나 비례 스킬 피해 증폭 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_TO_TARGET": "대상 기본 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_ALL_EVASION_DOWN": "모든 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRESISTANCE_DOWN_UP": "스킬 피해 저항 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_DOT": "지속 피해 대상 추가 피해",
+        "TEXT_RES_SKILL_LEVELUP_STAT_LAST_DAMAGE": "마지막 타격 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURST_DAMAGE": "폭발 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_REMAINING_COOLDOWN_TIME": "남은 재사용 대기 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_PERCENTAGE_UP": "충돌 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TUANT_PERCENTAGE_UP": "도발 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRANGE": "공격 거리 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONHEALMODIFIER_UP": "회복의 영석 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLHEALTAKENMODIFIER": "받는 스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AMITOIHEALTAKENMODIFIER": "아미토이 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_UP": "근거리, 원거리, 마법 치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_DEFENSE": "근거리, 원거리, 마법 인내력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_TOKNOCKDOWNDAMAGE_UP": "넘어짐 또는 충격 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLOWDURATION": "이동 속도 감소 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_TO_WEAKEN": "쇠약 대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CONDITIONAL_DAMAGE_UP": "연계 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_EVASION_COSTRECOVERY_UP": "회피 시 마나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_DAMAGERATIO_COSTRECOVERY_UP": "방패 막기, 방어 시 마나 회복량 비율 증가",
+        "TEXT_RES_SKILL_LEVELUP_CURSESKILL_COOLDOWN_DOWN": "저주 스킬의 남은 재사용 대기 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_RECOVER_UP": "스태미나 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_CURSE_DAMAGE_UP": "저주 지속 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLEEPDURATION_UP": "수면 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEE_CRITICAL_UP": "근거리 치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGE_CRITICAL_UP": "원거리 치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGIC_CRITICAL_UP": "마법 치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_EVASION_UP": "회피 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_EVASION_DOWN": "회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEEVASION_DOWN": "근거리 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICEVASION_DOWN": "마법 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_DOWN": "스킬 피해 증폭 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONHEALMODIFIER_DOWN": "회복의 영석 회복량 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLHEALTAKENMODIFIER_DOWN": "받는 스킬 회복량 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AMITOIHEALTAKENMODIFIER_DOWN": "아미토이 회복량 감소",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_RANGE_UP": "스킬 사거리 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_DOWN": "기본 피해 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_FREEZEDURATION_UP": "동결 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_FREEZEDURATION_UP_NPC": "몬스터 동결 지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COOLTIME_DOWN_STACKUP": "2중첩 이상 시 재사용 대기 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_Meteor_Area": "영역 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_ITEM_COOLTIME_DOWN": "재발동 제한 시간",
+        "TEXT_RES_SKILL_LEVELUP_EXPLOSIONWORM_DAMAGE_UP": "대상 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_EXPLOSIONWORM_RANGE_DAMAGE_UP": "대상 제외 범위 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHOCKMINMAXTIME_UP": "충격 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCETOLERANCESKILL_UP": "침묵, 속박, 수면 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ST_CounterMove_Fire": "작열구 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ST_CounterMove_Lightning": "전격 송곳 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_WA_CounterMove_Heal": "회복의 주문 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_WA_CounterMove_CurseAttack": "역공의 주문 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_CM": "반격 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_Context1": "학살 발도술 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_Context2": "돌격 발도술 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ActionSkill_Damage1": "제자리 사용 시 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ActionSkill_Damage2": "이동하며 사용 시 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXHP_CURRENTHP_UP": "최대 생명력, 현재 생명력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_REDUCE_RATE": "받는 피해 비율",
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_1_2": "연계 스킬 1, 2타 피해량",
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_3": "연계 스킬 3타 피해량",
+        "TEXT_RES_SKILL_LEVELUP_CRITICAL_DEBUFF": "인내 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_DEFENSE_DEBUFF": "인내력 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AREA_DAMAGE_UP": "광역 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_AddShot_PowerUp_Damage": "파동 사격 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Fire_Rate": "화염살 발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Wind_Rate": "돌풍살 발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Ice_Rate": "서리살 발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Lightning_Rate": "전격살 발동 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_REGEN_UP": "스태미나 재생 증가",
+        "TEXT_RES_SKILL_LEVELUP_HIT_MANABURN": "피해를 입으면 마나 감소",
+        "TEXT_RES_SKILL_LEVELUP_ATTACKAMPLIFICATION": "기본 피해 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURNRATEDAMAGE_UP": "착화 중첩 당 피해 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_DEFENSE_DOWN": "근거리, 원거리, 마법 인내력 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMODIFIER_DOWN": "받는 회복 효과 감소",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_Windmill": "섬광 방벽 반격 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ContextSkill_SpearThrower": "섬광 투창 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull": "절개날 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_AddDD": "절개날 파열 5중첩 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_SpinAttack": "나선베기 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_SpinAttack_AddDD": "나선베기 파열 5중첩 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLMEZTOLERANCE_UP": "모든 상태 이상 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_CrossAttack": "파열, 발화 중첩 당 피해 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOWNTIME_UP": "넘어짐 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_DefenceAttack": "방어 스킬 사용 불가 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_FEARCHANCE_UP": "공포 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_SP_MoveBuff": "상태 이상 내성 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_SP_PushAttack": "벽 충돌 기절 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_trait": "화염날 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_trati_AddDD": "화염날 파열 5중첩 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELD_UP": "보호막 생명력 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEATTACK_UP_REAR": "후방 강타 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Active_OrbSummon_CooldownReduction": "별부름 재사용 시간 감소",
+        "TEXT_RES_SKILL_LEVELUP_PROJECTILE_DAMAGE_UP": "발사체 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Context_Decoy_Damage_Up": "잔영 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Active_PartyBarrier_Shield_Up": "수호 방벽 생명력 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_AoeOrb_Damage_Up": "구체 효과 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_AoeOrb_Heal_Up": "구체 효과 생명력 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDDAMAGETAKENMODIFIER_DOWN": "보호막 상태 받는 피해 감소",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_AREA_DAMAGE_UP": "영역 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICALDAMAGE_UP": "치명타 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_REPRESSIONDURATION_UP": "억압 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_NPC_Damage_Up": "몬스터 피해량 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ADDITIONAL_DAMAGEREDUCTION_UP": "추가 피해량 경감 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALMODIFIER_UP": "스킬 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDOUBLEATTACK_UP": "모든 강타 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDE_UP": "충돌 적중 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDEFENCE_UP": "모든 방어 증가",
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CL_Burst": "출혈 중첩 당 피해 증폭",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKUP_PARTY": "기본 피해 증가 (파티)",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKUP_ALONE": "기본 피해 증가 (혼자)",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDAMAGETAKENMODIFIER": "받는 피해량",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEEVASION_DOWN": "강타 회피 감소",
+        "TEXT_RES_SKILL_LEVELUP_STAT_NeutralizeCHANCE_UP": "압도 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AGGROBUFF": "적개심 획득량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEE_RANGE_ARMOR": "근거리, 원거리 방어 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_BLEEDDAMAGE_UP": "출혈 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_DOUBLEATTACKDAMAGE_UP": "강타 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_GaleDebuff_RateUp": "돌풍 확률 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_Gale_Explosion_DamageUp": "돌풍 폭발 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGE_UP": "근거리 강타 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGEDEALT_UP": "아군 및 자신의 강타 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_AURABUFF_DURATION_UP": "지속 시간 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGEDEALT_SELF_UP": "강타 피해 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_CR_Gear_02_2": "전이 피해량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_USESKILL_RETURNHP_UP": "스킬 적중 시 생명력 회복량 증가",
+        "TEXT_RES_SKILL_LEVELUP_STAT_USEOFFHAND_CRITICAL_UP": "부무기 공격 시 치명타 증가",
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_Buff_Poison": "강타 피해 증가량",
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_Buff_ThunderCloud": "치명타 피해 증가량"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEIGHT_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SAMALLATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_UNDEADBONUSTATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEEVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COOLTIME_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRATE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRATE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOTDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXCOST_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXHP_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSPROJECTILECHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERYBYCRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICALDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STIFFTIME_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTIONRATE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGESHIELD_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERYCRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TOSTUNDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERYBYCOST_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_LARGEYATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEACCURACYBYHP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLEEPCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTRECOVERY_UP_VENOM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTOLERANCE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCECHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEEVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKELEMENTALRESIST_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMOD_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_WINDRESISTANCE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPINFOBLOCK_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAY_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_NIGHT_COST_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_DEFENSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AURAEFFECT_BOOST": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMOD_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_UNDEADATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RECOVERY_HP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TURNUNDEAD_FOR_NPC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TURNUNDEAD_FOR_PC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CANCELLATION_FOR_HOSTILE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CANCELLATION_FOR_FRIENDLY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_1_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_2_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_3_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_4_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_5_OVER_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_EFFECTACTUATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_10%DOWN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RETURNMANA_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSDAMAGECHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_USESKILL_RETURNMANA_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HIT_RETURNMANA_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HIT_RETURNREWARD_COOLTIME_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MANAREGEN_EFFECTACTUATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_EVASION_UP_FROM_MANA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPREGEN_UP_FOR_AURA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP_FOR_AURA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_UP_FOR_AURA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_DOWN_FOR_AURA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGEACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLREUSESPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKENACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_ADDICT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_WEAKEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ElementAmplificationUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ElementalResistanceUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TELEPORT_FAIL_RATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_UP_FOR_AURA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEATTACK_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDRATE_TICK_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_POISONDURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDATTACKSPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DISPELCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDMAXDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTIONPENETRATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGEREDUCTION_RATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COST_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLCRITICALDAMAGEUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRECOVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BUFFDURATIONUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXDAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CHARISMA": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLMEZCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_SKILLRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTCONSUMPTIONMODIFIER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_REGEN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERY_COSTRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_BINDACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_AND_OFFHANDATTACKSPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CHARISMA_AND_DEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNCRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNMINTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDACCURACY_BINDDOUBLE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BINDDURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MANABURN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_PCNPCKILL": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNMINMAXTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TUANTTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_PO_KAAA_ST_SW_03_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MOVESPEED_BINDTOLERANCE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_SKILLRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_LOCKDOWN_CHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_HEAL_SKILL_EFFICIENCY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_HEAL_CURSE_RANGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CURSE_DURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_WATER_EARTH_AMPLIFICATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_EVERY_STATUS_TOLERANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_AURA_SWITCH_EFFICIENCY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKSPEED_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEERANGEEVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLGLOBALREUSESPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP_WET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCETOLERANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRANGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AIRBORNE_CHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_WIND_FIRE_AMPLIFICATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_EFFICIENCY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_ALL_EVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STANDING_TIME_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_HEAL_MODIFIER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_CURSE_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURN_DAMAGE_UP_WEAKEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_HEAL_BY_DAMAGE_DEALT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_WEAKENDURATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACK_MOVESPEED_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_WET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_DEX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_INT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_PER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BONUSATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_UP_BY_COST_MAX": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_TO_TARGET": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_ALL_EVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLRESISTANCE_DOWN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_UP_DOT": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_LAST_DAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURST_DAMAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_REMAINING_COOLDOWN_TIME": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDERATTACKRATE_PERCENTAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TUANT_PERCENTAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKRANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONHEALMODIFIER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLHEALTAKENMODIFIER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AMITOIHEALTAKENMODIFIER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_DEFENSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_TOKNOCKDOWNDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLOWDURATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_TO_WEAKEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CONDITIONAL_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_EVASION_COSTRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_DAMAGERATIO_COSTRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CURSESKILL_COOLDOWN_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_RECOVER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CURSE_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SLEEPDURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEE_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_RANGE_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGIC_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_EVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_EVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEEVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICEVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLAMPLIFICATION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONHEALMODIFIER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SKILLHEALTAKENMODIFIER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AMITOIHEALTAKENMODIFIER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_RANGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_FREEZEDURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_FREEZEDURATION_UP_NPC": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COOLTIME_DOWN_STACKUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_Meteor_Area": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_ITEM_COOLTIME_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_EXPLOSIONWORM_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_EXPLOSIONWORM_RANGE_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHOCKMINMAXTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SILENCETOLERANCESKILL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ST_CounterMove_Fire": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ST_CounterMove_Lightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_WA_CounterMove_Heal": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_WA_CounterMove_CurseAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_CM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_Context1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKPOWER_UP_SW2_Context2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ActionSkill_Damage1": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ActionSkill_Damage2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAXHP_CURRENTHP_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAMAGE_REDUCE_RATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_1_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CRITICAL_DEBUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICAL_DEFENSE_DEBUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AREA_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_AddShot_PowerUp_Damage": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Fire_Rate": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Wind_Rate": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Ice_Rate": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_CR_ElementalBolt_Lightning_Rate": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAMINA_REGEN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_HIT_MANABURN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_ATTACKAMPLIFICATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BURNRATEDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICAL_DEFENSE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALTAKENMODIFIER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_Windmill": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ContextSkill_SpearThrower": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_AddDD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_SpinAttack_AddDD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLMEZTOLERANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_CrossAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOWNTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_DefenceAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_FEARCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_SP_MoveBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_SP_PushAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_trait": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_SP_ThrustPull_trati_AddDD": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELD_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEATTACK_UP_REAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Active_OrbSummon_CooldownReduction": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_PROJECTILE_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Context_Decoy_Damage_Up": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_Active_PartyBarrier_Shield_Up": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_AoeOrb_Damage_Up": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_WP_ORB_AoeOrb_Heal_Up": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDDAMAGETAKENMODIFIER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_AREA_DAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_CRITICALDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_REPRESSIONDURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_SKILL_NPC_Damage_Up": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ADDITIONAL_DAMAGEREDUCTION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALMODIFIER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDOUBLEATTACK_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COLLIDE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDEFENCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKUP_PARTY": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKUP_ALONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLDAMAGETAKENMODIFIER": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEEVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_NeutralizeCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AGGROBUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEE_RANGE_ARMOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BLEEDDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALL_DOUBLEATTACKDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_GaleDebuff_RateUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_Gale_Explosion_DamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGEDEALT_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_AURABUFF_DURATION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DOUBLEDAMAGEDEALT_SELF_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CR_Gear_02_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_USESKILL_RETURNHP_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_USEOFFHAND_CRITICAL_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_Buff_Poison": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_CONTEXT_Buff_ThunderCloud": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HEALONTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_HPREGEN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_USEDCOSTRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_OFFHANDBONUSTATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_SHIELDRATE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_BLOCKCHANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ARMORCLASS_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ARMORCLASS_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_NIGHT_EFFECTTIME_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_POTIONSPEED_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_PHYSICALRESISTANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_PHYSICALRESISTANCE_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLEVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLEVASION_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ALLACCURACY_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DEMONBONUSATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICEVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MAGICATTACKPOWER_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTRECOVERY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COSTREGEN_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_COST_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_POISONDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_CRITICALBYHP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_DAY_POISONDAMAGE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_STUNTOLERANCE_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEEVASION_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_MELEEACCURACY_UP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_LEVELUP_STAT_ATTACKSPEED_UP": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

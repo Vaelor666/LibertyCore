@@ -1,0 +1,2429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="958579215" id="WP_Item_CR" revision="0" description="아이템 석궁 스킬" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="958513679" is_basic_attack="false" is_for_polymorphed_only="false" description="무쌍난무의 석궁" unlock_level="1" id="SkillSet_WP_Item_Boss_T2_CR_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="958448143">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="958906895">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="958841359">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="958775823">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="958710287">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="958120463">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="958054927">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="957989391">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="957923855">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="958382607">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="958317071">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="958251535">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="958185999">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="957596175">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="957530639">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="957465103">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="957399567">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="957858319">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="957792783">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="957727247">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957071889" is_basic_attack="false" is_for_polymorphed_only="false" description="밤표범의 포효궁" unlock_level="1" id="SkillSet_WP_Item_Boss_T2_CR_02" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="957006353">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="956940817">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="956875281">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="957334033">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="957268497">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="957202961">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="957137425">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="956547601">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="956482065">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="956416529">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="956350993">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="956809745">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="956744209">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="956678673">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="956613137">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="972800529">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="972734993">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="972669457">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="972603921">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="973062673">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="943702922" is_basic_attack="false" is_for_polymorphed_only="false" description="아크만의 파열궁" unlock_level="1" id="SkillSet_WP_Item_Boss_T2_CR_03" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="951652887">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_03" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_03" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="960176244" id="SkillSet_WP_Item_Boss_T2_Upgrade_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="아크만의 광성궁" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="959979782">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_Upgrade_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_Upgrade_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="945144716" is_basic_attack="false" is_for_polymorphed_only="false" description="베르칸트의 가시궁" unlock_level="1" id="SkillSet_WP_Item_Boss_T2_CR_04" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="951718502">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T2_CR_04" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T2_CR_04" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="968095306" is_basic_attack="false" is_for_polymorphed_only="false" description="맹독 코브라 쇠뇌(희귀)" unlock_level="1" id="SkillSet_WP_Item_A22_kA_CR" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="968029770">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="967964234">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="967898698">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="968357450">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="968291914">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="968226378">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="968160842">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="967571018">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="967505482">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="967439946">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="967374410">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="967833162">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="967767626">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="967702090">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="967636554">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="967046730">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="966981194">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="966915658">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="966850122">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="967308874">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A22" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A22" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="950169350" is_basic_attack="false" is_for_polymorphed_only="false" description="키마 렉스의 갈퀴궁" unlock_level="1" id="SkillSet_WP_Item_kA_DA_50" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="950234886">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="950089592">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="950155135">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="950220672">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="950810497">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="955488799">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="955292192">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="955357729">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="955685410">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="955750947">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="955554340">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="955619877">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="955947558">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="956013095">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="955816488">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="955882025">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="956209705">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="956275242">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="956078635">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="956144172">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_DA_50" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_DA_50" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="948531043" is_basic_attack="false" is_for_polymorphed_only="false" description="코완주키의 살기궁" unlock_level="1" id="SkillSet_WP_Item_kA_CR_61" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="948596579">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="950351713">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="950417254">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="950482792">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="950024040">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="951228673">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="951294210">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="951097603">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="951163140">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="951490821">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="951556359">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="951359752">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="951425289">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="951752970">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="951818507">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="951621899">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="951687436">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="952015117">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="952080654">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="951884047">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_61" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_61" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="946992722" is_basic_attack="false" is_for_polymorphed_only="false" description="말라카의 즉살궁" unlock_level="1" id="SkillSet_WP_Item_A07_kA_CR" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="946927186">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="947385938">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="947320402">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="947254866">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="947189330">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="946599506">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="946533970">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="946468434">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="946402898">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="946861650">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="946796114">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="946730578">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="946665042">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="946075218">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="946009682">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="945944146">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="945878610">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="946337362">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="946271826">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="946206290">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kA_CR_A07" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kA_CR_A07" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="952050861" is_basic_attack="false" is_for_polymorphed_only="false" description="전설 석궁" unlock_level="1" id="SkillSet_WP_Item_kAAA_CR_60" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="951592109">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="952712143">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="952777685">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="952843222">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="942947287">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="5" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="969611731">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="6" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="7" max_skill_level="7">
+        <presets>
+          <preset guid="969546196">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="8" max_skill_level="8">
+        <presets>
+          <preset guid="969480661">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="8" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="9" max_skill_level="9">
+        <presets>
+          <preset guid="969415126">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="9" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="10" max_skill_level="10">
+        <presets>
+          <preset guid="969873879">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="10" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="11" max_skill_level="11">
+        <presets>
+          <preset guid="969808344">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="11" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="12" max_skill_level="12">
+        <presets>
+          <preset guid="969742809">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="12" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="13" max_skill_level="13">
+        <presets>
+          <preset guid="969677274">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="13" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="14" max_skill_level="14">
+        <presets>
+          <preset guid="969087451">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="14" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="15" max_skill_level="15">
+        <presets>
+          <preset guid="969021917">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="15" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="16" max_skill_level="16">
+        <presets>
+          <preset guid="968956382">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="16" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="17" max_skill_level="17">
+        <presets>
+          <preset guid="968890848">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="17" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="18" max_skill_level="18">
+        <presets>
+          <preset guid="969349601">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="18" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="19" max_skill_level="19">
+        <presets>
+          <preset guid="969284065">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="19" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="20" max_skill_level="20">
+        <presets>
+          <preset guid="969218930">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_kAAA_CR_60" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_kAAA_CR_60" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940041734" is_basic_attack="false" is_for_polymorphed_only="false" description="t3 코완주키" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_T3_CR_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="939976198">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_T3_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_T3_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940172843" is_basic_attack="false" is_for_polymorphed_only="false" description="t3 말라카" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_T3_CR_02" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="940107307">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_T3_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_T3_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953299995" is_basic_attack="false" is_for_polymorphed_only="false" description="루시엔의 사형궁" unlock_level="1" id="SkillSet_WP_Item_Boss_T3_CR_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="953496603">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_T3_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_T3_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940582952" is_basic_attack="false" is_for_polymorphed_only="false" description="t3_Abyss" unlock_level="1" id="SkillSet_WP_Item_AbyssEvent_T3_CR_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="940779560">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_AbyssEvent_T3_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_AbyssEvent_T3_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947803747" id="SkillSet_WP_Item_Gear_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="석궁 기어 - 발리스타" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="947869432">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947346018" id="SkillSet_WP_Item_Gear_CR_01_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 발리스타 (반동 사격)">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="947215041">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_01_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_01_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947149411" id="SkillSet_WP_Item_Gear_CR_01_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 발리스타 (무자비 난사)">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="947018475">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_01_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_01_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="945675522" id="SkillSet_WP_Item_Gear_CR_02_1" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="석궁 기어 - 속성화살 (바람)" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="945610101">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_02_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_02_1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947344518" id="SkillSet_WP_Item_Gear_CR_02_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="석궁 기어 - 속성화살 (번개)" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="947148002">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_02_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_02_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947213647" id="SkillSet_WP_Item_Gear_CR_02_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 속성화살 (얼음)">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="947082660">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_02_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_02_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="947017052" id="SkillSet_WP_Item_Gear_CR_02_4" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 속성화살 (화염)">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="946951662">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_02_4" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_02_4" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953212105" id="SkillSet_WP_Item_Gear_CR_02_5" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 속성화살 강화">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953212351">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_CR_02_5" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_CR_02_5" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953201444" id="SkillSet_WP_Item_Gear_CR_03_1" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 극한의 속사">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953594872">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953398053" id="SkillSet_WP_Item_Gear_CR_03_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 필멸의 표식">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953791504">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953332517" id="SkillSet_WP_Item_Gear_CR_03_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="석궁 기어 - 대자연의 시위" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953725984">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953529126" id="SkillSet_WP_Item_Gear_CR_03_4" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 날렵한 도약">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953922606">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_4" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_4" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953463590" id="SkillSet_WP_Item_Gear_CR_03_5" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 양손잡이">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953857086">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_5" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_5" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953660199" id="SkillSet_WP_Item_Gear_CR_03_6" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="석궁 기어 - 관통의 쐐기">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="954053708">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_item_Gear_CR_3_6" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_item_Gear_CR_3_6" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="958254791" id="SkillSet_WP_Item_Nix_ArchBoss_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="닉스 아크 보스 무기 - 아티라트의 불꽃" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="958320453">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_ArchBoss_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_ArchBoss_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957992846" id="SkillSet_WP_Item_Nix_Crack_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="닉스 균열 무기 - 이중 함정">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957730831">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Crack_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Crack_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="958058383" id="SkillSet_WP_Item_Nix_Field_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="닉스 필드 무기 - 바람의 인도">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957796421">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Field_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Field_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="958123920" id="SkillSet_WP_Item_Nix_Field_CR_02" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="닉스 필드 무기 - 교란 사격">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957862018">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Field_CR_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Field_CR_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957665169" id="SkillSet_WP_Item_Nix_FieldBoss_CR_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="닉스 필드 보스 무기 - 축복 강탈">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957403317">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_FieldBoss_CR_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_FieldBoss_CR_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

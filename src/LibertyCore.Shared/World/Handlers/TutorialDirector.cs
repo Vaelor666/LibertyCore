@@ -1,6 +1,7 @@
 using System.Threading.Channels;
 using Google.Protobuf;
 using LibertyCore.Shared.Packets;
+using LibertyCore.Shared.Persistence;
 using LibertyCore.Shared.Protocol;
 using LibertyCore.World.Networking;
 using Microsoft.Extensions.Logging;
@@ -9,14 +10,44 @@ namespace LibertyCore.World.Handlers;
 
 /// <summary>
 /// Modular state machine for opening tutorial progression (Zone 20202 -> Open World 20212):
-/// TutorialCondition milestones, barrier/fog-wall despawns, Shift Dash Morph capsule/speed sync,
-/// and the final tutorial boss HP-threshold (24/2600 ~1%) interruption + closing cutscene.
+/// <c>TLTutorial.json</c> + <c>Content/TutorialCondition/*.json</c> milestones, barrier/fog-wall despawns,
+/// Shift Dash Morph capsule/speed sync, and the final tutorial boss HP-threshold (24/2600 ~1%) interruption + closing cutscene.
 /// </summary>
-public sealed class TutorialDirector(ILogger<TutorialDirector> logger)
+public sealed class TutorialDirector(
+    ILogger<TutorialDirector> logger,
+    IGameDataRepository? gameDataRepository = null)
 {
     public const ulong TutorialQuestId = 7015825462339568901UL;
     public const uint BossNpcTemplatePrimary = 2020016u;
     public const uint BossNpcTemplateAlt = 20060016u;
+
+    public TutorialStepDefinition? ResolveTutorialStep(string stepName)
+    {
+        if (gameDataRepository?.CachedCatalog?.TutorialSteps is { Count: > 0 } steps &&
+            steps.TryGetValue(stepName, out TutorialStepDefinition? def))
+        {
+            return def;
+        }
+
+        return null;
+    }
+
+    public ZoneTutorialStepNotify BuildTutorialStepNotify(string stepName)
+    {
+        TutorialStepDefinition? def = ResolveTutorialStep(stepName);
+        if (def is not null && !string.IsNullOrWhiteSpace(def.ConditionBlueprintName))
+        {
+            logger.LogDebug(
+                "TutorialDirector: Emitting tutorial step {Step} linked to {Blueprint} ({Events} BP hooks, Widget={Widget}).",
+                def.RowName,
+                def.ConditionBlueprintName,
+                def.ConditionEventCount,
+                def.WidgetKey);
+            return new ZoneTutorialStepNotify { StepName = def.RowName };
+        }
+
+        return new ZoneTutorialStepNotify { StepName = stepName };
+    }
 
     public static bool IsTutorialBoss(WorldSessionState session, NpcRuntimeState npc) =>
         session.ZoneId == WorldPacketRouter.TutorialZoneId &&
@@ -148,7 +179,7 @@ public sealed class TutorialDirector(ILogger<TutorialDirector> logger)
                 new ZoneQuestStepNotify { ObjectiveId = 7159940654740033663UL, QuestId = TutorialQuestId }.ToByteArray()));
             batch.Add(new RawPacketFrame(
                 WorldOpcodes.ZoneTutorialStepNotifyS2C,
-                new ZoneTutorialStepNotify { StepName = "2_Tutorial_FI_Move_00" }.ToByteArray()));
+                BuildTutorialStepNotify("2_Tutorial_FI_Move_00").ToByteArray()));
             batch.Add(new RawPacketFrame(
                 WorldOpcodes.ZoneDialogScriptNotifyS2C,
                 new ZoneDialogScriptNotify { ScriptName = "DS_L01N_Codex_001_C01_PastPeople_001" }.ToByteArray()));
@@ -158,7 +189,53 @@ public sealed class TutorialDirector(ILogger<TutorialDirector> logger)
             batch.Add(new RawPacketFrame(
                 WorldOpcodes.ZonePropDespawnNotifyS2C,
                 new ZonePropDespawnNotify { PropEntityId = 26250714UL, Reason = 1 }.ToByteArray()));
-            logger.LogInformation("TutorialDirector: Stage 1 unlocked (2_Tutorial_FI_Move_00 + barrier 26250714 cleared) on session {SessionId}.", session.SessionId);
+
+            // Retail 231357.pcapng [354..360] post-kill locomotion & control unlock:
+            // emit position unlock, input control #2=1, root-state removals, cooldown snapshot, and weapon stats.
+            float px = session.HasPlaintextPosition ? session.X : session.AnchorX;
+            float py = session.HasPlaintextPosition ? session.Y : session.AnchorY;
+            float pz = session.HasPlaintextPosition ? session.Z : session.AnchorZ;
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZonePlayerUnlockPosNotifyS2C,
+                new ZonePlayerUnlockPosNotify
+                {
+                    EntityId = session.EntityId,
+                    Position = new WorldVector3 { X = px, Y = py, Z = pz },
+                    Heading = session.Heading
+                }.ToByteArray()));
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZoneInputControlNotifyS2C,
+                new ZoneInputControlNotify { UnknownField2 = 1 }.ToByteArray()));
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZoneActorStateRemoveNotifyS2C,
+                new ZoneActorStateRemoveNotify
+                {
+                    StateHash = 1891494238u,
+                    EntityId = session.EntityId,
+                    SlotType = 40u,
+                    TargetEntityId = session.EntityId,
+                    Sequence = 36,
+                    Flag6 = 1
+                }.ToByteArray()));
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZoneActorStateRemoveNotifyS2C,
+                new ZoneActorStateRemoveNotify
+                {
+                    StateHash = 1901294888u,
+                    EntityId = session.EntityId,
+                    SlotType = 38u,
+                    TargetEntityId = session.EntityId,
+                    Sequence = 34,
+                    Flag6 = 1
+                }.ToByteArray()));
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZoneFeatureUnlockNotifyS2C,
+                EquipmentAndWeaponHandler.BuildFeatureCooldownSnapshot(session, EquipmentAndWeaponHandler.HotbarCooldownFeatureIds, now).ToByteArray()));
+            batch.Add(new RawPacketFrame(
+                WorldOpcodes.ZoneWeaponSwapStatsS2C,
+                EquipmentAndWeaponHandler.BuildWeaponSwapStatsReply(session, session.ActiveWeaponSlot).ToByteArray()));
+
+            logger.LogInformation("TutorialDirector: Stage 1 unlocked (2_Tutorial_FI_Move_00 + barrier 26250714 cleared + WASD unlock emitted) on session {SessionId}.", session.SessionId);
         }
         else if (defeatedNpc.NpcTemplateId == 2020020 && session.TutorialStage < 2)
         {
@@ -191,7 +268,7 @@ public sealed class TutorialDirector(ILogger<TutorialDirector> logger)
                 new ZonePropDespawnNotify { PropEntityId = 8247672UL, Reason = 1 }.ToByteArray()));
             batch.Add(new RawPacketFrame(
                 WorldOpcodes.ZoneTutorialStepNotifyS2C,
-                new ZoneTutorialStepNotify { StepName = "45_Tutorial_FI_WeaponSwap_00" }.ToByteArray()));
+                BuildTutorialStepNotify("45_Tutorial_FI_WeaponSwap_00").ToByteArray()));
             batch.Add(new RawPacketFrame(
                 WorldOpcodes.ZoneAudioCueNotifyS2C,
                 new ZoneAudioCueNotify { CueName = "CS_FI_FD_NightmareBaseLight_Wall" }.ToByteArray()));

@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringNpc_Resource",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringNpc_Resource",
+    "StringTable": {
+      "TableNamespace": "TLNpc_Resource",
+      "KeysToEntries": {
+        "Resource_Dummy_UIName": "더미",
+        "CT_Bug_Normal_UIName": "곤충"
+      },
+      "KeysToMetaData": {
+        "CT_Bug_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "Resource_Dummy_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

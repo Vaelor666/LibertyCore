@@ -1,0 +1,188 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringItemPaybackDecomposeNonEnchantable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringItemPaybackDecomposeNonEnchantable",
+    "StringTable": {
+      "TableNamespace": "TLStringSubtitle",
+      "KeysToEntries": {
+        "Decompose_Cleanse_Unlimit_01_group_message_in_item_drop_info": "진귀한 정화의 돌류",
+        "Decompose_TraitExtract_Accessory_kAAA_group_message_in_item_drop_info": "유니크 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kAA_3_group_message_in_item_drop_info": "영웅3단 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kAA_2_group_message_in_item_drop_info": "영웅2단 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kAA_group_message_in_item_drop_info": "영웅 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kA_2_group_message_in_item_drop_info": "희귀2단 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kA_group_message_in_item_drop_info": "희귀 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Accessory_kB_group_message_in_item_drop_info": "고급 장신구 및 장신구 추출물",
+        "Decompose_TraitExtract_Armor_kAAA_group_message_in_item_drop_info": "유니크 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kAA_3_group_message_in_item_drop_info": "영웅3단 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kAA_2_group_message_in_item_drop_info": "영웅2단 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kAA_group_message_in_item_drop_info": "영웅 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kA_2_group_message_in_item_drop_info": "희귀2단 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kA_group_message_in_item_drop_info": "희귀 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Armor_kB_group_message_in_item_drop_info": "고급 방어구 및 방어구 추출물",
+        "Decompose_TraitExtract_Weapon_kAAA_group_message_in_item_drop_info": "유니크 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kAA_3_group_message_in_item_drop_info": "영웅3단 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kAA_2_group_message_in_item_drop_info": "영웅2단 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kAA_group_message_in_item_drop_info": "영웅 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kA_2_group_message_in_item_drop_info": "희귀2단 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kA_group_message_in_item_drop_info": "희귀 무기 및 무기 추출물",
+        "Decompose_TraitExtract_Weapon_kB_group_message_in_item_drop_info": "고급 무기 및 무기 추출물",
+        "Decompose_BluePrint_Equip_kA_2_group_message_in_item_drop_info": "희귀2단 탁본지 방어구류, 장신구류",
+        "Decompose_BluePrint_Equip_kA_group_message_in_item_drop_info": "희귀한 탁본지 방어구류, 장신구류",
+        "Decompose_BluePrint_Equip_kB_group_message_in_item_drop_info": "우수한 탁본지 방어구, 장신구",
+        "Decompose_BluePrint_Weapon_kA_2_group_message_in_item_drop_info": "희귀2단 탁본지 무기류",
+        "Decompose_BluePrint_Weapon_kA_group_message_in_item_drop_info": "희귀한 탁본지 무기류",
+        "Decompose_BluePrint_Weapon_kB_group_message_in_item_drop_info": "우수한 탁본지 무기류",
+        "Decompose_Acc_kAAA_group_message_in_item_drop_info": "유니크 장신구류",
+        "Decompose_Acc_kAA_group_message_in_item_drop_info": "영웅 장신구류",
+        "Decompose_Acc_kA_group_message_in_item_drop_info": "희귀 장신구류",
+        "Decompose_Acc_kB_group_message_in_item_drop_info": "고급 장신구류",
+        "Decompose_Acc_kC_group_message_in_item_drop_info": "일반 장신구류",
+        "Decompose_Armor_kAAA_group_message_in_item_drop_info": "유니크 방어구류",
+        "Decompose_Armor_kAA_group_message_in_item_drop_info": "영웅 방어구류",
+        "Decompose_Armor_kA_group_message_in_item_drop_info": "희귀 방어구류",
+        "Decompose_Armor_kB_group_message_in_item_drop_info": "고급 방어구류",
+        "Decompose_Armor_kC_group_message_in_item_drop_info": "일반 방어구류",
+        "Decompose_Weapon_kAAA_group_message_in_item_drop_info": "유니크 무기류",
+        "Decompose_Weapon_kAA_group_message_in_item_drop_info": "영웅 무기류",
+        "Decompose_Weapon_kA_group_message_in_item_drop_info": "희귀 무기류",
+        "Decompose_Weapon_kB_group_message_in_item_drop_info": "고급 무기류",
+        "Decompose_Weapon_kC_group_message_in_item_drop_info": "일반 무기류"
+      },
+      "KeysToMetaData": {
+        "Decompose_Weapon_kC_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Weapon_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Weapon_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Weapon_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Weapon_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Armor_kC_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Armor_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Armor_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Armor_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Armor_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Acc_kC_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Acc_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Acc_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Acc_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Acc_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Weapon_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Weapon_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Weapon_kA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Equip_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Equip_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_BluePrint_Equip_kA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kAA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kAA_3_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Weapon_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kAA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kAA_3_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Armor_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kB_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kAA_2_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kAA_3_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_TraitExtract_Accessory_kAAA_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        },
+        "Decompose_Cleanse_Unlimit_01_group_message_in_item_drop_info": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,414 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_DungeonAffix",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_DungeonAffix",
+    "StringTable": {
+      "TableNamespace": "TLStringAbnormalLooks_DungeonAffix",
+      "KeysToEntries": {
+        "TEXT_AFFIX_NAME_DistanceDot": "단절의 저주",
+        "TEXT_AFFIX_NAME_UnstableCore": "불안정 핵",
+        "TEXT_AFFIX_NAME_ShockResonance": "충격 공명",
+        "TEXT_AFFIX_NAME_ChaoticEmission": "혼돈 분출",
+        "TEXT_AFFIX_NAME_CorrosiveArea": "침식의 장막",
+        "TEXT_AFFIX_NAME_DelayedLightning": "천둥 저격",
+        "TEXT_AFFIX_NAME_HellFireArea": "지옥불",
+        "TEXT_AFFIX_NAME_LavaExplosion": "용암 폭발",
+        "TEXT_AFFIX_NAME_ShockWave": "충격의 포효",
+        "TEXT_AFFIX_NAME_StationaryDot": "죄어오는 고통",
+        "TEXT_AFFIX_NAME_ThornMail": "가시 갑옷",
+        "TEXT_AFFIX_NAME_DoomSeed": "파멸의 씨앗",
+        "TEXT_AFFIX_NAME_FatiguedMind": "피로한 정신",
+        "TEXT_AFFIX_NAME_Exhaustion": "탈력",
+        "TEXT_AFFIX_NAME_MindDisruption": "정신 교란",
+        "TEXT_AFFIX_NAME_ManaOverload": "마력 과부하",
+        "TEXT_AFFIX_NAME_AbilityDown": "능력 저하",
+        "TEXT_AFFIX_NAME_HealDown": "회복 저하",
+        "TEXT_AFFIX_NAME_DisdainWeak": "약자 멸시",
+        "TEXT_AFFIX_NAME_ShockShield": "충격 방패",
+        "TEXT_AFFIX_NAME_Emergency": "위급 상황",
+        "TEXT_AFFIX_NAME_MutualEncouragement": "상호 격려",
+        "TEXT_AFFIX_NAME_Avenger": "복수자",
+        "TEXT_AFFIX_NAME_PunishmentGrip": "응징의 손아귀",
+        "TEXT_AFFIX_NAME_PerfectCounter": "정확한 반격",
+        "TEXT_AFFIX_NAME_BerserkInstinct": "광전사 본능",
+        "TEXT_AFFIX_NAME_PerfectCombat": "완벽한 전투",
+        "TEXT_AFFIX_NAME_PerfectCombo": "완벽한 연계",
+        "TEXT_AFFIX_NAME_SpeedAndFocus": "속도와 집중",
+        "TEXT_AFFIX_NAME_HealUp": "회복 강화",
+        "TEXT_AFFIX_NAME_AbilityUp": "능력 강화",
+        "TEXT_AFFIX_NAME_ButchersBlessing": "도살자의 축복",
+        "TEXT_AFFIX_NAME_CorrosivePoison": "부식성 맹독",
+        "TEXT_AFFIX_NAME_EvasionBlock": "회피 차단",
+        "TEXT_AFFIX_NAME_LastWord": "최후의 한마디",
+        "TEXT_AFFIX_NAME_CondensedMomentum": "응축된 기세",
+        "TEXT_AFFIX_DESC_DistanceDot": "10m 밖에 위치한 적에게 지속 피해",
+        "TEXT_AFFIX_DESC_UnstableCore": "피격 시 마다 일정 확률로 주변에 피해를 입히는 폭발 발생",
+        "TEXT_AFFIX_DESC_ShockResonance": "기절, 충격, 공포, 석화, 수면, 침묵 효과를 받을 시 주변 아군을 강화",
+        "TEXT_AFFIX_DESC_ShockResonance_DND": "전투력 강화",
+        "TEXT_AFFIX_DESC_ChaoticEmission": "사망 시 폭발하며 주변에 피해를 입힘",
+        "TEXT_AFFIX_DESC_CorrosiveArea": "일정 주기마다 중첩되는 지속 피해를 입히는 침식의 장막 생성",
+        "TEXT_AFFIX_DESC_CorrosiveArea_DND": "지속 피해",
+        "TEXT_AFFIX_DESC_DelayedLightning": "일정 주기마다 가장 먼 대상에게 천둥 저격",
+        "TEXT_AFFIX_DESC_HellFireArea": "일정 주기마다 지속적으로 피해를 입히는 지옥불 지대 생성",
+        "TEXT_AFFIX_DESC_LavaExplosion": "일정 주기마다 일정 시간 뒤 폭발하여 피해를 입히는 용암 구체 생성",
+        "TEXT_AFFIX_DESC_ShockWave": "일정 주기마다 충격의 포효를 시전해 주위의 적에게 ^<c=@SkillTooltipChange>충돌: 밀어냄^</c> 효과 적용 ",
+        "TEXT_AFFIX_DESC_ThornMail": "일정 주기마다 가시 갑옷 효과가 되어 피격 시 마다 일정량의 피해 반사",
+        "TEXT_AFFIX_DESC_ThornMail_DND": "피격 시 마다 공격자에게 일정량의 피해 반사",
+        "TEXT_AFFIX_DESC_DoomSeed": "일정 주기마다 적에게 5초간 지속되는 쇠약: 파멸의 씨앗 효과 부여",
+        "TEXT_AFFIX_DESC_DoomSeed_DND": "효과 종료 시 주변에 피해를 주는 폭발 발생",
+        "TEXT_AFFIX_DESC_FatiguedMind": "스킬 사용 시 마다 마나 $[DungeonAffix_FatiguedMind_Damage.tooltip1] 소모",
+        "TEXT_AFFIX_DESC_Exhaustion": "이동 속도와 공격 속도 감폭",
+        "TEXT_AFFIX_DESC_MindDisruption": "동일 계열 스킬을 연속 사용할 때마다 $[DungeonAffix_MindDisruption_Duration.tooltip1]초간 기본 피해 $[DungeonAffix_MindDisruption_Debuff.tooltip1]% 감소. 최대 5중첩",
+        "TEXT_AFFIX_DESC_ManaOverload": "마나 300 소모 시 마다 피해 적용",
+        "TEXT_AFFIX_DESC_AbilityDown": "투지, 기량, 지혜, 통찰, 불굴 $[DungeonAffix_AbilityDown_Debuff.tooltip1] 감소",
+        "TEXT_AFFIX_DESC_HealDown": "받는 스킬 회복량, 받는 지속 스킬 회복량, 받는 보호막 생명력 감소",
+        "TEXT_AFFIX_DESC_DisdainWeak": "생명력 30%이하가 될 시 2초간 초당 생명력의 $[DungeonAffix_DisdainWeak_Damage.tooltip1]% 피해",
+        "TEXT_AFFIX_DESC_DisdainWeak_DND": "초당 생명력의 $[DungeonAffix_DisdainWeak_Damage.tooltip1]% 피해",
+        "TEXT_AFFIX_DESC_ShockShield": "대량의 피해 흡수. 기절, 석화, 수면, 침묵, 공포, 충돌 적용 시 보호막 해제",
+        "TEXT_AFFIX_DESC_ShockShield_DND": "피해 흡수",
+        "TEXT_AFFIX_DESC_MutualEncouragement": "주변에 아군이 많을수록 전투력 강화",
+        "TEXT_AFFIX_DESC_Avenger": "주변에 아군이 없으면 전투력 강화",
+        "TEXT_AFFIX_DESC_Avenger_DND": "전투력 강화",
+        "TEXT_AFFIX_DESC_PunishmentGrip": "일정 주기마다 가장 먼 대상을 앞으로 끌어옴",
+        "TEXT_AFFIX_DESC_PerfectCounter": "^<c=@SkillTooltipChange>격노^</c> 공격을 방어 시 3초간 기본 피해 $[DungeonAffix_PerfectCounter_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_PerfectCounter_DND": "기본 피해 $[DungeonAffix_PerfectCounter_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_BerserkInstinct": "생명력이 30%이하일 시 기본 피해 $[DungeonAffix_BerserkInstinct_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_BerserkInstinct_DND": "기본 피해 $[DungeonAffix_BerserkInstinct_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_PerfectCombat": "생명력이 100%일 시 기본 피해 $[DungeonAffix_PerfectCombat_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_PerfectCombat_DND": "기본 피해 $[DungeonAffix_PerfectCombat_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_PerfectCombo": "스킬 사용 시 마다 2초간 기본 피해 $[DungeonAffix_PerfectCombat_Buff.tooltip1]% 증가. 최대 5중첩",
+        "TEXT_AFFIX_DESC_PerfectCombo_DND": "중첩 당 기본 피해 $[DungeonAffix_PerfectCombat_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_SpeedAndFocus": "기동 스킬 사용 시 3초간 재사용 속도 $[DungeonAffix_SpeedAndFocus_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_SpeedAndFocus_DND": "재사용 속도 $[DungeonAffix_SpeedAndFocus_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_HealUp": "받는 스킬 회복량, 받는 지속 스킬 회복량, 받는 보호막 생명력 $[DungeonAffix_HealUp_Buff.tooltip1]%증가",
+        "TEXT_AFFIX_DESC_AbilityUp": "투지, 기량, 지혜, 통찰, 불굴 $[DungeonAffix_AbilityUP_Buff.tooltip1] 증가",
+        "TEXT_AFFIX_DESC_ButchersBlessing": "적 처치 시 $[DungeonAffix_ButchersBlessing_Duration.tooltip1]초간 기본 피해 $[DungeonAffix_ButchersBlessing_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_ButchersBlessing_DND": "기본 피해 $[DungeonAffix_ButchersBlessing_Buff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_CorrosivePoison": "일정 주기마다 위협 수치 가장 높은 대상에게 받는 피해가 증가하는 부식성 맹독 적용. 최대 5중첩",
+        "TEXT_AFFIX_DESC_CorrosivePoison_DND": "중첩 당 받는 피해 $[DungeonAffix_CorrosivePoison_Debuff.tooltip1]% 증가",
+        "TEXT_AFFIX_DESC_EvasionBlock": "기동 스킬 사용 시 $[DungeonAffix_EvasionBlock_Duration.tooltip1]초간 이동 속도 $[DungeonAffix_EvasionBlock_Debuff.tooltip1]% 감소",
+        "TEXT_AFFIX_DESC_EvasionBlock_DND": "이동 속도 $[DungeonAffix_EvasionBlock_Debuff.tooltip1]% 감소",
+        "TEXT_AFFIX_DESC_LastWord": "1분마다 30초간 지속적으로 피해를 입히는 쇠약: 최후의 한마디 적용. 해제 시 5초간 침묵",
+        "TEXT_AFFIX_DESC_LastWord_DND": "초당 생명력의 $[DungeonAffix_LastWord_Damage.tooltip1]% 피해. 해제 시 $[DungeonAffix_LastWord_Duration2.tooltip1]초간 침묵",
+        "TEXT_AFFIX_DESC_LastWord_Silence": "침묵",
+        "TEXT_AFFIX_DESC_CondensedMomentum": "3초간 이동하지 않을 시 전투력 강화",
+        "TEXT_AFFIX_NAME_DisperseDebuff": "흩어지면 죽는다",
+        "TEXT_AFFIX_DESC_DisperseDebuff": "반경 5m 내에 파티원이 3명 이상 존재하지 않을 경우 기본 피해 $[DungeonAffix_DisperseDebuff_Debuff.tooltip1]% 감소",
+        "TEXT_AFFIX_DESC_DisperseDebuff_DND": "기본 피해 $[DungeonAffix_DisperseDebuff_Debuff.tooltip1]% 감소",
+        "TEXT_AFFIX_NAME_OneDeathFail": "운명의 심판",
+        "TEXT_AFFIX_DESC_OneDeathFail": "파티원 1명 사망 시 도전 실패",
+        "abn_DungeonAffix_Flash_UIName": "섬광",
+        "abn_DungeonAffix_Flash_RankDescription_ValueIndex0": "일정 주기마다 강력한 빛을 발산",
+        "abn_DungeonAffix_MagicBeam_UIName": "마력선",
+        "abn_DungeonAffix_MagicBeam_RankDescription_ValueIndex0": "가까운 아군과 마력선 연결",
+        "abn_DungeonAffix_WideHeal_UIName": "광역 회복",
+        "abn_DungeonAffix_WideHeal_RankDescription_ValueIndex0": "일정 주기마다 주변 아군을 회복",
+        "abn_DungeonAffix_Vampire_UIName": "흡혈귀",
+        "abn_DungeonAffix_Vampire_RankDescription_ValueIndex0": "일정 주기마다 적에게 10초간 지속되는 흡혈귀 효과 부여",
+        "abn_DungeonAffix_Vampire_PC_RankDescription_ValueIndex0": "주변 아군에게 피해를 입히고 자신을 회복"
+      },
+      "KeysToMetaData": {
+        "TEXT_AFFIX_NAME_FatiguedMind": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_Exhaustion": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_MindDisruption": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ManaOverload": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_AbilityDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_HealDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_DisdainWeak": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ShockShield": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_Emergency": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_MutualEncouragement": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_Avenger": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_PunishmentGrip": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_PerfectCounter": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_BerserkInstinct": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_PerfectCombat": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_PerfectCombo": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_SpeedAndFocus": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_HealUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_AbilityUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ButchersBlessing": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_CorrosivePoison": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_EvasionBlock": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_LastWord": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_CondensedMomentum": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DistanceDot": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_UnstableCore": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ShockResonance": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ShockResonance_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ChaoticEmission": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_CorrosiveArea": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_CorrosiveArea_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DelayedLightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_HellFireArea": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_LavaExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ShockWave": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ThornMail": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ThornMail_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DoomSeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DoomSeed_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_FatiguedMind": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_MindDisruption": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_AbilityDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_HealDown": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DisdainWeak": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DisdainWeak_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ShockShield": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ShockShield_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_MutualEncouragement": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_Avenger": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_Avenger_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PunishmentGrip": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCounter": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCounter_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_BerserkInstinct": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_BerserkInstinct_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCombat": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCombat_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCombo": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_PerfectCombo_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_SpeedAndFocus": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_SpeedAndFocus_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_HealUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_AbilityUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ButchersBlessing": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_ButchersBlessing_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_CorrosivePoison": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_CorrosivePoison_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_EvasionBlock": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_EvasionBlock_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_LastWord": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_LastWord_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_LastWord_Silence": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_CondensedMomentum": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_DisperseDebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DisperseDebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_DisperseDebuff_DND": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_OneDeathFail": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_DESC_OneDeathFail": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_Flash_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_Flash_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_MagicBeam_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_MagicBeam_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_WideHeal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_WideHeal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_Vampire_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_Vampire_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_DungeonAffix_Vampire_PC_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_DoomSeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ThornMail": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_StationaryDot": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ShockWave": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_LavaExplosion": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_HellFireArea": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_DelayedLightning": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_CorrosiveArea": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ChaoticEmission": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_ShockResonance": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_UnstableCore": {
+          "MetaInfo": ""
+        },
+        "TEXT_AFFIX_NAME_DistanceDot": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

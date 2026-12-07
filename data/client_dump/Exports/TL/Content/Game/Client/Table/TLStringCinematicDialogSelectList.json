@@ -1,0 +1,850 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringCinematicDialogSelectList",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringCinematicDialogSelectList",
+    "StringTable": {
+      "TableNamespace": "TLCinematicDialogSelectList",
+      "KeysToEntries": {
+        "CD_Tutorial_PCName_002_SelectList_Index0": "베니를 도와 문을 연다",
+        "CD_Tutorial_PCName_003_SelectList_Index0": "말 없이 긍정한다",
+        "CD_Tutorial_PCName_004_SelectList_Index0": "같이 가자고 한다",
+        "CD_Tutorial_Lottie_001_SelectList_Index0": "야성 변신이 무엇인지 묻는다.",
+        "CD_Codex0_Lottie_C01_Choice_001_SelectList_Index0": "지도를 건네준다",
+        "CD_Codex0_Lottie_C01_Choice_002_SelectList_Index0": "그믐달 마을은 무슨 일로 가냐고 묻는다",
+        "CD_Codex0_Lottie_C01_Choice_003_SelectList_Index0": "그러다 늦지 않을지 묻는다",
+        "CD_Codex0_Lottie_C01_Choice_004_SelectList_Index0": "알겠다고 한다",
+        "CD_Codex0_Lottie_C03_Choice_001_SelectList_Index0": "다른 방법을 생각해 보자고 한다",
+        "CD_Codex0_Lottie_C04_Choice_001_SelectList_Index0": "걱정끼쳐서 미안하다고 한다",
+        "CD_Codex0_Clay_C04_Choice_001_SelectList_Index0": "속삭임의 아미토이를 만난 이야기를 한다",
+        "CD_Codex0_Clay_C04_Choice_002_SelectList_Index0": "10년 전 마을의 생존자라고 한다",
+        "CD_Codex0_Clay_C04_Choice_003_SelectList_Index0": "해보겠다고 한다",
+        "CD_Codex0_Clay_C04_Choice_004_SelectList_Index0": "알겠다고 한다",
+        "CD_Codex0_Clay_C07_Choice_001_SelectList_Index0": "어떻게 되었는지 기억나지 않는다고 한다",
+        "CD_Codex0_Clay_C07_Choice_002_SelectList_Index0": "생각에 잠긴다",
+        "CD_Codex0_Clay_C07_Choice_003_SelectList_Index0": "어떻게 하면 될지 묻는다",
+        "CD_Codex0_Clay_C07_Choice_004_SelectList_Index0": "알겠다고 한다",
+        "CD_Codex1_Martinay_C02_Choice_001_SelectList_Index0": "치료법을 물어보러 왔다고 한다",
+        "CD_Codex1_Martinay_C02_Choice_002_SelectList_Index0": "클레이의 증표를 보이며 사정을 설명한다",
+        "CD_Codex1_Martinay_C02_Choice_003_SelectList_Index0": "재료를 마련해 오겠다고 한다",
+        "CD_Codex1_Martinay_C02_Choice_004_SelectList_Index0": "지금 출발하겠다고 한다",
+        "CD_Codex1_Martinay_C06_Choice_001_SelectList_Index0": "괜찮다고 하며 랜시드 분말을 건넨다",
+        "CD_Codex1_Martinay_C06_02_Choice_000_SelectList_Index0": "마력이 진정되는 것이 느껴진다고 한다",
+        "CD_Codex1_Martinay_C06_02_Choice_001_SelectList_Index0": "진정제를 언니에게 전해주겠다고 한다",
+        "CD_Codex1_Martinay_C06_02_Choice_002_SelectList_Index0": "자로스라면...?",
+        "CD_Codex2_Soiri_C00_Choice_001_SelectList_Index0": "초조해하는 이유를 묻는다",
+        "CD_Codex2_Soiri_C00_Choice_002_SelectList_Index0": "무슨 일이냐고 묻는다",
+        "CD_Codex2_Soiri_C00_Choice_003_SelectList_Index0": "증표를 구해 주겠다고 한다",
+        "CD_Codex2_Soiri_C00_Choice_004_SelectList_Index0": "말해 보라고 한다",
+        "CD_Codex2_Soiri_C00_Choice_005_SelectList_Index0": "...그러겠다고 한다",
+        "CD_Codex2_Soiri_C07_Choice_001_SelectList_Index0": "늑대 사냥 증표들을 건넨다",
+        "CD_Codex2_Soiri_C07_Choice_002_SelectList_Index0": "증표가 왜 두 개냐고 묻는다",
+        "CD_Codex2_Soiri_C07_Choice_003_SelectList_Index0": "그러겠다고 한다",
+        "CD_Codex2_Soiri_C08_Choice_001_SelectList_Index0": "구하러 왔다고 한다",
+        "CD_Codex2_Soiri_C08_Choice_002_SelectList_Index0": "나의 이름을 말한다",
+        "CD_Codex2_Henry_C08_01_Choice_001_SelectList_Index0": "무슨 일이 일어난 거냐고 묻는다",
+        "CD_Codex2_Henry_C08_01_Choice_002_SelectList_Index0": "그게 무슨 말인지 묻는다",
+        "CD_Codex2_Henry_C08_01_Choice_003_SelectList_Index0": "함께 가자고 한다",
+        "CD_Codex2_Henry_C08_01_Choice_004_SelectList_Index0": "돕겠다고 한다",
+        "CD_Codex2_Henry_C08_02_Choice_001_SelectList_Index0": "기꺼이 돕겠다고 한다",
+        "CD_Codex2_Henry_C08_02_Choice_002_SelectList_Index0": "나의 이름을 말한다",
+        "CD_Codex2_Henry_C08_03_Choice_001_SelectList_Index0": "같이 가지 않는지 묻는다",
+        "CD_Codex2_Henry_C08_03_Choice_002_SelectList_Index0": "놀라며 안된다고 한다",
+        "CD_Codex2_Henry_C08_04_Choice_001_SelectList_Index0": "함께 수도원으로 가겠다고 한다",
+        "CD_Codex3_Henson_C08_Choice_001_SelectList_Index0": "당신이 외눈의 매인지 묻는다",
+        "CD_Codex3_Henson_C08_Choice_002_SelectList_Index0": "고블린의 문서를 보여준다",
+        "CD_Codex3_Henson_C08_Choice_003_SelectList_Index0": "자초지종을 설명한다",
+        "CD_Codex3_Henson_C08_Choice_004_SelectList_Index0": "마지막 문장을 찾을 수 있을지 묻는다",
+        "CD_Codex3_Henson_C08_Choice_005_SelectList_Index0": "마지막 문장을 알아 오겠다고 한다",
+        "CD_Codex3_Henson_C10_Choice_001_SelectList_Index0": "어떻게 해야할지 묻는다",
+        "CD_Codex3_GoblinInvasionOut_Choice_001_SelectList_Index0": "위스프섬에서 왔다고 한다",
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index0": "섬의 장로님이었다고 한다",
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index1": "나를 키워주신 분이라고 한다",
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index2": "생명의 은인이라고 한다",
+        "CD_Codex4_Rutein_C01_Choice_001_SelectList_Index0": "목소리를 듣고 왔다고 한다",
+        "CD_Codex4_Rutein_C01_Choice_002_SelectList_Index0": "사건에 대해 묻는다",
+        "CD_Codex4_Rutein_C01_Choice_003_SelectList_Index0": "무엇을 도우면 될지 묻는다",
+        "CD_Codex4_Rutein_C01_Choice_004_SelectList_Index0": "어떻게 회수하는지 묻는다",
+        "CD_Codex4_Rutein_C03_Choice_001_SelectList_Index0": "마력 기록장치를 건네 준다",
+        "CD_Codex4_Rutein_C03_Choice_002_SelectList_Index0": "무슨 일인지 묻는다",
+        "CD_Codex4_Rutein_C03_Choice_003_SelectList_Index0": "동료들은 어디 있는지 묻는다",
+        "CD_Codex4_Sophia_C06_Choice_001_SelectList_Index0": "로버트가 보내서 왔다고 한다",
+        "CD_Codex4_Sophia_C06_Choice_002_SelectList_Index0": "상황을 말하고 단서를 건넨다",
+        "CD_Codex4_Sophia_C06_Choice_003_SelectList_Index0": "로버트가 혼자 선행했다고 한다",
+        "CD_Codex4_Sophia_C06_Choice_004_SelectList_Index0": "곧바로 가보겠다고 한다",
+        "CD_Codex4_Davinci_C08_Choice_001_SelectList_Index0": "찾아보겠다고 한다",
+        "CD_Codex4_Davinci_C08_02_Choice_001_SelectList_Index0": "괜찮다고 한다",
+        "CD_Codex4_Davinci_C08_02_Choice_002_SelectList_Index0": "이제 다 해결된 것인지 묻는다",
+        "CD_Codex4_Davinci_C08_02_Choice_003_SelectList_Index0": "당연히 해야 할 일이었다고 한다",
+        "CD_Codex4_Davinci_C08_02_Choice_004_SelectList_Index0": "끄덕인다",
+        "CD_Codex4_Davinci_C08_02_Choice_005_SelectList_Index0": "기꺼이 함께 하겠다고 한다",
+        "CD_Codex4_DavinciTalk_001_SelectList_Index0": "힘 닿는 데까지 돕겠다고 한다",
+        "CD_Codex4_Sophia_C09_Choice_001_SelectList_Index0": "별 문제 없다고 한다",
+        "CD_Codex4_Sophia_C09_Choice_002_SelectList_Index0": "아이들은 어떤지 묻는다",
+        "CD_Codex4_Sophia_C09_Choice_003_SelectList_Index0": "어릴 때 비슷한 걸 겪었다고 한다",
+        "CD_Codex4_Sophia_C09_Choice_004_SelectList_Index0": "그를 존경하는 것 같다고 한다",
+        "CD_Codex4_Sophia_C09_Choice_005_SelectList_Index0": "대단하다고 한다",
+        "CD_Codex4_Sophia_S01_Choice_001_SelectList_Index0": "루테인, 로버트와의 관계를 묻는다",
+        "CD_Codex4_Sophia_S01_Choice_002_SelectList_Index0": "과찬이라고 한다",
+        "CD_Codex4_Sophia_S01_Choice_003_SelectList_Index0": "설명하는 이유를 묻는다",
+        "CD_Codex4_Sophia_S01_Choice_004_SelectList_Index0": "좀 생각해 보겠다고 한다",
+        "CD_Codex4_Sophia_S03_Choice_001_SelectList_Index0": "슬레이를 만나고 왔다고 한다",
+        "CD_Codex4_Sophia_S03_Choice_002_SelectList_Index0": "제안을 거절해 미안하다고 한다",
+        "CD_Codex4_Sophia_S03_Choice_003_SelectList_Index0": "라이벌이라니 영광이라고 한다",
+        "CD_Codex4_5_Sophia_C01_Choice_001_SelectList_Index0": "나를 아냐고 묻는다",
+        "CD_Codex4_5_Sophia_C01_Choice_002_SelectList_Index0": "로미아의 편지를 전한다",
+        "CD_Codex4_5_Leonard_C02_Choice_001_SelectList_Index0": "환자들의 상태를 전한다",
+        "CD_Codex4_5_Leonard_C02_Choice_002_SelectList_Index0": "환자의 병증이 각각 다른 것에 대해 묻는다",
+        "CD_Codex4_5_Leonard_C02_Choice_003_SelectList_Index0": "녹색 약에 대해 묻는다",
+        "CD_Codex4_5_JakeHander_C06_Choice_001_SelectList_Index0": "서약체를 빌리러 왔다고 한다",
+        "CD_Codex4_5_JakeHander_C06_Choice_002_SelectList_Index0": "자초지종을 설명한다",
+        "CD_Codex4_5_JakeHander_C06_Choice_003_SelectList_Index0": "반드시 소피아를 구하겠다고 한다",
+        "CD_Codex4_5_JakeHander_C06_Choice_004_SelectList_Index0": "무슨 뜻인지 묻는다",
+        "CD_Codex4_5_JakeHander_C06_Choice_005_SelectList_Index0": "어디에 있는지 묻는다",
+        "CD_Codex4_5_JakeHander_S01_Choice_001_SelectList_Index0": "소피아는 회복되었다고 말한다",
+        "CD_Codex4_5_JakeHander_S01_Choice_002_SelectList_Index0": "서약체를 돌려주겠다고 한다",
+        "CD_Codex4_5_JakeHander_S01_Choice_003_SelectList_Index0": "수호자에 대해 묻는다",
+        "CD_Codex4_5_JakeHander_S01_Choice_004_SelectList_Index0": "서약에 대해 묻는다",
+        "CD_Codex4_5_JakeHander_S01_Choice_005_SelectList_Index0": "작별 인사를 한다",
+        "CD_Codex4_5_JakeHander_S01_Choice_006_SelectList_Index0": "고맙지만 사양한다고 말한다",
+        "CD_Codex6_Marcia_S02_Choice_001_SelectList_Index0": "더 자세히 살펴본다",
+        "CD_Codex6_Marcia_S02_Choice_002_SelectList_Index0": "다른 부분도 살펴본다",
+        "CD_Codex6_Marcia_S02_Choice_003_SelectList_Index0": "뒷 면도 살펴본다",
+        "CD_Codex7_Elleia_C11_Choice_001_SelectList_Index0": "처치했다고 한다",
+        "CD_Codex7_Elleia_C11_Choice_002_SelectList_Index0": "리시에트가 아닌 지식의 악마를 죽였다고 한다",
+        "CD_Codex7_Elleia_C11_Choice_003_SelectList_Index0": "지식의 악마가 쓴 일지의 내용을 얘기한다",
+        "CD_Codex7_Elleia_C11_Choice_004_SelectList_Index0": "하브레스라는 이름을 어떻게 아는지 묻는다",
+        "CD_Codex8_Talon_C01_Choice_001_SelectList_Index0": "베니의 소개로 왔다고 한다",
+        "CD_Codex8_Talon_C01_Choice_002_SelectList_Index0": "해보겠다고 한다",
+        "CD_Codex8_Talon_C01_Choice_003_SelectList_Index0": "무엇을 하면 되냐고 묻는다",
+        "CD_Codex9_FerosTestify_C01_Choice_001_SelectList_Index0": "도와줄 것이 있는지 묻는다",
+        "CD_Codex9_FerosTestify_C01_Choice_002_SelectList_Index0": "대신 조사해 보겠다고 한다",
+        "CD_Codex9_Assemble_C01_Choice_001_SelectList_Index0": "소피아에게 전해들었다고 한다",
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index0": "혼자 가겠다고 한다",
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index1": "소피아와 가겠다고 한다",
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index2": "루테인과 가겠다고 한다",
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index3": "로버트와 가겠다고 한다",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index0": "왼쪽 기둥: 반시계 방향 회전",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index1": "왼쪽 기둥: 시계 방향 회전",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index2": "처음부터 다시 시작한다",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index0": "양쪽 기둥: 반시계 방향 회전",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index1": "양쪽 기둥: 시계 방향 회전",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index2": "처음부터 다시 시작한다",
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_003_SelectList_Index0": "주술을 해제한다",
+        "CD_Codex10_Melvin_C03_Choice_001_SelectList_Index0": "제니스를 찾아왔다고 한다",
+        "CD_Codex10_Melvin_C03_Choice_002_SelectList_Index0": "자초지종을 설명한다",
+        "CD_Codex10_Melvin_C03_Choice_003_SelectList_Index0": "언제 오냐고 한다",
+        "CD_Codex10_Melvin_C03_Choice_004_SelectList_Index0": "찾아가 보겠다고 한다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_001_SelectList_Index0": "새에 대해 이야기한다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_002_SelectList_Index0": "어떻게 된 거냐고 묻는다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_003_SelectList_Index0": "새와 말이 통하는 거냐고 묻는다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_004_SelectList_Index0": "제니스에 대해 물어봐 달라고 한다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_005_SelectList_Index0": "얼마나 걸리는지 묻는다",
+        "CD_Codex10_MelvinExplanation_C04_Choice_006_SelectList_Index0": "소중한 동료가 위험에 빠졌다고 한다",
+        "CD_Codex10_Melvin_C05_Choice_001_SelectList_Index0": "무슨 일이냐고 묻는다",
+        "CD_Codex10_Melvin_C05_Choice_002_SelectList_Index0": "무슨 문제가 생겼는지 묻는다",
+        "CD_Codex10_Melvin_C05_Choice_003_SelectList_Index0": "봉인을 강화하는 방법에 대해 묻는다",
+        "CD_Codex10_Melvin_C05_Choice_004_SelectList_Index0": "알겠다고 한다",
+        "CD_Codex10_Melvin_C07_Choice_001_SelectList_Index0": "모두 채웠다고 한다",
+        "CD_Codex10_Theodor_C07_Choice_001_SelectList_Index0": "테오도르를 부른다",
+        "CD_Codex10_Theodor_C07_Choice_002_SelectList_Index0": "그럼 행방을 찾을 수 없는지 묻는다",
+        "CD_Codex10_Theodor_C07_Choice_003_SelectList_Index0": "기다리겠다고 한다",
+        "CD_Codex10_Theodor_C07_Choice_004_SelectList_Index0": "...알겠다고 한다",
+        "CD_Codex10_Theodor_C09_Choice_001_SelectList_Index0": "무사히 끝나서 다행이라고 한다",
+        "CD_Codex10_Theodor_C10_Choice_001_SelectList_Index0": "제니스와 연락이 됐는지 묻는다",
+        "CD_Codex10_Theodor_C10_Choice_002_SelectList_Index0": "어디냐고 묻는다",
+        "CD_Codex10_Theodor_C10_Choice_003_SelectList_Index0": "어떻게 가면 되는지 묻는다",
+        "CD_Codex10_HaleBerpheus_Choice_001_SelectList_Index0": "찾아온 이유를 설명한다",
+        "CD_Codex10_HaleBerpheus_Choice_002_SelectList_Index0": "불의 힘이 필요하다고 한다",
+        "CD_Codex11_Theodor_C01_Choice_001_SelectList_Index0": "정말 괜찮겠냐고 묻는다",
+        "CD_Codex11_TrackingClay_C05_Choice_001_SelectList_Index0": "괜찮은지 묻는다",
+        "CD_Codex11_TrackingClay_C05_Choice_002_SelectList_Index0": "저곳이 어디인지 묻는다",
+        "CD_Codex11_TrackingClay_C05_Choice_003_SelectList_Index0": "구하러 가야한다고 한다",
+        "CD_Codex11_GiselleTalk_C06_Choice_001_SelectList_Index0": "소녀에게 말을 걸어본다",
+        "CD_Codex11_GiselleTalk_C06_Choice_002_SelectList_Index0": "일단 한 걸음 물러선다",
+        "CD_Codex11_GiselleTalk_C06_Choice_003_SelectList_Index0": "부드러운 목소리로 진정시킨다",
+        "CD_Codex11_GiselleTalk_C06_Choice_004_SelectList_Index0": "팔이 아픈지 묻는다",
+        "CD_Codex11_GiselleTalk_C06_Choice_005_SelectList_Index0": "도와주겠다고 말한다",
+        "CD_Codex11_GiselleTalk_C06_Choice_006_SelectList_Index0": "혹시 배가 고픈지 묻는다",
+        "CD_Codex12_ChamirTalk_C01_Choice_001_SelectList_Index0": "턱을 만지며 특별 음료를 주문한다",
+        "CD_Codex12_ChamirTalk_C01_Choice_002_SelectList_Index0": "탄산수에 우유 세 방울을 추가한다",
+        "CD_Codex12_ChamirTalk_C01_Choice_003_SelectList_Index0": "뜨거운 잔에 달라고 한다",
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index0": "1개",
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index1": "3개",
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index2": "적당히",
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index0": "저항군...입니다...",
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index1": "저하앙구운~",
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index2": "저어하앙구운이당!",
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index0": "카나리아... 찾아왔습니다...",
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index1": "카나~리아~ 만나러~",
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index2": "카나리아르을 만나러 왔땅!",
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index0": "클레이 님을... 찾으러 왔습니다...",
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index1": "잡혀간 클레이 니임~ 차즈러~",
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index2": "잡혀가안 클레이 님 찾으러 와땅!",
+        "CD_Codex12_ChamirTalk_C01_Choice_008_SelectList_Index0": "어떻게 된 건지 묻는다",
+        "CD_Codex12_ChamirTalk_C01_Choice_009_SelectList_Index0": "그렇다고 한다",
+        "CD_Codex13_OminusSign_Choice_001_SelectList_Index0": "함께하겠다고 말한다",
+        "CD_Codex13_Janice_Choice_001_SelectList_Index0": "제니스의 건강에 대해 묻는다",
+        "CD_Codex13_Janice_Choice_002_SelectList_Index0": "무슨 일인지 묻는다",
+        "CD_Codex13_Janice_Choice_003_SelectList_Index0": "알겠다고 한다",
+        "CD_Codex13_Iscar_Choice_001_SelectList_Index0": "기억이 나지 않는다고 말한다",
+        "CD_Codex13_Iscar_Choice_002_SelectList_Index0": "별 조각의 힘을 갖고 있는지 묻는다",
+        "CD_Codex13_Iscar_Choice_003_SelectList_Index0": "임무를 맡겠다고 한다",
+        "CD_SE_001_SiegeTour_DavinciJake_Choice_001_SelectList_Index1": "사상자가 나지 않는 조건으로 다빈치에게 공감한다 (칭호 ^<imgf=IMG_Dialogue_PCSubtitle>냉정한 전략가 획득)",
+        "CD_SE_001_SiegeTour_DavinciJake_Choice_001_SelectList_Index2": "사상자가 나지 않는 조건으로 제이크 핸더에게 공감한다 (칭호 ^<imgf=IMG_Dialogue_PCSubtitle>열혈의 승부사 획득)",
+        "CD_SE_003_AbyssGuide_TimeTraveler_Choice_001_SelectList_Index0": "진정하라며 보고 내용에 대해 묻는다",
+        "CD_SE_004_SpearWithWolves_Benny_Choice_001_SelectList_Index0": "무슨 일인지 묻는다",
+        "CD_SE_004_SpearWithWolves_Benny_Choice_002_SelectList_Index0": "뭐라고 하는지 묻는다",
+        "CD_SE_012_HomeSweetHome_Twins_Choice_001_SelectList_Index0": "헛기침을 하며 진정하라고 한다",
+        "CD_SE_012_HomeSweetHome_Twins_Choice_002_SelectList_Index0": "아직 잘 모르겠다고 한다",
+        "CD_SE_012_HomeSweetHome_Select_Choice_001_SelectList_Index0": "캐슬러 마을에서 살아보기로 결정한다",
+        "CD_SE_012_HomeSweetHome_Select_Choice_002_SelectList_Index0": "비엔타 마을에서 살아보기로 결정한다",
+        "CD_SE_012_HomeSweetHome_Select_Choice_001_SelectList_Index1": "비엔타 마을에서 살아보기로 결정한다",
+        "CD_SE_Orb_TalkWithTania_001_SelectList_Index0": "왜 공격했는지 묻는다",
+        "CD_SE_Orb_TalkWithTania_002_SelectList_Index0": "나도 휘둘린 것 같다고 한다",
+        "CD_SE_Orb_TalkWithTania_003_SelectList_Index0": "심상세계에서 겪은 일을 이야기한다",
+        "CD_SE_Orb_TalkWithTania_004_SelectList_Index0": "혹시 별조각의 힘으로 공명했냐고 한다",
+        "CD_SE_Orb_TalkWithTania_005_SelectList_Index0": "의심스럽게 쳐다본다",
+        "CD_SE_Orb_TalkWithTania_006_SelectList_Index0": "대답한 뒤 상대의 이름도 묻는다",
+        "CD_SE_Tower_DisappearAshien_02_Choice_SelectList_Index0": "방마제 처리를 하지 않은 것이 걸린다고 한다",
+        "CD_SE_Tower_DisappearAshien_04_Choice_SelectList_Index0": "그림을 한번 보겠다고 한다",
+        "CD_SE_Tower_AshienTalk_02_Choice_SelectList_Index0": "괜찮은지 묻는다",
+        "CD_SE_Tower_AshienTalk_04_Choice_SelectList_Index0": "눈에 대해 이야기 한다",
+        "CD_SE_Tower_AshienTalk_06_Choice_SelectList_Index0": "이 공간에 대해 묻는다",
+        "CD_SE_Tower_AshienTalk_08_Choice_SelectList_Index0": "칼란시아의 의식에 대해 이야기 한다",
+        "CD_SE_Tower_AshienTalk_10_Choice_SelectList_Index0": "무너지고 있는 것 같다고 한다",
+        "CD_SE_Tower_AshienTalk_12_Choice_SelectList_Index0": "잠시 머뭇거리며, 애시핸을 쳐다본다",
+        "CD_AD_S2_02_CS_AwakenAdriana_001_SelectList_Index0": "괜찮으니 진정하라고 한다",
+        "CD_AD_S2_02_CS_AwakenAdriana_002_SelectList_Index0": "무슨 얘기인지 자세히 얘기해보라고 한다"
+      },
+      "KeysToMetaData": {
+        "CD_SE_Tower_AshienTalk_12_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_AshienTalk_10_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_AshienTalk_08_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_AshienTalk_06_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_AshienTalk_04_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_AshienTalk_02_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_DisappearAshien_04_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Tower_DisappearAshien_02_Choice_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_006_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_Orb_TalkWithTania_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_012_HomeSweetHome_Select_Choice_001_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_SE_012_HomeSweetHome_Select_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_012_HomeSweetHome_Select_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_012_HomeSweetHome_Twins_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_012_HomeSweetHome_Twins_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_004_SpearWithWolves_Benny_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_004_SpearWithWolves_Benny_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_003_AbyssGuide_TimeTraveler_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_SE_001_SiegeTour_DavinciJake_Choice_001_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_SE_001_SiegeTour_DavinciJake_Choice_001_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Iscar_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Iscar_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Iscar_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Janice_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Janice_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_Janice_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex13_OminusSign_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_009_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_008_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_007_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_006_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex12_ChamirTalk_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_006_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_GiselleTalk_C06_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_TrackingClay_C05_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_TrackingClay_C05_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_TrackingClay_C05_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex11_Theodor_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_HaleBerpheus_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_HaleBerpheus_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C10_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C10_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C10_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C09_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C07_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C07_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C07_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Theodor_C07_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C07_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C05_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C05_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C05_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C05_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_006_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_MelvinExplanation_C04_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C03_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C03_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C03_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex10_Melvin_C03_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_MoonlightPuzzle_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index3": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_Assemble_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_Assemble_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_FerosTestify_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex9_FerosTestify_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex8_Talon_C01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex8_Talon_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex8_Talon_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex7_Elleia_C11_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex7_Elleia_C11_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex7_Elleia_C11_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex7_Elleia_C11_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex6_Marcia_S02_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex6_Marcia_S02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex6_Marcia_S02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_006_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_S01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_C06_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_C06_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_C06_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_C06_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_JakeHander_C06_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_Leonard_C02_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_Leonard_C02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_Leonard_C02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_Sophia_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_5_Sophia_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S03_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S03_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S03_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_S01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C09_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C09_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C09_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C09_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C09_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_DavinciTalk_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_02_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_02_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_02_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Davinci_C08_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C06_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C06_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C06_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Sophia_C06_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C03_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C03_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C03_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex4_Rutein_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index2": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index1": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_GoblinInvasionOut_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_GoblinInvasionOut_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C10_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C08_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C08_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C08_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C08_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex3_Henson_C08_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_04_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_03_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_03_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Henry_C08_01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C08_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C08_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C07_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C07_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C07_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C00_Choice_005_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C00_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C00_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C00_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex2_Soiri_C00_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C06_02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C06_02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C06_02_Choice_000_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C06_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C02_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C02_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C02_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex1_Martinay_C02_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C07_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C07_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C07_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C07_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C04_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C04_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C04_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Clay_C04_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C04_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C03_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C01_Choice_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C01_Choice_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C01_Choice_002_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Codex0_Lottie_C01_Choice_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Tutorial_Lottie_001_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Tutorial_PCName_004_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Tutorial_PCName_003_SelectList_Index0": {
+          "MetaInfo": ""
+        },
+        "CD_Tutorial_PCName_002_SelectList_Index0": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

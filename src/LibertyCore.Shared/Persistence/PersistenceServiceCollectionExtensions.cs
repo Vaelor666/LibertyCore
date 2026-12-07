@@ -1,3 +1,4 @@
+using LibertyCore.Shared.World;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
@@ -25,11 +26,14 @@ public static class PersistenceServiceCollectionExtensions
 
         services.AddSingleton<IGameDataRepository>(sp =>
         {
-            string? conn = ResolveConnectionString(configuration, explicitPostgresConnectionString);
-            ILogger<PostgresGameDataRepository> logger =
-                sp.GetRequiredService<ILogger<PostgresGameDataRepository>>();
+            string? configuredDataRoot = configuration["DataImporter:DataRoot"] ?? configuration["World:DataRoot"];
+            ILogger<JsonWorldCatalogLoader> logger =
+                sp.GetRequiredService<ILogger<JsonWorldCatalogLoader>>();
 
-            return new PostgresGameDataRepository(conn, warnLogger: msg => logger.LogWarning("{Message}", msg));
+            return new JsonWorldCatalogLoader(
+                configuredDataRoot,
+                infoLogger: msg => logger.LogInformation("{Message}", msg),
+                warnLogger: msg => logger.LogWarning("{Message}", msg));
         });
 
         return services;

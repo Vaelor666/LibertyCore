@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="953352790" id="WP_Item_Nix_Species" revision="0" feature_tag="UP_C001" publisher_tag="ALL" description="닉스 종족 코어" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="953156269" id="SkillSet_WP_Item_Nix_Species_01" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" description="야생류 피해 강화" unlock_level="1">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953221870">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Species_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Species_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953549564" id="SkillSet_WP_Item_Nix_Species_02" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="아인류 피해 강화">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953811739">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Species_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Species_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953615102" id="SkillSet_WP_Item_Nix_Species_03" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="피조류 피해 강화">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953877310">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Species_03" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Species_03" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953418495" id="SkillSet_WP_Item_Nix_Species_04" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="악마류 피해 강화">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953680738">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Species_04" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Species_04" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953484032" id="SkillSet_WP_Item_Nix_Species_05" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="UP_C001" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="불사류 피해 강화">
+      <context uid="0" feature_tag="UP_C001" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953746323">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Nix_Species_05" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Nix_Species_05" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

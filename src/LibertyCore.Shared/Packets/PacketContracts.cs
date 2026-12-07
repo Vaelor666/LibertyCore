@@ -9,6 +9,10 @@ namespace LibertyCore.Shared.Packets;
 public static class GateOpcodes
 {
     public const uint FrameLengthXorMask = 0xB06C4A01u;
+    public const uint OpcodeXorMask = 0x12345678u;
+
+    public static ushort ToInternalOpcode(uint wireOpcode) => unchecked((ushort)(wireOpcode ^ OpcodeXorMask));
+    public static uint ToWireOpcode(ushort internalOpcode) => OpcodeXorMask ^ internalOpcode;
 
     public const uint WorldListRequestC2S = 0x1234F65Du;
     public const uint WorldListResponseS2C = 0x1234F65Eu;
@@ -59,6 +63,11 @@ public static class GateOpcodes
 /// </summary>
 public static class WorldOpcodes
 {
+    public const uint OpcodeXorMask = GateOpcodes.OpcodeXorMask;
+
+    public static ushort ToInternalOpcode(uint wireOpcode) => GateOpcodes.ToInternalOpcode(wireOpcode);
+    public static uint ToWireOpcode(ushort internalOpcode) => GateOpcodes.ToWireOpcode(internalOpcode);
+
     // Zone Login / Key Exchange
     public const uint ZoneEnterRequestC2S = 0x12347F78u;
     public const uint ZoneEnterKeyExchangeS2C = 0x12347F6Fu;

@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLRaidSkillInfo_AGS",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLRaidSkillInfo_AGS",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeRaidSkillInfo'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "Skill_Raiders_Summon_Roen_Attack": {
+        "UID": 1,
+        "SkillComplexId": "Skill_Raiders_Summon_Roen_Attack",
+        "Cost": 180
+      },
+      "Skill_Raiders_Summon_Roen_Defense": {
+        "UID": 2,
+        "SkillComplexId": "Skill_Raiders_Summon_Roen_Defense",
+        "Cost": 180
+      },
+      "Skill_Raiders_Summon_Roen_Heal": {
+        "UID": 3,
+        "SkillComplexId": "Skill_Raiders_Summon_Roen_Heal",
+        "Cost": 180
+      },
+      "Skill_Raiders_Summon_Janice_IceArea": {
+        "UID": 4,
+        "SkillComplexId": "Skill_Raiders_Summon_Janice_IceArea",
+        "Cost": 180
+      },
+      "Skill_Raiders_Summon_Janice_IceSpear": {
+        "UID": 5,
+        "SkillComplexId": "Skill_Raiders_Summon_Janice_IceSpear",
+        "Cost": 180
+      },
+      "Skill_Raiders_Summon_Janice_IceCure": {
+        "UID": 6,
+        "SkillComplexId": "Skill_Raiders_Summon_Janice_IceCure",
+        "Cost": 180
+      }
+    }
+  }
+]

@@ -1,0 +1,493 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringMenuItem",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringMenuItem",
+    "StringTable": {
+      "TableNamespace": "TLMenuItem",
+      "KeysToEntries": {
+        "ItemSell_MenuName": "판매",
+        "ItemEquipPresetOne_MenuName": "1세트에 착용",
+        "ItemEquipPresetTwo_MenuName": "2세트에 착용",
+        "ItemEquipPresetOneMain_MenuName": "1세트의 주무기에 착용",
+        "ItemEquipPresetTwoMain_MenuName": "2세트의 주무기에 착용",
+        "ItemEquipPresetOneSub_MenuName": "1세트의 부무기에 착용",
+        "ItemEquipPresetTwoSub_MenuName": "2세트의 부무기에 착용",
+        "ItemUnEquipPresetOne_MenuName": "1세트 착용해제",
+        "ItemUnEquipPresetTwo_MenuName": "2세트 착용해제",
+        "ItemUse_MenuName": "사용",
+        "ItemEquip_MenuName": "착용",
+        "ItemEquipMain_MenuName": "주무기 착용",
+        "ItemEquipSub_MenuName": "부무기 착용",
+        "ItemEquipAcc01_MenuName": "첫 번째 슬롯 착용",
+        "ItemEquipAcc02_MenuName": "두 번째 슬롯 착용",
+        "ItemUnequip_MenuName": "착용 해제",
+        "ItemRegist_MenuName": "등록",
+        "ItemAutoUse_MenuName": "자동 사용/해제",
+        "ItemAutoUseOff_MenuName": "자동 사용 해제",
+        "ItemUnregist_MenuName": "등록 해제",
+        "ItemUsage_MenuName": "사용처 보기 ^<imgf=IMG_InfoIcon>",
+        "ItemEnchantEquip_MenuName": "강화",
+        "ItemEnchantScroll_MenuName": "주문서 등록",
+        "ItemEnchantUnregister_MenuName": "등록 해제",
+        "ItemDestruct_MenuName": "파괴",
+        "ItemComposition_MenuName": "합성",
+        "ItemPick_MenuName": "찾기",
+        "ItemKeep_MenuName": "보관",
+        "ItemShowEquips_MenuName": "장착 가능 장비 보기",
+        "ItemLock_MenuName": "잠금",
+        "ItemLockActionGuide_MenuName": "잠금",
+        "ItemUnlock_MenuName": "잠금 해제",
+        "ItemUnlockActionGuide_MenuName": "잠금 해제",
+        "ItemTradeSearch_MenuName": "거래소 검색",
+        "ItemTradeSell_MenuName": "거래소 등록",
+        "ItemChatShare_MenuName": "채팅 공유",
+        "ItemQuickSlot_MenuName": "퀵슬롯 등록",
+        "ItemTraitExtract_MenuName": "특성 추출",
+        "ItemRubbing_MenuName": "탁본",
+        "ItemTraitList_MenuName": "장비 정보",
+        "ItemLottery_MenuName": "확률 정보",
+        "ItemRune_MenuName": "룬 정보",
+        "ItemRuneSocket_MenuName": "룬 관리",
+        "ItemFishCollection_MenuName": "어류 도감",
+        "ItemCompareOtherSlot_MenuName": "다른 슬롯 아이템과 비교하기",
+        "FloatingFrameResetPositionButton_MenuName": "창 위치 초기화",
+        "FloatingFrameResetPositionAllButton_MenuName": "모든 창 위치 초기화",
+        "InteractCancel_MenuName": "닫기",
+        "ContextName_MenuName": "{0}",
+        "ContextGuildName_MenuName": "{0}",
+        "ContextWhisper_MenuName": "^<c=@Chat_Whisper>귓속말^</c>",
+        "ContextFollow_MenuName": "따라가기",
+        "ContextKickParty_MenuName": "파티 추방",
+        "ContextPartyLeaderChange_MenuName": "파티장 위임",
+        "ContextInviteParty_MenuName": "^<c=@Chat_Party>파티 초대^</c>",
+        "ContextLeaveParty_MenuName": "파티 탈퇴",
+        "ContextInviteGuild_MenuName": "길드 초대",
+        "ContextApplyGuild_MenuName": "길드 지원",
+        "ContextTrainee_MenuName": "길드원 임명",
+        "ContextInteractCancel_MenuName": "닫기",
+        "ContextCharacterCard_MenuName": "캐릭터 명함",
+        "ChatTabEdit_MenuName": "탭 편집",
+        "ChatTabLock_MenuName": "탭 잠금",
+        "ChatTabUnlock_MenuName": "탭 잠금 해제",
+        "ChatTabDel_MenuName": "탭 삭제",
+        "PcWhisper_MenuName": "귓속말",
+        "PcFollow_MenuName": "따라가기",
+        "PcInviteParty_MenuName": "파티 초대",
+        "PcInvitePartyLeader_MenuName": "파티 초대",
+        "PcInviteGuild_MenuName": "길드 초대",
+        "PcApplyGuild_MenuName": "길드 지원",
+        "PartyPin_MenuName": "파티 핀 권한",
+        "PartyPinMaster_MenuName": "파티장만",
+        "PartyPinAll_MenuName": "파티원 전체",
+        "GuildLeave_MenuName": "길드 탈퇴",
+        "GuildLeaderChange_MenuName": "길드장 위임",
+        "GuildGradeSubMaster_MenuName": "참모관 임명",
+        "GuildGradeGuardian_MenuName": "수호대 임명",
+        "GuildGradeTrainee_MenuName": "길드원 임명",
+        "GuildKick_MenuName": "길드 추방",
+        "PVPHistoryWhisper_MenuName": "귓속말",
+        "MagicDollSummon_MenuName": "소환",
+        "MagicDollDismiss_MenuName": "소환 해제",
+        "MagicDollComposition_MenuName": "합성",
+        "MagicDollEntryOff_MenuName": "등록 해제",
+        "SavedPlaceChangeText_MenuName": "수정",
+        "SavedPlaceDelete_MenuName": "삭제",
+        "PcRelationshipFriendAdd_MenuName": "친구 요청",
+        "PcRelationshipCancelAddingFriend_MenuName": "친구 요청 취소",
+        "PcRelationshipFriendRemove_MenuName": "친구 끊기",
+        "PcRelationshipBlockAdd_MenuName": "차단 등록",
+        "PcRelationshipBlockRemove_MenuName": "차단 제외",
+        "PcRelationshipFavoriteAdd_MenuName": "관심 등록",
+        "PcRelationshipFavoriteRemove_MenuName": "관심 해제",
+        "PcRelationshipUnfavoriteAdd_MenuName": "경계 등록",
+        "PcRelationshipUnfavoriteRemove_MenuName": "경계 해제",
+        "PcSendUserPost_MenuName": "우편 쓰기",
+        "PcReport_MenuName": "신고",
+        "PcInviteGroupChat_MenuName": "그룹 초대",
+        "Polymorph_MenuName": "변신",
+        "PolymorphEntryOff_MenuName": "등록 해제",
+        "PolymorphElixineExtract_MenuName": "추출",
+        "PolymorphElixineEnchant_MenuName": "강화",
+        "Worldmap_MenuName": "지도",
+        "Character_MenuName": "캐릭터",
+        "Inventory_MenuName": "소지품",
+        "Skill_MenuName": "스킬",
+        "ContextChatGroupDeport_MenuName": "추방",
+        "PCContext_CharacterCard_MenuName": "^<imgf=IMG_Character_Menu>캐릭터 명함",
+        "PCContext_PcInviteParty_MenuName": "^<imgf=IMG_ChatInput_Party>파티 초대",
+        "PCContext_PcInvitePartyLeader_MenuName": "^<imgf=IMG_ChatInput_Party>파티 초대",
+        "PCContext_PartyLeaderChange_MenuName": "^<imgf=IMG_ChatInput_Party>파티장 위임",
+        "PCContext_PartyKick_MenuName": "^<imgf=IMG_ChatInput_Party>파티 추방",
+        "PCContext_Whisper_MenuName": "^<imgf=IMG_ChatInput_Whisper>귓속말",
+        "PCContext_PcFollow_MenuName": "^<imgf=IMG_AutoMove>따라가기",
+        "ItemSlotPreviewPackage_MenuName": "상자 미리보기",
+        "ItemSlotPreviewPackage_ConsoleMenuName": "상자 미리보기",
+        "ItemUnequipAllCombatPresets_MenuName": "전체 착용 해제",
+        "ItemTraitEquip_MenuName": "특성",
+        "PcHousingVisit_MenuName": "주택 방문"
+      },
+      "KeysToMetaData": {
+        "PcHousingVisit_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemTraitEquip_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnequipAllCombatPresets_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemSlotPreviewPackage_ConsoleMenuName": {
+          "MetaInfo": ""
+        },
+        "ItemSlotPreviewPackage_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_PcFollow_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_Whisper_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_PartyKick_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_PartyLeaderChange_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_PcInvitePartyLeader_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_PcInviteParty_MenuName": {
+          "MetaInfo": ""
+        },
+        "PCContext_CharacterCard_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextChatGroupDeport_MenuName": {
+          "MetaInfo": ""
+        },
+        "Skill_MenuName": {
+          "MetaInfo": ""
+        },
+        "Inventory_MenuName": {
+          "MetaInfo": ""
+        },
+        "Character_MenuName": {
+          "MetaInfo": ""
+        },
+        "Worldmap_MenuName": {
+          "MetaInfo": ""
+        },
+        "PolymorphElixineEnchant_MenuName": {
+          "MetaInfo": ""
+        },
+        "PolymorphElixineExtract_MenuName": {
+          "MetaInfo": ""
+        },
+        "PolymorphEntryOff_MenuName": {
+          "MetaInfo": ""
+        },
+        "Polymorph_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcInviteGroupChat_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcReport_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcSendUserPost_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipUnfavoriteRemove_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipUnfavoriteAdd_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipFavoriteRemove_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipFavoriteAdd_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipBlockRemove_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipBlockAdd_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipFriendRemove_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipCancelAddingFriend_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcRelationshipFriendAdd_MenuName": {
+          "MetaInfo": ""
+        },
+        "SavedPlaceDelete_MenuName": {
+          "MetaInfo": ""
+        },
+        "SavedPlaceChangeText_MenuName": {
+          "MetaInfo": ""
+        },
+        "MagicDollEntryOff_MenuName": {
+          "MetaInfo": ""
+        },
+        "MagicDollComposition_MenuName": {
+          "MetaInfo": ""
+        },
+        "MagicDollDismiss_MenuName": {
+          "MetaInfo": ""
+        },
+        "MagicDollSummon_MenuName": {
+          "MetaInfo": ""
+        },
+        "PVPHistoryWhisper_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildKick_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildGradeTrainee_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildGradeGuardian_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildGradeSubMaster_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildLeaderChange_MenuName": {
+          "MetaInfo": ""
+        },
+        "GuildLeave_MenuName": {
+          "MetaInfo": ""
+        },
+        "PartyPinAll_MenuName": {
+          "MetaInfo": ""
+        },
+        "PartyPinMaster_MenuName": {
+          "MetaInfo": ""
+        },
+        "PartyPin_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcApplyGuild_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcInviteGuild_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcInvitePartyLeader_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcInviteParty_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcFollow_MenuName": {
+          "MetaInfo": ""
+        },
+        "PcWhisper_MenuName": {
+          "MetaInfo": ""
+        },
+        "ChatTabDel_MenuName": {
+          "MetaInfo": ""
+        },
+        "ChatTabUnlock_MenuName": {
+          "MetaInfo": ""
+        },
+        "ChatTabLock_MenuName": {
+          "MetaInfo": ""
+        },
+        "ChatTabEdit_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextCharacterCard_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextInteractCancel_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextTrainee_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextApplyGuild_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextInviteGuild_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextLeaveParty_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextInviteParty_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextPartyLeaderChange_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextKickParty_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextFollow_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextWhisper_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextGuildName_MenuName": {
+          "MetaInfo": ""
+        },
+        "ContextName_MenuName": {
+          "MetaInfo": ""
+        },
+        "InteractCancel_MenuName": {
+          "MetaInfo": ""
+        },
+        "FloatingFrameResetPositionAllButton_MenuName": {
+          "MetaInfo": ""
+        },
+        "FloatingFrameResetPositionButton_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemCompareOtherSlot_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemFishCollection_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemRuneSocket_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemRune_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemLottery_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemRubbing_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemTraitExtract_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemQuickSlot_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemChatShare_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemTradeSell_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemTradeSearch_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnlockActionGuide_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnlock_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemLockActionGuide_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemLock_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemShowEquips_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemKeep_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemPick_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemComposition_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemDestruct_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEnchantUnregister_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEnchantScroll_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEnchantEquip_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUsage_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnregist_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemAutoUseOff_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemAutoUse_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemRegist_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnequip_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipAcc02_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipAcc01_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipSub_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipMain_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquip_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUse_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnEquipPresetTwo_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemUnEquipPresetOne_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetTwoSub_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetOneSub_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetTwoMain_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetOneMain_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetTwo_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemEquipPresetOne_MenuName": {
+          "MetaInfo": ""
+        },
+        "ItemSell_MenuName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

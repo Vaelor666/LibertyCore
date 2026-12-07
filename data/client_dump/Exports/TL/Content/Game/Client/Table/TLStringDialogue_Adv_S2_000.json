@@ -1,0 +1,548 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDialogue_Adv_S2_000",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDialogue_Adv_S2_000",
+    "StringTable": {
+      "TableNamespace": "TLDialogue_Adv_S2_000",
+      "KeysToEntries": {
+        "D_Codex_AD_S2_000_C00_SienaLetter_001_DialogueStr": "^<c=@MK_D_Dialogue>{gva_PcName}^</c>! 오랜만이에요. 그동안의 활약은 ^<c=@MK_D_Dialogue>다빈치^</c> 님과 ^<c=@MK_D_Dialogue>제이크^</c> 님께 전해 들었어요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_002_DialogueStr": "당신에게 부탁하고 싶은 일이 있어요. 당신이 가진 ^<c=@Codex_AD_HN>실라베스의 별조각^</c>과 관련된 일이에요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_003_DialogueStr": "요즘 ^<c=@MK_UI_Siege_Enemy>실라베스 교단^</c>의 움직임이... 심상치 않아요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_004_DialogueStr": "^<c=@Codex_AD_HN>탐욕의 탑^</c>도 관련된 것 같고, ^<c=@MK_UI_Siege_Enemy>마물 합성 실험^</c>까지 하고 있어요... 분명 뭔가 꾸미고 있어요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_005_DialogueStr": "^<c=@MK_D_Place>실라베스 사원^</c> 안에 ^<c=@MK_D_Dialogue>숨겨진 서고^</c>가 있다는 정보를 확보했어요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_006_DialogueStr": "분명 거기에 ^<c=@MK_D_Dialogue>단서^</c>가 있을 거예요. 그들이 무엇을 노리는지 확인해 주세요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_007_DialogueStr": "^<c=@MK_D_Place>실라베스 사원^</c> 앞에 가면 ^<c=@Codex_AD_HN>함께 조사할 사람^</c>이 있을 거예요. 당신이 반가워할 사람이에요.",
+        "D_Codex_AD_S2_000_C00_SienaLetter_008_DialogueStr": "조사가 끝나면 ^<c=@MK_D_Place>크림슨 장원^</c>으로 와 주세요. 임시 주둔지를 마련해뒀어요. 몸 조심하세요.",
+        "D_Codex_AD_S2_000_C01_Benny_001_SPK_DialogueStr": "어휴 언제 오는 거야, 여기 계속 서 있으려니 좀 무섭다...",
+        "D_Codex_AD_S2_000_C01_Benny_002_DialogueStr": "어? ^<c=@MK_D_Dialogue>{gva_PcName}^</c> 너였구나! 모르는 사람이 올까봐 걱정했는데, 너라서 다행이다!",
+        "D_Codex_AD_S2_000_C01_Benny_003_DialogueStr": "어, 맞아. ^<c=@MK_D_Dialogue>시에나^</c>라고 하셨나? 갑자기 부르셔서 가봤더니 특별 임무를 주시더라.",
+        "D_Codex_AD_S2_000_C01_Benny_003_PC_DialogueStr": "반가워하며 임무를 받았는지 묻는다",
+        "D_Codex_AD_S2_000_C01_Benny_004_DialogueStr": "^<c=@MK_UI_Siege_Enemy>실라베스 교단^</c> 조사 임무라던데, 같이 갈 사람이 있다길래 누군가 했더니... 너라서 정말 다행이다.",
+        "D_Codex_AD_S2_000_C01_Benny_005_DialogueStr": "특히 너는 이미 ^<c=@MK_D_Dialogue>유명 인사^</c>가 되어버렸잖아. 내 친구가 이런 엄청난 사람이라니... 너무 좋다~",
+        "D_Codex_AD_S2_000_C01_Benny_006_DialogueStr": "왜 그래~ 다 네가 해낸 거잖아. ^<c=@MK_D_Dialogue>로티^</c>도 좋아할 거고, 우리 ^<c=@MK_D_Place>위스프 섬^</c> 사람들은 다 널 응원하고 있어.",
+        "D_Codex_AD_S2_000_C01_Benny_006_PC_DialogueStr": "부끄러우니 그만하라고 한다",
+        "D_Codex_AD_S2_000_C01_Benny_007_DialogueStr": "그래, 여기 계속 있다간 들킬 것 같아. 정문은 위험한데... 어떻게 들어가지?",
+        "D_Codex_AD_S2_000_C01_Benny_007_PC_DialogueStr": "고맙다며, 이제 이동하자고 한다",
+        "D_Codex_AD_S2_000_C01_Benny_008_DialogueStr": "그래? 좋았어! 어디 가보자고!",
+        "D_Codex_AD_S2_000_C01_Benny_008_PC_DialogueStr": "방법을 알고 있다고 한다",
+        "D_Codex_AD_S2_000_C01_Benny_011_DialogueStr": "아이고 삭신이야... 우리 살아있는 거 맞지?",
+        "D_Codex_AD_S2_000_C01_Benny_012_DialogueStr": "^<c=@Codex_AD_HN>별조각의 힘^</c> 덕분이야? 너 아니었으면 큰일 날 뻔했잖아?",
+        "D_Codex_AD_S2_000_C01_Benny_012_PC_DialogueStr": "아무 일 없으니 걱정말라고 한다",
+        "D_Codex_AD_S2_000_C01_Benny_013_DialogueStr": "아, 이러고 있을 때가 아니지. 우리 임무!",
+        "D_Codex_AD_S2_000_C01_Benny_014_DialogueStr": "저기 있는 석상을 지키고 있었던 것 같은데... 얼른 가서 살펴보자.",
+        "D_Codex_AD_S2_000_C01_Benny_061_SPK_DialogueStr": "너랑 같이 가서 정말 다행이야.",
+        "D_Codex_AD_S2_000_C01_Benny_062_SPK_DialogueStr": "사원에 이런 곳이 있었나? 우리 꽤 깊이 들어온 것 같아.",
+        "D_Codex_AD_S2_000_C01_Benny_063_SPK_DialogueStr": "앞에 ^<c=@MK_UI_Siege_Enemy>교단^</c> 녀석들이 있어. 가자!",
+        "D_Codex_AD_S2_000_C01_Benny_064_SPK_DialogueStr": "이야압! 이쪽이다!",
+        "D_Codex_AD_S2_000_C01_Benny_065_SPK_DialogueStr": "음? 저 ^<c=@MK_D_Dialogue>석상^</c>은 또 뭐지?",
+        "D_Codex_AD_S2_000_C01_Benny_066_SPK_DialogueStr": "뭐야! 네가 한 거야?",
+        "D_Codex_AD_S2_000_C01_Benny_067_SPK_DialogueStr": "으아악! 뭐야!",
+        "D_Codex_AD_S2_000_C01_Benny_068_SPK_DialogueStr": "어? 야! 너 옆에!",
+        "D_Codex_AD_S2_000_C01_Benny_069_SPK_DialogueStr": "사, 사람살려~!",
+        "D_Codex_AD_S2_000_C01_Benny_070_SPK_DialogueStr": "끄으응...",
+        "D_Codex_AD_S2_000_C01_Benny_071_SPK_DialogueStr": "에구구구...",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_001_DialogueStr": "잘 지냈니, 아렐리? 난 좀 피곤하구나. 요 근래 교단에 어수선한 분위기가 가시질 않아서 그래.",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_002_DialogueStr": "곧 저 바닷가에서 뭔가 중요한 걸 멀리 옮겨야 한다는 명령이 내려왔는데... 그 명령을 내린 게 ^<c=@MK_UI_Siege_Enemy>멜라니스^</c> 님이라네?",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_003_DialogueStr": "그 얘기를 듣자마자 ^<c=@MK_UI_Siege_Enemy>카자르^</c> 쪽에 줄을 댄 녀석들이 보인 반응이야 뻔했지. 한바탕 난리가 났었다고.",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_004_DialogueStr": "내가 보기엔 ^<c=@MK_UI_Siege_Enemy>오크^</c> 놈들이든 ^<c=@MK_UI_Siege_Enemy>아키움^</c> 놈들이든 다 똑같은 놈들인데. 장로님은 도대체 무슨 생각이신 걸까? ",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_005_DialogueStr": "어쨌거나, 문제는 저 고래들의 싸움에 새우만도 못한 내가 어떻게 살아남느냐 이건데...",
+        "D_Codex_AD_S2_000_C01_SilavesMonk_006_DialogueStr": "둘 중 어디에 줄을 대야 살아남을 수 있을까? 내게 지혜를 줘, 아렐리.",
+        "D_Codex_AD_S2_000_C01_SilavesResecher_001_DialogueStr": "(잉크 자국이 또렷한 게, 쓰여진지 얼마 지나지 않은 것 같다.)\n어떤 인간 여자가 ^<c=@Codex_AD_HN>실라베스 여신^</c>에 대해 조사하고 다닌다 들었다.",
+        "D_Codex_AD_S2_000_C01_SilavesResecher_002_DialogueStr": "출신도 불분명한 게, 건방지기는. 하지만 그분에 대한 믿음 없이는, 결코 진정한 진실엔 닿지 못할 것이다.",
+        "D_Codex_AD_S2_000_C01_SliavesEnter_001_DialogueStr": "다시 한 번 ^<c=@Codex_AD_HN>에스켈^</c>과 들어갔던 통로로 ^<c=@MK_D_Place>실라베스 사원^</c>에 입장한다",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_001_DialogueStr": "연구 부서와의 교리 논의 시간에 벌어진 일이다. ",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_002_DialogueStr": "^<c=@Codex_AD_HN>별 조각^</c>의 ^<c=@MK_D_Dialogue>마력 폭주 현상^</c>을 조사하던 연구 사제 카미르에게서 흥미로운 이야기를 들었다.  ",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_003_DialogueStr": "폭주는 적합자로 하여금 과한 힘을 사용하지 못하게 하는 방어기제이자 안전을 위한 신의 안배라는 초기 가설과는 달랐다.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_004_DialogueStr": "언젠가 이 세상에 돌아와 직접 현현하실 때 사용할 적합한 그릇를 찾기 위한 ^<c=@Codex_AD_HN>여신의 시험^</c>이라는 것이다. ",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_005_DialogueStr": "단순한 흥미 유도의 내용이 아니라, 장로님의 예언에도 걸맞는 이론이라 생각하여 추가 연구와 예산 배치를 명했다. ",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_006_DialogueStr": "연구의 진척을 위해 더 많은 수의 ^<c=@Codex_AD_HN>별 조각^</c>을 모아야 할 텐데, 방법을 고민해 봐야겠다.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_010_DialogueStr": "(앞부분이 조금 유실 되었지만 읽을 수 있는 부분이 있다.)\n진실을 알게 된 죄로 ^<c=@MK_UI_Siege_Enemy>악역^</c>을 자처한 우리에겐 더는 두려울 게 없다.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_010_PC_DialogueStr": "책 사이에 끼어있던 종이를 펼쳐본다",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_011_DialogueStr": "그러니 계속해서 세상에 ^<c=@MK_UI_Siege_Enemy>혼란^</c>이 가득하게 만들어야 한다. 그것이 우리에게 주어진 사명이다.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_012_DialogueStr": "^<c=@Codex_AD_HN>별^</c>이 빛나기 위해선 반드시 먼저 세상에 ^<c=@MK_UI_Siege_Enemy>어둠^</c>이 내려야 하므로. ",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_013_DialogueStr": "^<c=@Codex_AD_HN>여신^</c>께서는 ^<c=@MK_UI_Siege_Enemy>혼란^</c> 속에서 다시 돌아오실 것이다. 깃든 이의 몸을 빌려 타오르는 하나의 화신이 되어.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_014_DialogueStr": "그것이 ^<c=@Codex_AD_HN>여신^</c>께서 우리에게 전하신 단 하나의 ^<c=@MK_D_Dialogue>진실^</c>일지니.",
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_015_DialogueStr": "아아, 고결하신 ^<c=@Codex_AD_HN>실라베스^</c>의 이름 앞에 영광 있으라.\n(책을 덮으려 하자 바닥으로 편지 한통이 떨어진다.)",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_001_DialogueStr": "드디어 만들어냈다. 그 무엇보다 강한 괴수 ^<c=@MK_UI_Siege_Enemy>키마 데우스^</c>를.",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_002_DialogueStr": "^<c=@MK_UI_Siege_Enemy>아즈라엘^</c>, 그 머저리 장로가 아무리 가로막아도 스승님에게서 이어진 나의 의지를 막을 순 없다.",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_003_DialogueStr": "나의 모든 것을 걸고 세상에 존재하는 모든 저주 마법을 걸어, 스승님의 마지막 피조물 ^<c=@MK_UI_Siege_Enemy>키마 렉스^</c>를 진화시켰다. ",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_004_DialogueStr": "이제야 스승님 앞에 서도 부끄럽지 않은 연구자가 되었다. 그 여파로 나는 지금 죽어가고 있지만...",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_005_DialogueStr": "저 ^<c=@MK_UI_Siege_Enemy>괴수^</c>가 가져올 혼돈이 여신께 조금이라도 보탬이 되었다면 이 목숨 하나쯤은 아깝지 않다. ",
+        "D_Codex_AD_S2_000_C01_SliavesNavius_006_DialogueStr": "^<c=@Codex_AD_HN>실라베스^</c>여, 내 앞날을 축복하소서.",
+        "D_Codex_AD_S2_000_C02_Benny_015_SPK_DialogueStr": "어디 보자~",
+        "D_Codex_AD_S2_000_C02_Benny_016_SPK_DialogueStr": "이 책들에 쓰여있는 이야기...",
+        "D_Codex_AD_S2_000_C02_Benny_017_DialogueStr": "이 책들에 쓰여있는 이야기 정말일까? 뭔가 위험한 내용을 알아버린 느낌이야.",
+        "D_Codex_AD_S2_000_C02_Benny_018_DialogueStr": "그건 그렇지? 마지막 내용은 ^<c=@MK_UI_Siege_Enemy>실라베스 교단^</c>이 두 개로 나뉘었다는 이야기잖아?",
+        "D_Codex_AD_S2_000_C02_Benny_018_PC_DialogueStr": "다 믿을 수는 없다고 한다",
+        "D_Codex_AD_S2_000_C02_Benny_019_DialogueStr": "그래, 여기 더 있다가 놈들이 또 몰려오면 큰일이지. 어서 가자.",
+        "D_Codex_AD_S2_000_C02_Benny_019_PC_DialogueStr": "어서 가지고 나가자고 한다",
+        "D_Codex_AD_S2_000_C02_Benny_072_SPK_DialogueStr": "^<c=@MK_D_Dialogue>크림슨 장원^</c>쪽에 ^<c=@MK_D_Place>임시 막사^</c>로 오라고 하셨어.",
+        "D_Codex_AD_S2_000_C02_Benny_073_SPK_DialogueStr": "핫!",
+        "D_Codex_AD_S2_000_C02_Benny_074_SPK_DialogueStr": "이얏!",
+        "D_Codex_AD_S2_000_C02_Benny_075_SPK_DialogueStr": "받아라!",
+        "D_Codex_AD_S2_000_C02_Benny_076_SPK_DialogueStr": "이것도 받아봐라!",
+        "D_Codex_AD_S2_000_C02_Benny_077_SPK_DialogueStr": "큭.",
+        "D_Codex_AD_S2_000_C02_Benny_078_SPK_DialogueStr": "어이쿠!",
+        "D_Codex_AD_S2_000_C02_Benny_079_SPK_DialogueStr": "크윽 아프잖아!",
+        "D_Codex_AD_S2_000_C02_Benny_080_SPK_DialogueStr": "조심해!",
+        "D_Codex_AD_S2_000_C02_Benny_081_SPK_DialogueStr": "또 온다!",
+        "D_Codex_AD_S2_000_C02_Benny_082_SPK_DialogueStr": "여긴...?",
+        "D_Codex_AD_S2_000_C02_Benny_083_SPK_DialogueStr": "이쪽인가?",
+        "D_Codex_AD_S2_000_C02_Benny_084_SPK_DialogueStr": "이건 뭐지?",
+        "D_Codex_AD_S2_000_C02_Benny_085_SPK_DialogueStr": "이쪽이야.",
+        "D_Codex_AD_S2_000_C02_Benny_086_SPK_DialogueStr": "이걸봐.",
+        "D_Codex_AD_S2_000_C02_Benny_087_SPK_DialogueStr": "수상한데...",
+        "D_Codex_AD_S2_000_C02_Benny_088_SPK_DialogueStr": "이건가?",
+        "D_Codex_AD_S2_000_C02_Benny_089_SPK_DialogueStr": "음...",
+        "D_Codex_AD_S2_000_C02_Benny_090_SPK_DialogueStr": "까불고 있어.",
+        "D_Codex_AD_S2_000_C02_Benny_091_SPK_DialogueStr": "좀 천천히 오라구!",
+        "D_Codex_AD_S2_000_C02_Benny_092_SPK_DialogueStr": "해치웠나?!",
+        "D_Codex_AD_S2_000_C02_Benny_093_SPK_DialogueStr": "아닛, 또 나왔어!",
+        "D_Codex_AD_S2_000_C02_Benny_094_SPK_DialogueStr": "너에게 맡길게!",
+        "D_Codex_AD_S2_000_C02_Benny_095_SPK_DialogueStr": "너 실력이 엄청 늘었잖아?",
+        "D_Codex_AD_S2_000_C02_Benny_096_SPK_DialogueStr": "너처럼 인정받으려면 그 정도는 해야하는구나.",
+        "D_Codex_AD_S2_000_C02_Benny_097_SPK_DialogueStr": "멋진데?!",
+        "D_Codex_AD_S2_000_C02_Benny_098_SPK_DialogueStr": "크으~ 멋진 마무리였어~!",
+        "D_Codex_AD_S2_000_C02_SilavesElite_001_SPK_DialogueStr": "신성한 이곳에 함부로 발을 들이다니.",
+        "D_Codex_AD_S2_000_C02_SilavesElite_002_SPK_DialogueStr": "^<c=@Codex_AD_HN>실라베스^</c> 님의 힘을 보여주마.",
+        "D_Codex_AD_S2_000_C02_SilavesElite_003_SPK_DialogueStr": "아니, 네놈 어떻게 움직이는 거지?",
+        "D_Codex_AD_S2_000_C02_SilavesElite_004_SPK_DialogueStr": "하하하, 네놈이 그놈이구나! 제 발로 찾아오다니!",
+        "D_Codex_AD_S2_000_C02_SilavesElite_005_SPK_DialogueStr": "네놈은 결국 ^<c=@Codex_AD_HN>여신^</c>님의 품으로 가게될 것이다...",
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_001_SPK_DialogueStr": "웬놈이냐!",
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_002_SPK_DialogueStr": "누구냐!",
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_003_SPK_DialogueStr": "침입자다!",
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_004_SPK_DialogueStr": "침입자다!",
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_001_SPK_DialogueStr": "웬놈이냐!",
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_002_SPK_DialogueStr": "누구냐!",
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_003_SPK_DialogueStr": "침입자다!",
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_004_SPK_DialogueStr": "죽어라!",
+        "D_Codex_AD_S2_000_C03_Adriana_001_TL_DialogueStr": "어서 다빈치 님을 뵈어야 해요!",
+        "D_Codex_AD_S2_000_C03_Adriana_001_TL_Speaker": "여인의 목소리",
+        "D_Codex_AD_S2_000_C03_Benny_000_SPK_DialogueStr": "왔어? 기다리고 있었어. 휴우, 어서 들어가자.",
+        "D_Codex_AD_S2_000_C03_Davinchi_000_SPK_DialogueStr": "^<c=@MK_D_Dialogue>닉스^</c>는 아직도 연락이 안되는건가?",
+        "D_Codex_AD_S2_000_C03_Davinchi_001_SPK_DialogueStr": "흠, 그 이야기는 이따가 하지.",
+        "D_Codex_AD_S2_000_C03_Davinchi_002_SPK_DialogueStr": "자네들 왔군. 어서오게.",
+        "D_Codex_AD_S2_000_C03_Davinchi_003_DialogueStr": "^<c=@MK_D_Dialogue>시에나^</c>가 자네에게 이번 ^<c=@MK_D_Dialogue>임무^</c>를 맡겼다고 들었네. 여러가지로 고될텐데 그런 임무까지 맡겨서 미안하군.",
+        "D_Codex_AD_S2_000_C03_Davinchi_004_DialogueStr": "그렇게 말해주니 고맙네. 조사한 것은 어떻게 되었나?",
+        "D_Codex_AD_S2_000_C03_Davinchi_004_PC_DialogueStr": "임무를 수행했을 뿐이라고 한다",
+        "D_Codex_AD_S2_000_C03_Davinchi_005_DialogueStr": "^<c=@MK_UI_Siege_Enemy>아키움 군단^</c>의 세가 아직 건재한데, ^<c=@MK_UI_Siege_Enemy>투아렌 오크^</c>와 ^<c=@MK_UI_Siege_Enemy>실라베스 교단^</c>까지 손을 잡고 나선다면 이건 확실히 대비가 필요하겠네.",
+        "D_Codex_AD_S2_000_C03_Davinchi_005_PC_DialogueStr": "가져온 책을 건네고, 간단히 보고한다",
+        "D_Codex_AD_S2_000_C03_Davinchi_006_DialogueStr": "하지만, ^<c=@MK_UI_Siege_Enemy>아키움 군단^</c>과 ^<c=@MK_UI_Siege_Enemy>투아렌^</c>을 두고 각각 세력이 나뉘는 모양새라니, 이건 생각해 볼 일이군.",
+        "D_Codex_AD_S2_000_C03_Davinchi_007_DialogueStr": "음, 이건 더 자세히 볼 필요가 있겠네. 내가 따로 지시해 두지. 고생 많았네.",
+        "D_Codex_AD_S2_000_C03_Davinchi_008_SPK_DialogueStr": "이건 위험하군...",
+        "D_Codex_AD_S2_000_C03_Siena_000_SPK_DialogueStr": "네, 아무래도 뭔가 이상하네요. 아무리 ^<c=@MK_D_Dialogue>눈폭풍^</c>이어도 이렇게까지...",
+        "D_Codex_AD_S2_000_C03_Siena_001_DialogueStr": "역시 ^<c=@MK_UI_Siege_Enemy>실라베스 교단^</c>이 뭔가 제대로 꾸미고 있는 것 같네요.",
+        "D_Codex_AD_S2_000_C03_Siena_002_DialogueStr": "^<c=@MK_UI_Siege_Enemy>키마 킹^</c>부터 시작해서 ^<c=@MK_UI_Siege_Enemy>금지된 합성수^</c>를 만들기 시작했을 때, 이미 그들은 마법사들의 규약은 물론 생명의 고귀함마저도 대수롭지 않게 사용한다는 것을 알게 되었죠.",
+        "D_Codex_AD_S2_000_C03_Siena_003_DialogueStr": "마법사로써 정말 용서할 수 없는 놈들이에요. 역시 당신과 당신 친구에게 맡기길 잘했네요. 이 정도 정보를 얻게 될 것까지는 기대하진 않았거든요.",
+        "D_Codex_AD_S2_000_C03_Siena_004_DialogueStr": "정말 고생했어요, ^<c=@MK_D_Dialogue>{gva_PcName}^</c>.",
+        "D_Codex_AD_S2_000_C03_Siena_004_PC_DialogueStr": "과찬이라고 한다",
+        "D_Codex_AD_S2_000_C03_Siena_005_SPK_DialogueStr": "응? 밖이 소란스럽군요.",
+        "D_Codex_AD_S2_000_C03_TentSoldier_001_TL_DialogueStr": "멈춰라!"
+      },
+      "KeysToMetaData": {
+        "D_Codex_AD_S2_000_C00_SienaLetter_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_007_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_007\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_008_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_008\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_001_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_003_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_006_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_006_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_007_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_007\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_007_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_007_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_008_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_008\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_008_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_008_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_011_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_011\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_012_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_012\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_012_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_012_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_013_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_013\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_014_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_014\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_061_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_061_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_062_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_062_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_063_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_063_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_064_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_064_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_065_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_065_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_066_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_066_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_067_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_067_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_068_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_068_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_069_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_069_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_070_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_070_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_Benny_071_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_Benny_071_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesMonk_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesMonk_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesResecher_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesResecher_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SilavesResecher_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SilavesResecher_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesEnter_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesEnter_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_010_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_010\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_010_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_010_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_011_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_011\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_012_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_012\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_013_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_013\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_014_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_014\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesMotieri_015_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesMotieri_015\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C01_SliavesNavius_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C01_SliavesNavius_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_015_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_015_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_016_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_016_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_017_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_017\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_018_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_018\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_018_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_018_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_019_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_019\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_019_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_019_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_072_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_072_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_073_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_073_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_074_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_074_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_075_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_075_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_076_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_076_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_077_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_077_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_078_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_078_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_079_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_079_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_080_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_080_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_081_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_081_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_082_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_082_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_083_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_083_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_084_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_084_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_085_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_085_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_086_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_086_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_087_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_087_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_088_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_088_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_089_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_089_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_090_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_090_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_091_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_091_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_092_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_092_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_093_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_093_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_094_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_094_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_095_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_095_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_096_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_096_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_097_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_097_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_Benny_098_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_Benny_098_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesElite_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesElite_001_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesElite_002_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesElite_002_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesElite_003_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesElite_003_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesElite_004_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesElite_004_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesElite_005_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesElite_005_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitccwoman_001_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_002_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitccwoman_002_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_003_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitccwoman_003_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitccwoman_004_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitccwoman_004_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitchman_001_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_002_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitchman_002_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_003_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitchman_003_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C02_SilavesWitchman_004_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C02_SilavesWitchman_004_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Adriana_001_TL_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Adriana_001_TL\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Adriana_001_TL_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_Codex_AD_S2_000_C03_Benny_000_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Benny_000_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_000_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_000_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_001_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_001_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_002_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_002_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_004_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_005_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_005\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_005_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_005_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_006_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_006\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_007_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_007\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Davinchi_008_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Davinchi_008_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_000_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_000_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_002_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_002\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_003_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_003\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_004_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_004\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_004_PC\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C00_SienaLetter_001_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C00_SienaLetter_001\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_Siena_005_SPK_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_Siena_005_SPK\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        },
+        "D_Codex_AD_S2_000_C03_TentSoldier_001_TL_DialogueStr": {
+          "MetaInfo": "Name: D_Codex_AD_S2_000_C03_TentSoldier_001_TL\nSpeaker: 물건\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: PC가 어떤 물건이나 물체와 인터랙션 할 때 나오는 지문."
+        }
+      }
+    }
+  }
+]

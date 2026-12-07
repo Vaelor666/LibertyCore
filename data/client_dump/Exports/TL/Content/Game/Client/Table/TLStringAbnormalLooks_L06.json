@@ -1,0 +1,380 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L06",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L06",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L06",
+      "KeysToEntries": {
+        "abn_CCG_SandTornado_MazeMidget_Berserker_UIDescription": "불완전한 거대 고블린 휠윈드 토네이도",
+        "abn_CCG_SandTornado_MazeMidget_Berserker2_UIDescription": "불완전한 거대 고블린 휠윈드 토네이도2",
+        "abn_MazeGolemBeacon_ChainExcluded_UIName": "상태 이상 면역",
+        "abn_NPC_MagicCrystalFlower_Shock_UIName": "마비",
+        "abn_NPC_MagicCrystalFlower_Shock_RankDescription_ValueIndex0": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_MazeAdventuerSW2Female_Bleed_5_UIName": "출혈",
+        "abn_NPC_MazeAdventuerSW2Female_Bleed_5_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받으며, 모든 인내력이 감소합니다.",
+        "abn_NPC_MazeAdventuerSW2Female_ShieldBuff_UIName": "철갑의 기백",
+        "abn_NPC_MazeAdventuerSW2Female_ShieldBuff_RankDescription_ValueIndex0": "축적된 피해량에 비례해 피해를 흡수합니다.",
+        "abn_NPC_MazeCCImmune_UIName": "상태 이상 면역",
+        "abn_NPC_MazeCCImmune_RankDescription_ValueIndex0": "상태 이상에 면역입니다.",
+        "abn_NPC_MazeDesertThiefFireMagician_Burn_UIName": "화상",
+        "abn_NPC_MazeDesertThiefFireMagician_Burn_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_MazeDesertThiefFireMagician_SilenceImmune_UIName": "침묵 내성",
+        "abn_NPC_MazeDesertThiefFireMagician_SilenceImmune_RankDescription_ValueIndex0": "침묵에 걸리지 않습니다.",
+        "abn_NPC_MazeEvilEyeSurveilant_Paralysis_UIName": "마비",
+        "abn_NPC_MazeEvilEyeSurveilant_Paralysis_UIDescription": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_MazeFallenArchMageSealedBereth_Bind_UIName": "속박",
+        "abn_NPC_MazeFallenArchMageSealedBereth_Bind_RankDescription_ValueIndex0": "일정 시간 동안 이동할 수 없습니다.",
+        "abn_NPC_MazeForestSpiderQueen_SpeedDown_UIName": "끈적한 거미줄",
+        "abn_NPC_MazeForestSpiderQueen_SpeedDown_RankDescription_ValueIndex0": "이동 속도가 감소합니다.",
+        "abn_NPC_MazeForestSpiderQueen_Web_UIName": "고치화",
+        "abn_NPC_MazeForestSpiderQueen_Web_RankDescription_ValueIndex0": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_MazeFrozenGolemRageKnight_Pernio_UIName": "동창",
+        "abn_NPC_MazeFrozenGolemRageKnight_Pernio_UIDescription": "이동 속도가5% 감소됩니다. 2스택이 될 경우 동결상태가 됩니다.",
+        "abn_NPC_MazeGolemBeacon_NoTarget_UIName": "타깃팅 안됨",
+        "abn_NPC_MazeGolemJumpAttacker_ArmorUp_UIName": "분노의 기세",
+        "abn_NPC_MazeGolemJumpAttacker_ArmorUp_RankDescription_ValueIndex0": "피해량 경감 증가",
+        "abn_NPC_MazeGolemJumpAttacker_PowerUp_UIName": "분노의 투지",
+        "abn_NPC_MazeGolemJumpAttacker_PowerUp_RankDescription_ValueIndex0": "추가 피해량 증가",
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn_UIName": "당겨짐",
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn_RankDescription_ValueIndex0": "당겨집니다.",
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn2_UIName": "당겨짐",
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn2_RankDescription_ValueIndex0": "당겨집니다.",
+        "abn_NPC_MazeGrankainPriest_Connect_UIName": "연결된 정신",
+        "abn_NPC_MazeGrankainPriest_Connect_RankDescription_ValueIndex0": "서로의 정신이 연결되어 있어 안정감을 느낍니다.",
+        "abn_NPC_MazeGrankainPriest_Death_Buff_UIName": "강화",
+        "abn_NPC_MazeGrankainPriest_Death_Buff_RankDescription_ValueIndex0": "공격 능력이 강화됩니다.",
+        "abn_NPC_MazeGrankainPriest_Disconnect_UIName": "무너진 정신",
+        "abn_NPC_MazeGrankainPriest_Disconnect_RankDescription_ValueIndex0": "아군과 연결된 정신이 끊어졌습니다. 제어력을 잃어 광폭화합니다. 주는 피해, 공격 속도가 증가합니다.",
+        "abn_NPC_MazeIG_ColorProtection_Blue_UIName": "파란 힘",
+        "abn_NPC_MazeIG_ColorProtection_Blue_RankDescription_ValueIndex0": "파란 석상 파괴 시 디스펠 됩니다.",
+        "abn_NPC_MazeIG_ColorProtection_Red_UIName": "붉은 힘",
+        "abn_NPC_MazeIG_ColorProtection_Red_RankDescription_ValueIndex0": "붉은 석상 파괴 시 디스펠 됩니다.",
+        "abn_NPC_MazeIG_ColorProtection_Yellow_UIName": "노란 힘",
+        "abn_NPC_MazeIG_ColorProtection_Yellow_RankDescription_ValueIndex0": "노란 석상 파괴 시 디스펠 됩니다.",
+        "abn_NPC_MazeIG_Gaze_UIName": "주시",
+        "abn_NPC_MazeIG_Gaze_RankDescription_ValueIndex0": "스태미나 재생속도가 감소합니다.",
+        "abn_NPC_MazeImmortalGuardianBerserker_ReductionArmor_UIName": "관문의 마력",
+        "abn_NPC_MazeImmortalGuardianBerserker_ReductionArmor_RankDescription_ValueIndex0": "받는 피해 감소",
+        "abn_NPC_MazeLightSphere_AttackPowerUp_UIName": "주는 피해 증가",
+        "abn_NPC_MazeLightSphere_AttackPowerUp_RankDescription_ValueIndex0": "주는 피해가 증가합니다.",
+        "abn_NPC_MazeLightSphere_CriticalRateUp_UIName": "치명 공격 증가",
+        "abn_NPC_MazeLightSphere_CriticalRateUp_RankDescription_ValueIndex0": "치명타 확률이 증가합니다.",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Berserk_UIName": "광폭화",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Berserk_UIDescription": "주는 피해, 공격속도, 받는 피해가 증가합니다.",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Magic_UIName": "마법 회피 증가",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Magic_UIDescription": "마법 회피가 증가합니다.",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Melee_UIName": "근거리 회피 증가",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Melee_UIDescription": "근거리 회피가 증가합니다.",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Range_UIName": "원거리 회피 증가",
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Range_UIDescription": "근거리 회피가 증가합니다.",
+        "abn_NPC_MazePermaFrostArea_DamageModifier_UIName": "혹한",
+        "abn_NPC_MazePermaFrostArea_DamageModifier_UIDescription": "받는 피해가 감소합니다.",
+        "abn_NPC_MazeScorpionCrescent_BombFlag_UIName": "기절",
+        "abn_NPC_MazeScorpionCrescent_BombStun_UIName": "기절",
+        "abn_NPC_MazeScorpionCrescent_BombStun_RankDescription_ValueIndex0": "받는 피해가 증가합니다. ",
+        "abn_NPC_MazeScorpionCrescent_BombStun_Stack_UIName": "기절",
+        "abn_NPC_MazeScorpionCrescent_BombStun_Stack_RankDescription_ValueIndex0": "폭발의 여파로 받는 피해가 증가",
+        "abn_NPC_MazeScorpionCrescent_BurrowBomb_Show_UIName": "모래지옥에서 폭발해서 나옴",
+        "abn_NPC_MazeScorpionCrescent_Stealth_UIName": "타이달의 탑 수정전갈 은신상태",
+        "abn_NPC_MazeScorpion_BringOn_UIName": "당겨짐",
+        "abn_NPC_MazeScorpion_BringOn_RankDescription_ValueIndex0": "당겨집니다.",
+        "abn_NPC_MazeScorpion_Gathterable_IgnoreCollision_UIName": "타이달의 탑 수정전갈 타겟팅방지",
+        "abn_NPC_MazeScorpion_OpacityDispel_UIName": "타이달의 탑 수정전갈 투명 디스펠",
+        "abn_NPC_MazeTerrorBirdLeader_AttackSpeed_Buff_UIName": "공격 속도 증가",
+        "abn_NPC_MazeTerrorBirdLeader_AttackSpeed_Buff_RankDescription_ValueIndex0": "공격 속도가 증가합니다.",
+        "abn_NPC_MazeTerrorBirdLeader_Debuff_UIName": "탈진",
+        "abn_NPC_MazeTerrorBirdLeader_Debuff_RankDescription_ValueIndex0": "스킬 피해 저항과 모든 강타 회피가 감소합니다.",
+        "abn_NPC_MazeTerrorBirdLeader_MoveSpeed_Buff_UIName": "이동 속도 증가",
+        "abn_NPC_MazeTerrorBirdLeader_MoveSpeed_Buff_RankDescription_ValueIndex0": "이동 속도가 증가합니다.",
+        "abn_NPC_MazeVampireLeonard_Bleed_UIName": "출혈",
+        "abn_NPC_MazeVampireLeonard_Bleed_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_TAD_MazeVampireLeonard_Bleed_UIName": "출혈",
+        "abn_NPC_TAD_MazeVampireLeonard_Bleed_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_PC_MazeFireWisp_PernioImmune_UIName": "불꽃 정령의 가호",
+        "abn_PC_MazeFireWisp_PernioImmune_UIDescription": "일정 시간 동안 동창 면역 상태가 됩니다. 바닥에 생성된 영구동토를 녹일 수 있습니다.",
+        "abn_Polymorph_HolyKnight_LightPower_UIName": "빛의 힘",
+        "abn_Polymorph_HolyKnight_LightPower_RankDescription_ValueIndex0": "보스 치명타 250 증가",
+        "abn_Taedal_Attack_SpeedDown_UIName": "공격 속도 감소",
+        "abn_Taedal_Attack_SpeedDown_RankDescription_ValueIndex0": "공격 속도 감소"
+      },
+      "KeysToMetaData": {
+        "abn_Taedal_Attack_SpeedDown_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Taedal_Attack_SpeedDown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_HolyKnight_LightPower_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_HolyKnight_LightPower_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_MazeFireWisp_PernioImmune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_PC_MazeFireWisp_PernioImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_TAD_MazeVampireLeonard_Bleed_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_TAD_MazeVampireLeonard_Bleed_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeVampireLeonard_Bleed_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeVampireLeonard_Bleed_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_MoveSpeed_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_MoveSpeed_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_Debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_Debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_AttackSpeed_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeTerrorBirdLeader_AttackSpeed_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpion_OpacityDispel_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpion_Gathterable_IgnoreCollision_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpion_BringOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpion_BringOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_Stealth_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BurrowBomb_Show_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BombStun_Stack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BombStun_Stack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BombStun_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BombStun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeScorpionCrescent_BombFlag_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazePermaFrostArea_DamageModifier_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazePermaFrostArea_DamageModifier_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Range_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Range_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Melee_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Melee_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Magic_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Magic_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Berserk_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeMidgetBerserker_AttackImmun_Berserk_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLightSphere_CriticalRateUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLightSphere_CriticalRateUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLightSphere_AttackPowerUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeLightSphere_AttackPowerUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeImmortalGuardianBerserker_ReductionArmor_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeImmortalGuardianBerserker_ReductionArmor_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_Gaze_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_Gaze_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Yellow_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Yellow_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Red_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Red_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Blue_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeIG_ColorProtection_Blue_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Disconnect_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Disconnect_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Death_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Death_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Connect_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriest_Connect_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGrankainPriestReaperMad_BringOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGolemJumpAttacker_PowerUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGolemJumpAttacker_PowerUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGolemJumpAttacker_ArmorUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGolemJumpAttacker_ArmorUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeGolemBeacon_NoTarget_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeFrozenGolemRageKnight_Pernio_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeFrozenGolemRageKnight_Pernio_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeForestSpiderQueen_Web_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeForestSpiderQueen_Web_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeForestSpiderQueen_SpeedDown_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeForestSpiderQueen_SpeedDown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeFallenArchMageSealedBereth_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeFallenArchMageSealedBereth_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeEvilEyeSurveilant_Paralysis_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeEvilEyeSurveilant_Paralysis_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeDesertThiefFireMagician_SilenceImmune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeDesertThiefFireMagician_SilenceImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeDesertThiefFireMagician_Burn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeDesertThiefFireMagician_Burn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeCCImmune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeCCImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeAdventuerSW2Female_ShieldBuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeAdventuerSW2Female_ShieldBuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeAdventuerSW2Female_Bleed_5_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MazeAdventuerSW2Female_Bleed_5_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MagicCrystalFlower_Shock_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_MagicCrystalFlower_Shock_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_MazeGolemBeacon_ChainExcluded_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_CCG_SandTornado_MazeMidget_Berserker2_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_CCG_SandTornado_MazeMidget_Berserker_UIDescription": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

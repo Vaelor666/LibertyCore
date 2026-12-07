@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="971441169" id="Polymorph_BlackPirateDeckhand_Repairing_skill_set" revision="0" description="검은 칼 해적단 심부름꾼 수리 스킬셋" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="971244561" description="망치질하기" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_Polymorph_BlackPirateDeckhand_Repairng" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971310097" description="수리">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BlackPirateDeckhand_Repairing_Fail" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" contents_tag="kContents_Event" description="정답" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Repairing_QTE">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Repairing" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Repairing_QTE_Fake" contents_tag="kContents_Event" description="오답">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Repairing_Fake" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="Skill_BlackPirateDeckhand_Repairing_Fail" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="970983247" description="손 찧기" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_Polymorph_BlackPirateDeckhand_Repairng_Fake" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971048783" description="수리">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BlackPirateDeckhand_Repairing_Fail" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" contents_tag="kContents_Event" description="정답" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Repairing_QTE">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Repairing" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Repairing_QTE_Fake" contents_tag="kContents_Event" description="오답">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Repairing_Fake" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="Skill_BlackPirateDeckhand_Repairing_Fake" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

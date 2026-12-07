@@ -1,0 +1,125 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L10_Tower",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L10_Tower",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L10_Tower",
+      "KeysToEntries": {
+        "L10_Tower_Dummy_UIName": "광성화",
+        "abn_PC_Phase_Unreal_UIName": "별의 시야",
+        "abn_PC_Phase_Chaos_UIName": "혼돈",
+        "abn_FO_RelicLift_Start_UIName": "유물 운반",
+        "abn_PC_Tower_Exhaust_UIName": "탈진",
+        "abn_Transform_Bomberman_Check_UIName": "폭탄 보유",
+        "abn_Transform_Bomberman_Check_RankDescription_ValueIndex0": "폭탄을 들고 있습니다. 내려놓으면 일정 시간 후에 폭탄이 폭발합니다.",
+        "abn_TowerAffix_Explosion_UIName": "폭발",
+        "abn_TowerAffix_Explosion_RankDescription_ValueIndex0": "일정 시간 후에 폭발합니다.",
+        "abn_TowerAffix_Recovery_Stemina_UIName": "스태미나 회복",
+        "abn_TowerAffix_Recovery_Stemina_RankDescription_ValueIndex0": "스태미나가 100% 회복됩니다.",
+        "abn_TowerAffix_Zeus_UIName": "제우스",
+        "abn_TowerAffix_Zeus_RankDescription_ValueIndex0": "시전자의 전격 영역에 들어온 적들에게 전격 피해를 입힙니다.",
+        "abn_TowerAffix_Hide_UIName": "은신",
+        "abn_TowerAffix_Hide_RankDescription_ValueIndex0": "적의 눈을 피해 은신합니다. 은신 감지 능력을 가진 적에게는 발각될 수 있습니다.",
+        "abn_TowerAffix_Detect_Hide_UIName": "은신 감지",
+        "abn_TowerAffix_Detect_Hide_RankDescription_ValueIndex0": "은신 상태를 한 대상을 감지할 수 있습니다.",
+        "abn_Tower_NPC_FireShock_RankDescription_ValueIndex0": "FALSE",
+        "abn_TOG_Addict_Regen_Pause_UIName": "회복 불가",
+        "abn_TOG_Addict_Regen_Pause_RankDescription_ValueIndex0": "생명력과 마나가 재생되지 않습니다.",
+        "Abn_TOG_AddManaRegen_RankDescription_ValueIndex0": "마나 재생이 증가합니다.",
+        "abn_Tower_GimmickSeed_ATK_01_UIName": "공격력 상승",
+        "abn_Tower_GimmickSeed_ATK_01_UIDescription": "몬스터의 공격력이 상승합니다.",
+        "abn_Tower_GimmickSeed_ATK_01_RankDescription_ValueIndex0": "단계에 따라 공격력 상승",
+        "abn_Tower_GimmickSeed_HP_01_UIName": "생명력 상승",
+        "abn_Tower_GimmickSeed_HP_01_UIDescription": "몬스터의 생명력이 상승합니다.",
+        "abn_Tower_GimmickSeed_HP_01_RankDescription_ValueIndex0": "단계에 따라 생명력 상승",
+        "abn_PC_Tower_Exhaust_RankDescription_ValueIndex0": "유물 운반 제한 시간 부여"
+      },
+      "KeysToMetaData": {
+        "abn_Tower_GimmickSeed_HP_01_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_GimmickSeed_HP_01_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_GimmickSeed_HP_01_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_GimmickSeed_ATK_01_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_GimmickSeed_ATK_01_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_GimmickSeed_ATK_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Abn_TOG_AddManaRegen_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TOG_Addict_Regen_Pause_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TOG_Addict_Regen_Pause_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Tower_NPC_FireShock_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Detect_Hide_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Detect_Hide_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Hide_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Hide_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Zeus_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Zeus_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Recovery_Stemina_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Recovery_Stemina_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Explosion_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_TowerAffix_Explosion_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Transform_Bomberman_Check_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Transform_Bomberman_Check_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_Tower_Exhaust_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_RelicLift_Start_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_Phase_Chaos_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_Phase_Unreal_UIName": {
+          "MetaInfo": ""
+        },
+        "L10_Tower_Dummy_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

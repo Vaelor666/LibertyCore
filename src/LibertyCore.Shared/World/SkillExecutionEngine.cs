@@ -1,4 +1,5 @@
 using System.Numerics;
+using System.Text.Json;
 using LibertyCore.Shared.Persistence;
 using LibertyCore.Shared.Protocol;
 using LibertyCore.World.Simulation;
@@ -6,8 +7,8 @@ using LibertyCore.World.Simulation;
 namespace LibertyCore.World.Networking;
 
 /// <summary>
-/// Data-driven skill execution parameters resolved from PostgreSQL <c>skill_templates</c>,
-/// <c>skill_effects</c>, and <c>skill_sets</c>.
+/// Data-driven skill execution parameters resolved from <c>data/server_data/*.json</c>
+/// (<c>skills.json</c>, <c>skill_effects.json</c>, <c>skill_sets.json</c>, <c>skillset_combos.json</c>).
 /// </summary>
 public readonly record struct ResolvedSkillExecution(
     int MpCost,
@@ -20,7 +21,15 @@ public readonly record struct ResolvedSkillExecution(
     string TargetType,
     float DamageMultiplier,
     int DashDistanceCm,
-    int StopOffsetCm)
+    int StopOffsetCm,
+    int TimerAMs = 0,
+    int HitTimeMs = 0,
+    int HitFrameMs = 0,
+    int GlobalCooldownMs = 400,
+    bool CatalogHit = false,
+    string TimingSource = "FallbackProfile",
+    int CastTimeMs = 0,
+    int AnimationDurationMs = 0)
 {
     public bool IsDash => string.Equals(EffectType, "dash", StringComparison.OrdinalIgnoreCase);
 }
@@ -73,9 +82,15 @@ public static class SkillExecutionEngine
         int maxRangeCm = dbRange > 0
             ? (dbRange <= 50 ? dbRange * 100 : dbRange)
             : fallbackRangeCm;
-        int cooldownMs = effect is { CooldownMs: > 0 }
+        int catalogCooldownMs = effect is { CooldownMs: > 0 }
             ? effect.CooldownMs
-            : (tpl is { CooldownMs: > 0 } ? tpl.CooldownMs : fallbackCooldownMs);
+            : (tpl is { CooldownMs: > 0 } ? tpl.CooldownMs : 0);
+        // Never let TLSkill.json's short skill_delay (~500ms animation time) overwrite an active skill's real multi-second cooldown.
+        int cooldownMs = isBasic
+            ? (catalogCooldownMs > 0 ? catalogCooldownMs : fallbackCooldownMs)
+            : (fallbackCooldownMs >= 2000
+                ? Math.Max(catalogCooldownMs >= 2000 ? catalogCooldownMs : 0, fallbackCooldownMs)
+                : (catalogCooldownMs > 0 ? catalogCooldownMs : fallbackCooldownMs));
 
         int weaponSlot = fallbackWeaponSlot;
         string weaponType = !string.IsNullOrWhiteSpace(tpl?.WeaponType)
@@ -114,6 +129,12 @@ public static class SkillExecutionEngine
             }
         }
 
+        // Resolve normalized millisecond timings from data/server_data/skills.json & skill_effects.json.
+        (int jsonTimerAMs, int jsonHitTimeMs, int jsonHitFrameMs, int jsonCastMs, int jsonAnimMs, bool timingHit, string timingSource) =
+            ResolveUsmapTiming(effect, tpl);
+        int globalCooldownMs = effect is { GlobalCooldownMs: > 0 } ? effect.GlobalCooldownMs : 400;
+        bool catalogHit = timingHit || tpl is not null || effect is not null;
+
         return new ResolvedSkillExecution(
             mpCost,
             staminaCost,
@@ -125,7 +146,83 @@ public static class SkillExecutionEngine
             targetType,
             damageMultiplier,
             dashDistanceCm,
-            stopOffsetCm);
+            stopOffsetCm,
+            jsonTimerAMs,
+            jsonHitTimeMs,
+            jsonHitFrameMs,
+            globalCooldownMs,
+            catalogHit,
+            timingSource,
+            jsonCastMs,
+            jsonAnimMs);
+    }
+
+    private static (int TimerAMs, int HitTimeMs, int HitFrameMs, int CastTimeMs, int AnimationDurationMs, bool TimingHit, string Source) ResolveUsmapTiming(
+        SkillEffectEntity? effect,
+        SkillTemplateEntity? tpl)
+    {
+        if (TryReadNormalizedTiming(effect?.RawPropertiesJson, out var eTiming))
+        {
+            return (eTiming.TimerAMs, eTiming.HitTimeMs, eTiming.HitFrameMs, eTiming.CastTimeMs, eTiming.AnimationDurationMs, true, "server_data/skill_effects.json");
+        }
+
+        if (TryReadNormalizedTiming(tpl?.RawPropertiesJson, out var tTiming))
+        {
+            return (tTiming.TimerAMs, tTiming.HitTimeMs, tTiming.HitFrameMs, tTiming.CastTimeMs, tTiming.AnimationDurationMs, true, "server_data/skills.json");
+        }
+
+        return (0, 0, 0, 0, 0, false, "FallbackProfile");
+    }
+
+    private static bool TryReadNormalizedTiming(
+        string? rawJson,
+        out (int TimerAMs, int HitTimeMs, int HitFrameMs, int CastTimeMs, int AnimationDurationMs) timing)
+    {
+        timing = default;
+        if (string.IsNullOrWhiteSpace(rawJson) || rawJson.Length < 4)
+        {
+            return false;
+        }
+
+        try
+        {
+            using JsonDocument doc = JsonDocument.Parse(rawJson);
+            JsonElement root = doc.RootElement;
+            if (root.ValueKind != JsonValueKind.Object)
+            {
+                return false;
+            }
+
+            float skillDelaySec = root.TryGetProperty("skill_delay", out JsonElement sd) && sd.ValueKind == JsonValueKind.Number && sd.TryGetSingle(out float sVal) ? sVal : 0f;
+            float hitDelaySec = root.TryGetProperty("hit_delay", out JsonElement hd) && hd.ValueKind == JsonValueKind.Number && hd.TryGetSingle(out float hVal) ? hVal : 0f;
+            int explicitTimerA = root.TryGetProperty("timer_a_ms", out JsonElement ta) && ta.ValueKind == JsonValueKind.Number && ta.TryGetInt32(out int taVal) ? taVal : 0;
+            int explicitHitTime = root.TryGetProperty("hit_time_ms", out JsonElement ht) && ht.ValueKind == JsonValueKind.Number && ht.TryGetInt32(out int htVal) ? htVal : 0;
+            int explicitHitFrame = root.TryGetProperty("hit_frame_ms", out JsonElement hf) && hf.ValueKind == JsonValueKind.Number && hf.TryGetInt32(out int hfVal) ? hfVal : 0;
+            int explicitCast = root.TryGetProperty("cast_time_ms", out JsonElement ct) && ct.ValueKind == JsonValueKind.Number && ct.TryGetInt32(out int ctVal) ? ctVal : 0;
+            int explicitAnim = root.TryGetProperty("animation_duration_ms", out JsonElement ad) && ad.ValueKind == JsonValueKind.Number && ad.TryGetInt32(out int adVal) ? adVal : 0;
+
+            if (skillDelaySec <= 0f && hitDelaySec <= 0f && explicitTimerA <= 0 && explicitHitTime <= 0 && explicitHitFrame <= 0 && explicitCast <= 0)
+            {
+                return false;
+            }
+
+            (int castMs, int hitFrameMs, int animMs, int timerAMs, int hitTimeMs) =
+                LibertyCore.Shared.World.SkillTimingNormalizer.NormalizeSkillTimings(
+                    skillDelaySec,
+                    hitDelaySec,
+                    explicitCast,
+                    explicitHitFrame,
+                    explicitAnim,
+                    explicitTimerA,
+                    explicitHitTime);
+
+            timing = (timerAMs, hitTimeMs, hitFrameMs, castMs, animMs);
+            return timerAMs > 0 || hitTimeMs > 0 || hitFrameMs > 0 || castMs > 0;
+        }
+        catch (JsonException)
+        {
+            return false;
+        }
     }
 
     /// <summary>
@@ -251,12 +348,12 @@ public static class SkillExecutionEngine
             return found;
         }
 
-        if (parentSkillId != 0 && map.TryGetValue(unchecked((int)parentSkillId), out found))
+        if (map.TryGetValue(unchecked((int)(skillHash >> 1)), out found))
         {
             return found;
         }
 
-        if (map.TryGetValue(unchecked((int)(skillHash >> 1)), out found))
+        if (parentSkillId != 0 && map.TryGetValue(unchecked((int)parentSkillId), out found))
         {
             return found;
         }

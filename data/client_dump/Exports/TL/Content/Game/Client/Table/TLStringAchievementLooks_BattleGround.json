@@ -1,0 +1,813 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAchievementLooks_BattleGround",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAchievementLooks_BattleGround",
+    "StringTable": {
+      "TableNamespace": "TLAchievementLooks",
+      "KeysToEntries": {
+        "achv_battleground_test_TitleText": "#전장 업적",
+        "achv_battleground_accumulation_001_TitleText": "거인 아니어도 대환영!",
+        "achv_battleground_accumulation_002_TitleText": "공중정원 산책",
+        "achv_battleground_accumulation_003_TitleText": "문지기야 문 열어라",
+        "achv_battleground_accumulation_004_TitleText": "시가지의 빛",
+        "achv_battleground_accumulation_005_TitleText": "시가지의 어둠",
+        "achv_battleground_accumulation_006_TitleText": "거인의 작은 조각",
+        "achv_battleground_accumulation_007_TitleText": "거인의 반짝이는 조각",
+        "achv_battleground_accumulation_008_TitleText": "시가지 수로를 점령하라Ⅰ",
+        "achv_battleground_accumulation_009_TitleText": "시가지 수로를 점령하라Ⅱ",
+        "achv_battleground_accumulation_010_TitleText": "시가지 회랑을 점령하라Ⅰ",
+        "achv_battleground_accumulation_011_TitleText": "시가지 회랑을 점령하라Ⅱ",
+        "achv_battleground_accumulation_012_TitleText": "시가지 중앙을 점령하라",
+        "achv_battleground_accumulation_013_TitleText": "강철의 기운 수집가",
+        "achv_battleground_accumulation_014_TitleText": "맹공의 기운 수집가",
+        "achv_battleground_accumulation_015_TitleText": "철벽의 기운 수집가",
+        "achv_battleground_accumulation_016_TitleText": "신속한 점령의 기운 수집가",
+        "achv_battleground_accumulation_017_TitleText": "치유의 기운 수집가",
+        "achv_battleground_accumulation_018_TitleText": "회복의 기운 수집가",
+        "achv_battleground_accumulation_019_TitleText": "마력의 기운 수집가",
+        "achv_battleground_accumulation_020_TitleText": "어둠의 추종자",
+        "achv_battleground_accumulation_021_TitleText": "빛의 조각가",
+        "achv_battleground_accumulation_022_TitleText": "바람의 기운 수집가",
+        "achv_battleground_accumulation_023_TitleText": "오크통이 제일 싫어",
+        "achv_battleground_accumulation_024_TitleText": "빈 상자가 요란하다",
+        "achv_battleground_accumulation_025_TitleText": "빛이 없는 시가지",
+        "achv_battleground_accumulation_026_TitleText": "그림자 없는 시가지",
+        "achv_battleground_accumulation_027_TitleText": "락 브레이커의 브레이커",
+        "achv_battleground_accumulation_028_TitleText": "썬더 브레이커의 브레이커",
+        "achv_battleground_accumulation_029_TitleText": "회복 불가",
+        "achv_battleground_accumulation_030_TitleText": "이 구역의 지휘자는 나야",
+        "achv_battleground_accumulation_031_TitleText": "성실한 건설업자",
+        "achv_battleground_accumulation_032_TitleText": "공중정원 수로를 점령하라",
+        "achv_battleground_accumulation_033_TitleText": "공중정원 신전을 점령하라",
+        "achv_battleground_accumulation_034_TitleText": "에너지 넘치는 일꾼",
+        "achv_battleground_accumulation_035_TitleText": "공중정원의 목공술사",
+        "achv_battleground_accumulation_036_TitleText": "공중정원의 염화술사",
+        "achv_battleground_accumulation_037_TitleText": "향기로운 숲의 기운",
+        "achv_battleground_accumulation_038_TitleText": "찬란한 염화의 기운",
+        "achv_battleground_accumulation_039_TitleText": "사라진 숲의 정원사",
+        "achv_battleground_accumulation_040_TitleText": "흩어진 용의 불꽃",
+        "achv_battleground_accumulation_041_TitleText": "공중정원의 건축가",
+        "achv_battleground_accumulation_042_TitleText": "공중정원의 파괴자",
+        "achv_battleground_accumulation_001_Description": "전장에서 거인의 시가지 입장",
+        "achv_battleground_accumulation_002_Description": "전장에서 엘프의 공중정원 입장",
+        "achv_battleground_accumulation_003_Description": "거인의 시가지에서 철문 레버 조작",
+        "achv_battleground_accumulation_004_Description": "거인의 시가지에서 솔라 변신석 조작",
+        "achv_battleground_accumulation_005_Description": "거인의 시가지에서 섀도우 변신석 조작",
+        "achv_battleground_accumulation_006_Description": "전장에서 락 브레이커 변신석 조작",
+        "achv_battleground_accumulation_007_Description": "전장에서 썬더 브레이커 변신석 조작",
+        "achv_battleground_accumulation_008_Description": "거인의 시가지에서 동쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_009_Description": "거인의 시가지에서 서쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_010_Description": "거인의 시가지에서 동쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_011_Description": "거인의 시가지에서 서쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_012_Description": "거인의 시가지에서 중앙 점령석 점령",
+        "achv_battleground_accumulation_013_Description": "전장에서 강철의 기운 획득",
+        "achv_battleground_accumulation_014_Description": "전장에서 맹공의 기운 획득",
+        "achv_battleground_accumulation_015_Description": "전장에서 철벽의 기운 획득",
+        "achv_battleground_accumulation_016_Description": "전장에서 신속한 점령의 기운 획득",
+        "achv_battleground_accumulation_017_Description": "전장에서 치유의 기운 획득",
+        "achv_battleground_accumulation_018_Description": "전장에서 회복의 기운 획득",
+        "achv_battleground_accumulation_019_Description": "전장에서 마력의 기운 획득",
+        "achv_battleground_accumulation_020_Description": "거인의 시가지에서 어둠의 기운 조각 획득",
+        "achv_battleground_accumulation_021_Description": "거인의 시가지에서 빛의 기운 조각 획득",
+        "achv_battleground_accumulation_022_Description": "전장에서 바람의 기운 획득",
+        "achv_battleground_accumulation_023_Description": "전장에서 오크통 파괴",
+        "achv_battleground_accumulation_024_Description": "전장에서 나무 상자 파괴",
+        "achv_battleground_accumulation_025_Description": "거인의 시가지에서 솔라 처치",
+        "achv_battleground_accumulation_026_Description": "거인의 시가지에서 섀도우 처치",
+        "achv_battleground_accumulation_027_Description": "전장에서 락 브레이커 처치",
+        "achv_battleground_accumulation_028_Description": "전장에서 썬더 브레이커 처치",
+        "achv_battleground_accumulation_029_Description": "전장에서 힐링 마스터 처치",
+        "achv_battleground_accumulation_030_Description": "전장에서 배틀 커맨더 처치",
+        "achv_battleground_accumulation_031_Description": "엘프의 공중정원에서 다리 건설 장치 조작",
+        "achv_battleground_accumulation_032_Description": "엘프의 공중정원에서 수로 점령석 점령",
+        "achv_battleground_accumulation_033_Description": "엘프의 공중정원에서 신전 점령석 점령",
+        "achv_battleground_accumulation_034_Description": "엘프의 공중정원에서 건설 에너지 획득",
+        "achv_battleground_accumulation_035_Description": "엘프의 공중정원에서 실반 변신석 조작",
+        "achv_battleground_accumulation_036_Description": "엘프의 공중정원에서 파일로 변신석 조작",
+        "achv_battleground_accumulation_037_Description": "엘프의 공중정원에서 숲의 기운 조각 획득",
+        "achv_battleground_accumulation_038_Description": "엘프의 공중정원에서 염화의 기운 조각 획득",
+        "achv_battleground_accumulation_039_Description": "엘프의 공중정원에서 실반 처치",
+        "achv_battleground_accumulation_040_Description": "엘프의 공중정원에서 파일로 처치",
+        "achv_battleground_accumulation_041_Description": "엘프의 공중정원에서 실반의 마법 장치 조작",
+        "achv_battleground_accumulation_042_Description": "엘프의 공중정원에서 실반의 건설물 파괴",
+        "achv_battleground_accumulation_001_Objective_01": "거인의 시가지 입장",
+        "achv_battleground_accumulation_001_Objective_02": "거인의 시가지 입장",
+        "achv_battleground_accumulation_001_Objective_03": "거인의 시가지 입장",
+        "achv_battleground_accumulation_002_Objective_01": "엘프의 공중정원 입장",
+        "achv_battleground_accumulation_002_Objective_02": "엘프의 공중정원 입장",
+        "achv_battleground_accumulation_002_Objective_03": "엘프의 공중정원 입장",
+        "achv_battleground_accumulation_003_Objective_01": "철문 레버 조작",
+        "achv_battleground_accumulation_003_Objective_02": "철문 레버 조작",
+        "achv_battleground_accumulation_004_Objective_01": "솔라 변신석 조작",
+        "achv_battleground_accumulation_004_Objective_02": "솔라 변신석 조작",
+        "achv_battleground_accumulation_005_Objective_01": "섀도우 변신석 조작",
+        "achv_battleground_accumulation_005_Objective_02": "섀도우 변신석 조작",
+        "achv_battleground_accumulation_006_Objective_01": "락 브레이커 변신석 조작",
+        "achv_battleground_accumulation_006_Objective_02": "락 브레이커 변신석 조작",
+        "achv_battleground_accumulation_007_Objective_01": "썬더 브레이커 변신석 조작",
+        "achv_battleground_accumulation_007_Objective_02": "썬더 브레이커 변신석 조작",
+        "achv_battleground_accumulation_008_Objective_01": "동쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_008_Objective_02": "동쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_008_Objective_03": "동쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_009_Objective_01": "서쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_009_Objective_02": "서쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_009_Objective_03": "서쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_010_Objective_01": "동쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_010_Objective_02": "동쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_010_Objective_03": "동쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_011_Objective_01": "서쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_011_Objective_02": "서쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_011_Objective_03": "서쪽 회랑 점령석 점령",
+        "achv_battleground_accumulation_012_Objective_01": "중앙 점령석 점령",
+        "achv_battleground_accumulation_012_Objective_02": "중앙 점령석 점령",
+        "achv_battleground_accumulation_012_Objective_03": "중앙 점령석 점령",
+        "achv_battleground_accumulation_013_Objective_01": "강철의 기운 획득",
+        "achv_battleground_accumulation_013_Objective_02": "강철의 기운 획득",
+        "achv_battleground_accumulation_013_Objective_03": "강철의 기운 획득",
+        "achv_battleground_accumulation_013_Objective_04": "강철의 기운 획득",
+        "achv_battleground_accumulation_014_Objective_01": "맹공의 기운 획득",
+        "achv_battleground_accumulation_014_Objective_02": "맹공의 기운 획득",
+        "achv_battleground_accumulation_014_Objective_03": "맹공의 기운 획득",
+        "achv_battleground_accumulation_014_Objective_04": "맹공의 기운 획득",
+        "achv_battleground_accumulation_015_Objective_01": "철벽의 기운 획득",
+        "achv_battleground_accumulation_015_Objective_02": "철벽의 기운 획득",
+        "achv_battleground_accumulation_015_Objective_03": "철벽의 기운 획득",
+        "achv_battleground_accumulation_015_Objective_04": "철벽의 기운 획득",
+        "achv_battleground_accumulation_016_Objective_01": "신속한 점령의 기운 획득",
+        "achv_battleground_accumulation_016_Objective_02": "신속한 점령의 기운 획득",
+        "achv_battleground_accumulation_016_Objective_03": "신속한 점령의 기운 획득",
+        "achv_battleground_accumulation_016_Objective_04": "신속한 점령의 기운 획득",
+        "achv_battleground_accumulation_017_Objective_01": "치유의 기운 획득",
+        "achv_battleground_accumulation_017_Objective_02": "치유의 기운 획득",
+        "achv_battleground_accumulation_017_Objective_03": "치유의 기운 획득",
+        "achv_battleground_accumulation_017_Objective_04": "치유의 기운 획득",
+        "achv_battleground_accumulation_018_Objective_01": "회복의 기운 획득",
+        "achv_battleground_accumulation_018_Objective_02": "회복의 기운 획득",
+        "achv_battleground_accumulation_018_Objective_03": "회복의 기운 획득",
+        "achv_battleground_accumulation_018_Objective_04": "회복의 기운 획득",
+        "achv_battleground_accumulation_019_Objective_01": "마력의 기운 획득",
+        "achv_battleground_accumulation_019_Objective_02": "마력의 기운 획득",
+        "achv_battleground_accumulation_019_Objective_03": "마력의 기운 획득",
+        "achv_battleground_accumulation_019_Objective_04": "마력의 기운 획득",
+        "achv_battleground_accumulation_020_Objective_01": "어둠의 기운 조각 획득",
+        "achv_battleground_accumulation_020_Objective_02": "어둠의 기운 조각 획득",
+        "achv_battleground_accumulation_020_Objective_03": "어둠의 기운 조각 획득",
+        "achv_battleground_accumulation_020_Objective_04": "어둠의 기운 조각 획득",
+        "achv_battleground_accumulation_021_Objective_01": "빛의 기운 조각 획득",
+        "achv_battleground_accumulation_021_Objective_02": "빛의 기운 조각 획득",
+        "achv_battleground_accumulation_021_Objective_03": "빛의 기운 조각 획득",
+        "achv_battleground_accumulation_021_Objective_04": "빛의 기운 조각 획득",
+        "achv_battleground_accumulation_022_Objective_01": "바람의 기운 획득",
+        "achv_battleground_accumulation_022_Objective_02": "바람의 기운 획득",
+        "achv_battleground_accumulation_022_Objective_03": "바람의 기운 획득",
+        "achv_battleground_accumulation_022_Objective_04": "바람의 기운 획득",
+        "achv_battleground_accumulation_023_Objective_01": "오크통 파괴",
+        "achv_battleground_accumulation_023_Objective_02": "오크통 파괴",
+        "achv_battleground_accumulation_023_Objective_03": "오크통 파괴",
+        "achv_battleground_accumulation_023_Objective_04": "오크통 파괴",
+        "achv_battleground_accumulation_024_Objective_01": "나무 상자 파괴",
+        "achv_battleground_accumulation_024_Objective_02": "나무 상자 파괴",
+        "achv_battleground_accumulation_024_Objective_03": "나무 상자 파괴",
+        "achv_battleground_accumulation_024_Objective_04": "나무 상자 파괴",
+        "achv_battleground_accumulation_025_Objective_01": "솔라 처치",
+        "achv_battleground_accumulation_025_Objective_02": "솔라 처치",
+        "achv_battleground_accumulation_026_Objective_01": "섀도우 처치",
+        "achv_battleground_accumulation_026_Objective_02": "섀도우 처치",
+        "achv_battleground_accumulation_027_Objective_01": "락 브레이커 처치",
+        "achv_battleground_accumulation_027_Objective_02": "락 브레이커 처치",
+        "achv_battleground_accumulation_028_Objective_01": "썬더 브레이커 처치",
+        "achv_battleground_accumulation_028_Objective_02": "썬더 브레이커 처치",
+        "achv_battleground_accumulation_029_Objective_01": "힐링 마스터 처치",
+        "achv_battleground_accumulation_029_Objective_02": "힐링 마스터 처치",
+        "achv_battleground_accumulation_030_Objective_01": "배틀 커맨더 처치",
+        "achv_battleground_accumulation_030_Objective_02": "배틀 커맨더 처치",
+        "achv_battleground_accumulation_031_Objective_01": "다리 건설 장치 조작",
+        "achv_battleground_accumulation_031_Objective_02": "다리 건설 장치 조작",
+        "achv_battleground_accumulation_032_Objective_01": "동쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_032_Objective_02": "서쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_032_Objective_03": "남쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_032_Objective_04": "북쪽 수로 점령석 점령",
+        "achv_battleground_accumulation_033_Objective_01": "남쪽 신전 점령석 점령",
+        "achv_battleground_accumulation_033_Objective_02": "북쪽 신전 점령석 점령",
+        "achv_battleground_accumulation_033_Objective_03": "중앙 신전 점령석 점령",
+        "achv_battleground_accumulation_034_Objective_01": "건설 에너지 획득",
+        "achv_battleground_accumulation_034_Objective_02": "건설 에너지 획득",
+        "achv_battleground_accumulation_034_Objective_03": "건설 에너지 획득",
+        "achv_battleground_accumulation_034_Objective_04": "건설 에너지 획득",
+        "achv_battleground_accumulation_035_Objective_01": "실반 변신석 조작",
+        "achv_battleground_accumulation_035_Objective_02": "실반 변신석 조작",
+        "achv_battleground_accumulation_036_Objective_01": "파일로 변신석 조작",
+        "achv_battleground_accumulation_036_Objective_02": "파일로 변신석 조작",
+        "achv_battleground_accumulation_037_Objective_01": "숲의 기운 조각 획득",
+        "achv_battleground_accumulation_037_Objective_02": "숲의 기운 조각 획득",
+        "achv_battleground_accumulation_037_Objective_03": "숲의 기운 조각 획득",
+        "achv_battleground_accumulation_037_Objective_04": "숲의 기운 조각 획득",
+        "achv_battleground_accumulation_038_Objective_01": "염화의 기운 조각 획득",
+        "achv_battleground_accumulation_038_Objective_02": "염화의 기운 조각 획득",
+        "achv_battleground_accumulation_038_Objective_03": "염화의 기운 조각 획득",
+        "achv_battleground_accumulation_038_Objective_04": "염화의 기운 조각 획득",
+        "achv_battleground_accumulation_039_Objective_01": "실반 처치",
+        "achv_battleground_accumulation_039_Objective_02": "실반 처치",
+        "achv_battleground_accumulation_040_Objective_01": "파일로 처치",
+        "achv_battleground_accumulation_040_Objective_02": "파일로 처치",
+        "achv_battleground_accumulation_041_Objective_01": "실반의 마법 장치 조작",
+        "achv_battleground_accumulation_041_Objective_02": "실반의 마법 장치 조작",
+        "achv_battleground_accumulation_042_Objective_01": "실반의 건설물 파괴",
+        "achv_battleground_accumulation_042_Objective_02": "실반의 건설물 파괴"
+      },
+      "KeysToMetaData": {
+        "achv_battleground_accumulation_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_004_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_005_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_006_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_007_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_008_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_009_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_010_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_011_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_012_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_025_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_026_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_027_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_028_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_029_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_030_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_032_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_test_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_033_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_035_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_036_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_039_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_040_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_041_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_042_TitleText": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_001_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_002_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_003_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_004_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_005_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_006_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_007_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_008_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_009_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_010_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_011_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_012_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_025_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_026_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_027_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_028_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_029_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_030_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_031_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_032_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_033_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_035_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_039_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_040_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_041_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_042_Description": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_001_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_001_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_001_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_002_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_002_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_002_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_003_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_003_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_004_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_004_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_005_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_005_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_006_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_006_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_007_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_007_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_008_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_008_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_008_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_009_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_009_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_009_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_010_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_010_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_010_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_011_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_011_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_011_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_012_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_012_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_012_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_013_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_014_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_015_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_016_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_017_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_018_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_019_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_020_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_021_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_022_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_023_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_024_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_025_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_025_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_026_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_026_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_027_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_027_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_028_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_028_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_029_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_029_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_030_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_030_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_034_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_035_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_035_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_037_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_Objective_03": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_038_Objective_04": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_039_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_039_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_040_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_040_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_041_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_041_Objective_02": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_042_Objective_01": {
+          "MetaInfo": ""
+        },
+        "achv_battleground_accumulation_042_Objective_02": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

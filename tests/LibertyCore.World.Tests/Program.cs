@@ -25,9 +25,34 @@ internal static class Program
         string pcapPath = Path.Combine(repoRoot, "captures", "tcp_10000-11000-11003_live_20261205_231357.pcapng");
         string floorGridPath = Path.Combine(repoRoot, "data", "nav", "zone_20212_floor.json");
 
+        if (args.Length >= 3 && string.Equals(args[0], "--dump-range", StringComparison.OrdinalIgnoreCase))
+        {
+            int fromSeq = int.Parse(args[1]);
+            int toSeq = int.Parse(args[2]);
+            IReadOnlyList<CapturedWorldFrame> all = PcapNgWorldStreamReader.ReadPort11000Frames(pcapPath);
+            foreach (CapturedWorldFrame f in all.Where(x => x.SequenceIndex >= fromSeq && x.SequenceIndex <= toSeq))
+            {
+                string hex = f.Payload.Length <= 24 ? Convert.ToHexString(f.Payload) : Convert.ToHexString(f.Payload.AsSpan(0, 24)) + "...";
+                Console.WriteLine($"  [{f.SequenceIndex,4}] t={f.TimestampMs,12:F1} {f.Direction,-3} 0x{f.Opcode:X8} ({f.Payload.Length,3}B) {hex}");
+            }
+            return 0;
+        }
+
+        if (args.Contains("--diff-skillset", StringComparer.OrdinalIgnoreCase))
+        {
+            await DiffRetailSkillSetAsync(pcapPath);
+            return 0;
+        }
+
         if (args.Contains("--dump-timing", StringComparer.OrdinalIgnoreCase))
         {
             DumpRetailPcapTiming(pcapPath);
+            return 0;
+        }
+
+        if (args.Contains("--export-spawns", StringComparer.OrdinalIgnoreCase))
+        {
+            ExportRetailSpawnsJson(repoRoot, pcapPath);
             return 0;
         }
 
@@ -405,6 +430,397 @@ internal static class Program
                 "0x1234444A skill-end must fire once PendingCastEndAtUtc expires");
         });
 
+        await RunTestAsync("7. Tutorial Entry WASD Unlock, No-Snapback Move & 0x12346878 LMB Slot Ordering", async () =>
+        {
+            var charRepo = new InMemoryCharacterRepository();
+            var gameData = new InMemoryGameDataRepository();
+            var cmdChannel = new WorldCommandChannel();
+            var router = new WorldPacketRouter(NullLogger<WorldPacketRouter>.Instance, charRepo, cmdChannel, gameData);
+            var session = new WorldSessionState(Guid.NewGuid(), 11000);
+            var outbound = Channel.CreateUnbounded<RawPacketFrame>();
+
+            byte[] enterReq = new ZoneEnterRequest
+            {
+                SessionLabel = "Vaelor",
+                Ticket = new GateWorldTransferTicket { TransferTicket = "test-ticket" }
+            }.ToByteArray();
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneEnterRequestC2S, enterReq), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapEnterAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapLoadedAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            DrainUnpacked(outbound);
+
+            // 1. Intro cutscene finish must immediately unlock WASD (2_Tutorial_FI_Move_00 + InputControl #2=1 + PlayerUnlockPos)
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneCutsceneFinishC2S, new byte[24]), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> unlockFrames = DrainUnpacked(outbound);
+            Assert(unlockFrames.Any(f => f.Opcode == WorldOpcodes.ZonePlayerUnlockPosNotifyS2C),
+                "Tutorial entry must emit 0x12347A3B ZonePlayerUnlockPosNotifyS2C");
+            Assert(unlockFrames.Any(f => f.Opcode == WorldOpcodes.ZoneInputControlNotifyS2C &&
+                                         ZoneInputControlNotify.Parser.ParseFrom(f.Payload.Span).UnknownField2 == 1),
+                "Tutorial entry must emit 0x12346F66 ZoneInputControlNotify { UnknownField2 = 1 }");
+            Assert(unlockFrames.Any(f => f.Opcode == WorldOpcodes.ZoneTutorialStepNotifyS2C &&
+                                         ZoneTutorialStepNotify.Parser.ParseFrom(f.Payload.Span).StepName == "2_Tutorial_FI_Move_00"),
+                "Tutorial entry must emit 2_Tutorial_FI_Move_00 so UE4 unlocks WASD immediately");
+
+            // 2. C2S MoveSync must update Vaelor's (X, Y, Z, Heading) cleanly with 0 rubber-band/snap-back echo packets
+            float newX = session.X + 240.0f;
+            float newY = session.Y + 120.0f;
+            float newZ = session.Z;
+            uint newHeading = 42000u;
+            byte[] moveBytes = new ZoneMoveSyncBroadcast
+            {
+                EntityId = session.EntityId,
+                State = new ZoneMoveState
+                {
+                    Position = new WorldVector3 { X = newX, Y = newY, Z = newZ },
+                    Heading = newHeading
+                }
+            }.ToByteArray();
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMoveSyncC2S, moveBytes), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> moveReplies = DrainUnpacked(outbound);
+            Assert(moveReplies.Count == 0, $"Normal WASD move must not echo snap-back packets (got {moveReplies.Count})");
+            Assert(MathF.Abs(session.X - newX) < 0.01f && MathF.Abs(session.Y - newY) < 0.01f && session.Heading == newHeading,
+                $"MoveSync must update Vaelor's transform to ({newX}, {newY}, {newZ}, {newHeading})");
+
+            // 3. 0x12346878 SkillSet bar must place primary kPrimeSkill (1897506892u, UnknownField3=1) at LMB index 0
+            RawPacketFrame skillBarFrame = unlockFrames.First(f => f.Opcode == WorldOpcodes.ZoneActiveSkillBarNotifyS2C);
+            ZoneActiveSkillBarNotify skillBar = ZoneActiveSkillBarNotify.Parser.ParseFrom(skillBarFrame.Payload.Span);
+            Assert(skillBar.Entries.Count >= 2, "0x12346878 must contain active hotbar entries");
+            Assert(skillBar.Entries[0].SkillId == 1897506892u && skillBar.Entries[0].UnknownField3 == 1,
+                $"LMB slot (index 0) must be Greatsword kPrimeSkill 1897506892u (UnknownField3=1), got {skillBar.Entries[0].SkillId} (f3={skillBar.Entries[0].UnknownField3})");
+            Assert(skillBar.Entries[1].SkillId == 1897769536u,
+                $"Slot index 1 (kButton01) must be 1897769536u, got {skillBar.Entries[1].SkillId}");
+
+            // 4. Clicking LMB (56B/57B 0x12344473) must execute 0-MP Greatsword LMB combo (1895908316 -> 1896825994)
+            NpcRuntimeState mob = session.SpawnedNpcs.Values.First(n => n.NpcTemplateId == 2020018);
+            session.X = mob.X - 180.0f;
+            session.Y = mob.Y;
+            session.Z = mob.Z;
+            session.CurrentTargetEntityId = mob.EntityId;
+            int mpBefore = session.CurrentMp;
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneActionOrSkillCastC2S, new byte[57]), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> lmb57Frames = DrainUnpacked(outbound);
+            ZoneEntityCombatStateNotify lmb57Cast = ZoneEntityCombatStateNotify.Parser.ParseFrom(
+                lmb57Frames.First(f => f.Opcode == WorldOpcodes.ZoneEntityCombatStateNotifyS2C).Payload.Span);
+            Assert(lmb57Cast.StateHash == 1895908316u, $"57B LMB click must execute Hit 0 (1895908316u), got {lmb57Cast.StateHash}");
+            Assert(session.CurrentMp == mpBefore, "57B LMB basic attack must cost 0 MP");
+
+            // 5. Weapon swap (Y) when Stage >= 2 must flip LMB slot (index 0) to Secondary kPrimeSkill (1895118858u)
+            session.TutorialStage = 2;
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneWeaponSwapRequestC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> swapFrames = DrainUnpacked(outbound);
+            ZoneActiveSkillBarNotify swapBar = ZoneActiveSkillBarNotify.Parser.ParseFrom(
+                swapFrames.First(f => f.Opcode == WorldOpcodes.ZoneActiveSkillBarNotifyS2C).Payload.Span);
+            Assert(swapBar.Entries[0].SkillId == 1895118858u && swapBar.Entries[0].UnknownField3 == 1,
+                $"After Y swap, LMB slot (index 0) must be Secondary kPrimeSkill 1895118858u, got {swapBar.Entries[0].SkillId}");
+        });
+
+        await RunTestAsync("8. Direct data/server_data/*.json FrozenDictionary & Skill-Timing Linkage", async () =>
+        {
+            string dataRoot = Path.Combine(repoRoot, "data");
+            var jsonRepo = new LibertyCore.Shared.World.JsonWorldCatalogLoader(dataRoot);
+            LibertyCore.Shared.Persistence.WorldTemplateCatalog catalog =
+                await jsonRepo.LoadWorldCatalogAsync(CancellationToken.None);
+
+            Assert(!catalog.LoadedFromPostgres, "JsonWorldCatalogLoader must load from data/server_data/*.json (not PostgreSQL)");
+            Assert(catalog.LocalizationStringCount == 0, "localization.json must remain on disk (not loaded into World RAM)");
+            Assert(catalog.Skills.Count >= 17000, $"Expected >=17000 skills from server_data/skills.json, got {catalog.Skills.Count}");
+            Assert(catalog.SkillEffects is { Count: >= 17000 }, $"Expected >=17000 skill effects, got {catalog.SkillEffects?.Count ?? 0}");
+            Assert(catalog.SkillSets is { Count: >= 1000 }, $"Expected >=1000 SkillSet steps, got {catalog.SkillSets?.Count ?? 0}");
+            Assert(catalog.SkillSetCombos is { Count: >= 900 }, $"Expected >=900 SkillSet combos, got {catalog.SkillSetCombos?.Count ?? 0}");
+            Assert(catalog.Items.Count >= 4000, $"Expected >=4000 items from server_data/items.json, got {catalog.Items.Count}");
+            Assert(catalog.Npcs.Count >= 2000, $"Expected >=2000 NPCs from server_data/npcs.json, got {catalog.Npcs.Count}");
+            Assert(catalog.Quests.Count >= 4000, $"Expected >=4000 quests from server_data/quests.json, got {catalog.Quests.Count}");
+            Assert(catalog.StaticNpcSpawns.Count >= 39, $"Expected >=39 NPC spawns from server_data/spawns.json, got {catalog.StaticNpcSpawns.Count}");
+            Assert(catalog.SafePoints.Count >= 2, $"Expected >=2 safe points from server_data/spawns.json, got {catalog.SafePoints.Count}");
+            Assert(catalog.TutorialConditionBlueprints is { Count: >= 6 } &&
+                   catalog.TutorialConditionBlueprints.ContainsKey("Tutorial_Master01") &&
+                   catalog.TutorialConditionBlueprints.ContainsKey("Tutorial_Onboard"),
+                $"Expected all 6 TutorialCondition Blueprints loaded, got {catalog.TutorialConditionBlueprints?.Count ?? 0}");
+            Assert(catalog.TutorialSteps is { Count: >= 29 } &&
+                   catalog.TutorialSteps.TryGetValue("1_Tutorial_FI_Combat_00", out var combatStep) &&
+                   combatStep.ConditionBlueprintName == "Tutorial_Master01" &&
+                   combatStep.ConditionEventCount > 0 &&
+                   catalog.TutorialSteps.TryGetValue("2_Tutorial_FI_Move_00", out var moveStep) &&
+                   moveStep.ConditionBlueprintName == "Tutorial_Master01" &&
+                   catalog.TutorialSteps.TryGetValue("45_Tutorial_FI_WeaponSwap_00", out var swapStep) &&
+                   swapStep.ConditionBlueprintName == "Tutorial_Master01",
+                "Expected opening tutorial steps (1_Tutorial_FI_Combat_00, 2_Tutorial_FI_Move_00, 45_Tutorial_FI_WeaponSwap_00) linked to TutorialCondition/Tutorial_Master01");
+
+            // Verify Gate 1 Greatsword combo & active skills resolve with CatalogHit=true and exact ms timings from server_data/*.json
+            var testSession = new WorldSessionState(Guid.NewGuid(), 11000) { MaxMp = 450, CurrentMp = 450 };
+            ResolvedSkillExecution hit0 = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1895908316u, 1897506892u, 0, 0, 350, 860, 0);
+            ResolvedSkillExecution hit1 = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1896825994u, 1897506892u, 0, 0, 350, 990, 0);
+            ResolvedSkillExecution hit2 = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1896694938u, 1897506892u, 0, 0, 350, 840, 0);
+            ResolvedSkillExecution hit3 = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1897088176u, 1897506892u, 0, 0, 350, 870, 0);
+            ResolvedSkillExecution valiant = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1912351328u, 1897769536u, 90, 0, 350, 12000, 0);
+            ResolvedSkillExecution dash = SkillExecutionEngine.Resolve(testSession, jsonRepo, 1911937964u, 1898294348u, 110, 0, 1050, 18000, 0);
+
+            Assert(hit0.CatalogHit && hit0.TimerAMs is >= 1398 and <= 1401 && hit0.HitTimeMs is >= 518 and <= 522 && hit0.HitFrameMs > 0,
+                $"Hit0 (1895908316) expected CatalogHit=true, TimerAMs~1400, HitTimeMs~520, got Hit={hit0.CatalogHit} TimerA={hit0.TimerAMs} HitTime={hit0.HitTimeMs} HitFrame={hit0.HitFrameMs}");
+            Assert(hit1.CatalogHit && hit1.HitTimeMs is >= 438 and <= 441 && hit1.HitFrameMs > 0,
+                $"Hit1 (1896825994) expected CatalogHit=true, HitTimeMs~440, got Hit={hit1.CatalogHit} HitTime={hit1.HitTimeMs} HitFrame={hit1.HitFrameMs}");
+            Assert(hit2.CatalogHit && hit2.TimerAMs > 0 && hit2.HitFrameMs > 0,
+                $"Hit2 (1896694938) expected CatalogHit=true, got Hit={hit2.CatalogHit} TimerA={hit2.TimerAMs} HitFrame={hit2.HitFrameMs}");
+            Assert(hit3.CatalogHit && hit3.TimerAMs > 0 && hit3.HitFrameMs > 0,
+                $"Hit3 (1897088176) expected CatalogHit=true, got Hit={hit3.CatalogHit} TimerA={hit3.TimerAMs} HitFrame={hit3.HitFrameMs}");
+            Assert(valiant.CatalogHit && valiant.TimerAMs > 0,
+                $"Valiant Brawl (1912351328) expected CatalogHit=true, got Hit={valiant.CatalogHit} TimerA={valiant.TimerAMs}");
+            Assert(dash.CatalogHit && dash.IsDash && dash.DashDistanceCm >= 1050,
+                $"Precision Dash (1911937964) expected CatalogHit=true & IsDash, got Hit={dash.CatalogHit} Dash={dash.DashDistanceCm}");
+
+            Console.WriteLine($"   JsonWorldCatalogLoader boot: {jsonRepo.LastLoadElapsedMs}ms | Skills={catalog.Skills.Count}, Effects={catalog.SkillEffects!.Count}, Sets={catalog.SkillSets!.Count}, Combos={catalog.SkillSetCombos!.Count}, Items={catalog.Items.Count}, Npcs={catalog.Npcs.Count}, Quests={catalog.Quests.Count}, Spawns={catalog.StaticNpcSpawns.Count}");
+            Console.WriteLine($"   Gate 1 GS Hit0 (0x{1895908316u:X8}): Source={hit0.TimingSource} CastMs={hit0.CastTimeMs} HitFrameMs={hit0.HitFrameMs} TimerA={hit0.TimerAMs} HitTimeMs={hit0.HitTimeMs}");
+            Console.WriteLine($"   Gate 1 GS Hit1 (0x{1896825994u:X8}): Source={hit1.TimingSource} CastMs={hit1.CastTimeMs} HitFrameMs={hit1.HitFrameMs} TimerA={hit1.TimerAMs} HitTimeMs={hit1.HitTimeMs}");
+            Console.WriteLine($"   Gate 1 GS Hit2 (0x{1896694938u:X8}): Source={hit2.TimingSource} CastMs={hit2.CastTimeMs} HitFrameMs={hit2.HitFrameMs} TimerA={hit2.TimerAMs} HitTimeMs={hit2.HitTimeMs}");
+            Console.WriteLine($"   Gate 1 GS Hit3 (0x{1897088176u:X8}): Source={hit3.TimingSource} CastMs={hit3.CastTimeMs} HitFrameMs={hit3.HitFrameMs} TimerA={hit3.TimerAMs} HitTimeMs={hit3.HitTimeMs}");
+            Console.WriteLine($"   Gate 1 Valiant (0x{1912351328u:X8}): Source={valiant.TimingSource} CastMs={valiant.CastTimeMs} HitFrameMs={valiant.HitFrameMs} TimerA={valiant.TimerAMs} HitTimeMs={valiant.HitTimeMs}");
+            Console.WriteLine($"   Gate 1 Dash    (0x{1911937964u:X8}): Source={dash.TimingSource} CastMs={dash.CastTimeMs} HitFrameMs={dash.HitFrameMs} TimerA={dash.TimerAMs} HitTimeMs={dash.HitTimeMs}");
+
+            // Verify WorldPacketRouter wired with JsonGameDataRepository spawns DT_NpcSpawns.json & emits TLSkill.json TimerA in 0x12344474
+            var charRepo = new InMemoryCharacterRepository();
+            var cmdChannel = new WorldCommandChannel();
+            var router = new WorldPacketRouter(NullLogger<WorldPacketRouter>.Instance, charRepo, cmdChannel, jsonRepo);
+            var session = new WorldSessionState(Guid.NewGuid(), 11000);
+            var outbound = Channel.CreateUnbounded<RawPacketFrame>();
+            byte[] enterReq = new ZoneEnterRequest
+            {
+                SessionLabel = "Vaelor",
+                Ticket = new GateWorldTransferTicket { TransferTicket = "json-test" }
+            }.ToByteArray();
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneEnterRequestC2S, enterReq), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapEnterAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapLoadedAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneCutsceneFinishC2S, new byte[24]), outbound.Writer, CancellationToken.None);
+            DrainUnpacked(outbound);
+
+            Assert(session.SpawnedNpcs.Count >= 20, $"WorldPacketRouter must spawn Zone 20202 NPCs from DT_NpcSpawns.json (got {session.SpawnedNpcs.Count})");
+            NpcRuntimeState mob = session.SpawnedNpcs.Values.First(n => n.NpcTemplateId == 2020018);
+            session.X = mob.X - 180.0f;
+            session.Y = mob.Y;
+            session.Z = mob.Z;
+            session.HasPlaintextPosition = true;
+            session.CurrentTargetEntityId = mob.EntityId;
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneActionOrSkillCastC2S, new byte[54]), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> castFrames = DrainUnpacked(outbound);
+            ZoneEntityCombatStateNotify castStart = ZoneEntityCombatStateNotify.Parser.ParseFrom(
+                castFrames.First(f => f.Opcode == WorldOpcodes.ZoneEntityCombatStateNotifyS2C).Payload.Span);
+            Assert(castStart.StateHash == 1895908316u && castStart.TimerA is >= 1398 and <= 1401,
+                $"0x12344474 must carry TLSkill.json TimerA (~1400), got Skill={castStart.StateHash} TimerA={castStart.TimerA}");
+        });
+
+        await RunTestAsync("9. Retail spawns_20212.json FrozenDictionary Load, Patrol Waypoints & 0x12347A53 Move Emission", async () =>
+        {
+            string dataRoot = Path.Combine(repoRoot, "data");
+            var jsonRepo = new LibertyCore.Shared.World.JsonWorldCatalogLoader(dataRoot);
+            LibertyCore.Shared.Persistence.WorldTemplateCatalog catalog =
+                await jsonRepo.LoadWorldCatalogAsync(CancellationToken.None);
+
+            Assert(catalog.NpcSpawnsByEntity is { Count: >= 39 },
+                $"Expected >=39 retail spawns in FrozenDictionary from data/server_data/spawns_20212.json, got {catalog.NpcSpawnsByEntity?.Count ?? 0}");
+            Assert(catalog.NpcSpawnsByEntity!.TryGetValue(26420702UL, out var gate1Mob) &&
+                   gate1Mob.NpcTemplateId == 2020018 &&
+                   MathF.Abs(gate1Mob.X - (-856244.625f)) < 1.0f &&
+                   gate1Mob.Yaw == 101580u,
+                "Gate 1 mob 26420702 (2020018) must match exact retail PCAP (X, Y, Z, Yaw)");
+            Assert(catalog.NpcSpawnsByEntity.TryGetValue(20492610UL, out var gate2Mob) &&
+                   gate2Mob.NpcTemplateId == 2020020 &&
+                   gate2Mob.PatrolWaypoints.Count >= 5 &&
+                   gate2Mob.WalkSpeed >= 200f &&
+                   gate2Mob.RunSpeed >= 400f,
+                "Gate 2 mob 20492610 (2020020) must carry extracted retail patrol waypoints and walk/run speeds");
+
+            // Step NpcAiAndPhysicsEngine while player is far away -> Gate 2 mob patrols waypoints and emits 0x12347A53
+            var floorGrid = FloorElevationGrid.LoadFromDisk(floorGridPath);
+            var aiEngine = new LibertyCore.World.Handlers.NpcAiAndPhysicsEngine(jsonRepo);
+            var session = new WorldSessionState(Guid.NewGuid(), 11000)
+            {
+                ZoneId = 20202,
+                X = -856133.625f,
+                Y = 630478.1875f,
+                Z = -51117.01f,
+                HasPlaintextPosition = true,
+                ActiveCutsceneName = string.Empty
+            };
+            var patrolNpc = new NpcRuntimeState
+            {
+                EntityId = gate2Mob!.EntityId,
+                NpcTemplateId = gate2Mob.NpcTemplateId,
+                MaxHp = gate2Mob.MaxHp,
+                CurrentHp = gate2Mob.MaxHp,
+                Level = gate2Mob.Level,
+                IsHostile = true,
+                WalkSpeed = gate2Mob.WalkSpeed,
+                RunSpeed = gate2Mob.RunSpeed,
+                MoveSpeed = gate2Mob.RunSpeed,
+                PatrolWaypoints = gate2Mob.PatrolWaypoints,
+                PatrolWaypointIndex = 1,
+                HomeX = gate2Mob.X,
+                HomeY = gate2Mob.Y,
+                HomeZ = gate2Mob.Z,
+                HomeHeading = gate2Mob.Yaw,
+                X = gate2Mob.X,
+                Y = gate2Mob.Y,
+                Z = gate2Mob.Z,
+                Heading = gate2Mob.Yaw
+            };
+            session.SpawnedNpcs[patrolNpc.EntityId] = patrolNpc;
+
+            var outbound = Channel.CreateUnbounded<RawPacketFrame>();
+            float startX = patrolNpc.X;
+            float startY = patrolNpc.Y;
+            DateTimeOffset simNow = DateTimeOffset.UtcNow;
+            int totalMovePackets = 0;
+            for (int tick = 0; tick < 20; tick++)
+            {
+                simNow = simNow.AddMilliseconds(300);
+                aiEngine.StepTutorialNpcAi(session, floorGrid, outbound.Writer, simNow);
+                IReadOnlyList<RawPacketFrame> emitted = DrainUnpacked(outbound);
+                totalMovePackets += emitted.Count(f => f.Opcode == WorldOpcodes.ZoneNpcMoveToNotifyS2C);
+            }
+
+            Assert(totalMovePackets > 0, "Idle patrol NPC must emit [S2C] 0x12347A53 ZoneNpcMoveToNotifyS2C packets");
+            Assert(MathF.Abs(patrolNpc.X - startX) > 10f || MathF.Abs(patrolNpc.Y - startY) > 10f,
+                "Patrol NPC position must advance smoothly along extracted retail waypoints");
+        });
+
+        await RunTestAsync("10. Post-First-Boss-Kill Cast Clear, TutorialDirector Unlock & WASD Move Parity", async () =>
+        {
+            (WorldPacketRouter router, WorldSimulationEngine sim, WorldSessionState session, Channel<RawPacketFrame> outbound, _) =
+                await CreateEnteredTutorialSessionAsync();
+
+            NpcRuntimeState gate1Boss = session.SpawnedNpcs.Values.First(n => n.NpcTemplateId == 2020018);
+            gate1Boss.CurrentHp = 50;
+            session.X = gate1Boss.X - 180.0f;
+            session.Y = gate1Boss.Y;
+            session.Z = gate1Boss.Z;
+            session.HasPlaintextPosition = true;
+            session.CurrentTargetEntityId = gate1Boss.EntityId;
+            session.ActiveCastMontageSeq = 46;
+            session.InCombatStance = true;
+            session.PendingCastEndAtUtc = DateTimeOffset.UtcNow.AddSeconds(5);
+            session.ActionLockUntilUtc = DateTimeOffset.UtcNow.AddSeconds(5);
+            session.PendingPlayerHits.Add(new PendingPlayerSkillImpact
+            {
+                ExecSyncDueAtUtc = DateTimeOffset.UtcNow.AddMilliseconds(-20),
+                DueAtUtc = DateTimeOffset.UtcNow.AddMilliseconds(-10),
+                TargetEntityId = gate1Boss.EntityId,
+                CastSequence = 172,
+                ActionSlot3 = 44,
+                SkillHash = 1912482400u,
+                EffectId = 1910778464u,
+                RawDamage = 250,
+                HitTimeMs = 198,
+                ReactionFlags = 100,
+                CooldownFeatureId = 120,
+                IsFinalHitOfCast = true
+            });
+
+            InvokeStepPendingPlayerHits(sim, session, outbound.Writer, DateTimeOffset.UtcNow);
+            IReadOnlyList<RawPacketFrame> killFrames = DrainUnpacked(outbound);
+
+            Assert(session.TutorialStage >= 1, $"Expected TutorialStage >= 1 after killing 2020018, got {session.TutorialStage}");
+            Assert(session.PendingCastEndAtUtc is null && session.ActionLockUntilUtc == DateTimeOffset.MinValue && session.ActiveCastMontageSeq == 0,
+                "First boss kill must immediately clear PendingCastEndAtUtc, ActionLockUntilUtc, and ActiveCastMontageSeq");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZoneSkillCastEndNotifyS2C),
+                "First boss kill must emit 0x1234444A ZoneSkillCastEndNotifyS2C ([351])");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZoneSkillInstanceEndNotifyS2C),
+                "First boss kill must emit 0x1234443B ZoneSkillInstanceEndNotifyS2C ([350])");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZonePlayerUnlockPosNotifyS2C),
+                "First boss kill must emit 0x12347A3B ZonePlayerUnlockPosNotifyS2C");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZoneInputControlNotifyS2C &&
+                                       ZoneInputControlNotify.Parser.ParseFrom(f.Payload.Span).UnknownField2 == 1),
+                "First boss kill must emit 0x12346F66 ZoneInputControlNotify { UnknownField2 = 1 }");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZoneTutorialStepNotifyS2C &&
+                                       ZoneTutorialStepNotify.Parser.ParseFrom(f.Payload.Span).StepName == "2_Tutorial_FI_Move_00"),
+                "First boss kill must emit 2_Tutorial_FI_Move_00");
+            Assert(killFrames.Any(f => f.Opcode == WorldOpcodes.ZoneWeaponSwapStatsS2C),
+                "First boss kill must emit 0x12344437 stats refresh ([356])");
+
+            // Subsequent WASD move packet must update Vaelor's coordinates cleanly with 0 snap-back packets
+            float targetX = session.X + 320.0f;
+            float targetY = session.Y + 180.0f;
+            byte[] moveBytes = new ZoneMoveSyncBroadcast
+            {
+                EntityId = session.EntityId,
+                State = new ZoneMoveState
+                {
+                    Position = new WorldVector3 { X = targetX, Y = targetY, Z = session.Z },
+                    Heading = 51200u
+                }
+            }.ToByteArray();
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMoveSyncC2S, moveBytes), outbound.Writer, CancellationToken.None);
+            Assert(DrainUnpacked(outbound).Count == 0, "Post-boss-kill WASD move must not emit snap-back echo packets");
+            Assert(MathF.Abs(session.X - targetX) < 0.01f && MathF.Abs(session.Y - targetY) < 0.01f,
+                "Post-boss-kill WASD move must update Vaelor's coordinates cleanly");
+        });
+
+        await RunTestAsync("11. Hex-Exact Retail Parity for Quickslot/Settings/SkillGroup/SkillSet LMB & RMB Slots", async () =>
+        {
+            IReadOnlyList<CapturedWorldFrame> retail = PcapNgWorldStreamReader.ReadPort11000Frames(pcapPath);
+
+            var charRepo = new InMemoryCharacterRepository();
+            var gameData = new InMemoryGameDataRepository();
+            var cmdChannel = new WorldCommandChannel();
+            var router = new WorldPacketRouter(NullLogger<WorldPacketRouter>.Instance, charRepo, cmdChannel, gameData);
+            var session = new WorldSessionState(Guid.NewGuid(), 11000);
+            var outbound = Channel.CreateUnbounded<RawPacketFrame>();
+            byte[] enterReq = new ZoneEnterRequest
+            {
+                SessionLabel = "Vaelor",
+                Ticket = new GateWorldTransferTicket { TransferTicket = "hex-parity-test" }
+            }.ToByteArray();
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneEnterRequestC2S, enterReq), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapEnterAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapLoadedAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneCutsceneFinishC2S, new byte[24]), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> local = DrainUnpacked(outbound);
+
+            // 1. Byte-for-byte exact match against retail 231357.pcapng for QuickslotBarPresets (0x12341E6B),
+            // GameplaySettings (0x12346F5E), and ActiveSkillGroup (0x1234687B)
+            uint[] exactOps =
+            [
+                WorldOpcodes.ZoneQuickslotBarPresetsNotifyS2C,
+                WorldOpcodes.ZoneGameplaySettingsNotifyS2C,
+                WorldOpcodes.ZoneActiveSkillGroupNotifyS2C
+            ];
+            foreach (uint op in exactOps)
+            {
+                CapturedWorldFrame rf = retail.First(x => x.Direction == PacketDirection.S2C && x.Opcode == op);
+                RawPacketFrame lf = local.First(x => x.Opcode == op);
+                Assert(rf.Payload.AsSpan().SequenceEqual(lf.Payload.Span),
+                    $"Opcode 0x{op:X8} must match retail 231357.pcapng byte-for-byte (Retail={rf.Payload.Length}B, Local={lf.Payload.Length}B)");
+            }
+
+            // 2. Equipment loadout (0x1234683A) must match retail 354B length
+            CapturedWorldFrame retailEquip = retail.First(x => x.Direction == PacketDirection.S2C && x.Opcode == WorldOpcodes.ZoneEquipmentLoadoutNotifyS2C);
+            RawPacketFrame localEquip = local.First(x => x.Opcode == WorldOpcodes.ZoneEquipmentLoadoutNotifyS2C);
+            Assert(retailEquip.Payload.Length == localEquip.Payload.Length,
+                $"0x1234683A equipment payload length mismatch: Retail={retailEquip.Payload.Length}B, Local={localEquip.Payload.Length}B");
+
+            // 3. Active SkillSet bar (0x12346878) must place Greatsword LMB kPrimeSkill at index 0 and Valiant Brawl at index 1
+            RawPacketFrame localBarFrame = local.Last(x => x.Opcode == WorldOpcodes.ZoneActiveSkillBarNotifyS2C);
+            ZoneActiveSkillBarNotify localBar = ZoneActiveSkillBarNotify.Parser.ParseFrom(localBarFrame.Payload.Span);
+            Assert(localBar.Entries[0].SkillId == 1897506892u && localBar.Entries[0].EquippedVariantOrFlag == 1895908316u && localBar.Entries[0].UnknownField3 == 1,
+                $"0x12346878[0] (LMB) must be 1897506892->1895908316 (f3=1), got {localBar.Entries[0].SkillId}->{localBar.Entries[0].EquippedVariantOrFlag} (f3={localBar.Entries[0].UnknownField3})");
+            Assert(localBar.Entries[1].SkillId == 1897769536u && localBar.Entries[1].EquippedVariantOrFlag == 1912351328u,
+                $"0x12346878[1] (RMB/kButton01) must be 1897769536->1912351328, got {localBar.Entries[1].SkillId}->{localBar.Entries[1].EquippedVariantOrFlag}");
+
+            // 4. RMB cast while Valiant Brawl is on cooldown must reject cleanly and NEVER fall back to LMB basic attack
+            NpcRuntimeState mob = session.SpawnedNpcs.Values.First(n => n.NpcTemplateId == 2020018);
+            session.X = mob.X - 180.0f;
+            session.Y = mob.Y;
+            session.Z = mob.Z;
+            session.HasPlaintextPosition = true;
+            session.CurrentTargetEntityId = mob.EntityId;
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneActionOrSkillCastC2S, new byte[53]), outbound.Writer, CancellationToken.None);
+            DrainUnpacked(outbound);
+            session.ActionLockUntilUtc = DateTimeOffset.MinValue;
+            await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneActionOrSkillCastC2S, new byte[53]), outbound.Writer, CancellationToken.None);
+            IReadOnlyList<RawPacketFrame> cdRmbFrames = DrainUnpacked(outbound);
+            Assert(!cdRmbFrames.Any(f => f.Opcode == WorldOpcodes.ZoneEntityCombatStateNotifyS2C),
+                "RMB pressed while on cooldown must NOT fall back to LMB basic attack (must emit 0 new 0x12344474)");
+        });
+
         Console.WriteLine("======================================================================");
         Console.WriteLine($" Result: {_passed} passed, {_failed} failed");
         Console.WriteLine("======================================================================");
@@ -600,6 +1016,280 @@ internal static class Program
                 break;
             }
         }
+    }
+
+    private static async Task DiffRetailSkillSetAsync(string pcapPath)
+    {
+        IReadOnlyList<CapturedWorldFrame> retail = PcapNgWorldStreamReader.ReadPort11000Frames(pcapPath);
+
+        var charRepo = new InMemoryCharacterRepository();
+        var gameData = new InMemoryGameDataRepository();
+        var cmdChannel = new WorldCommandChannel();
+        var router = new WorldPacketRouter(NullLogger<WorldPacketRouter>.Instance, charRepo, cmdChannel, gameData);
+        var session = new WorldSessionState(Guid.NewGuid(), 11000);
+        var outbound = Channel.CreateUnbounded<RawPacketFrame>();
+        byte[] enterReq = new ZoneEnterRequest
+        {
+            SessionLabel = "Vaelor",
+            Ticket = new GateWorldTransferTicket { TransferTicket = "diff-ticket" }
+        }.ToByteArray();
+        await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneEnterRequestC2S, enterReq), outbound.Writer, CancellationToken.None);
+        await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapEnterAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+        await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneMapLoadedAckC2S, ReadOnlyMemory<byte>.Empty), outbound.Writer, CancellationToken.None);
+        await router.HandleFrameAsync(session, new RawPacketFrame(WorldOpcodes.ZoneCutsceneFinishC2S, new byte[24]), outbound.Writer, CancellationToken.None);
+        IReadOnlyList<RawPacketFrame> local = DrainUnpacked(outbound);
+
+        Console.WriteLine("=== RETAIL 0x12346878 (ZoneActiveSkillBarNotify) [first 3 occurrences] ===");
+        foreach (CapturedWorldFrame f in retail.Where(x => x.Direction == PacketDirection.S2C && x.Opcode == WorldOpcodes.ZoneActiveSkillBarNotifyS2C).Take(3))
+        {
+            var m = ZoneActiveSkillBarNotify.Parser.ParseFrom(f.Payload);
+            Console.WriteLine($"  [{f.SequenceIndex}] ({f.Payload.Length}B) Preset={m.PresetId} Entries={m.Entries.Count}:");
+            for (int i = 0; i < Math.Min(15, m.Entries.Count); i++)
+            {
+                var e = m.Entries[i];
+                Console.WriteLine($"    [{i,2}] SkillId={e.SkillId} (0x{e.SkillId:X8}) Var={e.EquippedVariantOrFlag} (0x{e.EquippedVariantOrFlag:X8}) f3={e.UnknownField3} f6={e.UnknownField6}");
+            }
+        }
+
+        Console.WriteLine("=== LOCAL 0x12346878 (ZoneActiveSkillBarNotify) [all occurrences] ===");
+        int lidx = 0;
+        foreach (RawPacketFrame f in local.Where(x => x.Opcode == WorldOpcodes.ZoneActiveSkillBarNotifyS2C))
+        {
+            var m = ZoneActiveSkillBarNotify.Parser.ParseFrom(f.Payload.Span);
+            Console.WriteLine($"  [local #{lidx++}] ({f.Payload.Length}B) Preset={m.PresetId} Entries={m.Entries.Count}:");
+            for (int i = 0; i < Math.Min(15, m.Entries.Count); i++)
+            {
+                var e = m.Entries[i];
+                Console.WriteLine($"    [{i,2}] SkillId={e.SkillId} (0x{e.SkillId:X8}) Var={e.EquippedVariantOrFlag} (0x{e.EquippedVariantOrFlag:X8}) f3={e.UnknownField3} f6={e.UnknownField6}");
+            }
+        }
+
+        uint[] compareOps =
+        [
+            WorldOpcodes.ZoneQuickslotBarPresetsNotifyS2C,
+            WorldOpcodes.ZoneEquipmentLoadoutNotifyS2C,
+            WorldOpcodes.ZoneGameplaySettingsNotifyS2C,
+            WorldOpcodes.ZoneActiveSkillGroupNotifyS2C
+        ];
+        foreach (uint op in compareOps)
+        {
+            CapturedWorldFrame? rf = retail.FirstOrDefault(x => x.Direction == PacketDirection.S2C && x.Opcode == op);
+            RawPacketFrame? lf = local.FirstOrDefault(x => x.Opcode == op);
+            bool exact = rf is not null && lf is not null && rf.Payload.AsSpan().SequenceEqual(lf.Value.Payload.Span);
+            Console.WriteLine($"  Opcode 0x{op:X8}: Retail={rf?.Payload.Length ?? -1}B, Local={lf?.Payload.Length ?? -1}B, ExactByteMatch={exact}");
+            if (!exact && rf is not null && lf is not null)
+            {
+                Console.WriteLine($"    Retail hex: {Convert.ToHexString(rf.Payload.AsSpan(0, Math.Min(64, rf.Payload.Length)))}");
+                Console.WriteLine($"    Local  hex: {Convert.ToHexString(lf.Value.Payload.Span[..Math.Min(64, lf.Value.Payload.Length)])}");
+            }
+        }
+    }
+
+    private static void ExportRetailSpawnsJson(string repoRoot, string pcapPath)
+    {
+        IReadOnlyList<CapturedWorldFrame> frames = PcapNgWorldStreamReader.ReadPort11000Frames(pcapPath);
+        uint currentZoneId = 20202u;
+
+        var spawnsByEntity = new Dictionary<ulong, (uint ZoneId, int TemplateId, float X, float Y, float Z, uint Yaw, int MaxHp, int Level)>();
+        var waypointsByEntity = new Dictionary<ulong, List<(float X, float Y, float Z, uint Yaw, double TsMs)>>();
+
+        foreach (CapturedWorldFrame f in frames)
+        {
+            if (f.Direction != PacketDirection.S2C)
+            {
+                continue;
+            }
+
+            if (f.Opcode == WorldOpcodes.ZoneMapEnterNotifyS2C)
+            {
+                try
+                {
+                    var map = ZoneMapEnterNotify.Parser.ParseFrom(f.Payload);
+                    if (map.ZoneId > 0)
+                    {
+                        currentZoneId = map.ZoneId;
+                    }
+                }
+                catch { }
+            }
+            else if (f.Opcode == WorldOpcodes.ZoneNpcSpawnNotifyS2C)
+            {
+                try
+                {
+                    var spawn = ZoneNpcSpawnNotify.Parser.ParseFrom(f.Payload);
+                    if (spawn.EntityId == 0 || spawn.Transform?.Position is null)
+                    {
+                        continue;
+                    }
+
+                    WorldVector3 p = spawn.Transform.Position;
+                    spawnsByEntity[spawn.EntityId] = (
+                        currentZoneId,
+                        spawn.NpcTemplateId,
+                        p.X,
+                        p.Y,
+                        p.Z,
+                        spawn.Transform.Heading,
+                        spawn.CurrentHp > 0 ? spawn.CurrentHp : 2600,
+                        spawn.Level > 0 ? spawn.Level : 1);
+                }
+                catch { }
+            }
+            else if (f.Opcode == WorldOpcodes.ZoneNpcMoveToNotifyS2C)
+            {
+                try
+                {
+                    var mv = ZoneNpcMoveToNotify.Parser.ParseFrom(f.Payload);
+                    if (mv.EntityId != 0 && mv.Transform?.Position is { } p)
+                    {
+                        AddWaypoint(waypointsByEntity, mv.EntityId, p.X, p.Y, p.Z, mv.Transform.Heading, f.TimestampMs);
+                    }
+                }
+                catch { }
+            }
+            else if (f.Opcode == WorldOpcodes.ZoneMoveSyncS2C)
+            {
+                try
+                {
+                    var mv = ZoneMoveSyncBroadcast.Parser.ParseFrom(f.Payload);
+                    if (mv.EntityId != 0 && mv.State?.Position is { } p)
+                    {
+                        AddWaypoint(waypointsByEntity, mv.EntityId, p.X, p.Y, p.Z, mv.State.Heading, f.TimestampMs);
+                    }
+                }
+                catch { }
+            }
+            else if (f.Opcode == WorldOpcodes.ZoneEntityStopS2C)
+            {
+                try
+                {
+                    var st = ZoneEntityStopBroadcast.Parser.ParseFrom(f.Payload);
+                    if (st.EntityId != 0 && st.Transform?.Position is { } p)
+                    {
+                        AddWaypoint(waypointsByEntity, st.EntityId, p.X, p.Y, p.Z, st.Transform.Heading, f.TimestampMs);
+                    }
+                }
+                catch { }
+            }
+        }
+
+        // Cross-check with data/raw/DT_NpcSpawns.json to include any spawns behind later gates not seen in PCAP
+        var dtSpawns = new LibertyCore.Shared.Persistence.JsonGameDataRepository(Path.Combine(repoRoot, "data"))
+            .LoadWorldCatalogAsync(CancellationToken.None)
+            .GetAwaiter()
+            .GetResult()
+            .StaticNpcSpawns;
+
+        foreach (var dt in dtSpawns)
+        {
+            ulong entityId = (ulong)dt.Id;
+            if (!spawnsByEntity.ContainsKey(entityId))
+            {
+                spawnsByEntity[entityId] = ((uint)dt.ZoneId, dt.NpcId, dt.PosX, dt.PosY, dt.PosZ, unchecked((uint)Math.Max(0, dt.Yaw)), 2600, 1);
+            }
+        }
+
+        HashSet<int> hostileTemplates = [2020018, 2020020, 20060008, 2020050, 2020016, 20060016, 2020022, 2020023];
+
+        var entries = new List<object>();
+        Console.WriteLine($"Extracted {spawnsByEntity.Count} unique NPC spawns from retail PCAP + DT_NpcSpawns.json:");
+        foreach (var kv in spawnsByEntity.OrderBy(k => k.Value.ZoneId).ThenBy(k => k.Value.TemplateId).ThenBy(k => k.Key))
+        {
+            ulong eid = kv.Key;
+            var s = kv.Value;
+            bool isHostile = hostileTemplates.Contains(s.TemplateId);
+            List<object> wpList = [];
+            float estimatedRunSpeed = 400.0f;
+            if (waypointsByEntity.TryGetValue(eid, out var rawWps) && rawWps.Count > 0)
+            {
+                // Deduplicate waypoints spaced >= 80cm apart and estimate retail move speed from consecutive timestamps
+                float lastX = s.X, lastY = s.Y, lastZ = s.Z;
+                double lastTs = rawWps[0].TsMs;
+                wpList.Add(new { x = MathF.Round(s.X, 2), y = MathF.Round(s.Y, 2), z = MathF.Round(s.Z, 2) });
+                var speeds = new List<float>();
+                foreach (var w in rawWps)
+                {
+                    float dx = w.X - lastX;
+                    float dy = w.Y - lastY;
+                    float dist = MathF.Sqrt((dx * dx) + (dy * dy));
+                    double dtSec = (w.TsMs - lastTs) / 1000.0;
+                    if (dist >= 80.0f && dist <= 1800.0f)
+                    {
+                        if (dtSec is >= 0.08 and <= 4.0)
+                        {
+                            float spd = (float)(dist / dtSec);
+                            if (spd is >= 120.0f and <= 750.0f)
+                            {
+                                speeds.Add(spd);
+                            }
+                        }
+
+                        wpList.Add(new { x = MathF.Round(w.X, 2), y = MathF.Round(w.Y, 2), z = MathF.Round(w.Z, 2) });
+                        lastX = w.X;
+                        lastY = w.Y;
+                        lastZ = w.Z;
+                        lastTs = w.TsMs;
+                    }
+                }
+
+                if (speeds.Count > 0)
+                {
+                    speeds.Sort();
+                    estimatedRunSpeed = MathF.Round(speeds[speeds.Count / 2], 1);
+                }
+            }
+
+            float walkSpeed = MathF.Round(Math.Clamp(estimatedRunSpeed * 0.55f, 160.0f, 260.0f), 1);
+            entries.Add(new
+            {
+                entityId = eid,
+                npcTemplateId = s.TemplateId,
+                zoneId = s.ZoneId,
+                x = s.X,
+                y = s.Y,
+                z = s.Z,
+                yaw = s.Yaw,
+                maxHp = s.MaxHp,
+                level = s.Level,
+                isHostile,
+                walkSpeed,
+                runSpeed = estimatedRunSpeed,
+                patrolWaypoints = wpList
+            });
+
+            Console.WriteLine($"  Zone={s.ZoneId} Entity={eid,10} Tpl={s.TemplateId,8} Hostile={isHostile,-5} HP={s.MaxHp,4} Pos=({s.X,10:F2}, {s.Y,9:F2}, {s.Z,9:F2}) Yaw={s.Yaw,6} WPs={wpList.Count} Walk={walkSpeed:F0} Run={estimatedRunSpeed:F0}");
+        }
+
+        string outDir = Path.Combine(repoRoot, "data", "server_data");
+        Directory.CreateDirectory(outDir);
+        string outPath = Path.Combine(outDir, "spawns_20212.json");
+        var payload = new
+        {
+            source = "captures/tcp_10000-11000-11003_live_20261205_231357.pcapng + data/raw/DT_NpcSpawns.json",
+            generatedAtUtc = DateTimeOffset.UtcNow,
+            totalSpawns = entries.Count,
+            spawns = entries
+        };
+        File.WriteAllText(outPath, System.Text.Json.JsonSerializer.Serialize(payload, new System.Text.Json.JsonSerializerOptions { WriteIndented = true }));
+        Console.WriteLine($"Wrote {outPath} ({entries.Count} spawns).");
+    }
+
+    private static void AddWaypoint(
+        Dictionary<ulong, List<(float X, float Y, float Z, uint Yaw, double TsMs)>> map,
+        ulong entityId,
+        float x,
+        float y,
+        float z,
+        uint yaw,
+        double tsMs)
+    {
+        if (!map.TryGetValue(entityId, out var list))
+        {
+            list = [];
+            map[entityId] = list;
+        }
+
+        list.Add((x, y, z, yaw, tsMs));
     }
 
     private static string FindRepoRoot()

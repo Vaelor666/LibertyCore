@@ -1,0 +1,736 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringLifeLevel",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringLifeLevel",
+    "StringTable": {
+      "TableNamespace": "NewStringTable",
+      "KeysToEntries": {
+        "GatheringWoodLevel_1_Title": "[1레벨] 초보 나무꾼",
+        "GatheringWoodLevel_2_Title": "[2레벨] 초보 나무꾼",
+        "GatheringWoodLevel_3_Title": "[3레벨] 초보 나무꾼",
+        "GatheringWoodLevel_4_Title": "[4레벨] 견습 나무꾼",
+        "GatheringWoodLevel_5_Title": "[5레벨] 견습 나무꾼",
+        "GatheringWoodLevel_6_Title": "[6레벨] 견습 나무꾼",
+        "GatheringWoodLevel_7_Title": "[7레벨] 견습 나무꾼",
+        "GatheringWoodLevel_8_Title": "[8레벨] 견습 나무꾼",
+        "GatheringWoodLevel_9_Title": "[9레벨] 견습 나무꾼",
+        "GatheringWoodLevel_10_Title": "[10레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_11_Title": "[11레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_12_Title": "[12레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_13_Title": "[13레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_14_Title": "[14레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_15_Title": "[15레벨] 숙련 나무꾼",
+        "GatheringWoodLevel_16_Title": "[16레벨] 전문 나무꾼",
+        "GatheringWoodLevel_17_Title": "[17레벨] 전문 나무꾼",
+        "GatheringWoodLevel_18_Title": "[18레벨] 전문 나무꾼",
+        "GatheringWoodLevel_19_Title": "[19레벨] 전문 나무꾼",
+        "GatheringWoodLevel_20_Title": "[20레벨] 전문 나무꾼",
+        "GatheringOreLevel_1_Title": "[1레벨] 초보 광부",
+        "GatheringOreLevel_2_Title": "[2레벨] 초보 광부",
+        "GatheringOreLevel_3_Title": "[3레벨] 초보 광부",
+        "GatheringOreLevel_4_Title": "[4레벨] 견습 광부",
+        "GatheringOreLevel_5_Title": "[5레벨] 견습 광부",
+        "GatheringOreLevel_6_Title": "[6레벨] 견습 광부",
+        "GatheringOreLevel_7_Title": "[7레벨] 견습 광부",
+        "GatheringOreLevel_8_Title": "[8레벨] 견습 광부",
+        "GatheringOreLevel_9_Title": "[9레벨] 견습 광부",
+        "GatheringOreLevel_10_Title": "[10레벨] 숙련 광부",
+        "GatheringOreLevel_11_Title": "[11레벨] 숙련 광부",
+        "GatheringOreLevel_12_Title": "[12레벨] 숙련 광부",
+        "GatheringOreLevel_13_Title": "[13레벨] 숙련 광부",
+        "GatheringOreLevel_14_Title": "[14레벨] 숙련 광부",
+        "GatheringOreLevel_15_Title": "[15레벨] 숙련 광부",
+        "GatheringOreLevel_16_Title": "[16레벨] 전문 광부",
+        "GatheringOreLevel_17_Title": "[17레벨] 전문 광부",
+        "GatheringOreLevel_18_Title": "[18레벨] 전문 광부",
+        "GatheringOreLevel_19_Title": "[19레벨] 전문 광부",
+        "GatheringOreLevel_20_Title": "[20레벨] 전문 광부",
+        "GatheringPeltLevel_1_Title": "[1레벨] 초보 사냥꾼",
+        "GatheringPeltLevel_2_Title": "[2레벨] 초보 사냥꾼",
+        "GatheringPeltLevel_3_Title": "[3레벨] 초보 사냥꾼",
+        "GatheringPeltLevel_4_Title": "[4레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_5_Title": "[5레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_6_Title": "[6레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_7_Title": "[7레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_8_Title": "[8레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_9_Title": "[9레벨] 견습 사냥꾼",
+        "GatheringPeltLevel_10_Title": "[10레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_11_Title": "[11레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_12_Title": "[12레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_13_Title": "[13레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_14_Title": "[14레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_15_Title": "[15레벨] 숙련 사냥꾼",
+        "GatheringPeltLevel_16_Title": "[16레벨] 전문 사냥꾼",
+        "GatheringPeltLevel_17_Title": "[17레벨] 전문 사냥꾼",
+        "GatheringPeltLevel_18_Title": "[18레벨] 전문 사냥꾼",
+        "GatheringPeltLevel_19_Title": "[19레벨] 전문 사냥꾼",
+        "GatheringPeltLevel_20_Title": "[20레벨] 전문 사냥꾼",
+        "GatheringHandiLevel_1_Title": "[1레벨] 초보 채집꾼",
+        "GatheringHandiLevel_2_Title": "[2레벨] 초보 채집꾼",
+        "GatheringHandiLevel_3_Title": "[3레벨] 초보 채집꾼",
+        "GatheringHandiLevel_4_Title": "[4레벨] 견습 채집꾼",
+        "GatheringHandiLevel_5_Title": "[5레벨] 견습 채집꾼",
+        "GatheringHandiLevel_6_Title": "[6레벨] 견습 채집꾼",
+        "GatheringHandiLevel_7_Title": "[7레벨] 견습 채집꾼",
+        "GatheringHandiLevel_8_Title": "[8레벨] 견습 채집꾼",
+        "GatheringHandiLevel_9_Title": "[9레벨] 견습 채집꾼",
+        "GatheringHandiLevel_10_Title": "[10레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_11_Title": "[11레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_12_Title": "[12레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_13_Title": "[13레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_14_Title": "[14레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_15_Title": "[15레벨] 숙련 채집꾼",
+        "GatheringHandiLevel_16_Title": "[16레벨] 전문 채집꾼",
+        "GatheringHandiLevel_17_Title": "[17레벨] 전문 채집꾼",
+        "GatheringHandiLevel_18_Title": "[18레벨] 전문 채집꾼",
+        "GatheringHandiLevel_19_Title": "[19레벨] 전문 채집꾼",
+        "GatheringHandiLevel_20_Title": "[20레벨] 전문 채집꾼",
+        "ProcessingWoodLevel_1_Title": "[1레벨] 초보 목수",
+        "ProcessingWoodLevel_2_Title": "[2레벨] 초보 목수",
+        "ProcessingWoodLevel_3_Title": "[3레벨] 초보 목수",
+        "ProcessingWoodLevel_4_Title": "[4레벨] 견습 목수",
+        "ProcessingWoodLevel_5_Title": "[5레벨] 견습 목수",
+        "ProcessingWoodLevel_6_Title": "[6레벨] 견습 목수",
+        "ProcessingWoodLevel_7_Title": "[7레벨] 견습 목수",
+        "ProcessingWoodLevel_8_Title": "[8레벨] 견습 목수",
+        "ProcessingWoodLevel_9_Title": "[9레벨] 견습 목수",
+        "ProcessingWoodLevel_10_Title": "[10레벨] 숙련 목수",
+        "ProcessingWoodLevel_11_Title": "[11레벨] 숙련 목수",
+        "ProcessingWoodLevel_12_Title": "[12레벨] 숙련 목수",
+        "ProcessingWoodLevel_13_Title": "[13레벨] 숙련 목수",
+        "ProcessingWoodLevel_14_Title": "[14레벨] 숙련 목수",
+        "ProcessingWoodLevel_15_Title": "[15레벨] 숙련 목수",
+        "ProcessingWoodLevel_16_Title": "[16레벨] 전문 목수",
+        "ProcessingWoodLevel_17_Title": "[17레벨] 전문 목수",
+        "ProcessingWoodLevel_18_Title": "[18레벨] 전문 목수",
+        "ProcessingWoodLevel_19_Title": "[19레벨] 전문 목수",
+        "ProcessingWoodLevel_20_Title": "[20레벨] 전문 목수",
+        "ProcessingOreLevel_1_Title": "[1레벨] 초보 대장장이",
+        "ProcessingOreLevel_2_Title": "[2레벨] 초보 대장장이",
+        "ProcessingOreLevel_3_Title": "[3레벨] 초보 대장장이",
+        "ProcessingOreLevel_4_Title": "[4레벨] 견습 대장장이",
+        "ProcessingOreLevel_5_Title": "[5레벨] 견습 대장장이",
+        "ProcessingOreLevel_6_Title": "[6레벨] 견습 대장장이",
+        "ProcessingOreLevel_7_Title": "[7레벨] 견습 대장장이",
+        "ProcessingOreLevel_8_Title": "[8레벨] 견습 대장장이",
+        "ProcessingOreLevel_9_Title": "[9레벨] 견습 대장장이",
+        "ProcessingOreLevel_10_Title": "[10레벨] 숙련 대장장이",
+        "ProcessingOreLevel_11_Title": "[11레벨] 숙련 대장장이",
+        "ProcessingOreLevel_12_Title": "[12레벨] 숙련 대장장이",
+        "ProcessingOreLevel_13_Title": "[13레벨] 숙련 대장장이",
+        "ProcessingOreLevel_14_Title": "[14레벨] 숙련 대장장이",
+        "ProcessingOreLevel_15_Title": "[15레벨] 숙련 대장장이",
+        "ProcessingOreLevel_16_Title": "[16레벨] 전문 대장장이",
+        "ProcessingOreLevel_17_Title": "[17레벨] 전문 대장장이",
+        "ProcessingOreLevel_18_Title": "[18레벨] 전문 대장장이",
+        "ProcessingOreLevel_19_Title": "[19레벨] 전문 대장장이",
+        "ProcessingOreLevel_20_Title": "[20레벨] 전문 대장장이",
+        "ProcessingPeltLevel_1_Title": "[1레벨] 초보 재봉사",
+        "ProcessingPeltLevel_2_Title": "[2레벨] 초보 재봉사",
+        "ProcessingPeltLevel_3_Title": "[3레벨] 초보 재봉사",
+        "ProcessingPeltLevel_4_Title": "[4레벨] 견습 재봉사",
+        "ProcessingPeltLevel_5_Title": "[5레벨] 견습 재봉사",
+        "ProcessingPeltLevel_6_Title": "[6레벨] 견습 재봉사",
+        "ProcessingPeltLevel_7_Title": "[7레벨] 견습 재봉사",
+        "ProcessingPeltLevel_8_Title": "[8레벨] 견습 재봉사",
+        "ProcessingPeltLevel_9_Title": "[9레벨] 견습 재봉사",
+        "ProcessingPeltLevel_10_Title": "[10레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_11_Title": "[11레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_12_Title": "[12레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_13_Title": "[13레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_14_Title": "[14레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_15_Title": "[15레벨] 숙련 재봉사",
+        "ProcessingPeltLevel_16_Title": "[16레벨] 전문 재봉사",
+        "ProcessingPeltLevel_17_Title": "[17레벨] 전문 재봉사",
+        "ProcessingPeltLevel_18_Title": "[18레벨] 전문 재봉사",
+        "ProcessingPeltLevel_19_Title": "[19레벨] 전문 재봉사",
+        "ProcessingPeltLevel_20_Title": "[20레벨] 전문 재봉사",
+        "ProcessingHandiLevel_1_Title": "[1레벨] 초보 공예가",
+        "ProcessingHandiLevel_2_Title": "[2레벨] 초보 공예가",
+        "ProcessingHandiLevel_3_Title": "[3레벨] 초보 공예가",
+        "ProcessingHandiLevel_4_Title": "[4레벨] 견습 공예가",
+        "ProcessingHandiLevel_5_Title": "[5레벨] 견습 공예가",
+        "ProcessingHandiLevel_6_Title": "[6레벨] 견습 공예가",
+        "ProcessingHandiLevel_7_Title": "[7레벨] 견습 공예가",
+        "ProcessingHandiLevel_8_Title": "[8레벨] 견습 공예가",
+        "ProcessingHandiLevel_9_Title": "[9레벨] 견습 공예가",
+        "ProcessingHandiLevel_10_Title": "[10레벨] 숙련 공예가",
+        "ProcessingHandiLevel_11_Title": "[11레벨] 숙련 공예가",
+        "ProcessingHandiLevel_12_Title": "[12레벨] 숙련 공예가",
+        "ProcessingHandiLevel_13_Title": "[13레벨] 숙련 공예가",
+        "ProcessingHandiLevel_14_Title": "[14레벨] 숙련 공예가",
+        "ProcessingHandiLevel_15_Title": "[15레벨] 숙련 공예가",
+        "ProcessingHandiLevel_16_Title": "[16레벨] 전문 공예가",
+        "ProcessingHandiLevel_17_Title": "[17레벨] 전문 공예가",
+        "ProcessingHandiLevel_18_Title": "[18레벨] 전문 공예가",
+        "ProcessingHandiLevel_19_Title": "[19레벨] 전문 공예가",
+        "ProcessingHandiLevel_20_Title": "[20레벨] 전문 공예가",
+        "FurnishingLevel_1_Title": "[1레벨] 초보 가구 제작자",
+        "FurnishingLevel_2_Title": "[2레벨] 초보 가구 제작자",
+        "FurnishingLevel_3_Title": "[3레벨] 초보 가구 제작자",
+        "FurnishingLevel_4_Title": "[4레벨] 견습 가구 제작자",
+        "FurnishingLevel_5_Title": "[5레벨] 견습 가구 제작자",
+        "FurnishingLevel_6_Title": "[6레벨] 견습 가구 제작자",
+        "FurnishingLevel_7_Title": "[7레벨] 견습 가구 제작자",
+        "FurnishingLevel_8_Title": "[8레벨] 견습 가구 제작자",
+        "FurnishingLevel_9_Title": "[9레벨] 견습 가구 제작자",
+        "FurnishingLevel_10_Title": "[10레벨] 숙련 가구 제작자",
+        "FurnishingLevel_11_Title": "[11레벨] 숙련 가구 제작자",
+        "FurnishingLevel_12_Title": "[12레벨] 숙련 가구 제작자",
+        "FurnishingLevel_13_Title": "[13레벨] 숙련 가구 제작자",
+        "FurnishingLevel_14_Title": "[14레벨] 숙련 가구 제작자",
+        "FurnishingLevel_15_Title": "[15레벨] 숙련 가구 제작자",
+        "FurnishingLevel_16_Title": "[16레벨] 전문 가구 제작자",
+        "FurnishingLevel_17_Title": "[17레벨] 전문 가구 제작자",
+        "FurnishingLevel_18_Title": "[18레벨] 전문 가구 제작자",
+        "FurnishingLevel_19_Title": "[19레벨] 전문 가구 제작자",
+        "FurnishingLevel_20_Title": "[20레벨] 전문 가구 제작자"
+      },
+      "KeysToMetaData": {
+        "FurnishingLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "FurnishingLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingHandiLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingPeltLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingOreLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "ProcessingWoodLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringHandiLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringPeltLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringOreLevel_1_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_20_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_19_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_18_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_17_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_16_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_15_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_14_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_13_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_12_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_11_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_10_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_9_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_8_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_7_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_6_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_5_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_4_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_3_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_2_Title": {
+          "MetaInfo": ""
+        },
+        "GatheringWoodLevel_1_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3792 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDynamicEventReward",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDynamicEventReward",
+    "StringTable": {
+      "TableNamespace": "TLDynamicEventReward",
+      "KeysToEntries": {
+        "DE_TEST_Reward_UIRankRewardTitle": "정벌 보상",
+        "DE_TEST_Reward_RewardTextGroupA": "1등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupB": "2등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupC": "3등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupD": "4등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupE": "5등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupF": "6등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupG": "7등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupH": "8등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupI": "9등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupJ": "10등 보상입니다.",
+        "DE_TEST_Reward_RewardTextGroupDefault": "노력보상만을 획득했습니다.",
+        "DE_TEST_Reward_Guild_UIRankRewardTitle": "길드 보상",
+        "DE_TEST_Reward_Guild_RewardTextGroupA": "1등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupB": "2등등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupC": "3등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupD": "4등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupE": "5등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupF": "6등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupG": "7등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupH": "8등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupI": "9등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupJ": "10등 길드 상입니다.",
+        "DE_TEST_Reward_Guild_RewardTextGroupDefault": "노력보상만을 획득했습니다.",
+        "TEST_Tax_Castle_Succeass_UIEventTitle": "비엔타 마을 세금 수송",
+        "TEST_Tax_Castle_Fail_UIEventTitle": "비엔타 마을 세금 수송",
+        "TEST_Tax_Side_Success_UIEventTitle": "비엔타 마을 세금 수송",
+        "TEST_Tax_Side_Fail_UIEventTitle": "비엔타 마을 세금 수송",
+        "TEST_Tax_TimeOver_UIEventTitle": "비엔타 마을 세금 수송",
+        "DE_TEST_Reward_LEE_UIRankRewardTitle": "중간 보상",
+        "DE_TEST_Reward_LEE_RewardTextGroupA": "1등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupB": "2등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupC": "3등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupD": "4등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupE": "5등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupF": "6등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupG": "7등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupH": "8등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupI": "9등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupJ": "10등 보상입니다.",
+        "DE_TEST_Reward_LEE_RewardTextGroupDefault": "노력보상만을 획득했습니다.",
+        "DE_TEST_Reward_Peace_LEE_UIRankRewardTitle": "평화 중간 보상",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupA": "1등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupB": "2등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupC": "3등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupD": "4등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupE": "5등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupF": "6등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupG": "7등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupH": "8등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupI": "9등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupJ": "10등 보상입니다.",
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupDefault": "노력보상만을 획득했습니다.",
+        "DE_TEST_Reward_Guild_LEE_UIRankRewardTitle": "길드 중간 보상",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupA": "1등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupB": "2등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupC": "3등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupD": "4등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupE": "5등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupF": "6등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupG": "7등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupH": "8등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupI": "9등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupJ": "10등 길드 보상입니다.",
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupDefault": "노력보상만을 획득했습니다.",
+        "FI_A03_DE_02_001_Reward_UIEventTitle": "위스페리온 격전",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupA": "가장 큰 공헌을 했군. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupB": "많은 도움을 주었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupC": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupD": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupE": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupF": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupG": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupH": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupI": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupJ": "많은 도움이 되었어. 고맙네.",
+        "FI_A03_DE_02_001_Reward_RewardTextGroupDefault": "많은 도움이 되었어. 고맙네.",
+        "GD_A02_DE_01_001_Reward_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Peace_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Guild_RewardTextGroupA": "자네 길드의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Inter_RewardTextGroupA": "자네 길드의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Coop_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": "최종 단계: 0단계",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": "최종 단계: 1단계",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": "최종 단계: 2단계",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": "최종 단계: 3단계",
+        "GD_A02_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": "자네의 활약이 단연 돋보였다네.",
+        "GD_A05_DE_01_001_Reward_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_RewardTextGroupDefault": "불의 기운 제거에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Peace_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Peace_RewardTextGroupDefault": "불의 기운 제거에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupA": "최우수 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupB": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupC": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupD": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupE": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupDefault": "불의 기운 제거에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupA": "최우수 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupB": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupC": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupD": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupE": "우수한 감시대원이 모인 길드로군!",
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupDefault": "불의 기운 제거에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Coop_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Coop_RewardTextGroupDefault": "불의 기운 제거에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": "최종 단계: 0단계",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupDefault": "불의 의식 저지에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": "최종 단계: 1단계",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupDefault": "불의 의식 저지에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": "최종 단계: 2단계",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupDefault": "불의 의식 저지에 동참해 준 답례일세.",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": "최종 단계: 3단계",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": "그대는 최고의 감시대원이네!",
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupDefault": "불의 의식 저지에 동참해 준 답례일세.",
+        "GD_A07_DE_01_001_Reward_RewardTextGroupA": "별의 기운을 받은 비석이 당신을 선택했습니다",
+        "GD_A07_DE_01_001_Reward_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_001_Reward_Peace_RewardTextGroupA": "별의 기운을 받은 비석이 당신을 선택했습니다",
+        "GD_A07_DE_01_001_Reward_Peace_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_001_Reward_Guild_RewardTextGroupA": "별의 기운을 받은 비석이 당신의 길드를 선택했습니다",
+        "GD_A07_DE_01_001_Reward_Guild_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_001_Reward_Show_Guild_RewardTextGroupA": "별의 기운을 받은 비석이 당신의 길드를 선택했습니다",
+        "GD_A07_DE_01_001_Reward_Show_Guild_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_001_Reward_Inter_RewardTextGroupA": "별의 기운을 받은 비석이 당신의 길드를 선택했습니다",
+        "GD_A07_DE_01_001_Reward_Inter_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_001_Reward_Show_Inter_RewardTextGroupA": "별의 기운을 받은 비석이 당신의 길드를 선택했습니다",
+        "GD_A07_DE_01_001_Reward_Show_Inter_RewardTextGroupB": "아쉽게도 비석의 선택을 받지 못했습니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupA": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupB": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupC": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupD": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupE": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupF": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupG": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupH": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupI": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_RewardTextGroupJ": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupA": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupB": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupC": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupD": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupE": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupF": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupG": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupH": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupI": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupJ": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupA": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupB": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupC": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupD": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupE": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupF": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupG": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupH": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupI": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupJ": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupA": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupB": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupC": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupD": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupE": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupF": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupG": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupH": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupI": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupJ": "별의 기운이 이 땅을 비출겁니다",
+        "GD_A11_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": "최종 단계: 0단계",
+        "GD_A11_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": "최종 단계: 1단계",
+        "GD_A11_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": "최종 단계: 2단계",
+        "GD_A11_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": "최종 단계: 3단계",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupA": "엄청나군! 이걸 줄테니 버섯 조각은 나를 주게나.",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupB": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupC": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupD": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupE": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupF": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupG": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupH": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupI": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupJ": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_RewardTextGroupDefault": "모아온 버섯 조각만큼 보상을 주겠네.",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupA": "엄청나군! 이걸 줄테니 버섯 조각은 나를 주게나.",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupB": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupC": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupD": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupE": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupF": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupG": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupH": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupI": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupJ": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupDefault": "모아온 버섯 조각만큼 보상을 주겠네.",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupA": "엄청난 길드야! 이걸 줄테니 버섯 조각은 나를 주게나.",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupB": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupC": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupD": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupE": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupF": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupG": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupH": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupI": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupJ": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupDefault": "모아온 버섯 조각만큼 보상을 주겠네.",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupA": "엄청난 길드야! 이걸 줄테니 버섯 조각은 나를 주게나.",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupB": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupC": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupD": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupE": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupF": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupG": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupH": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupI": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupJ": "버섯 조각을 꽤 모았군! 잘했어!",
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupDefault": "모아온 버섯 조각만큼 보상을 주겠네.",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupA": "최고의 자산가가 되겠어!",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupB": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupC": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupD": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupE": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_RewardTextGroupDefault": "달빛 비늘 매입에 참여해 준 답례일세.",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupA": "최고의 자산가가 되겠어!",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupB": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupC": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupD": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupE": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupDefault": "달빛 비늘 매입에 참여해 준 답례일세.",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupA": "최고의 자산가가 되겠어!",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupB": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupC": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupD": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupE": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupDefault": "달빛 비늘 매입에 참여해 준 답례일세.",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupA": "최고의 자산가가 되겠어!",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupB": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupC": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupD": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupE": "주화를 정말 많이 모았군! 훌륭해!",
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupDefault": "달빛 비늘 매입에 참여해 준 답례일세.",
+        "WD_A05_DE_01_001_Reward_RewardTextGroupDefault": "도와주어 고맙군. 다음에도 잘 부탁하네.",
+        "WD_A05_DE_01_001_Reward_Peace_RewardTextGroupA": "자네가 이번 작전의 일등공신일세!",
+        "WD_A05_DE_01_001_Reward_Peace_RewardTextGroupDefault": "도와주어 고맙군. 다음에도 잘 부탁하네.",
+        "WD_A05_DE_01_001_Reward_Guild_RewardTextGroupA": "자네들이 이번 작전의 일등공신일세!",
+        "WD_A05_DE_01_001_Reward_Guild_RewardTextGroupDefault": "도와주어 고맙군. 다음에도 잘 부탁하네.",
+        "WD_A05_DE_01_001_Reward_Inter_RewardTextGroupA": "자네들이 이번 작전의 일등공신일세!",
+        "WD_A05_DE_01_001_Reward_Inter_RewardTextGroupDefault": "도와주어 고맙군. 다음에도 잘 부탁하네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupB": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupC": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupD": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupE": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupF": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupG": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupH": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupI": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupJ": "전송에 준 도움만큼 특별한 보상을 준비했네.",
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupDefault": "전송한 탈리스만에 대한 보상일세.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_RewardTextGroupDefault": "결계 강화를 도와주신 답례입니다.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupA": "이번 임무의 최고 공헌자입니다!",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupDefault": "결계 강화를 도와주신 답례입니다.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupA": "당신의 길드가 이번 임무의 최고 공헌자입니다!",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupDefault": "결계 강화를 도와주신 답례입니다.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupA": "당신의 길드가 이번 임무의 최고 공헌자입니다!",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupDefault": "결계 강화를 도와주신 답례입니다.",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupA": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupA": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupA": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupA": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupA": "망치 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupA": "망치 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupA": "망치 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupA": "망치 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupA": "쐐기 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupA": "쐐기 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupA": "쐐기 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupA": "쐐기 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupA": "도끼 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupA": "도끼 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupA": "도끼 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupA": "도끼 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupA": "나무 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupA": "나무 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupA": "나무 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupA": "나무 문양 명부에서\n가장 많은 금운모를 모았습니다.",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupB": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupC": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupD": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupE": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupF": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupG": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupH": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupI": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupJ": "금운모를 많이 모아주셨군요!",
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupDefault": "모아주신 금운모에 대한 보상입니다.",
+        "WD_B01_TD_01_001_Reward_UITitle": "성공",
+        "WD_B01_TD_01_002_Reward_UITitle": "실패",
+        "WD_B01_TD_01_003_Reward_UITitle": "성공",
+        "WD_B01_TD_01_004_Reward_UITitle": "실패",
+        "WD_B01_TD_01_005_Reward_UITitle": "실패",
+        "WD_B01_TD_01_006_Reward_UITitle": "실패",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupA": "갸아악! 대단하다! 대단하다! 이건 내 보답이다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupB": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupC": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupD": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupE": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupF": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupG": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupH": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupI": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupJ": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_RewardTextGroupDefault": "갸악! 모아온 꽃잎만큼 보상을 주겠다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupA": "갸아악! 대단하다! 대단하다! 이건 내 보답이다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupB": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupC": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupD": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupE": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupF": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupG": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupH": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupI": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupJ": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupDefault": "갸악! 모아온 꽃잎만큼 보상을 주겠다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupA": "갸아악! 대단하다! 대단하다! 이건 내 보답이다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupB": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupC": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupD": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupE": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupF": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupG": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupH": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupI": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupJ": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupDefault": "갸악! 모아온 꽃잎만큼 보상을 주겠다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupA": "갸아악! 대단하다! 대단하다! 이건 내 보답이다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupB": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupC": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupD": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupE": "갸아악! 좋다! 좋다! 아주 좋다! 다음에도 부탁한다!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupF": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupG": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupH": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupI": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupJ": "꽃잎 고맙다! 잘 쓰겠다! 갸아악!",
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupDefault": "갸악! 모아온 꽃잎만큼 보상을 주겠다!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupA": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupB": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupC": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupD": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupE": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupF": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupG": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupH": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupI": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupJ": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_RewardTextGroupDefault": "활동에 대한 답례예요.",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupA": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupB": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupC": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupD": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupE": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupF": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupG": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupH": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupI": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupJ": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupDefault": "활동에 대한 답례예요.",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupA": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupB": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupC": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupD": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupE": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupF": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupG": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupH": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupI": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupJ": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupDefault": "활동에 대한 답례예요.",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupA": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupB": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupC": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupD": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupE": "큰 도움을 주셔서 정말 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupF": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupG": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupH": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupI": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupJ": "도와주셔서 감사해요!",
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupDefault": "활동에 대한 답례예요.",
+        "L04_A02_DE_01_001_Reward_UIEventTitle": "^<c=@Chat_Guild>[진영전]^</c>거목의 천도제",
+        "L04_A02_DE_01_001_Reward_RewardTextGroupA": "가장 많은 엘프의 영혼을 해방시켜주셨습니다.\r\n당신의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_001_Reward_RewardTextGroupDefault": "당신의 노력에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_UIEventTitle": "^<c=@Chat_Guild>[길드]^</c>거목의 천도제",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupA": "가장 많은 엘프의 영혼을 해방시켜주셨습니다.\r\n길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupB": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupC": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupD": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupE": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupF": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupG": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupH": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupI": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupJ": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_002_Reward_RewardTextGroupDefault": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_003_Reward_UIEventTitle": "^<c=@Chat_Guild>[평화]^</c>거목의 천도제",
+        "L04_A02_DE_01_003_Reward_RewardTextGroupA": "가장 많은 엘프의 영혼을 해방시켜주셨습니다.\r\n당신의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupA": "가장 많은 엘프의 영혼을 해방시켜주셨습니다.\r\n길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupB": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupC": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupD": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupE": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupF": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupG": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupH": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupI": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupJ": "길드의 헌신에 감사드립니다.",
+        "L04_A02_DE_01_004_Reward_RewardTextGroupDefault": "길드의 헌신에 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupA": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupB": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupC": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupD": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupE": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupF": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupG": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupH": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupI": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_RewardTextGroupJ": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupA": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupB": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupC": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupD": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupE": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupF": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupG": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupH": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupI": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupJ": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupA": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupB": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupC": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupD": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupE": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupF": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupG": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupH": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupI": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupJ": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupA": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupB": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupC": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupD": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupE": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupF": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupG": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupH": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupI": "연구소에 영입하고 싶군!",
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupJ": "연구소에 영입하고 싶군!",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupA": "이번 임무의 최고 공헌자입니다!",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_RewardTextGroupDefault": "서리 폭풍 봉인을 도와주신 답례입니다.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupA": "이번 임무의 최고 공헌자입니다!",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupDefault": "서리 폭풍 봉인을 도와주신 답례입니다.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupA": "당신의 길드가 이번 임무의 최고 공헌자입니다!",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupDefault": "서리 폭풍 봉인을 도와주신 답례입니다.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupA": "당신의 길드가 이번 임무의 최고 공헌자입니다!",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupF": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupG": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupH": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupI": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupJ": "주신 도움에 걸맞는 보상을 준비했어요.",
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupDefault": "서리 폭풍 봉인을 도와주신 답례입니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": "최종단계: 1단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": "최종단계: 2단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": "최종단계: 3단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": "최종단계: 4단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_UIPhaseRewardTitle": "최종단계: 5단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_UIPhaseRewardTitle": "최종단계: 5단계",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupA": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupB": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupC": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupD": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupE": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupF": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupG": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupH": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupI": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupJ": "치유에 도움을 주셔서 감사드립니다.",
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupDefault": "치유에 도움을 주셔서 감사드립니다.",
+        "DE_TEST_Reward_0_UIRankRewardTitle": "정벌 보상",
+        "DE_TEST_Reward_0_UIEventTitle": "테스트 DE",
+        "DE_TEST_Reward_0_RewardTextGroupA": "1등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupB": "2등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupC": "3등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupD": "4등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupE": "5등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupF": "6등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupG": "7등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupH": "8등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupI": "9등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupJ": "10등 보상입니다.",
+        "DE_TEST_Reward_0_RewardTextGroupDefault": "노력보상만을 획득했습니다."
+      },
+      "KeysToMetaData": {
+        "DE_TEST_Reward_0_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_0_UIRankRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_06_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_05_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A01_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A06_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_001_Reward_Coop_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_004_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_003_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_003_Reward_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_002_Reward_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A02_DE_01_001_Reward_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_GUILD_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_PEACE_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A04_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_INTER_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_GUILD_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_PEACE_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "L04_A05_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_006_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_005_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_004_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_003_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_002_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_B01_TD_01_001_Reward_UITitle": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_004_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_003_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_002_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A09_DE_01_000_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A07_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_005_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_004_Reward_Show_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Show_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Show_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Show_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_003_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_002_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A06_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A05_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A03_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "WD_A02_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A11_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A11_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A11_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A11_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_002_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Show_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Show_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Show_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Show_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Peace_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A07_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Coop_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Peace_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "GD_A05_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_04_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_04_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_03_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_03_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_02_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_02_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_01_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_Phase_01_UIPhaseRewardTitle": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Coop_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Inter_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_Peace_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "GD_A02_DE_01_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "FI_A03_DE_02_001_Reward_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_LEE_UIRankRewardTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Peace_LEE_UIRankRewardTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_LEE_UIRankRewardTitle": {
+          "MetaInfo": ""
+        },
+        "TEST_Tax_TimeOver_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "TEST_Tax_Side_Fail_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "TEST_Tax_Side_Success_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "TEST_Tax_Castle_Fail_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "TEST_Tax_Castle_Succeass_UIEventTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_Guild_UIRankRewardTitle": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupDefault": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupJ": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupI": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupH": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupG": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupF": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupE": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupD": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupC": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupB": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_RewardTextGroupA": {
+          "MetaInfo": ""
+        },
+        "DE_TEST_Reward_UIRankRewardTitle": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

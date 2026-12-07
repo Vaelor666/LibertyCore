@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="949204674" id="Polymorph_Event_RageOremong_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="야성 변신 경기 이벤트용" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="949008167" id="SkillSet_RageOremong_LeafAttack" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="true" unlock_level="1" skill_grade="kB" description="기습">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="949206076">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_RageOremong_LeafAttack" skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

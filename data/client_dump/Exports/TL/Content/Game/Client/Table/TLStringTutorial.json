@@ -1,0 +1,760 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTutorial",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringTutorial",
+    "StringTable": {
+      "TableNamespace": "TLTutorial",
+      "KeysToEntries": {
+        "Tutorial_Test_WidgetTutorialCenter_Image_PlatformInfo_Index1_Title": "Tutorial_Test_WidgetTutorialCenter_Image",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action.MoveForward]",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index1": "^[Action.MoveLeft]",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index2": "^[Action.MoveBackward]",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index3": "^[Action.MoveRight]",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index1_Message": "^<keyicon=Gamepad_LeftX> 로 ^<c=@Notification_Highlight>이동^</c>할 수 있습니다.",
+        "Tutorial_Test_WidgetTutorialForgottenIsland_02_PlatformInfo_Index1_Message": "하단 텍스트 없음. 하단 텍스트 없음. 하단 텍스트 없음",
+        "Tutorial_Test_Operation_PlatformInfo_Index1_Message": "불의 부족 오크를 처치해보세요",
+        "8_Tutorial_FI_Jump_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action_tt.Jump]",
+        "8_Tutorial_FI_Jump_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.Jump]",
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action_tt.ToggleInventory]",
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ToggleMainMenu]",
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": "^[Action_tt.ActionUIC_Item_Use]",
+        "15_Tutorial_FI_Targetchage_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.GamepadTargetMode]",
+        "16_Tutorial_FI_Glide_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action_tt.Jump]",
+        "16_Tutorial_FI_Glide_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.Jump]",
+        "17_Tutorial_FI_GlideDown_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action.MoveBackward]",
+        "17_Tutorial_FI_GlideDown_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^<keyicon=Gamepad_RightX>",
+        "36_Tutorial_EA_Enchant_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ToggleMainMenu]",
+        "39_Tutorial_EA_Guild_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ToggleMainMenu]",
+        "40_Tutorial_EA_MagicdollGet_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ToggleMainMenu]",
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ActionUI_SkillQuickSlotGroup_Activate1]",
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": "^[Action_tt.ActionUI_SkillQuickSlotGroup_Activate2]",
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index2": "^[Action_tt.ActionUI_SkillQuickSlotGroup_Slot1]",
+        "48_Tutorial_EA_TargetScanning_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^<keyicon=Gamepad_RightThumbstick>",
+        "64_Tutorial_EA_Shop_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ActionUIC_Item_Use]",
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action_tt.ToggleWorldmap]",
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^<keyicon=Gamepad_LeftX>",
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": "^<keyicon=Gamepad_RightX>",
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": "^[Action_tt.ToggleInventory]",
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": "^[Action_tt.ToggleMainMenu]",
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": "^[Action_tt.ActionUIC_Item_Use]",
+        "OB_WeaponGuide_PlatformInfo_Index0_Title": "무기 소개",
+        "OB_WeaponGuide_PlatformInfo_Index1_Title": "무기 소개",
+        "OB_Weapon_Equip_Menu_PlatformInfo_Index0_Title": "장비 장착",
+        "OB_Weapon_Equip_Menu_PlatformInfo_Index1_Title": "장비 장착",
+        "OB_Weapon_Equip_PlatformInfo_Index0_Title": "장비 장착(캐릭터창)",
+        "OB_Weapon_Equip_PlatformInfo_Index1_Title": "장비 장착(캐릭터창)",
+        "OB_Skill_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 스킬",
+        "OB_Skill_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 스킬",
+        "OB_Skill_PlatformInfo_Index0_Title": "스킬 - 스킬 설정",
+        "OB_Skill_PlatformInfo_Index1_Title": "스킬 - 스킬 설정",
+        "OB_Character_Stat_Menu_PlatformInfo_Index0_Title": "캐릭터 스탯(메뉴)",
+        "OB_Character_Stat_Menu_PlatformInfo_Index1_Title": "캐릭터 스탯(메뉴)",
+        "OB_Character_Stat_PlatformInfo_Index0_Title": "캐릭터 - 스탯 적용 (기본 구성 설명)",
+        "OB_Character_Stat_GamePad_01_PlatformInfo_Index0_Title": "캐릭터 - 스탯 적용 01(스탯 설명)(GamePad)",
+        "OB_Character_Stat_GamePad_02_PlatformInfo_Index0_Title": "캐릭터 - 스탯 적용 02 (스탯 찍을 수 있는 상태)(GamePad)",
+        "OB_Enchant_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 강화",
+        "OB_Enchant_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 강화",
+        "OB_Enchant_01_PlatformInfo_Index0_Title": "장비 강화 - 강화 01(메뉴 설명)",
+        "OB_Enchant_01_PlatformInfo_Index1_Title": "장비 강화 - 강화 01(메뉴 설명)",
+        "OB_Enchant_02_PlatformInfo_Index0_Title": "장비 강화 - 강화 02(강화템 올려놓고 설명)",
+        "OB_Enchant_02_PlatformInfo_Index1_Title": "장비 강화 - 강화 02(강화템 올려놓고 설명)",
+        "OB_EnchantTransfer_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 전승",
+        "OB_EnchantTransfer_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 전승",
+        "OB_EnchantTransfer_01_PlatformInfo_Index0_Title": "장비 강화 - 전승 01(메뉴 설명)",
+        "OB_EnchantTransfer_01_PlatformInfo_Index1_Title": "장비 강화 - 전승 01(메뉴 설명)",
+        "OB_EnchantTransfer_02_PlatformInfo_Index0_Title": "장비 강화 - 전승 02 (전승 탭 눌렀을 때 설명)",
+        "OB_EnchantTransfer_02_PlatformInfo_Index1_Title": "장비 강화 - 전승 02 (전승 탭 눌렀을 때 설명)",
+        "OB_EnchantTransfer_03_PlatformInfo_Index0_Title": "장비 강화 - 전승 03 (전승 아이템 등록했을 때:재료 없음)",
+        "OB_EnchantTransfer_03_PlatformInfo_Index1_Title": "장비 강화 - 전승 03 (전승 아이템 등록했을 때:재료 없음)",
+        "OB_EnchantTransfer_04_PlatformInfo_Index0_Title": "장비 강화 - 전승 04 (전승 재료장비 등록)",
+        "OB_EnchantTransfer_04_PlatformInfo_Index1_Title": "장비 강화 - 전승 04 (전승 재료장비 등록)",
+        "OB_Trait_Menu_PlatformInfo_Index0_Title": "[미사용] 메인 메뉴 - 특성",
+        "OB_Trait_Menu_PlatformInfo_Index1_Title": "[미사용] 메인 메뉴 - 특성",
+        "OB_Trait_01_PlatformInfo_Index0_Title": "[미사용] 장비 강화 - 특성 01(메뉴 설명)",
+        "OB_Trait_01_PlatformInfo_Index1_Title": "[미사용] 장비 강화 - 특성 01(메뉴 설명)",
+        "OB_Trait_02_PlatformInfo_Index0_Title": "[미사용] 장비 강화 - 특성 02 (특성 탭 눌렀을 때 설명)",
+        "OB_Trait_02_PlatformInfo_Index1_Title": "[미사용] 장비 강화 - 특성 02 (특성 탭 눌렀을 때 설명)",
+        "OB_Trait_03_PlatformInfo_Index0_Title": "[미사용] 장비 강화 - 특성 03 (특성 강화할 장비 등록)",
+        "OB_Trait_03_PlatformInfo_Index1_Title": "[미사용] 장비 강화 - 특성 03 (특성 강화할 장비 등록)",
+        "OB_Craft_PlatformInfo_Index0_Title": "제작",
+        "OB_Craft_PlatformInfo_Index1_Title": "제작",
+        "OB_Market_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 거래소",
+        "OB_Market_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 거래소",
+        "OB_Market_01_PlatformInfo_Index0_Title": "거래소 - 구매 (메뉴 설명)",
+        "OB_Market_01_PlatformInfo_Index1_Title": "거래소 - 구매 (메뉴 설명)",
+        "OB_Market_02_PlatformInfo_Index0_Title": "거래소 - 판매 (판매 탭 눌렀을 때)",
+        "OB_Market_02_PlatformInfo_Index1_Title": "거래소 - 판매 (판매 탭 눌렀을 때)",
+        "OB_Market_03_PlatformInfo_Index0_Title": "거래소 - 거래 내역 (거래 내역 탭 눌렀을 때)",
+        "OB_Market_03_PlatformInfo_Index1_Title": "거래소 - 거래 내역 (거래 내역 탭 눌렀을 때)",
+        "OB_ContentsGuide_max_PlatformInfo_Index0_Title": "콘텐츠 가이드",
+        "OB_ContentsGuide_max_PlatformInfo_Index1_Title": "콘텐츠 가이드",
+        "OB_Character_Stat_02_PlatformInfo_Index0_Title": "캐릭터 - 스탯 적용 02 (스탯 포인트 올렸을때)",
+        "OB_SkillUpgrade_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 스킬 강화",
+        "OB_SkillUpgrade_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 스킬 강화",
+        "OB_SkillUpgrade_01_PlatformInfo_Index0_Title": "스킬 - 스킬 강화 01 (스킬 강화 표기 설명)",
+        "OB_SkillUpgrade_01_PlatformInfo_Index1_Title": "스킬 - 스킬 강화 01 (스킬 강화 표기 설명)",
+        "OB_SkillUpgrade_02_PlatformInfo_Index0_Title": "스킬 - 스킬 강화 02 (스킬 강화 탭 출력)",
+        "OB_SkillUpgrade_02_PlatformInfo_Index1_Title": "스킬 - 스킬 강화 02 (스킬 강화 탭 출력)",
+        "OB_EnchantTransfer_03_2_PlatformInfo_Index0_Title": "장비 강화 - 전승 03_2 (전승 아이템 등록했을 때:재료 있음)",
+        "OB_EnchantTransfer_03_2_PlatformInfo_Index1_Title": "장비 강화 - 전승 03_2 (전승 아이템 등록했을 때:재료 있음)",
+        "OB_TraitGuide_PlatformInfo_Index0_Title": "[미사용] 특성 사전 가이드",
+        "OB_TraitGuide_PlatformInfo_Index1_Title": "[미사용] 특성 사전 가이드",
+        "OB_Trait_03_2_PlatformInfo_Index0_Title": "[미사용] 장비 강화 - 특성 03_2 (특성 강화할 장비 등록: 특성 개방 가능)",
+        "OB_Trait_03_2_PlatformInfo_Index1_Title": "[미사용] 장비 강화 - 특성 03_2 (특성 강화할 장비 등록: 특성 개방 가능)",
+        "OB_Trait_03_3_PlatformInfo_Index0_Title": "[미사용] 장비 강화 - 특성 03_3 (특성 강화할 장비 등록: 특성 강화 가능)",
+        "OB_Trait_03_3_PlatformInfo_Index1_Title": "[미사용] 장비 강화 - 특성 03_3 (특성 강화할 장비 등록: 특성 강화 가능)",
+        "OB_ArenaGuide_PlatformInfo_Index0_Title": "투기장 가이드",
+        "OB_ArenaGuide_PlatformInfo_Index1_Title": "투기장 가이드",
+        "OB_ContentsGuide_middle_PlatformInfo_Index0_Title": "콘텐츠 가이드(6막종료후)",
+        "OB_ContentsGuide_middle_PlatformInfo_Index1_Title": "콘텐츠 가이드(6막종료후)",
+        "OB_Alchemy_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 물질 변환",
+        "OB_Alchemy_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 물질 변환",
+        "OB_Alchemy_PlatformInfo_Index0_Title": "물질 변환 - 변환 가이드",
+        "OB_Alchemy_PlatformInfo_Index1_Title": "물질 변환 - 변환 가이드",
+        "OB_SkillSpecial_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 스킬 특화",
+        "OB_SkillSpecial_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 스킬 특화",
+        "OB_SkillSpecial_01_PlatformInfo_Index0_Title": "스킬 - 스킬 특화(스킬 창 열었을 때 스킬 특화 탭 가이드)",
+        "OB_SkillSpecial_01_PlatformInfo_Index1_Title": "스킬 - 스킬 특화(스킬 창 열었을 때 스킬 특화 탭 가이드)",
+        "OB_SkillSpecial_02_PlatformInfo_Index0_Title": "스킬 - 스킬 특화 가이드",
+        "OB_SkillSpecial_02_PlatformInfo_Index1_Title": "스킬 - 스킬 특화 가이드",
+        "OB_PD_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 협력 던전",
+        "OB_PD_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 협력 던전",
+        "OB_PD_PartyDungeon_PlatformInfo_Index0_Title": "협력 던전 - 차원진 가이드",
+        "OB_PD_PartyDungeon_PlatformInfo_Index1_Title": "협력 던전 - 차원진 가이드",
+        "OB_Cooking_PlatformInfo_Index0_Title": "요리",
+        "OB_Cooking_PlatformInfo_Index1_Title": "요리",
+        "OB_PD_Challenge_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 협력 던전(도전 차원진)",
+        "OB_PD_Challenge_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 협력 던전",
+        "OB_PD_Challenge_01_PlatformInfo_Index0_Title": "도전 차원진 01 (협력 던전 오픈 시 도전 차원진 탭 가이드)",
+        "OB_PD_Challenge_01_PlatformInfo_Index1_Title": "도전 차원진 01 (협력 던전 오픈 시 도전 차원진 탭 가이드)",
+        "OB_PD_Challenge_02_PlatformInfo_Index0_Title": "협력 던전 - 도전 차원진 02 (도전 차원진 프레임 오픈 시)",
+        "OB_PD_Challenge_02_PlatformInfo_Index1_Title": "협력 던전 - 도전 차원진 02 (도전 차원진 프레임 오픈 시)",
+        "OB_PD_Challenge_03_PlatformInfo_Index0_Title": "도전 차원진 03 (시즌 랭킹 팝업 출력 시)",
+        "OB_PD_Challenge_03_PlatformInfo_Index1_Title": "도전 차원진 03 (시즌 랭킹 팝업 출력 시)",
+        "OB_RuneGuide_PlatformInfo_Index0_Title": "룬 가이드",
+        "OB_RuneGuide_PlatformInfo_Index1_Title": "룬 가이드",
+        "OB_MD_Expedition_01_PlatformInfo_Index0_Title": "아미토이 원정 - 원정 가이드",
+        "OB_MD_Expedition_01_PlatformInfo_Index1_Title": "아미토이 원정 - 원정 가이드",
+        "OB_MD_Expedition_02_PlatformInfo_Index0_Title": "아미토이 원정 - 보상 획득",
+        "OB_MD_Expedition_02_PlatformInfo_Index1_Title": "아미토이 원정 - 보상 획득",
+        "OB_WeeklyReward_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 주간 미션",
+        "OB_WeeklyReward_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 주간 미션",
+        "OB_WeeklyReward_01_PlatformInfo_Index0_Title": "주간 미션 - 기본 가이드(주간 미션 창 오픈 시)",
+        "OB_WeeklyReward_01_PlatformInfo_Index1_Title": "주간 미션 - 기본 가이드(주간 미션 창 오픈 시)",
+        "OB_WeeklyReward_02_PlatformInfo_Index0_Title": "주간 미션 - 보상 획득 가이드 (지난주 보상 탭 출력 시)",
+        "OB_WeeklyReward_02_PlatformInfo_Index1_Title": "주간 미션 - 보상 획득 가이드 (지난주 보상 탭 출력 시)",
+        "OB_WaypointWarp_PlatformInfo_Index0_Title": "순간 이동석(지도) 가이드",
+        "OB_WaypointWarp_PlatformInfo_Index1_Title": "순간 이동석(지도) 가이드",
+        "OB_Artifact_PlatformInfo_Index0_Title": "아티팩트",
+        "OB_Artifact_PlatformInfo_Index1_Title": "아티팩트",
+        "OB_FishCollection_PlatformInfo_Index0_Title": "어류도감",
+        "OB_FishCollection_PlatformInfo_Index1_Title": "어류도감",
+        "OB_WeaponSpecial_Menu_PlatformInfo_Index0_Title": "메인 메뉴 - 무기 전문화",
+        "OB_WeaponSpecial_Menu_PlatformInfo_Index1_Title": "메인 메뉴 - 무기 전문화(GamePad)",
+        "OB_WeaponSpecial_01_PlatformInfo_Index0_Title": "무기 전문화 - 전문화UI 오픈 시 가이드",
+        "OB_WeaponSpecial_01_PlatformInfo_Index1_Title": "무기 전문화 - 전문화UI 오픈 시 가이드(GamePad)",
+        "OB_WeaponEquipSync_PlatformInfo_Index0_Title": "장비 연동 - 연동 탭 오픈 시 가이드",
+        "OB_WeaponEquipSync_PlatformInfo_Index1_Title": "장비 연동 - 연동 탭 오픈 시 가이드(GamePad)",
+        "OB_RuneBook_01_PlatformInfo_Index0_Title": "룬 북 - 룬 북UI 오픈 시 가이드",
+        "OB_RuneBook_01_PlatformInfo_Index1_Title": "룬 북 - 룬 북UI 오픈 시 가이드(GamePad)",
+        "OB_RuneBook_02_PlatformInfo_Index0_Title": "룬 북 - 룬 북UI 아이템 장착 시",
+        "OB_RuneBook_02_PlatformInfo_Index1_Title": "룬 북 - 룬 북UI 아이템 장착 시(GamePad)",
+        "OB_WeaponStatChange_01_PlatformInfo_Index0_Title": "스탯 전환 - 01 (장비 강화 UI 오픈 후 스탯 전환 탭 보고있을 때)",
+        "OB_WeaponStatChange_01_PlatformInfo_Index1_Title": "스탯 전환 - 01 (장비 강화 UI 오픈 후 스탯 전환 탭 보고있을 때)(GamePad)",
+        "OB_WeaponStatChange_02_PlatformInfo_Index0_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)",
+        "OB_WeaponStatChange_02_PlatformInfo_Index1_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)(GamePad)",
+        "OB_PerkAdd_01_PlatformInfo_Index0_Title": "스킬 코어 각인 - 01 (스킬 코어 UI 오픈 후 각인 탭에서 각인 가능 무기 있을 때)",
+        "OB_PerkAdd_01_PlatformInfo_Index1_Title": "스킬 코어 각인 - 01 (스킬 코어 UI 오픈 후 각인 탭에서 각인 가능 무기 있을 때)(GamePad)",
+        "OB_PerkAdd_02_PlatformInfo_Index0_Title": "스킬 코어 각인 - 02 (각인 슬롯에 아이템 적용 시)",
+        "OB_PerkAdd_02_PlatformInfo_Index1_Title": "스킬 코어 각인 - 02 (각인 슬롯에 아이템 적용 시)(GamePad)",
+        "OB_PerkRemove_01_PlatformInfo_Index0_Title": "스킬 코어 추출 - 01 (스킬 코어 UI 오픈 후 추출 탭에서 추출 가능 무기 있을 때)",
+        "OB_PerkRemove_01_PlatformInfo_Index1_Title": "스킬 코어 추출 - 01 (스킬 코어 UI 오픈 후 추출 탭에서 추출 가능 무기 있을 때)(GamePad)",
+        "OB_PerkRemove_02_PlatformInfo_Index0_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)",
+        "OB_PerkRemove_02_PlatformInfo_Index1_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)(GamePad)",
+        "OB_Raid_PlatformInfo_Index0_Title": "레이드 UI",
+        "OB_Raid_PlatformInfo_Index1_Title": "레이드 UI",
+        "OB_InterServerSiege_01_PlatformInfo_Index1_TItle": "인터서버 공성전 UI(참가신청)",
+        "OB_InterServerSiege_01_PlatformInfo_Index0_TItle": "인터서버 공성전 UI(참가신청)",
+        "OB_InterServerSiege_02_PlatformInfo_Index0_TItle": "인터서버 공성전 UI(매칭공개)",
+        "OB_InterServerSiege_02_PlatformInfo_Index1_TItle": "인터서버 공성전 UI(매칭공개)",
+        "OB_InterServerSiege_03_PlatformInfo_Index0_TItle": "인터서버 공성전 UI(기록)",
+        "OB_InterServerSiege_03_PlatformInfo_Index1_TItle": "인터서버 공성전 UI(기록)",
+        "OB_HousingFurnitureDyeColor_PlatformInfo_Index0_Title": "개인 주택 - 가구 염색",
+        "OB_HousingFurnitureDyeColor_PlatformInfo_Index1_Title": "개인 주택 - 가구 염색(GamePad)",
+        "OB_Artifact_03_PlatformInfo_Index0_Title": "아티팩트 - 세공",
+        "OB_Artifact_03_PlatformInfo_Index1_Title": "아티팩트 - 세공",
+        "OB_Purify_01_PlatformInfo_Index0_Title": "정화 UI - UI 오픈 시",
+        "OB_Purify_01_PlatformInfo_Index1_Title": "정화 UI - UI 오픈 시(GamePad)",
+        "OB_Purify_02_PlatformInfo_Index0_Title": "정화 UI - 정화 진행(정화 아이템 셀렉 시)",
+        "OB_Purify_02_PlatformInfo_Index1_Title": "정화 UI - 정화 진행(정화 아이템 셀렉 시)(GamePad)",
+        "223_Tutorial_MagicDollPickupRangePenalty_PlatformInfo_Index0_Title": "닉스에서의 아이템 획득",
+        "223_Tutorial_MagicDollPickupRangePenalty_PlatformInfo_Index0_Message": "닉스 지역의 눈보라로 인해 아미토이의 행동반경이 영향을 받습니다.\r\n일반 지역 대비 아미토이의 아이템 획득 범위가 1/2 가량 축소됩니다.",
+        "OB_Rft_Popup_00_PlatformInfo_Index0_Title": "닉스의 잔영",
+        "218_Tutorial_LineGlider_01_PlatformInfo_Index1_Message": "미리내는 매우 먼 거리를 빠르게 이동할 수 있는 수단입니다. 탑승 중 활공 조작을 통해서 중간에 이탈해서 원하는 곳으로 이동할 수 있습니다.\r\n미리내 탑승 중에는 활공 점프를 할 수 없습니다.\r\n\r\n^<c=@Notification_Highlight>환경 설정 - 조작 - 미리내^</c> 설정에서 조작을 변경할 수 있습니다.\r\n^<imgf=IMG_Help_Arrow_Markup_01> 미리내 연출 카메라 적용 여부"
+      },
+      "KeysToMetaData": {
+        "218_Tutorial_LineGlider_01_PlatformInfo_Index1_Message": {
+          "MetaInfo": ""
+        },
+        "OB_Rft_Popup_00_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "223_Tutorial_MagicDollPickupRangePenalty_PlatformInfo_Index0_Message": {
+          "MetaInfo": ""
+        },
+        "223_Tutorial_MagicDollPickupRangePenalty_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Artifact_03_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Artifact_03_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_HousingFurnitureDyeColor_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_HousingFurnitureDyeColor_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_03_PlatformInfo_Index1_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_03_PlatformInfo_Index0_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_02_PlatformInfo_Index1_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_02_PlatformInfo_Index0_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_01_PlatformInfo_Index0_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_InterServerSiege_01_PlatformInfo_Index1_TItle": {
+          "MetaInfo": ""
+        },
+        "OB_Raid_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Raid_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkRemove_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkRemove_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkRemove_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkRemove_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkAdd_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkAdd_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkAdd_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PerkAdd_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponStatChange_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponStatChange_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponStatChange_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponStatChange_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneBook_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneBook_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneBook_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneBook_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponEquipSync_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponEquipSync_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponSpecial_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponSpecial_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponSpecial_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponSpecial_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_FishCollection_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_FishCollection_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Artifact_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Artifact_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WaypointWarp_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WaypointWarp_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeeklyReward_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_MD_Expedition_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_MD_Expedition_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_MD_Expedition_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_MD_Expedition_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneGuide_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_RuneGuide_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_03_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_03_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Challenge_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Cooking_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Cooking_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_PartyDungeon_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_PartyDungeon_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_PD_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillSpecial_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Alchemy_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Alchemy_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Alchemy_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Alchemy_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ContentsGuide_middle_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ContentsGuide_middle_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ArenaGuide_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ArenaGuide_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_3_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_3_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_2_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_2_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_TraitGuide_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_TraitGuide_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_03_2_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_03_2_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_SkillUpgrade_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ContentsGuide_max_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_ContentsGuide_max_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_03_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_03_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Market_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Craft_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Craft_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_03_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Trait_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_04_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_04_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_03_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_03_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_EnchantTransfer_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_02_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_01_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Enchant_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_GamePad_02_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_GamePad_01_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Character_Stat_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Skill_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Skill_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Skill_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Skill_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Weapon_Equip_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Weapon_Equip_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Weapon_Equip_Menu_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Weapon_Equip_Menu_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponGuide_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "OB_WeaponGuide_PlatformInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": {
+          "MetaInfo": ""
+        },
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "70_Tutorial_EA_UnderCover_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": {
+          "MetaInfo": ""
+        },
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "67_Tutorial_EA_WorldMap_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "64_Tutorial_EA_Shop_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "48_Tutorial_EA_TargetScanning_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index2": {
+          "MetaInfo": ""
+        },
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": {
+          "MetaInfo": ""
+        },
+        "42_Tutorial_EA_Vow_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "40_Tutorial_EA_MagicdollGet_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "39_Tutorial_EA_Guild_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "36_Tutorial_EA_Enchant_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "17_Tutorial_FI_GlideDown_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "17_Tutorial_FI_GlideDown_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "16_Tutorial_FI_Glide_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "16_Tutorial_FI_Glide_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "15_Tutorial_FI_Targetchage_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index1_HeaderKeyGuide_Index1": {
+          "MetaInfo": ""
+        },
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "9_Tutorial_FI_GetItem_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "8_Tutorial_FI_Jump_00_PlatformInfo_Index1_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "8_Tutorial_FI_Jump_00_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_Operation_PlatformInfo_Index1_Message": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_02_PlatformInfo_Index1_Message": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index1_Message": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index3": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index2": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index1": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialForgottenIsland_01_PlatformInfo_Index0_HeaderKeyGuide_Index0": {
+          "MetaInfo": ""
+        },
+        "Tutorial_Test_WidgetTutorialCenter_Image_PlatformInfo_Index1_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

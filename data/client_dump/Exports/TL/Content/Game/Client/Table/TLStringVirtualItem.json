@@ -1,0 +1,1090 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringVirtualItem",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringVirtualItem",
+    "StringTable": {
+      "TableNamespace": "TLVirtualItem",
+      "KeysToEntries": {
+        "VI_Contract_GD_Zombiehair_001_UIName": "엉킨 머리카락",
+        "VI_Contract_GD_Waiststrap_001_UIName": "낡은 허리끈",
+        "VI_Contract_GD_Rustygaiters_001_UIName": "녹슨 각반",
+        "VI_Contract_GD_Quiver_001_UIName": "부식된 화살통",
+        "VI_Contract_GD_skull_001_UIName": "금이 간 두개골",
+        "VI_Contract_GD_Ribbone_001_UIName": "뾰족한 갈비뼈",
+        "VI_Contract_GD_Heart_001_UIName": "심장",
+        "VI_Contract_GD_Tailfur_001_UIName": "빛바랜 꼬리털",
+        "VI_Contract_GD_Jar_001_UIName": "금이 간 주술 항아리",
+        "VI_Contract_GD_Strawhat_001_UIName": "더러운 밀짚모자",
+        "VI_Contract_GD_Slingshot_001_UIName": "조악한 새총",
+        "VI_Contract_GD_Axsack_001_UIName": "다듬어진 도끼 자루",
+        "VI_Contract_GD_Spiritcore_001_UIName": "나무 정령의 핵",
+        "VI_Contract_GD_Bark_001_UIName": "오염된 나무껍질",
+        "VI_Contract_GD_Sprout_001_UIName": "정령새싹",
+        "VI_Contract_GD_VoodooDoll_001_UIName": "저주 인형",
+        "VI_Contract_GD_Magicpowder_001_UIName": "환영을 부르는 마법가루",
+        "VI_Contract_GD_Forbiddenbook_001_UIName": "피에 물든 금서",
+        "VI_Contract_GD_Conch_001_UIName": "단단한 소라집",
+        "VI_Contract_GD_Spear_001_UIName": "뾰족한 창",
+        "VI_Contract_GD_Magiccloth_001_UIName": "마법 천쪼가리",
+        "VI_Contract_GD_Pieceofclothes_001_UIName": "더러운 옷 조각",
+        "VI_Contract_GD_Brokenhammer_001_UIName": "부서진 망치",
+        "VI_Contract_GD_Contaminatedliquid_001_UIName": "오염된 타액",
+        "VI_Contract_GD_bodyfluids_001_UIName": "끈적한 체액",
+        "VI_Contract_GD_Brokenshield_001_UIName": "금이 간 방패",
+        "VI_Contract_GD_Undeadshield_001_UIName": "언데드용 방패",
+        "VI_Contract_GD_Headpiece_001_UIName": "찌그러진 투구",
+        "VI_Contract_GD_Headpiece_002_UIName": "지저분한 투구",
+        "VI_Contract_GD_Headpiece_003_UIName": "낡은 투구",
+        "VI_Contract_GD_Legbones_001_UIName": "뒷다리뼈",
+        "VI_Contract_GD_Legbones_002_UIName": "날카로운 뼛조각",
+        "VI_Contract_GD_Knife_001_UIName": "울부짖는 칼날",
+        "VI_Contract_GD_Fault_001_UIName": "허물",
+        "VI_Contract_GD_Skin_001_UIName": "야광 껍질",
+        "VI_Contract_GD_Husks_001_UIName": "허물 껍데기",
+        "VI_Contract_GD_Fur_001_UIName": "커다란 발톱",
+        "VI_Contract_GD_Fur_002_UIName": "거친 털가죽",
+        "VI_Contract_GD_FireProof_001_UIName": "불의 증표",
+        "VI_Contract_GD_Proof_001_UIName": "흰곰자리 증표",
+        "VI_Contract_GD_Ironbow_001_UIName": "단단한 무쇠 화살촉",
+        "VI_Contract_GD_Bow_001_UIName": "끊어진 활줄",
+        "VI_Contract_GD_Bow_002_UIName": "저주받은 활",
+        "VI_Contract_GD_Hatchet_001_UIName": "뭉툭한 손도끼",
+        "VI_Contract_GD_Hatchet_002_UIName": "수상한 도끼날",
+        "VI_Contract_GD_Hatchet_003_UIName": "날카로운 도끼",
+        "VI_Contract_GD_Magicnecklace_001_UIName": "빛나는 주술 목걸이",
+        "VI_Contract_GD_Magicnecklace_002_UIName": "심볼 목걸이",
+        "VI_Contract_GD_Soulstone_001_UIName": "불투명한 영혼석",
+        "VI_Contract_GD_Magicstone_001_UIName": "마력석",
+        "VI_Contract_GD_Nippers_001_UIName": "집게발",
+        "VI_Contract_GD_Nippers_002_UIName": "집게 다리살",
+        "VI_Contract_GD_Rustysword_001_UIName": "녹슨 검",
+        "VI_Contract_GD_Twohandedsword_001_UIName": "거대한 양손검",
+        "VI_Contract_GD_Rustysword_002_UIName": "날이 빠진 검",
+        "VI_Contract_GD_Wool_001_UIName": "윤기나는 털뭉치",
+        "VI_Contract_GD_Treasurebox_001_UIName": "녹이 슨 보물함",
+        "VI_Contract_GD_Canine_001_UIName": "이빨",
+        "VI_Contract_GD_Canine_002_UIName": "뾰족한 송곳니",
+        "VI_Contract_GD_Decoration_001_UIName": "정예 훈장",
+        "VI_Contract_GD_Eyeball_001_UIName": "충혈된 눈알",
+        "VI_Contract_GD_Leg_001_UIName": "거미 다리",
+        "VI_Contract_GD_Meat_001_UIName": "일품 고기 조각",
+        "VI_Contract_GD_Feather_001_UIName": "특급 깃털",
+        "VI_Contract_GD_Beak_001_UIName": "강한 부리",
+        "VI_Contract_GD_Thorn_001_UIName": "예리한 가시",
+        "VI_Contract_GD_Toenail_001_UIName": "강화 발톱",
+        "VI_Contract_GD_Meat_002_UIName": "생고기",
+        "VI_Contract_GD_Beak_002_UIName": "부리",
+        "VI_Contract_GD_Claw_001_UIName": "합성수의 발톱",
+        "VI_Contract_GD_Horn_001_UIName": "데몬고트의 뿔",
+        "VI_Contract_GD_Weapon_001_UIName": "무기 파편",
+        "VI_Contract_GD_CursedBook_001_UIName": "흑마법서",
+        "VI_Contract_GD_Claw_002_UIName": "강철발톱 합성수의 발톱",
+        "VI_Contract_GD_Claw_003_UIName": "맹독 합성수의 발톱",
+        "VI_Contract_WD_PinkFlower_001_UIName": "연분홍 꽃잎",
+        "VI_Contract_WD_Plunder_001_UIName": "약탈품",
+        "VI_Contract_WD_SnakeTail_001_UIName": "뱀꼬리",
+        "VI_Contract_WD_MandragoraRoot_001_UIName": "만드라고라 뿌리",
+        "VI_Contract_WD_TurquoiseScale_001_UIName": "청록색 비늘",
+        "VI_Contract_WD_TurtlePlate_001_UIName": "거북이 등갑",
+        "VI_Contract_WD_ScorpionSting_001_UIName": "전갈 독침",
+        "VI_Contract_WD_AleumadilloPeel_001_UIName": "아르마딜로 껍질",
+        "VI_Contract_WD_ClawFeet_001_UIName": "집게발",
+        "VI_Contract_WD_AntiqueBox_001_UIName": "고풍스러운 상자",
+        "VI_Contract_WD_Luminescent_001_UIName": "발광 진액",
+        "VI_Contract_WD_SpiderWeb_001_UIName": "거미줄 뭉치",
+        "VI_Contract_WD_ThickArmor_001_UIName": "두꺼운 껍질",
+        "VI_Contract_WD_ToughStem_001_UIName": "질긴 줄기",
+        "VI_Contract_WD_Rockorsel_001_UIName": "암석 조각",
+        "VI_Contract_WD_Rock_001_UIName": "암석",
+        "VI_Contract_WD_DryBough_001_UIName": "마른 가지",
+        "VI_Contract_WD_ImpWing_001_UIName": "임프의 날개",
+        "VI_Contract_WD_YellowgreenScale_001_UIName": "황토색 비늘",
+        "VI_Contract_WD_MagicEye_001_UIName": "마력의 눈",
+        "VI_Contract_WD_AkiduAccessory_001_UIName": "아키두의 장신구",
+        "VI_Contract_WD_VanguardHilt_001_UIName": "선봉장의 칼자루",
+        "VI_Contract_WD_WolfTuft_001_UIName": "늑대 털뭉치",
+        "VI_Contract_WD_LycanProof_001_UIName": "코완주키의 증표",
+        "VI_Contract_WD_LizardHorn_001_UIName": "쐐기뿔",
+        "VI_Contract_WD_ScarabWing_UIName": "투명한 날개막",
+        "VI_Contract_WD_SpiderLeg_UIName": "거미 다리",
+        "VI_Contract_WD_Fang_UIName": "독니",
+        "VI_Contract_WD_Decoration_001_UIName": "깃 장식",
+        "VI_Contract_WD_Guard_001_UIName": "보호대",
+        "VI_Contract_WD_CrabTail_001_UIName": "꼬릿살",
+        "VI_Contract_WD_EarthSpirit_001_UIName": "대지의 정기",
+        "VI_Contract_WD_WaterSpirit_001_UIName": "물의 정기",
+        "VI_Contract_WD_FireSpirit_001_UIName": "불의 정기",
+        "VI_Contract_WD_WindSpirit_001_UIName": "바람의 정기",
+        "VI_Contract_WD_Crossbow_001_UIName": "녹슨 석궁",
+        "VI_Contract_WD_Tail_001_UIName": "랩틸리언의 꼬리",
+        "VI_Contract_WD_Armor_001_UIName": "수호자의 갑옷",
+        "VI_Contract_WD_Armor_002_UIName": "추적자의 갑옷",
+        "T_VirtualItem_DropClue_001_UIName": "피의자의 소지품",
+        "T_VirtualItem_DropClue_002_UIName": "약병",
+        "T_VirtualItem_DropClue_003_UIName": "조각상",
+        "T_VirtualItem_DropClue_004_UIName": "책",
+        "T_VirtualItem_DropClue_005_UIName": "작은 반지",
+        "T_VirtualItem_DropClue_006_UIName": "그림",
+        "T_VirtualItem_DropClue_007_UIName": "곰 모양의 인장",
+        "T_VirtualItem_DropClue_008_UIName": "곰 모양의 인장",
+        "T_VirtualItem_DropClue_009_UIName": "금속 목걸이",
+        "VI_Codex_L04_Roket_001_UIName": "소녀의 목걸이",
+        "T_VirtualItem_DropClue_010_UIName": "오래된 열쇠",
+        "T_VirtualItem_DropClue_011_UIName": "낡은 가죽 완장",
+        "T_VirtualItem_DropClue_012_UIName": "금속 열쇠",
+        "VI_Codex_GD_ErodedHeart_001_UIName": "부식된 심장",
+        "VI_Codex_GD_PoisonedSting_001_UIName": "독침",
+        "VI_Codex_GD_SoiledHorn_001_UIName": "오염된 뿔",
+        "VI_Codex_GD_ResistantArmband_001_UIName": "저항군의 완장",
+        "VI_Codex_GD_WildFlower_001_UIName": "들꽃",
+        "VI_Codex_GD_WhiteBearKey_001_UIName": "오래된 열쇠",
+        "VI_Codex_GD_WhiteBearKey_002_UIName": "오래된 열쇠",
+        "VI_Codex_GD_ResistanceCaptainArmband_001_UIName": "낡은 가죽 완장",
+        "VI_Codex_GD_CrabMeat_001_UIName": "유인제용 게살",
+        "VI_Codex_GD_LobsterMeat_001_UIName": "유인제용 가재살",
+        "VI_Codex_GD_BrokenWolfTeeth_001_UIName": "부러진 늑대 이빨",
+        "VI_Codex_GD_MagicRecorder_001_UIName": "마력 기록장치",
+        "VI_Codex_GD_Nametag_001_UIName": "보육원 명찰",
+        "VI_Codex_GD_AdrianasKey_001_UIName": "금속 열쇠",
+        "VI_Codex_GD_Root_001_UIName": "만드라고라 뿌리",
+        "VI_Codex_GD_Bait_001_UIName": "낚시꾼의 미끼",
+        "VI_Codex_L02_Akiumpaper_001_UIName": "아키움 지령서",
+        "VI_Codex_L02_Akiumpaper_002_UIName": "아키움 지령서 조각",
+        "VI_Codex_L02_PowerSource_001_UIName": "리빙아머의 동력원",
+        "VI_Codex_L02_PowerSource_001_Description": "실레우스의심연 3~4층 / 탐사코덱스",
+        "VI_Codex_L02_KotoriClaw_001_UIName": "코토리의 가지",
+        "VI_Codex_L02_KotoriClaw_001_Description": "정화의언덕 / 탐사코덱스",
+        "VI_Codex_L02_KotoriThorn_001_UIName": "코토리의 열매",
+        "VI_Codex_L02_KotoriThorn_001_Description": "정화의언덕 / 탐사코덱스",
+        "VI_Codex_L02_KotoriBeak_001_UIName": "코토리의 가시",
+        "VI_Codex_L02_KotoriBeak_001_Description": "정화의언덕 / 탐사코덱스",
+        "VI_Codex_L02_KoikiBeak_001_UIName": "코이코이의 가시",
+        "VI_Codex_L02_KoikiBeak_001_Description": "정화의언덕 / 탐사코덱스",
+        "VI_Codex_L02_DirtySample_001_UIName": "오염된 표본",
+        "VI_Codex_L02_DirtySample_001_Description": "투라네폐허 / 탐사코덱스",
+        "VI_Codex_SG_scales_UIName": "재생 비늘",
+        "VI_Codex_SG_scales_Description": "스톤가드 / 리자드섬탐사코덱스 / 재생 비늘",
+        "VI_Codex_SG_key_UIName": "약탈 상자 열쇠",
+        "VI_Codex_SG_key_Description": "스톤가드 / 탐사코덱스 / 쐐기 사막 / 열쇠",
+        "VI_Codex_WD_CobraWing_001_UIName": "모래 코브라 날개",
+        "VI_Codex_WD_DesertFlowerRoot_001_UIName": "이빨 사막꽃 뿌리",
+        "VI_Codex_WD_BasiliskSkin_001_UIName": "케르노보그 껍질",
+        "VI_Codex_WD_WedgeRubbing_001_UIName": "쐐기 탁본",
+        "VI_Codex_L03_SilverKey_001_UIName": "은열쇠",
+        "VI_Codex_L03_GoldKey_001_UIName": "금열쇠",
+        "VI_Codex_L03_RecordOfInvestigation_001_UIName": "조사 기록",
+        "VI_Codex_WD_MandragoraSap_001_UIName": "만드라고라 수액 주머니",
+        "VI_Codex_WD_PoisonSap_001_UIName": "전갈 독 주머니",
+        "VI_Codex_WD_SalivaryGland_001_UIName": "바실리스크 타액 주머니",
+        "VI_Codex_L03_SandTurtleShell_001_UIName": "상처 없는 등껍질",
+        "VI_Codex_L03_SandTurtleShell_001_Description": "스톤가드 / 모험6 / 달빛 사막 / 모래 거북",
+        "VI_Codex_L03_LizardNoseHorn_001_UIName": "매끈한 코뿔",
+        "VI_Codex_L03_LizardNoseHorn_001_Description": "스톤가드 / 모험6 / 달빛 사막 / 쐐기뿔 도마뱀",
+        "VI_Codex_L03_Armadillo_TailScales_001_UIName": "흠집 없는 비늘",
+        "VI_Codex_L03_Armadillo_TailScales_001_Description": "스톤가드 / 모험6 / 달빛 사막 / 아르마딜로",
+        "VI_Codex_L03_ConcentratedPoison_001_UIName": "농축된 독 주머니",
+        "VI_Codex_L03_ConcentratedPoison_001_Description": "스톤가드 / 모험6 / 샌드웜 은신처 / 샌드웜",
+        "VI_Codex_L03_CactusSap_001_UIName": "선인장 수액",
+        "VI_Codex_L03_CactusSap_001_Description": "스톤가드 / 모험6 / 달빛 사막 / 둥근 선인장",
+        "VI_Codex_L03_SandCrystal_001_UIName": "모래 결정체",
+        "VI_Codex_L03_SandCrystal_001_Description": "스톤가드 / 모험6 / 달빛 사막 / 달빛을 머금은 모래 결정체",
+        "VI_Codex_L03_DemonsVain_001_UIName": "크리모사",
+        "VI_Codex_L03_Scarf_001_UIName": "가사가 적힌 스카프",
+        "VI_Codex_L03_Device_UIName": "원격 장치",
+        "VI_Codex_L03_Device_Description": "[김구영] 스톤가드 / 모험 6 유인 장치 인스펙션",
+        "VI_Codex_L03_Antfluids_001_UIName": "개미 체액",
+        "VI_Codex_L03_Antfluids_001_Description": "스톤가드 / 모험6 / 샌드웜 은신처 / 굶주린 개미",
+        "VI_Codex_L04_MudSharkTeeth_001_UIName": "가시 진흙상어의 이빨",
+        "VI_Codex_L03_OrcPrisonDoorKey_001_UIName": "의문의 열쇠",
+        "VI_Codex_L03_OrcPrisonDoorKey_001_Description": "스톤가드 / 모험8 / 아키두 협곡 / 오크 감옥 문 열쇠",
+        "VI_Codex_L02_ContaminatedSample_001_UIName": "오염된 생물의 표본",
+        "VI_Codex_L02_BoxCrabTreasure_001_UIName": "상자 가재의 보물",
+        "VI_Codex_L04_BlackTrust_001_UIName": "상자 열쇠",
+        "VI_Codex_L03_PollutedMitranSpirit_001_UIName": "오염된 미트란의 정기",
+        "VI_Codex_L03_DawnGrass_001_UIName": "여명초",
+        "VI_Codex_L03_PurifiedMitranSpirit_001_UIName": "정화된 미트란의 정기",
+        "VI_Explore_L04_DagonSkin_UIName": "데이곤의 비늘",
+        "VI_Explore_L04_ShardBoxKey_UIName": "열쇠",
+        "VI_Explore_L03_Tool_001_UIName": "석공 도구",
+        "VI_Explore_L03_Tool_001_Description": "스톤가드 / 탐사 / 버려진 석공 마을",
+        "VI_Explore_L03_Crystal_001_UIName": "흠결 없는 수정",
+        "VI_Explore_L03_Crystal_001_Description": "스톤가드 / 탐사 / 버려진 석공 마을",
+        "VI_Explore_L03_VitalityLump_001_UIName": "활력의 덩어리",
+        "VI_Explore_L03_VitalityLump_001_Description": "스톤가드 / 탐사 / 버려진 석공 마을",
+        "VI_Explore_L03_DarkMagicShard_001_UIName": "어둠의 마력 조각",
+        "VI_Explore_L03_DarkMagicShard_001_Description": "스톤가드 / 탐사 / 버려진 석공 마을",
+        "VI_Explore_L03_Keepsake_001_UIName": "선원의 유품",
+        "VI_Explore_L03_Keepsake_001_Description": "스톤가드 / 탐사 / 여명 해안",
+        "VI_Explore_L03_MerchantKey_001_UIName": "상단주의 열쇠",
+        "VI_Explore_L03_MerchantKey_001_Description": "스톤가드 / 탐사 / 샌드웜 은신처",
+        "VI_Codex_L02_A05_key_UIName": "보물 상자 열쇠",
+        "VI_Codex_L02_A05_key_Description": "라슬란 / 탐사코덱스 / 포노스 분지 / 열쇠",
+        "VI_Explore_L03_SailorsKeepsake_001_UIName": "선원의 유품",
+        "VI_Explore_L03_SailorsKeepsake_001_Description": "스톤가드 / 탐사 / 여명 해안",
+        "VI_Explore_L03_VibrantStone_001_UIName": "생기있는 돌 조각",
+        "VI_Explore_L03_VibrantStone_001_Description": "스톤가드 / 탐사 / 성난 나무 황야",
+        "VI_Explore_L03_VibrantTreeBranches_001_UIName": "생기있는 억센 나무껍질",
+        "VI_Explore_L03_VibrantTreeBranches_001_Description": "스톤가드 / 탐사 / 성난 나무 황야",
+        "VI_Explore_L02_WhiteBearBoxKey_001_UIName": "흰곰자리 부족의 상자 열쇠",
+        "VI_Explore_L02_WhiteBearBoxKey_001_Description": "라슬란 / 탐사 / 검붉은 숲",
+        "VI_Explore_L02_Luminescence_001_UIName": "야광 체액",
+        "VI_Explore_L02_Luminescence_001_Description": "라슬란 / 탐사 / 검붉은 숲",
+        "VI_Explore_L04_RepairComponents_UIName": "수리 부품",
+        "VI_Explore_L04_RepairComponents_Description": "톨랜드 / 탐사코덱스",
+        "VI_Explore_L04_GreyDolfTreasure_UIName": "보물 꾸러미",
+        "T_VirtualItem_Sample_001_UIName": "영웅 현자의 돌 (가짜)",
+        "T_VirtualItem_Sample_002_UIName": "영웅 성장의 정수(가짜)",
+        "VI_Contract_L04_Dagger_001_UIName": "물의 골렘 척후병의 비수",
+        "VI_Contract_L04_Armor_001_UIName": "물의 골렘 보병의 갑옷 파편",
+        "VI_Contract_L04_Bat_001_UIName": "외눈 오우거 곤봉꾼의 몽둥이",
+        "VI_Contract_L04_Shield_001_UIName": "거친 오우거 방패꾼의 방패 파편",
+        "VI_Contract_L04_SharkTail_001_UIName": "칼날 진흙상어의 날카로운 꼬리",
+        "VI_Contract_L04_SharkTeeth_001_UIName": "큰입 진흙상어의 이빨",
+        "VI_Contract_L04_FrogLeg_001_UIName": "맹독 개구리의 뒷다리",
+        "VI_Contract_L04_Wand_001_UIName": "드워프 마법사의 지팡이",
+        "VI_Contract_L04_Root_001_UIName": "억센 뿌리 원예사의 변이된 뿌리",
+        "VI_Contract_L04_Muzzle_001_UIName": "변종 경비견의 입마개",
+        "VI_Contract_L04_Crow_001_UIName": "변종 정원사의 집게날",
+        "VI_Contract_L04_Shard_001_UIName": "광부 석공 골렘의 파편",
+        "VI_Contract_L04_Cloak_001_UIName": "경비병의 망토",
+        "VI_Contract_L04_Bow_001_UIName": "궁병의 활시위",
+        "VI_Contract_L04_teeth_001_UIName": "망령 파수견의 앞니",
+        "VI_Contract_L04_teeth_002_UIName": "맹견 망령의 송곳니",
+        "VI_Contract_L04_Bow_002_UIName": "활잡이 괴인의 낡은 활",
+        "VI_FieldEvent_L13_Fur_001_UIName": "페르팡 털뭉치",
+        "VI_Contract_L13_FrozenTeeth_UIName": "얼어붙은 어금니",
+        "VI_Contract_L13_FighterHair_UIName": "투사의 머리카락",
+        "VI_Contract_L13_EinarTears_UIName": "아이나르 눈물",
+        "VI_Contract_L13_SpiritCrystal_UIName": "원혼 결정",
+        "VI_Contract_L13_PirateBottle_UIName": "해적 술병",
+        "VI_Contract_L13_HeatingBead_UIName": "발열 구슬",
+        "VI_Contract_L13_ThickLegs_UIName": "두꺼운 다리",
+        "VI_FieldEvent_L13_WitchVial_001_UIName": "마녀의 피",
+        "VI_FieldEvent_L13_WitchVial_002_UIName": "동물의 피",
+        "VI_FieldEvent_L13_WitchVial_003_UIName": "곤충의 피",
+        "VI_FieldEvent_L13_WitchVial_004_UIName": "영혼",
+        "VI_FieldEvent_L13_WaterEnegy_001_UIName": "물의 기운",
+        "VI_Codex_L13_SUB_MachineParts_001_UIName": "기계병의 부속품",
+        "VI_Codex_L13_SUB_MachineParts_001_Description": "닉스 / 모험 코덱스 / 5부 부록",
+        "VI_FieldEvent_L13_Fur_003_UIName": "검은 파편",
+        "VI_FieldEvent_L13_fluids_001_UIName": "좀비 체액",
+        "VI_FieldEvent_L13_Akium_Enegy_001_UIName": "아키움 검사의 마력구",
+        "VI_FieldEvent_L13_Akium_Enegy_002_UIName": "아키움 병사의 마력구",
+        "VI_FieldEvent_L13_Akium_Enegy_004_UIName": "아키움 치유사의 마력구",
+        "VI_FieldEvent_L13_Predator_003_Description": "#닉스 / 침묵의 동토 / 얼어붙은 호수의 포식자 / 바람을 품은 황금유",
+        "VI_FieldEvent_L13_Predator_001_UIName": "전기를 머금은 붉은 살점",
+        "VI_FieldEvent_L13_Predator_002_UIName": "달빛이 스며든 허브",
+        "VI_FieldEvent_L13_Predator_003_UIName": "바람을 품은 황금유"
+      },
+      "KeysToMetaData": {
+        "VI_FieldEvent_L13_Predator_003_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Predator_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Predator_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Predator_003_Description": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Akium_Enegy_004_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Akium_Enegy_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Akium_Enegy_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_fluids_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L13_SUB_MachineParts_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L13_SUB_MachineParts_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_WitchVial_004_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_WitchVial_003_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_WitchVial_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_WitchVial_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_ThickLegs_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_HeatingBead_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_PirateBottle_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_SpiritCrystal_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_EinarTears_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_FighterHair_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L13_FrozenTeeth_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_FieldEvent_L13_Fur_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Bow_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_teeth_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_teeth_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Bow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Cloak_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Shard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Crow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Muzzle_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Root_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Wand_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_FrogLeg_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_SharkTeeth_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_SharkTail_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Shield_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Bat_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Armor_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_L04_Dagger_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_Sample_002_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_Sample_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L04_GreyDolfTreasure_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L04_RepairComponents_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L04_RepairComponents_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L02_Luminescence_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L02_Luminescence_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L02_WhiteBearBoxKey_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L02_WhiteBearBoxKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VibrantTreeBranches_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VibrantTreeBranches_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VibrantStone_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VibrantStone_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_SailorsKeepsake_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_SailorsKeepsake_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_A05_key_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_A05_key_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_MerchantKey_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_MerchantKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Keepsake_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Keepsake_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_DarkMagicShard_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_DarkMagicShard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VitalityLump_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_VitalityLump_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Crystal_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Crystal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Tool_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L03_Tool_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L04_ShardBoxKey_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Explore_L04_DagonSkin_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_PurifiedMitranSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_DawnGrass_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_PollutedMitranSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L04_BlackTrust_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_BoxCrabTreasure_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_ContaminatedSample_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_OrcPrisonDoorKey_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_OrcPrisonDoorKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L04_MudSharkTeeth_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Antfluids_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Antfluids_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Device_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Device_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Scarf_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_DemonsVain_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_SandCrystal_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_SandCrystal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_CactusSap_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_CactusSap_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_ConcentratedPoison_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_ConcentratedPoison_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Armadillo_TailScales_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_Armadillo_TailScales_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_LizardNoseHorn_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_LizardNoseHorn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_SandTurtleShell_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_SandTurtleShell_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_SalivaryGland_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_PoisonSap_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_MandragoraSap_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_RecordOfInvestigation_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_GoldKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L03_SilverKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_WedgeRubbing_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_BasiliskSkin_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_DesertFlowerRoot_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_WD_CobraWing_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_SG_key_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_SG_key_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_SG_scales_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_SG_scales_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_DirtySample_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_DirtySample_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KoikiBeak_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KoikiBeak_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriBeak_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriBeak_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriThorn_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriThorn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriClaw_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_KotoriClaw_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_PowerSource_001_Description": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_PowerSource_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_Akiumpaper_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L02_Akiumpaper_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_Bait_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_Root_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_AdrianasKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_Nametag_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_MagicRecorder_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_BrokenWolfTeeth_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_LobsterMeat_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_CrabMeat_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_ResistanceCaptainArmband_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_WhiteBearKey_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_WhiteBearKey_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_WildFlower_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_ResistantArmband_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_SoiledHorn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_PoisonedSting_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_GD_ErodedHeart_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_012_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_011_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_010_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Codex_L04_Roket_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_009_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_008_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_007_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_006_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_005_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_004_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_003_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_002_UIName": {
+          "MetaInfo": ""
+        },
+        "T_VirtualItem_DropClue_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Armor_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Armor_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Tail_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Crossbow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_WindSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_FireSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_WaterSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_EarthSpirit_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_CrabTail_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Guard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Decoration_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Fang_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_SpiderLeg_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ScarabWing_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_LizardHorn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_LycanProof_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_WolfTuft_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_VanguardHilt_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_AkiduAccessory_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_MagicEye_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_YellowgreenScale_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ImpWing_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_DryBough_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Rock_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Rockorsel_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ToughStem_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ThickArmor_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_SpiderWeb_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Luminescent_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_AntiqueBox_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ClawFeet_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_AleumadilloPeel_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_ScorpionSting_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_TurtlePlate_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_TurquoiseScale_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_MandragoraRoot_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_SnakeTail_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_Plunder_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_WD_PinkFlower_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Claw_003_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Claw_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_CursedBook_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Weapon_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Horn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Claw_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Beak_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Meat_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Toenail_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Thorn_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Beak_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Feather_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Meat_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Leg_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Eyeball_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Decoration_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Canine_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Canine_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Treasurebox_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Wool_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Rustysword_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Twohandedsword_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Rustysword_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Nippers_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Nippers_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Magicstone_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Soulstone_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Magicnecklace_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Magicnecklace_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Hatchet_003_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Hatchet_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Hatchet_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Bow_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Bow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Ironbow_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Proof_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_FireProof_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Fur_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Fur_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Husks_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Skin_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Fault_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Knife_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Legbones_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Legbones_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Headpiece_003_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Headpiece_002_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Headpiece_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Undeadshield_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Brokenshield_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_bodyfluids_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Contaminatedliquid_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Brokenhammer_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Pieceofclothes_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Magiccloth_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Spear_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Conch_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Forbiddenbook_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Magicpowder_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_VoodooDoll_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Sprout_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Bark_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Spiritcore_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Axsack_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Slingshot_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Strawhat_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Jar_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Tailfur_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Heart_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Ribbone_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_skull_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Quiver_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Rustygaiters_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Waiststrap_001_UIName": {
+          "MetaInfo": ""
+        },
+        "VI_Contract_GD_Zombiehair_001_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

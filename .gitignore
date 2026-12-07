@@ -23,13 +23,14 @@ captures/certs/
 captures/assets/
 captures/storage/
 
-# Local secret overrides
-appsettings.Development.json
+# Local secret overrides (PostgreSQL passwords, local tokens)
+**/appsettings.Development.json
+**/appsettings.Local.json
+*.secrets.json
 
 # Third-party tools (excluded from LibertyCore.sln)
 tools/FModel/
 
-# Exported Unreal DataTable JSON dumps & mapping files (copyrighted game assets)
-data/raw/
-data/client_dump/
-data/mappings/
+# Exported Unreal DataTable JSON dumps, backups & mapping files (copyrighted game assets)
+data/backups/
+data/client_dump/Mappings/

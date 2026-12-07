@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="1345878724" id="Polymorph_HugeCarrier_skill_set" revision="0" description="시즈골렘 거대배틀캐리어 스킬셋(정식)" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="1346075332" unlock_level="1" description="풋다운" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_HugeCarrier_Down_On" skill_enchant_category="kMove" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton01">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="1346009796" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="풋다운">
+                <complex default_skill_id="Skill_Siege_HugeCarrier_Down_On" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_Siege_Carrier_Down" min_count="0">
+                    <set_skill skill_id="Skill_Siege_HugeCarrier_Down_Off" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1346206404" unlock_level="1" description="들어올리기" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_HugeCarrier_UP_On" skill_enchant_category="kMove" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton02">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="1346140868" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="들어올리기">
+                <complex default_skill_id="Skill_Siege_HugeCarrier_UP_On" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_Siege_Carrier_Up" min_count="0">
+                    <set_skill skill_id="Skill_Siege_HugeCarrier_UP_Off" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="1345880039" id="SkillSet_HugeCarrier_Airborne" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="1346076689">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Siege_HugeCarrier_Airborne" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

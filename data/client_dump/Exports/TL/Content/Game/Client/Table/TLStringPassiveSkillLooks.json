@@ -1,0 +1,184 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringPassiveSkillLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringPassiveSkillLooks",
+    "StringTable": {
+      "TableNamespace": "TLPassiveSkillLooks",
+      "KeysToEntries": {
+        "Passive_NPC_Make_Wet_UIName": "물결의 은총",
+        "Passive_NPC_Make_Wet_UIDescription": "젖음 상태가 됩니다.",
+        "Passive_ForceMovement_Immune_UIName": "굳건한 자세",
+        "Passive_ForceMovement_Immune_UIDescription": "강제 이동 상태에 면역이 됩니다",
+        "Passive_Boss_CCImmune_UIName": "강인한 의지",
+        "Passive_Boss_CCImmune_UIDescription": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다.",
+        "Passive_Boss_CCImmune_NoBlockAllPenetration_UIName": "강인한 의지",
+        "Passive_Boss_CCImmune_NoBlockAllPenetration_UIDescription": "기절, 석화, 수면, 침묵, 실명, 속박, 충돌, 피격 경직, 이동 속도 감소 면역인 상태입니다.",
+        "Passive_Npc_BindImmune_UIName": "도주의 대가",
+        "Passive_Npc_BindImmune_UIDescription": "속박 상태에 면역이 됩니다.",
+        "Passive_NpcTrait_01_UIName": "반전의 후퇴",
+        "Passive_NpcTrait_01_UIDescription": "생명력 50% 이하 시 도망친 후 아군 1명을 불러옵니다.",
+        "Passive_NpcTrait_02_UIName": "필사의 분노",
+        "Passive_NpcTrait_02_UIDescription": "생명력 50% 이하 시 주는 피해가 증가합니다.",
+        "Passive_NpcTrait_03_UIName": "기만의 전술",
+        "Passive_NpcTrait_03_UIDescription": "생명력 10% 이하 시 죽은채하고 생명력을 회복합니다.",
+        "Passive_NpcTrait_04_UIName": "윤회의 고리",
+        "Passive_NpcTrait_04_UIDescription": "죽기 전에 알을 낳습니다. 알은 5초 후에 부화합니다.",
+        "Passive_NpcTrait_05_UIName": "처절한 흡혈",
+        "Passive_NpcTrait_05_UIDescription": "생명력 50% 이하 시 대상의 생명력을 흡수합니다.",
+        "Passive_NpcTrait_06_UIName": "무리의 격노",
+        "Passive_NpcTrait_06_UIDescription": "동료와 함께 싸울때 공격 속도가 증가합니다.",
+        "Passive_NpcTrait_07_UIName": "복수의 분노",
+        "Passive_NpcTrait_07_UIDescription": "동료가 사망하면 주는 피해가 증가합니다.",
+        "Passive_NpcTrait_08_UIName": "최후의 폭발",
+        "Passive_NpcTrait_08_UIDescription": "사망 직전에 자폭해 큰 피해를 줍니다.",
+        "Passive_NpcTrait_10_UIName": "비열한 선공",
+        "Passive_NpcTrait_10_UIDescription": "자신보다 약한 상대를 발견했을 때만 선제 공격을 합니다.",
+        "Passive_NpcTrait_11_UIName": "무정한 일격",
+        "Passive_NpcTrait_11_UIDescription": "출혈에 걸린 대상에게 치명타를 가합니다.",
+        "Passive_NpcTrait_12_UIName": "그림자 절도",
+        "Passive_NpcTrait_12_UIDescription": "공격 시 대상의 공격 속도 또는 이동 속도 증가 효과를 빼앗아 옵니다.",
+        "Passive_NpcTrait_13_UIName": "보호의 본능",
+        "Passive_NpcTrait_13_UIDescription": "알을 파괴한 대상을 우선 공격합니다.",
+        "Passive_NpcTrait_14_UIName": "최후의 절규",
+        "Passive_NpcTrait_14_UIDescription": "사망 시 소리를 내어 주변에 죽음을 알립니다. ",
+        "Passive_NpcTrait_15_UIName": "암연의 폭우",
+        "Passive_NpcTrait_15_UIDescription": "비가 오면 마법 명중이 감소합니다.",
+        "Passive_NpcTrait_16_UIName": "용갑의 저항",
+        "Passive_NpcTrait_16_UIDescription": "강제 이동, 이동 불가 효과에 대해 면역 상태가 됩니다.",
+        "Passive_NpcTrait_17_UIName": "뇌우의 구속",
+        "Passive_NpcTrait_17_UIDescription": "비가 오면 모든 회피가 감소합니다."
+      },
+      "KeysToMetaData": {
+        "Passive_NpcTrait_17_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_17_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_16_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_16_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_15_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_15_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_14_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_14_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_13_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_13_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_12_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_12_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_11_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_11_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_10_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_10_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_08_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_08_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_07_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_06_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_05_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_04_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_03_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_02_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_01_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NpcTrait_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_Npc_BindImmune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_Npc_BindImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_Boss_CCImmune_NoBlockAllPenetration_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_Boss_CCImmune_NoBlockAllPenetration_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_Boss_CCImmune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_Boss_CCImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_ForceMovement_Immune_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_ForceMovement_Immune_UIName": {
+          "MetaInfo": ""
+        },
+        "Passive_NPC_Make_Wet_UIDescription": {
+          "MetaInfo": ""
+        },
+        "Passive_NPC_Make_Wet_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

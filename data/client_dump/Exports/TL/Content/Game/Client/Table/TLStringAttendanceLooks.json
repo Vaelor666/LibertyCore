@@ -1,0 +1,541 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAttendanceLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAttendanceLooks",
+    "StringTable": {
+      "TableNamespace": "TLAttendanceLooks",
+      "KeysToEntries": {
+        "NCS_AttendanceReward_2024_0117_EventTitleText": "새로운 세상(출석부)",
+        "NCS_AttendanceReward_2024_0117_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0207_UIName": "까치 까치 설날은",
+        "NCS_AttendanceReward_2024_0207_EventTitleText": "까치 까치 설날은(출석부)",
+        "NCS_AttendanceReward_2024_0207_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0221_UIName": "헤르피와 함께하는",
+        "NCS_AttendanceReward_2024_0221_EventTitleText": "헤르피와 함께하는(출석부)",
+        "NCS_AttendanceReward_2024_0221_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0313_UIName": "아이나르의 선물",
+        "NCS_AttendanceReward_2024_0313_EventTitleText": "아이나르의 선물(출석부)",
+        "NCS_AttendanceReward_2024_0313_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0327_UIName": "서큐비의 선물",
+        "NCS_AttendanceReward_2024_0327_EventTitleText": "서큐비의 선물(출석부)",
+        "NCS_AttendanceReward_2024_0327_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0417_UIName": "슈니의 선물",
+        "NCS_AttendanceReward_2024_0417_EventTitleText": "슈니의 선물(출석부)",
+        "NCS_AttendanceReward_2024_0417_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0424_UIName": "리치오의 리치한 선물",
+        "NCS_AttendanceReward_2024_0424_EventTitleText": "리치오의 리치한 선물(출석부)",
+        "NCS_AttendanceReward_2024_0424_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0508_UIName": "헤르피가 준비했오",
+        "NCS_AttendanceReward_2024_0508_EventTitleText": "헤르피가 준비했오(출석부)",
+        "NCS_AttendanceReward_2024_0508_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0522_UIName": "모험가 잉키의 보물",
+        "NCS_AttendanceReward_2024_0522_EventTitleText": "모험가 잉키의 보물(출석부)",
+        "NCS_AttendanceReward_2024_0522_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0612_UIName": "명탐정 잉키가 다 드립니다",
+        "NCS_AttendanceReward_2024_0612_EventTitleText": "명탐정 잉키가 다 드립니다(출석부)",
+        "NCS_AttendanceReward_2024_0612_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0703_UIName": "잉키의 또간집",
+        "NCS_AttendanceReward_2024_0703_EventTitleText": "잉키의 또간집(출석부)",
+        "NCS_AttendanceReward_2024_0703_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0724_UIName": "잉키의 접속하기 좋은날",
+        "NCS_AttendanceReward_2024_0724_EventTitleText": "잉키의 접속하기 좋은날(출석부)",
+        "NCS_AttendanceReward_2024_0724_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0807_UIName": "퐁구의 여름방학",
+        "NCS_AttendanceReward_2024_0807_EventTitleText": "퐁구의 여름방학(출석부)",
+        "NCS_AttendanceReward_2024_0807_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0821_UIName": "비상의 시작",
+        "NCS_AttendanceReward_2024_0821_EventTitleText": "비상의 시작(출석부)",
+        "NCS_AttendanceReward_2024_0821_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0911_UIName": "한가위만 같아라",
+        "NCS_AttendanceReward_2024_0911_EventTitleText": "한가위만 같아라(출석부)",
+        "NCS_AttendanceReward_2024_0911_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_0925_UIName": "풍요의 계절",
+        "NCS_AttendanceReward_2024_0925_EventTitleText": "풍요의 계절(출석부)",
+        "NCS_AttendanceReward_2024_0925_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_1023_UIName": "가을밤 호박 축제",
+        "NCS_AttendanceReward_2024_1023_EventTitleText": "가을밤 호박 축제(출석부)",
+        "NCS_AttendanceReward_2024_1023_EventDescText": "종료된 출석부",
+        "AGS_AttendanceReward_2024_1024_UIName": "가을밤 호박 축제",
+        "AGS_AttendanceReward_2024_1024_EventTitleText": "가을밤 호박 축제(출석부)",
+        "AGS_AttendanceReward_2024_1024_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_1113_UIName": "축복의 계절",
+        "NCS_AttendanceReward_2024_1113_EventTitleText": "축복의 계절(출석부)",
+        "NCS_AttendanceReward_2024_1113_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_1204_UIName": "노바데이 출석부",
+        "NCS_AttendanceReward_2024_1204_EventTitleText": "축복의 계절(출석부)",
+        "NCS_AttendanceReward_2024_1204_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2024_1212_UIName": "큰별나무 축제",
+        "NCS_AttendanceReward_2024_1212_EventTitleText": "큰별나무 축제(출석부)",
+        "NCS_AttendanceReward_2024_1212_EventDescText": "종료된 출석부",
+        "AGS_AttendanceReward_2024_1212_UIName": "큰별나무 축제",
+        "AGS_AttendanceReward_2024_1212_EventTitleText": "큰별나무 축제(출석부)",
+        "AGS_AttendanceReward_2024_1212_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2025_0108_UIName": "새로운 세상 ",
+        "NCS_AttendanceReward_2025_0108_EventTitleText": "새로운 세상(출석부)",
+        "NCS_AttendanceReward_2025_0108_EventDescText": "진행 중 출석부",
+        "AGS_AttendanceReward_2025_0123_UIName": "해피 루나 뉴 이어",
+        "AGS_AttendanceReward_2025_0123_EventTitleText": "해피 루나 뉴 이어(출석부)",
+        "AGS_AttendanceReward_2025_0123_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0123_UIName": "해피 루나 뉴 이어 ",
+        "NCS_AttendanceReward_2025_0123_EventTitleText": "해피 루나 뉴 이어(출석부)",
+        "NCS_AttendanceReward_2025_0123_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0205_UIName": "잉키의 겨울방학",
+        "NCS_AttendanceReward_2025_0205_EventTitleText": "잉키의 겨울방학 (출석부)",
+        "NCS_AttendanceReward_2025_0205_EventDescText": "진행 중 출석부",
+        "AGS_AttendanceReward_2025_0213_UIName": "초콜릿처럼 달콤한",
+        "AGS_AttendanceReward_2025_0213_EventTitleText": "초콜릿처럼 달콤한 (출석부)",
+        "AGS_AttendanceReward_2025_0213_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0212_UIName": "초콜릿처럼 달콤한",
+        "NCS_AttendanceReward_2025_0212_EventTitleText": "초콜릿처럼 달콤한 (출석부)",
+        "NCS_AttendanceReward_2025_0212_EventDescText": "진행 중 출석부",
+        "AGS_AttendanceReward_2025_0327_UIName": "휘날리는 봄 운동회",
+        "AGS_AttendanceReward_2025_0327_EventTitleText": "휘날리는 봄 운동회 (출석부)",
+        "AGS_AttendanceReward_2025_0327_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0326_UIName": "휘날리는 봄 운동회",
+        "NCS_AttendanceReward_2025_0326_EventTitleText": "휘날리는 봄 운동회 (출석부)",
+        "NCS_AttendanceReward_2025_0326_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0821_UIName": "솔리시움 변신 대축제",
+        "NCS_AttendanceReward_2025_0821_EventTitleText": "솔리시움 변신 대축제 (출석부)",
+        "NCS_AttendanceReward_2025_0821_EventDescText": "진행 중 출석부",
+        "AGS_AttendanceReward_2025_0821_UIName": "솔리시움 변신 대축제",
+        "AGS_AttendanceReward_2025_0821_EventTitleText": "솔리시움 변신 대축제 (출석부)",
+        "AGS_AttendanceReward_2025_0821_EventDescText": "진행 중 출석부",
+        "NCS_AttendanceReward_2025_0917_UIName": "쎄비의 고귀한 출석부",
+        "NCS_AttendanceReward_2025_0917_EventTitleText": "쎄비의 고귀한 출석부(출석부)",
+        "AttendanceReward_Return_UIName": "복귀 출석부",
+        "AGS_AttendanceReward_2025_1002_UIName": "1주년",
+        "AGS_AttendanceReward_2025_1002_EventTitleText": "1주년 (출석부)",
+        "AGS_AttendanceReward_2025_1021_UIName": "돌아온 가을밤 호박 축제",
+        "AGS_AttendanceReward_2025_1021_EventTitleText": "돌아온 가을밤 호박 축제 (출석부)",
+        "AGS_AttendanceReward_2025_1023_UIName": "돌아온 가을밤 호박 축제",
+        "AGS_AttendanceReward_2025_1023_EventTitleText": "돌아온 가을밤 호박 축제 (출석부)",
+        "AGS_AttendanceReward_2025_1002_1_UIName": "행운의 미끼",
+        "AGS_AttendanceReward_2025_1002_1_EventTitleText": "행운의 미끼 (출석부)",
+        "AGS_AttendanceReward_2025_1024_UIName": "보름달처럼 풍요로운",
+        "AGS_AttendanceReward_2025_1024_EventTitleText": "보름달처럼 풍요로운 (출석부)",
+        "NCS_AttendanceReward_2025_0930_UIName": "잉키의 가을산책",
+        "NCS_AttendanceReward_2025_0930_EventTitleText": "잉키의 가을산책(출석부)",
+        "NCS_AttendanceReward_2025_1111_UIName": "가을 남자 퐁구",
+        "NCS_AttendanceReward_2025_1111_EventTitleText": "가을 남자 퐁구(출석부)",
+        "NCS_AttendanceReward_2025_1209_UIName": "큰별나무 대축제",
+        "NCS_AttendanceReward_2025_1209_EventTitleText": "큰별나무 대축제(출석부)",
+        "NCS_AttendanceReward_2025_1125_UIName": "쌔비의 겨울 준비",
+        "NCS_AttendanceReward_2025_1125_EventTitleText": "쌔비의 겨울 준비(출석부)",
+        "NCS_AttendanceReward_2025_1118_UIName": "2nd NOVA DAY!",
+        "NCS_AttendanceReward_2025_1118_EventTitleText": "2nd NOVA DAY!(출석부)",
+        "NCS_AttendanceReward_2024_0117_UIName": "새로운 세상",
+        "NCS_AttendanceReward_2023_11_EventDescText": "종료된 출석부",
+        "NCS_AttendanceReward_2023_11_EventTitleText": "웰컴 드링크(출석부)",
+        "NCS_AttendanceReward_2023_11_UIName": "웰컴 드링크",
+        "SKUTest_BMAttendanceReward_2025_1211_UIName": "고귀한 출석부",
+        "NCS_AttendanceReward_2025_1230_UIName": "2026 럭키 뉴 이어",
+        "NCS_AttendanceReward_2025_1230_EventTitleText": "2026 럭키 뉴 이어(출석부)",
+        "NCS_AttendanceReward_2026_0127_UIName": "럭키 미스틱 포털",
+        "NCS_AttendanceReward_2026_0127_EventTitleText": "럭키 미스틱 포털(출석부)",
+        "NCS_AttendanceReward_2026_0210_EventTitleText": "해피 루나 뉴이어(출석부)",
+        "NCS_AttendanceReward_2026_0312_UIName": "벚꽃 스프린트 페스타",
+        "NCS_AttendanceReward_2026_0312_EventTitleText": "벚꽃 스프린트 페스타(출석부)",
+        "ALL_AttendanceReward_2026_0701_UIName": "닉스 얼어붙은 경계",
+        "ALL_AttendanceReward_2026_0701_EventTitleText": "닉스 얼어붙은 경계(출석부)"
+      },
+      "KeysToMetaData": {
+        "NCS_AttendanceReward_2024_0424_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0424_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0508_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0508_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0508_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0522_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0522_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0522_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0612_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0612_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0612_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0703_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0703_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0703_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0724_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0724_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0724_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0807_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0807_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0807_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0821_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0821_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0821_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0911_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0911_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0911_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0925_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0925_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0925_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1023_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1023_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1023_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1024_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1024_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1024_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1113_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1113_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1113_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1204_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1204_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1204_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1212_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1212_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_1212_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1212_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1212_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2024_1212_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0108_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0108_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0108_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0123_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0123_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0123_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0123_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0123_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0123_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0205_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0205_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0205_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0213_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0213_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0213_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0212_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0212_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0212_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0327_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0327_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0327_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0326_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0326_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0326_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0821_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0821_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0821_EventDescText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0821_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0821_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_0821_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0917_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0917_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AttendanceReward_Return_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1002_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1002_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1021_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1021_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1023_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1023_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1002_1_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1002_1_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1024_UIName": {
+          "MetaInfo": ""
+        },
+        "AGS_AttendanceReward_2025_1024_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0930_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_0930_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1111_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1111_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1209_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1209_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1125_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1125_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1118_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1118_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0117_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2023_11_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2023_11_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2023_11_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0424_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0417_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0417_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0417_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0327_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0327_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0327_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0313_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0313_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0313_UIName": {
+          "MetaInfo": ""
+        },
+        "SKUTest_BMAttendanceReward_2025_1211_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1230_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0221_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0221_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2025_1230_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2026_0127_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2026_0127_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2026_0210_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0221_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0207_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0207_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2026_0312_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2026_0312_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0207_UIName": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0117_EventDescText": {
+          "MetaInfo": ""
+        },
+        "NCS_AttendanceReward_2024_0117_EventTitleText": {
+          "MetaInfo": ""
+        },
+        "ALL_AttendanceReward_2026_0701_EventTitleText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

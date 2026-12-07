@@ -1,0 +1,129 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_Weapon_Dagger",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_Weapon_Dagger",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_Weapon_Dagger",
+      "KeysToEntries": {
+        "abn_DA_Mastery_Hero_Defence_UIName": "은둔자",
+        "abn_DA_Mastery_Hero_Defence_RankDescription_ValueIndex0": "마법 공격을 모두 회피",
+        "abn_Stealth_Trait_1_Buff_UIDescription": "상태 이상 면역",
+        "abn_WP_DA_BlinkStrike_Bind_RankDescription_ValueIndex0": "이동 불가",
+        "abn_WP_DA_BlinkStrike_FO_RankDescription_ValueIndex0": "이동 불가",
+        "abn_DA_Mastery_Hero_Assist_RankDescription_ValueIndex0": "주 무기의 기본 피해 -$[DA_Mastery_Hero_Assist_DeBuff.tooltip1]\r\n부무기의 기본 피해 +$[DA_Mastery_Hero_Assist_Buff2.tooltip1] \r\n부무기 발동 확률 +$[DA_Mastery_Hero_Assist_Buff.tooltip1]% ",
+        "abn_WP_DA_DoubleUp_UIName": "은신",
+        "abn_WP_DA_DoubleUp_RankDescription_ValueIndex0": "스킬 피해 증폭 +$[DA_Stealth_Buff.tooltip1]",
+        "abn_WP_DA_KillStealth_Stealth_RankDescription_ValueIndex0": "잠시 동안 은신하고 은신 해제 후 첫 공격의 강타 적중이 $[DA_KillStealth_DoubleUp.tooltip1] 증가",
+        "abn_WP_DA_LegAttack_Knockdown_UIName": "넘어짐",
+        "abn_WP_DA_LegAttack_Knockdown_RankDescription_ValueIndex0": "행동 불가",
+        "abn_WP_DA_LegAttack_Knockdwon_UIName": "넘어짐",
+        "abn_WP_DA_LegAttack_Knockdwon_RankDescription_ValueIndex0": "행동 불가",
+        "abn_WP_DA_PoisonBuff_Day_RankDescription_ValueIndex0": "독 지속시간 $[DA_PoisonBuff_Day_Duration.tooltip1]% 증가",
+        "abn_WP_DA_PoisonBuff_Day_Hero_RankDescription_ValueIndex0": "독 지속시간 $[DA_PoisonBuff_Day_Duration.tooltip1]% 증가\r\n독 피해량 $[DA_PoisonBuff_Day_Damage.tooltip1]% 증가",
+        "abn_WP_DA_PoisonBuff_Night_RankDescription_ValueIndex0": "독 피해량 $[DA_PoisonBuff_Night_Damage.tooltip1]% 증가",
+        "abn_WP_DA_PoisonBuff_Night_Legend_RankDescription_ValueIndex0": "독 피해량 $[DA_PoisonBuff_Night_Damage.tooltip1]% 증가\r\n독 지속시간 $[DA_PoisonBuff_Night_Duration.tooltip1]% 증가\r\n",
+        "abn_WP_DA_PoisonEnchant_RankDescription_ValueIndex0": "모든 공격에 <쇠약 : 독> 효과 추가",
+        "abn_WP_DA_PoisonEnchant_S_RankDescription_ValueIndex0": "모든 공격에 <쇠약 : 독> 효과 추가",
+        "abn_WP_DA_PoisonEnchant_S_Addict_RankDescription_ValueIndex0": "1중첩 당 시전자 공격력의 $[DA_PoisonEnchant_Poison_DD.tooltip1]% 피해를 지속 시간 동안 나눠 입고 생명력 재생 중지",
+        "abn_WP_DA_PoisonEnchant_Thundercloud_RankDescription_ValueIndex0": "모든 공격에 <쇠약 : 뇌운> 효과 추가",
+        "abn_WP_DA_PoisonEnchant_ThunderCloud_Stack_UIName": "뇌운",
+        "abn_WP_DA_ShadowChaser_UIName": "흑풍령",
+        "abn_WP_DA_ShadowChaser_RankDescription_ValueIndex0": "근거리 치명타 적중 시 추가 피해\r\n독 대상일 경우 추가 피해 2회 추가",
+        "abn_WP_DA_ShadowChaser_SP_UIName": "천둥령",
+        "abn_WP_DA_ShadowChaser_SP_RankDescription_ValueIndex0": "근거리 치명타 적중 시 번개 피해",
+        "abn_WP_DA_Stealth_UIDescription": "상태 이상 면역",
+        "abn_WP_DA_PoisonEnchant_ADS_Poison20": "강타 피해 +$[DA_PoisonEnchant_Context_ADS_Poison_Buff.tooltip1]%",
+        "abn_WP_DA_PoisonEnchant_ADS_ThunderCloud20": "치명타 피해 +$[DA_PoisonEnchant_Context_ADS_ThunderCloud_Buff.tooltip1]%"
+      },
+      "KeysToMetaData": {
+        "abn_WP_DA_PoisonEnchant_ADS_Poison20": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_Stealth_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_ShadowChaser_SP_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_ShadowChaser_SP_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_ShadowChaser_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_ShadowChaser_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonEnchant_ThunderCloud_Stack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonEnchant_Thundercloud_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonEnchant_S_Addict_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonEnchant_S_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonEnchant_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonBuff_Night_Legend_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonBuff_Night_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonBuff_Day_Hero_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_PoisonBuff_Day_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_LegAttack_Knockdwon_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_LegAttack_Knockdwon_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_LegAttack_Knockdown_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_LegAttack_Knockdown_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_KillStealth_Stealth_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_DoubleUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_DoubleUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_DA_Mastery_Hero_Assist_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_BlinkStrike_FO_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_DA_BlinkStrike_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Stealth_Trait_1_Buff_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_DA_Mastery_Hero_Defence_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_DA_Mastery_Hero_Defence_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

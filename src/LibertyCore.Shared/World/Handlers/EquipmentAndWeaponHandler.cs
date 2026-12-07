@@ -189,7 +189,23 @@ public sealed class EquipmentAndWeaponHandler(
             : GreatswordDefenseVariantId;
 
         var msg = new ZoneActiveSkillBarNotify { PresetId = 1 };
-        foreach (CharacterSkillEntity sk in session.Skills)
+        // Order deterministically by SlotIndex so the active weapon's kPrimeSkill (SlotIndex=1, LMB basic attack)
+        // is ALWAYS serialized at entry index 0, followed by kButton01..04 (SlotIndex=2..5), secondary actives (6..9),
+        // and kDefenseAction (SlotIndex=10, Q block), matching ClientXml/SkillSet/Weapon_*.xml and 231357.pcapng [209].
+        IEnumerable<CharacterSkillEntity> orderedSkills = session.Skills
+            .OrderBy(sk =>
+            {
+                uint id = unchecked((uint)sk.SkillId);
+                if (id == activeAutoBaseId)
+                {
+                    return 0;
+                }
+
+                return sk.SlotIndex > 0 ? sk.SlotIndex : 1000;
+            })
+            .ThenBy(sk => sk.SkillId);
+
+        foreach (CharacterSkillEntity sk in orderedSkills)
         {
             uint skillId = unchecked((uint)sk.SkillId);
             bool isActiveWeaponAuto = skillId == activeAutoBaseId;

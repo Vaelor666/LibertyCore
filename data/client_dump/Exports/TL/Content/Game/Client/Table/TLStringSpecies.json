@@ -1,0 +1,608 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSpecies",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSpecies",
+    "StringTable": {
+      "TableNamespace": "TLSpecies",
+      "KeysToEntries": {
+        "Human_UIName": "인간",
+        "Human_UIPcAbnormalLooksStats_Index0_StatText": "낮 - 공격 속도 증가",
+        "Human_UIPcAbnormalLooksStats_Index0_ValueText": "4%",
+        "Goblin_UIName": "고블린",
+        "Goblin_UIPcAbnormalLooksStats_Index0_StatText": "낮 - 피격 시 3초 동안 이동 속도 증가",
+        "Goblin_UIPcAbnormalLooksStats_Index0_ValueText": "50%",
+        "Gnowlang_UIName": "놀랑",
+        "Gnowlang_UIPcAbnormalLooksStats_Index0_StatText": "낮 - 속박 내성 증가",
+        "Gnowlang_UIPcAbnormalLooksStats_Index0_ValueText": "4",
+        "Thalia_UIName": "탈리아",
+        "Thalia_UIPcAbnormalLooksStats_Index0_StatText": "낮 - 스킬 사용 시 마나 소모량 감소",
+        "Thalia_UIPcAbnormalLooksStats_Index0_ValueText": "2.5",
+        "Elf_UIName": "엘프",
+        "Elf_UIPcAbnormalLooksStats_Index0_StatText": "근거리 회피 증가",
+        "Elf_UIPcAbnormalLooksStats_Index0_ValueText": "4%",
+        "Elf_UIPcAbnormalLooksStats_Index1_StatText": "원거리 회피 증가",
+        "Elf_UIPcAbnormalLooksStats_Index1_ValueText": "4%",
+        "Elf_UIPcAbnormalLooksStats_Index2_StatText": "마법 회피 증가",
+        "Elf_UIPcAbnormalLooksStats_Index2_ValueText": "4%",
+        "Orc_UIName": "오크",
+        "Orc_UIPcAbnormalLooksStats_Index0_StatText": "최대 생명력 증가",
+        "Orc_UIPcAbnormalLooksStats_Index0_ValueText": "4%",
+        "Dwarf_UIName": "드워프",
+        "Dwarf_UIPcAbnormalLooksStats_Index0_StatText": "기절 저항 증가",
+        "Dwarf_UIPcAbnormalLooksStats_Index0_ValueText": "10",
+        "Ertheia_UIName": "아르테이아",
+        "Ertheia_UIPcAbnormalLooksStats_Index0_StatText": "최대 마나 증가",
+        "Ertheia_UIPcAbnormalLooksStats_Index0_ValueText": "400",
+        "Zombie_UIName": "좀비",
+        "Zombie_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 공격 속도 증가",
+        "Zombie_UIPcAbnormalLooksStats_Index0_ValueText": "5%",
+        "Zombie_UIPcAbnormalLooksStats_Index1_StatText": "밤 - 이동 속도 증가",
+        "Zombie_UIPcAbnormalLooksStats_Index1_ValueText": "5%",
+        "Zombie_UIPcAbnormalLooksStats_Index2_StatText": "밤 - 피격 경직 감소",
+        "Zombie_UIPcAbnormalLooksStats_Index2_ValueText": "100%",
+        "Vampire_UIName": "흡혈귀",
+        "Vampire_UIPcAbnormalLooksStats_Index0_StatText": "밤에 공격 시 10% 확률로 생명력 회복",
+        "Vampire_UIPcAbnormalLooksStats_Index0_ValueText": "2%",
+        "Skeleton_UIName": "해골",
+        "Skeleton_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 공격력 증가",
+        "Skeleton_UIPcAbnormalLooksStats_Index0_ValueText": "+10%\t",
+        "Lich_UIName": "리치",
+        "Lich_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 근거리 명중 증가",
+        "Lich_UIPcAbnormalLooksStats_Index0_ValueText": "10%",
+        "Lich_UIPcAbnormalLooksStats_Index1_StatText": "밤 - 원거리 명중 증가",
+        "Lich_UIPcAbnormalLooksStats_Index1_ValueText": "10%",
+        "Lich_UIPcAbnormalLooksStats_Index2_StatText": "밤 - 마법 명중 증가",
+        "Lich_UIPcAbnormalLooksStats_Index2_ValueText": "10%",
+        "Dragon_UIName": "드래곤",
+        "Wyvern_UIName": "와이번",
+        "Wyvern_UIPcAbnormalLooksStats_Index0_StatText": "속박 내성 증가",
+        "Wyvern_UIPcAbnormalLooksStats_Index0_ValueText": "20%",
+        "Drake_UIName": "드레이크",
+        "Elemental_Spirit_UIName": "정령",
+        "Elemental_Spirit_UIPcAbnormalLooksStats_Index0_StatText": "속박 내성 증가",
+        "Elemental_Spirit_UIPcAbnormalLooksStats_Index0_ValueText": "20%",
+        "Specter_UIName": "망령",
+        "Specter_UIPcAbnormalLooksStats_Index0_StatText": "속박 내성 증가",
+        "Specter_UIPcAbnormalLooksStats_Index0_ValueText": "20%",
+        "Evil_Spirit_UIName": "악령",
+        "Evil_Spirit_UIPcAbnormalLooksStats_Index0_StatText": "속박 내성 증가",
+        "Evil_Spirit_UIPcAbnormalLooksStats_Index0_ValueText": "20%",
+        "Golem_UIName": "골렘",
+        "Golem_UIPcAbnormalLooksStats_Index0_StatText": "충돌 내성 증가",
+        "Golem_UIPcAbnormalLooksStats_Index0_ValueText": "20",
+        "Golem_Siege_UIName": "골렘",
+        "Golem_Siege_UIPcAbnormalLooksStats_Index0_StatText": "충돌 내성 증가",
+        "Golem_Siege_UIPcAbnormalLooksStats_Index0_ValueText": "20",
+        "Carecrow_UIName": "케어크로",
+        "Totem_UIName": "토템",
+        "Hybrid_Creature_UIName": "혼종",
+        "Haunted_UIName": "빙의체",
+        "Haunted_UIPcAbnormalLooksStats_Index0_StatText": "마법 내성 증가",
+        "Haunted_UIPcAbnormalLooksStats_Index0_ValueText": "12",
+        "Devil_UIName": "악마",
+        "Devil_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 주는 피해 증가",
+        "Devil_UIPcAbnormalLooksStats_Index0_ValueText": "+15%\t",
+        "Devil_UIPcAbnormalLooksStats_Index1_StatText": "밤 - 받는 피해 증가",
+        "Devil_UIPcAbnormalLooksStats_Index1_ValueText": "+15%\t",
+        "Demonic_Beast_UIName": "마수",
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 주는 피해 증가",
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index0_ValueText": "+15%\t",
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index1_StatText": "밤 - 받는 피해 증가",
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index1_ValueText": "+15%\t",
+        "Demonic_Mutant_UIName": "변종 마수",
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index0_StatText": "밤 - 주는 피해 증가",
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": "+15%\t",
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index1_StatText": "밤 - 받는 피해 증가",
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index1_ValueText": "+15%\t",
+        "Animal_Wild_UIName": "야생 동물",
+        "Animal_Wild_UIPcAbnormalLooksStats_Index0_StatText": "인내력 증가",
+        "Animal_Wild_UIPcAbnormalLooksStats_Index0_ValueText": "40",
+        "Animal_Mutant_UIName": "변종 동물",
+        "Animal_Mutant_UIPcAbnormalLooksStats_Index0_StatText": "인내력 증가",
+        "Animal_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": "40",
+        "Animal_Mystic_UIName": "신비 동물",
+        "Animal_Mystic_UIPcAbnormalLooksStats_Index0_StatText": "인내력 증가",
+        "Animal_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": "40",
+        "Plant_Wild_UIName": "야생 식물",
+        "Plant_Wild_UIPcAbnormalLooksStats_Index0_StatText": "비 - 받는 피해 감소",
+        "Plant_Wild_UIPcAbnormalLooksStats_Index0_ValueText": "10%",
+        "Plant_Mutant_UIName": "변종 식물",
+        "Plant_Mutant_UIPcAbnormalLooksStats_Index0_StatText": "비 - 받는 피해 감소",
+        "Plant_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": "10%",
+        "Plant_Mystic_UIName": "신비 식물",
+        "Plant_Mystic_UIPcAbnormalLooksStats_Index0_StatText": "비 - 받는 피해 감소",
+        "Plant_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": "10%",
+        "Insect_Wild_UIName": "야생 곤충",
+        "Insect_Wild_UIPcAbnormalLooksStats_Index0_StatText": "방어 증가",
+        "Insect_Wild_UIPcAbnormalLooksStats_Index0_ValueText": "2",
+        "Insect_Mutant_UIName": "변종 곤충",
+        "Insect_Mutant_UIPcAbnormalLooksStats_Index0_StatText": "방어 증가",
+        "Insect_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": "2",
+        "Insect_Mystic_UIName": "신비 곤충",
+        "Insect_Mystic_UIPcAbnormalLooksStats_Index0_StatText": "방어 증가",
+        "Insect_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": "2",
+        "Grankus_Link_UIName": "태인류_링크용",
+        "Einarden_Link_UIName": "아신류_링크용",
+        "Undead_Link_UIName": "불사류_링크용",
+        "Dragon_Link_UIName": "용각류_링크용",
+        "Spirit_Link_UIName": "영혼류_링크용",
+        "Creation_Link_UIName": "피조류_링크용",
+        "Demon_Link_UIName": "악마류_링크용",
+        "Animal_Link_UIName": "동물류_링크용",
+        "Plant_Link_UIName": "식물류_링크용",
+        "Insect_Link_UIName": "곤충류_링크용",
+        "MythicBeast_UIName": "악마류",
+        "DarkElf_UIName": "아신류",
+        "Arthropod_UIName": "곤충류",
+        "Crust_UIName": "동물류",
+        "Bugs_UIName": "곤충류",
+        "Lycanthrope_UIName": "곤충류",
+        "Demon_UIName": "악마류",
+        "Plant_UIName": "동물류",
+        "Beast_UIName": "동물류",
+        "Undead_UIName": "불사류",
+        "Dragonkin_UIName": "용각류",
+        "Elemental_UIName": "영혼류",
+        "Elemental_Fire_UIName": "영혼류",
+        "Elemental_Water_UIName": "영혼류",
+        "Elemental_Wind_UIName": "영혼류",
+        "Elemental_Earth_UIName": "영혼류",
+        "Construct_UIName": "피조류",
+        "Orcish_UIName": "아신류",
+        "Midget_UIName": "태인류",
+        "Animal_Wild_TerrorBird_UIName": "야생 동물",
+        "Animal_Wild_TerrorBird_UIPcAbnormalLooksStats_Index0_StatText": "인내력 증가",
+        "Animal_Wild_TerrorBird_UIPcAbnormalLooksStats_Index0_ValueText": "5"
+      },
+      "KeysToMetaData": {
+        "Animal_Wild_TerrorBird_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Animal_Wild_TerrorBird_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Animal_Wild_TerrorBird_UIName": {
+          "MetaInfo": ""
+        },
+        "Midget_UIName": {
+          "MetaInfo": ""
+        },
+        "Orcish_UIName": {
+          "MetaInfo": ""
+        },
+        "Construct_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_Earth_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_Wind_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_Water_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_Fire_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_UIName": {
+          "MetaInfo": ""
+        },
+        "Dragonkin_UIName": {
+          "MetaInfo": ""
+        },
+        "Undead_UIName": {
+          "MetaInfo": ""
+        },
+        "Beast_UIName": {
+          "MetaInfo": ""
+        },
+        "Plant_UIName": {
+          "MetaInfo": ""
+        },
+        "Demon_UIName": {
+          "MetaInfo": ""
+        },
+        "Lycanthrope_UIName": {
+          "MetaInfo": ""
+        },
+        "Bugs_UIName": {
+          "MetaInfo": ""
+        },
+        "Crust_UIName": {
+          "MetaInfo": ""
+        },
+        "Arthropod_UIName": {
+          "MetaInfo": ""
+        },
+        "DarkElf_UIName": {
+          "MetaInfo": ""
+        },
+        "MythicBeast_UIName": {
+          "MetaInfo": ""
+        },
+        "Insect_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Plant_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Animal_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Demon_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Creation_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Spirit_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Dragon_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Undead_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Einarden_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Grankus_Link_UIName": {
+          "MetaInfo": ""
+        },
+        "Insect_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Insect_Mystic_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Insect_Mystic_UIName": {
+          "MetaInfo": ""
+        },
+        "Insect_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Insect_Mutant_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Insect_Mutant_UIName": {
+          "MetaInfo": ""
+        },
+        "Insect_Wild_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Insect_Wild_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Insect_Wild_UIName": {
+          "MetaInfo": ""
+        },
+        "Plant_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Plant_Mystic_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Plant_Mystic_UIName": {
+          "MetaInfo": ""
+        },
+        "Plant_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Plant_Mutant_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Plant_Mutant_UIName": {
+          "MetaInfo": ""
+        },
+        "Plant_Wild_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Plant_Wild_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Plant_Wild_UIName": {
+          "MetaInfo": ""
+        },
+        "Animal_Mystic_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Animal_Mystic_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Animal_Mystic_UIName": {
+          "MetaInfo": ""
+        },
+        "Animal_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Animal_Mutant_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Animal_Mutant_UIName": {
+          "MetaInfo": ""
+        },
+        "Animal_Wild_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Animal_Wild_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Animal_Wild_UIName": {
+          "MetaInfo": ""
+        },
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Mutant_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Mutant_UIName": {
+          "MetaInfo": ""
+        },
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Beast_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Demonic_Beast_UIName": {
+          "MetaInfo": ""
+        },
+        "Devil_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Devil_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Devil_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Devil_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Devil_UIName": {
+          "MetaInfo": ""
+        },
+        "Haunted_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Haunted_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Haunted_UIName": {
+          "MetaInfo": ""
+        },
+        "Hybrid_Creature_UIName": {
+          "MetaInfo": ""
+        },
+        "Totem_UIName": {
+          "MetaInfo": ""
+        },
+        "Carecrow_UIName": {
+          "MetaInfo": ""
+        },
+        "Golem_Siege_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Golem_Siege_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Golem_Siege_UIName": {
+          "MetaInfo": ""
+        },
+        "Golem_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Golem_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Golem_UIName": {
+          "MetaInfo": ""
+        },
+        "Evil_Spirit_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Evil_Spirit_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Evil_Spirit_UIName": {
+          "MetaInfo": ""
+        },
+        "Specter_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Specter_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Specter_UIName": {
+          "MetaInfo": ""
+        },
+        "Elemental_Spirit_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Elemental_Spirit_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Elemental_Spirit_UIName": {
+          "MetaInfo": ""
+        },
+        "Drake_UIName": {
+          "MetaInfo": ""
+        },
+        "Wyvern_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Wyvern_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Wyvern_UIName": {
+          "MetaInfo": ""
+        },
+        "Dragon_UIName": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index2_ValueText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index2_StatText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Lich_UIName": {
+          "MetaInfo": ""
+        },
+        "Skeleton_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Skeleton_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Skeleton_UIName": {
+          "MetaInfo": ""
+        },
+        "Vampire_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Vampire_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Vampire_UIName": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index2_ValueText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index2_StatText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Zombie_UIName": {
+          "MetaInfo": ""
+        },
+        "Ertheia_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Ertheia_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Ertheia_UIName": {
+          "MetaInfo": ""
+        },
+        "Dwarf_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Dwarf_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Dwarf_UIName": {
+          "MetaInfo": ""
+        },
+        "Orc_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Orc_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Orc_UIName": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index2_ValueText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index2_StatText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index1_ValueText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index1_StatText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Elf_UIName": {
+          "MetaInfo": ""
+        },
+        "Thalia_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Thalia_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Thalia_UIName": {
+          "MetaInfo": ""
+        },
+        "Gnowlang_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Gnowlang_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Gnowlang_UIName": {
+          "MetaInfo": ""
+        },
+        "Goblin_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Goblin_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Goblin_UIName": {
+          "MetaInfo": ""
+        },
+        "Human_UIPcAbnormalLooksStats_Index0_ValueText": {
+          "MetaInfo": ""
+        },
+        "Human_UIPcAbnormalLooksStats_Index0_StatText": {
+          "MetaInfo": ""
+        },
+        "Human_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

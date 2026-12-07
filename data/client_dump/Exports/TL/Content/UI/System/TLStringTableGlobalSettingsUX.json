@@ -1,0 +1,309 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringTableGlobalSettingsUX",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/UI/System/TLStringTableGlobalSettingsUX",
+    "StringTable": {
+      "TableNamespace": "TLTableGlobalSettingsUX",
+      "KeysToEntries": {
+        "Default_WeaponNameText_ValueIndex0": "단검",
+        "Default_WeaponNameText_ValueIndex1": "장검",
+        "Default_WeaponNameText_ValueIndex2": "양손검",
+        "Default_WeaponNameText_ValueIndex3": "지팡이",
+        "Default_WeaponNameText_ValueIndex4": "장궁",
+        "Default_WeaponNameText_ValueIndex5": "석궁",
+        "Default_WeaponNameText_ValueIndex6": "마법봉",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex0": "철기사",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex1": "광전사",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex2": "약탈자",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex3": "감시자",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex4": "수행자",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex5": "성기사",
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex6": "기갑전사",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex0": "철기사",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex1": "파괴자",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex2": "순찰자",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex3": "추적자",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex4": "파수자",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex5": "성전사",
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex6": "검투사",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex0": "광전사",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex1": "파괴자",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex2": "독전사",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex3": "잠입자",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex4": "마검사",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex5": "파멸자",
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex6": "암영사",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex0": "약탈자",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex1": "순찰자",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex2": "독전사",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex3": "정찰자",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex4": "전술사",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex5": "광폭자",
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex6": "선봉자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex0": "감시자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex1": "추적자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex2": "잠입자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex3": "정찰자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex4": "해방자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex5": "탐구자",
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex6": "창투사",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex0": "수행자",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex1": "파수자",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex2": "마검사",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex3": "전술사",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex4": "해방자",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex5": "기원자",
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex6": "마창사",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex0": "성기사",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex1": "성전사",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex2": "파멸자",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex3": "광폭자",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex4": "탐구자",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex5": "기원자",
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex6": "영창사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex0": "기갑전사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex1": "검투사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex2": "암영사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex3": "창투사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex4": "마창사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex5": "영창사",
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex6": "암영사",
+        "JOB_DESC_SNS_AND_ORB": "수호사",
+        "JOB_DESC_Sword2h_AND_ORB": "집행자",
+        "JOB_DESC_Dagger_AND_ORB": "월광사",
+        "JOB_DESC_CrossBow_AND_ORB": "심판자",
+        "JOB_DESC_Bow_AND_ORB": "점술사",
+        "JOB_DESC_Staff_AND_ORB": "신비사",
+        "JOB_DESC_Wand_AND_ORB": "예언자",
+        "JOB_DESC_Spear_AND_ORB": "성도사",
+        "JOB_DESC_GAUNTLET_AND_SWORD": "수호투사",
+        "JOB_DESC_GAUNTLET_AND_SWORD2H": "분쇄자",
+        "JOB_DESC_GAUNTLET_AND_DAGGER": "격투가",
+        "JOB_DESC_GAUNTLET_AND_BOW": "기동사",
+        "JOB_DESC_GAUNTLET_AND_CROSSBOW": "포격수",
+        "JOB_DESC_GAUNTLET_AND_STAFF": "주술투사",
+        "JOB_DESC_GAUNTLET_AND_WAND": "성투사",
+        "JOB_DESC_GAUNTLET_AND_SPEAR": "돌격자",
+        "JOB_DESC_GAUNTLET_AND_ORB": "기공사"
+      },
+      "KeysToMetaData": {
+        "JOB_DESC_Spear_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_Wand_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_Staff_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_Bow_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_CrossBow_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_Dagger_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_Sword2h_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "JOB_DESC_SNS_AND_ORB": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex7_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex6_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex5_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex4_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex3_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex2_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex1_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponCombination_ValueIndex0_InnerWeaponCombinationText_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Default_WeaponNameText_ValueIndex0": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

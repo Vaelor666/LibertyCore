@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="953196874" id="CP_WA_ELF_002" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="와일드 인챈터 드리아달" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="953262454" id="SkillSet_CP_WA_ELF_002_Passive_Polymorph" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="true" unlock_level="1" unlock_condition="kPolymorphLevel" description="변신 패시브 스킬1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="1레벨">
+        <presets>
+          <preset guid="953590189">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_Elf_002_Polymorph_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_Elf_002_Polymorph_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

@@ -10,11 +10,13 @@ public sealed class ItemDataTableAdapter : IDataTableAdapter<ItemTemplateEntity>
     public string DatasetName => "Items";
 
     public bool MatchesFile(string filePath, string relativePath) =>
-        relativePath.Contains("item", StringComparison.OrdinalIgnoreCase) ||
-        relativePath.Contains("equip", StringComparison.OrdinalIgnoreCase) ||
-        relativePath.Contains("weapon", StringComparison.OrdinalIgnoreCase) ||
-        relativePath.Contains("armor", StringComparison.OrdinalIgnoreCase) ||
-        relativePath.Contains("armour", StringComparison.OrdinalIgnoreCase);
+        !relativePath.Contains("skill", StringComparison.OrdinalIgnoreCase) &&
+        !relativePath.Contains("effect", StringComparison.OrdinalIgnoreCase) &&
+        (relativePath.Contains("item", StringComparison.OrdinalIgnoreCase) ||
+         relativePath.Contains("equip", StringComparison.OrdinalIgnoreCase) ||
+         relativePath.Contains("weapon", StringComparison.OrdinalIgnoreCase) ||
+         relativePath.Contains("armor", StringComparison.OrdinalIgnoreCase) ||
+         relativePath.Contains("armour", StringComparison.OrdinalIgnoreCase));
 
     public bool MatchesSignature(IReadOnlyList<UnrealDataTableRow> rows) =>
         UnrealDataTableReader.HasAnyProperty(rows, "ItemId", "ItemTemplateId", "EquipSlot", "EquipSlotType", "Grade");

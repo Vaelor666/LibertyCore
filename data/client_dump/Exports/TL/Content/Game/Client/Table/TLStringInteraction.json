@@ -1,0 +1,1673 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringInteraction",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringInteraction",
+    "StringTable": {
+      "TableNamespace": "TLStringInteraction",
+      "KeysToEntries": {
+        "TEXT_INTERACTION_FO_DEFAULT": "사용하기",
+        "TEXT_INTERACTION_ITEM_DEFAULT": "획득하기",
+        "TEXT_INTERACTION_SHOP_DEFAULT": "거래하기",
+        "TEXT_INTERACTION_CRAFT_DEFAULT": "제작하기",
+        "TEXT_INTERACTION_RO_MINERAL": "채광하기",
+        "TEXT_INTERACTION_RO_HERB": "채집하기",
+        "TEXT_INTERACTION_RO_WOOD": "벌목하기",
+        "TEXT_INTERACTION_RO_SPRINKLE": "물주기",
+        "TEXT_INTERACTION_FO_THRONE": "왕좌 쟁탈",
+        "TEXT_INTERACTION_FO_RESURRECTION": "부활지 점령",
+        "TEXT_INTERACTION_FO_FLAGGING": "점령하기",
+        "TEXT_INTERACTION_FO_PLUNDER": "약탈하기",
+        "TEXT_INTERACTION_FO_PLOYMORPH": "변신하기",
+        "TEXT_INTERACTION_FO_UNPLOYMORPH": "변신 풀기",
+        "TEXT_INTERACTION_FO_TIMETRAVEL": "사용하기",
+        "TEXT_INTERACTION_FO_INQUIRE": "조사하기",
+        "TEXT_INTERACTION_NPC_TEST": "NPC 테스트",
+        "TEXT_INTERACTION_SHOP_WEAPON": "장비 상점 이용하기",
+        "TEXT_INTERACTION_SHOP_ARMOR": "방어구 상점",
+        "TEXT_INTERACTION_SHOP_ETC": "잡화 상점 이용하기",
+        "TEXT_INTERACTION_SHOP_GUILD": "길드 상점 이용하기",
+        "TEXT_INTERACTION_SHOP_SKILL": "스킬 상점",
+        "TEXT_INTERACTION_SHOP_DRINK": "여관 상점",
+        "TEXT_INTERACTION_CRAFT_WEAPON": "무기 제작하기",
+        "TEXT_INTERACTION_CRAFT_ARMOR": "방어구 제작하기",
+        "TEXT_INTERACTION_CRAFT_ETC": "잡화 제작하기",
+        "TEXT_INTERACTION_CRAFT_ACCESSORY": "장신구 제작하기",
+        "TEXT_INTERACTION_CRAFT_POLYMORPH": "변신 제작",
+        "TEXT_INTERACTION_RECOVERY": "후유증 치료하기",
+        "TEXT_INTERACTION_STORAGE": "창고 이용하기",
+        "TEXT_INTERACTION_CASTLE": "영지 관리하기",
+        "TEXT_INTERACTION_GUILDSTRAGE": "길드 창고",
+        "TEXT_INTERACTION_DE_EXTINGUISH": "전송석 등록",
+        "TEXT_INTERACTION_DE_GATHERING": "버섯 채취",
+        "TEXT_INTERACTION_DE_ENROLLMENT": "명부 등록하기",
+        "TEXT_INTERACTION_DE_CONSUMEALL": "전량소모",
+        "TEXT_INTERACTION_CRAFT_SKILLBOOK": "스킬 제작하기",
+        "TEXT_INTERACTION_NPC_EXCHANGE": "교환하기",
+        "TEXT_INTERACTION_NPC_DELIVERY": "건네주기",
+        "TEXT_INTERACTION_NPC_LOWMERCENARY": "하급 용병 고용",
+        "TEXT_INTERACTION_NPC_MIDDLEMERCENARY": "중급 수비대원으로 등급 상향",
+        "TEXT_INTERACTION_NPC_HIGHMERCENARY": "상급 수비대원으로 등급 상향",
+        "TEXT_INTERACTION_FO_VIEWPOINT": "살펴보기",
+        "TEXT_INTERACTION_NPC_TAX_DELIVERY": "세금 전달하기",
+        "TEXT_INTERACTION_SHOP_EXCHANGE": "교환 상점",
+        "TEXT_INTERACTION_NPC_CONTRACT": "의뢰목록 보기",
+        "TEXT_INTERACTION_FO_POLYMORPH_CRASHER": "게이트해머 변신하기",
+        "TEXT_INTERACTION_FO_POLYMORPH_JUMPER": "점프어태커 변신하기",
+        "TEXT_INTERACTION_FO_POLYMORPH_DESTROYER": "스톤크래셔 변신하기",
+        "TEXT_INTERACTION_FO_POLYMORPH_CARRIER": "배틀캐리어 변신하기",
+        "TEXT_INTERACTION_FO_POLYMORPH_SPEARTHROW": "스피어스로워 변신",
+        "TEXT_INTERACTION_FO_POLYMORPH": "변신하기",
+        "TEXT_INTERACTION_CRAFT_FOOD": "음식 제작",
+        "TEXT_INTERACTION_CRAFT_CONTRACT": "의뢰서 제작",
+        "TEXT_INTERACTION_DE_DELIVERY": "전달하기",
+        "TEXT_INTERACTION_TERRITORYFOG_OPEN": "지역 개방하기",
+        "TEXT_INTEACTION_FO_WARP_BOOKING": "입장 예약",
+        "TEXT_INTERACTION_FO_WARP_MAPOUT": "벗어나기",
+        "TEXT_INTERACTION_FO_WARP_MAPIN": "들어가기\t\t",
+        "TEXT_INTERACTION_DE_ELEMENTAL_GATHERING": "속성구 획득",
+        "TEXT_INTERACTION_DE_ELEMENTAL_DELIVERY": "속성구 부여",
+        "TEXT_INTERACTION_DELIVERRING": "납품하기",
+        "TEXT_INTERACTION_SHOP_CONTRACT": "주화 상점 이용하기",
+        "TEXT_INTERACTION_FO_IMPRINT": "각인하기",
+        "TEXT_INTERACTION_FO_MAPTABLE": "지도 획득",
+        "TEXT_INTERTACTION_FO_WAREHOUSEDOOR": "나가기",
+        "TEXT_INTERACTION_TEST": "#테스트",
+        "TEXT_INTERACTION_BEAUTYSHOP": "외모 변경하기",
+        "TEXT_INTERACTION_OATH": "선서하기",
+        "TEXT_INTERACTION_DE_WHISPERION_THROW": "불꽃 가루 투입하기",
+        "TEXT_INTERACTION_OPERATE": "작동하기",
+        "TEXT_INTERACTION_TO_GET": "획득하기",
+        "TEXT_INTERACTION_TO_COLLECT": "수집하기",
+        "TEXT_INTERACTION_TO_OPEN": "열어보기",
+        "TEXT_INTERACTION_TO_USE": "사용하기",
+        "TEXT_INTERACTION_TO_DESTROY": "파괴하기",
+        "TEXT_INTERACTION_TO_CHECK": "조사하기",
+        "TEXT_INTERACTION_TO_TALK": "대화하기",
+        "TEXT_INTERACTION_TO_DIGUP": "들춰내기",
+        "TEXT_INTERACTION_TO_BURN": "불태우기",
+        "TEXT_INTERACTION_TO_KILL": "처치하기",
+        "TEXT_INTERACTION_TO_INJECT": "주입하기",
+        "TEXT_INTERACTION_TO_DELIVER": "납품하기",
+        "TEXT_INTERACTION_TO_GATHER": "채집하기",
+        "TEXT_INTERACTION_TO_DECO": "장식하기",
+        "TEXT_INTERACTION_DE_OVERLORD_POLYMORPH": "폭주자 변신하기",
+        "TEXT_INTERACTION_DE_ORCFIRE_RETRIEVE": "약탈물품 회수하기",
+        "TEXT_INTERACTION_DE_TOMBSTONE_DELIVER": "별의 가루 바치기",
+        "TEXT_INTERACTION_DE_HUNTERWOLF_DELIVER": "늑대 꼬리 납품하기",
+        "TEXT_INTERACTION_DE_OVERLORD_DELIVER": "혼돈수 전달하기",
+        "TEXT_INTERACTION_DE_BELLFLOWERSEED_DELIVER": "초롱 씨앗 납품하기",
+        "TEXT_INTERACTION_TO_REMOVE": "제거하기",
+        "TEXT_INTERACTION_FO_POLYMORPH_TITANCARGO": "타이탄카고 변신하기",
+        "TEXT_INTERACTION_FO_GLUDIODUNGEON": "심연의 불꽃 사용하기",
+        "TEXT_INTERACTION_DE_MOONLIGHT_DISTURB": "늑대의 룬 사용하기",
+        "TEXT_INTERACTION_DE_MANAFLOOD_DELIVER": "마정석 전달하기",
+        "TEXT_INTERACTION_DE_BLOODYMUSHROOM_GATHERING": "핏빛 버섯 채취하기",
+        "TEXT_INTERACTION_DE_CARAVAN_DELIVER": "달빛 비늘 납품하기",
+        "TEXT_INTERTACTION_FO_ORIGINSTATUE_IMPRINT": "기원석 각인하기",
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_IMPRINT": "차원석 각인하기",
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_ENTER": "차원 공간 들어가기",
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_LEAVE": "차원 공간 벗어나기",
+        "TEXT_INTERACTION_REGION_VIEW": "지역 둘러보기",
+        "TEXT_INTERACTION_DE_HUNTERWOLF_Decoy": "고기 배치하기",
+        "TEXT_INTERACTION_FO_GET_ITEM": "아이템 획득하기",
+        "TEXT_INTERACTION_DE_SOULFRAGMENT_DELIVER": "빛의 파편 바치기",
+        "TEXT_INTERACTION_HOOK_Default": "거미줄 갈고리탄",
+        "TEXT_INTERACTION_HOOK_Higher": "번개 갈고리탄",
+        "TEXT_INTERACTION_FO_LEVER_DOWN": "레버 당기기",
+        "TEXT_DE_TALISMAN_REGISTER": "전송석 각인하기",
+        "TEXT_INTERACTION_GUILDAGIT_DEFAILT": "길드 아지트 들어가기\t",
+        "TEXT_INTERACTION_GUILDAGIT_CASTLE": "군단 아지트 들어가기",
+        "TEXT_INTERACTION_GUILDAGIT_DEFAILT_OUT": "길드 아지트 나가기",
+        "TEXT_INTERACTION_GUILDAGIT_CASTLE_OUT": "군단 아지트 나가기",
+        "TEXT_INTERACTION_GUILD_RAID_OUT": "아지트로 돌아가기",
+        "TEXT_INTERACTION_TEST_TERRITORYFOG_OPEN": "#지역 개방하기",
+        "TEXT_INTERACTION_TEST_TERRITORYFOG_REGIONVIEW": "#지역 둘러보기",
+        "TEXT_INTERACTION_TEST_MEMORIALRECORD_CO": "#연대기 조건테스트",
+        "TEXT_INTERACTION_TEST_DUNGEONWAYPOINT_OPEN": "#개방하기",
+        "TEXT_INTERACTION_TEST_DUNGEONWAYPOINT_WARPLIST": "#이동하기",
+        "TEXT_INTERACTION_FO_KEYBOXOPEN": "열쇠로 상자열기",
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_GARDENING": "잔여 횟수 {0}\t",
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_MINNIG": "잔여 횟수 {0}",
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_LOGGING": "잔여 횟수 {0}",
+        "TEXT_INTERACTION_NPC_ROTATIONEVENT": "보우만의 무기 수련대회 현황 보기",
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT": "남은 수량 {0}",
+        "TEXT_INTERACTION_FO_SPECIALDUNGEON_IN": "차원진 들어가기",
+        "TEXT_INTERACTION_DE_OBSIDIANSHARD_DELIVER": "흑요석 파편 납품하기",
+        "TEXT_INTERACTION_DE_EE_ElfSpirit_DELIVER": "엘프의 영혼 전달하기",
+        "TEXT_INTERACTION_DE_Soulfruit_GATHERING": "영혼의 꽃 열기",
+        "TEXT_INTERACTION_DE_NobleSpirit": "수호자로 변신하기",
+        "TEXT_INTERACTION_SHOP_GUILD_MANAGER": "길드 용품 상점 이용하기\t",
+        "TEXT_INTERACTION_DE_BESTWORST_DELIVER": "변종핵 납품하기",
+        "TEXT_INTERACTION_Codex4_Sophia_Sub1": "동료에 대해 궁금해하며 말을 건다",
+        "TEXT_INTERACTION_Codex4_Sophia_Sub3": "길드에 대한 자부심을 느끼며 말을 건다",
+        "TEXT_INTERACTION_Codex_HandsOn": "손을 얹기",
+        "TEXT_INTERACTION_FaeferFlower": "페이포르 꽃 채취하기",
+        "TEXT_INTERACTION_TO_PUTDOWN": "내려놓기",
+        "TEXT_INTERACTION_NPC_HELP": "도와주기",
+        "TEXT_INTERACTION_CODEX_SEAL": "봉인하기",
+        "TEXT_INTERACTION_FO_ShipStoppingLever_On": "차단벽 열기",
+        "TEXT_INTERACTION_FO_ShipStoppingLever_Off": "차단벽 닫기",
+        "TEXT_INTERACTION_FO_CAMPFIRE_SIT": "앉기",
+        "TEXT_INTERACTION_NPC_DOG_EAT": "먹이주기",
+        "TEXT_INTERACTION_NPC_DOG_PLAY": "놀아주기",
+        "TEXT_INTERACTION_FO_WISH": "소원빌기",
+        "TEXT_INTERACTION_FO_COIN": "동전 던지기",
+        "TEXT_INTERACTION_FO_DRINK": "마시기",
+        "TEXT_INTERACTION_FO_HEALINGCAMPFIRE": "불 지피기",
+        "TEXT_INTERACTION_FO_BID": "입찰하기",
+        "TEXT_INTERACTION_FO_SOUNDPUZZLESTART": "도전하기",
+        "TEXT_INTERACTION_FO_SPORES": "버섯 포자 묻히기",
+        "TEXT_INTERACTION_FO_PAINT": "야광 체액 바르기",
+        "TEXT_INTERACTION_DE_MANANUCLEUS_DELIVER": "#마력핵 전달하기",
+        "TEXT_INTERACTION_SHOP_CRAFT": "제작 상점",
+        "TEXT_INTERACTION_DE_EE_BodyFluid_DELIVER_001": "맑은 체액 전달하기",
+        "TEXT_INTERACTION_DE_EE_BodyFluid_DELIVER_002": "맑은 체액 주입하기",
+        "TEXT_INTERACTION_NPC_ARENA_MERCHANT": "투기장 상점 이용하기",
+        "TEXT_INTERACTION_FO_COOK": "요리하기",
+        "TEXT_INTERACTION_FO_TEST": "FO 테스트",
+        "TEXT_INTERACTION_DE_HealingMagicCircle": "치유 에너지 주입하기",
+        "TEXT_INTERACTION_DE_AkiumTotem": "무력화 시키기",
+        "TEXT_INTERACTION_COND_ENABLE_CASTLE_OWNER_KEEPER_ERR_OPPOSITE_MSG": "군단과 우호 길드 사용 불가",
+        "TEXT_INTERACTION_COND_ENABLE_CASTLE_OWNER_KEEPER_ERR_MSG": "군단과 우호 길드 사용",
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_GUILD_SIEGE_ERR_MSG": "점령한 길드와 우호 길드 사용",
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_GUILD_SIEGE_ERR_OPPOSITE_MSG": "점령한 길드와 우호 길드 사용 불가",
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_TEAM_ERR_MSG": "점령한 팀만 사용",
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_TEAM_ERR_OPPOSITE_MSG": "이미 점령 중인 팀",
+        "TEXT_INTERACTION_COND_ENABLE_TEMP_OWNER_TEAM_ERR_MSG": "쟁탈 중 팀만 가능",
+        "TEXT_INTERACTION_COND_ENABLE_TEMP_OWNER_TEAM_ERR_OPPOSITE_MSG": "이미 쟁탈 중인 팀",
+        "TEXT_INTERACTION_COND_ENABLE_TEAM_MANAGER_ERR_MSG": "팀장, 팀수호대만 사용",
+        "TEXT_INTERACTION_COND_ENABLE_TEAM_MANAGER_ERR_OPPOSITE_MSG": "팀장, 팀수호대는 사용 불가",
+        "TEXT_INTERACTION_FO_TREEDECO_BELL": "축복의 종 추가하기",
+        "TEXT_INTERACTION_FO_TREEDECO_SNOWFLAKE": "별나무 눈꽃 추가하기",
+        "TEXT_INTERACTION_FO_TREEDECO_LIGHTBALL": "별나무 빛무리 추가하기",
+        "TEXT_INTERACTION_FO_TREEDECO_SOCKS": "별나무 양말 추가하기",
+        "TEXT_INTERACTION_FO_TREEDECO_STAR": "평화의 별 추가하기",
+        "TEXT_INTERACTION_FO_TREE_GIFT": "선물 받기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_001": "에그 프라이 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_002": "꿀사과 구이 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_003": "연육 양파 스프 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_004": "야채 볶음 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_005": "과일 사탕 절임 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_006": "버섯 볶음 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_007": "라슬란식 생선 스튜 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_008": "호밀빵 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_009": "게살 파이 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_010": "생선 포타주 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_011": "숲 보양찜 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_012": "금빛 사과 파이 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_013": "바비큐 플래터 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_014": "새고기 버섯 볶음 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_015": "왕관 생선 구이 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_016": "흰살 모르투스 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_017": "오로라 해산물 플래터 납품하기",
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_MYHOUSE": "내 주택 입장",
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_OTHERHOUSE": "타인 방문",
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_EMPTYHOUSE": "빈 주택 보기",
+        "TEXT_INTERACTION_TURN_ON": "켜기",
+        "TEXT_INTERACTION_TURN_OFF": "끄기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_018": "캐슬러 샐러드 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_019": "야생 스테이크 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_020": "새고기 스튜 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_021": "부드러운 새알찜 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_022": "허브 마리네이드 닭다리 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_023": "콰르바 오믈렛 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_024": "트란애플 타르트 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_025": "어육 스테이크 납품하기",
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_026": "은살 송이 구이 납품하기",
+        "TEXT_INTERACTION_PC_ROEN_MOVE": "^<c=@MK_D_Dialogue>로엔^</c>이 있는 ^<c=@Codex_SPINOFF>뒤틀린 집착의 밀실^</c>로 이동",
+        "TEXT_INTERACTION_FO_L09_ARKEUMINVASION_001": "해체하기",
+        "TEXT_INTERACTION_FO_L09_ARKEUMINVASION_002": "보상을 이미 획득하여 사용 불가",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_001": "통나무 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_002": "우수한 통나무 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_003": "희귀 통나무 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_004": "진귀 통나무 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_005": "암석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_006": "우수한 암석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_007": "희귀 암석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_008": "진귀 암석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_009": "나무 수액 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_010": "단단한 나무 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_011": "암석 가루 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_012": "단단한 암석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_013": "석탄 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_014": "단단한 광석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_015": "부드러운 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_016": "튼튼한 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_017": "고운 모래 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_018": "수정 모래 납품",
+        "TEXT_INTERACTION_RO_SHEARING": "양털 깎기",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_001": "목재 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_002": "우수한 목재 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_003": "희귀한 목재 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_004": "진귀한 목재 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_005": "철괴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_006": "우수한 철괴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_007": "희귀한 철괴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_008": "진귀한 철괴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_009": "석판 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_010": "우수한 석판 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_011": "희귀한 석판 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_012": "진귀한 석판 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_013": "유리 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_014": "우수한 유리 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_015": "희귀한 유리 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_016": "진귀한 유리 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_017": "천 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_018": "우수한 천 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_019": "희귀한 천 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_020": "진귀한 천 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_021": "무두 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_022": "우수한 무두 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_023": "희귀한 무두 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_024": "진귀한 무두 가죽 납품",
+        "TEXT_RES_TOOLTIP_PROCESSING": "가공하기",
+        "TEXT_INTERACTION_PC_THEMEFESTA": "테마 페스타 입장하기",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_019": "철광석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_020": "우수한 철광석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_021": "희귀 철광석 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_022": "털뭉치 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_023": "우수한 털뭉치 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_024": "희귀 털뭉치 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_025": "가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_026": "우수한 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_027": "희귀 가죽 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_001": "소박한 사각 나무 탁자 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_002": "피크닉 테이블 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_003": "소박한 소형 원형 나무 테이블 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_004": "소박한 나무 벤치 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_005": "가정용 나무 의자 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_006": "소박한 소형 사각 나무 스툴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_007": "소박한 원형 나무 스툴 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_008": "편안한 나무 침대 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_009": "원목 3단 선반 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_010": "고풍스러운 나무 테이블 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_011": "평범한 중형 나무 테이블 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_012": "소형 나무 바 테이블 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_013": "서랍 책상 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_014": "가죽 나무 의자 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_015": "선반 나무 책상 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_016": "좁은 장식장 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_017": "넓은 장식장 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_018": "고풍스러운 보물 상자 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_019": "황금 문양 보물 상자 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_020": "원목 괘종시계 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_021": "고풍스러운 소파 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_022": "기품있는 책장 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_023": "대형 책장 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_024": "뮤즈 장식 복합수납장 납품",
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_PURCHASE": "구매하기",
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_MOVE": "이사하기",
+        "TEXT_INTERTACTION_FO_ABYSSSTATUE_IMPRINT": "심연석 각인하기",
+        "TEXT_INTERACTION_FO_CLEANSE": "정화하기",
+        "Interaction_Codex_Housing_InteractionTitle": "들어가기",
+        "TEXT_INTERACTION_FO_CARRY": "운반하기",
+        "TEXT_INTERACTION_FO_BoxPush": "상자 밀기",
+        "TEXT_INTERACTION_TO_ABSORPTION": "흡수하기",
+        "TEXT_INTERACTION_BATTLEGROUND_ROCKBREAKER": "락 브레이커 변신하기",
+        "TEXT_INTERACTION_BATTLEGROUND_THUNDERBREAKER": "썬더 브레이커 변신하기",
+        "TEXT_INTERACTION_PC_WOS_EP_MOVE": "^<c=@MK_D_Dialogue>정화 작업^</c>을 위해 ^<c=@Codex_SPINOFF>혼돈마녀의 제단^</c>으로 이동",
+        "TEXT_INTERACTION_FO_PORTAL": "이동하기",
+        "Interaction_To_L07_Portal_ConfirmMessageText": "도마뱀 구멍을 타고 용암굴 모닥불로 이동합니다. 이동하시겠습니까?",
+        "TEXT_INTERACTION_BATTLEGROUND_SHADOWSTATUE": "섀도우 변신하기",
+        "TEXT_INTERACTION_BATTLEGROUND_SOLARSTATUE": "솔라 변신하기",
+        "TEXT_INTERACTION_RAID_ENTER": "레이드 입장하기",
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_Common": "채집물 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_Common": "가공품 납품",
+        "TEXT_INTERACTION_FO_CONTRACT_FRUNTURE_Common": "가구 납품",
+        "TEXT_INTERACTION_SHOP_COOKINGETC": "요리 재료 상점 이용하기",
+        "Interaction_SE_CookFirePit_InteractionTitle": "불 지피기",
+        "FO_Interaction_SE_Cookies_1s_InteractionTitle": "그만 굽기",
+        "FO_Interaction_SE_Cookies_3s_InteractionTitle": "쿠키 굽기",
+        "TEXT_INTERACTION_FO_BED_01_01": "오른쪽으로",
+        "TEXT_INTERACTION_FO_BED_01_02": "왼쪽으로",
+        "TEXT_INTERACTION_FO_BED_01_03": "제대로",
+        "TEXT_INTERACTION_FO_CHAIR_01_01": "대범하게",
+        "TEXT_INTERACTION_FO_CHAIR_01_02": "소심하게",
+        "TEXT_INTERACTION_FO_CHAIR_01_03": "제대로",
+        "FO_Interaction_Tower_PartyDungeonUI_InteractionTitle": "살펴보기",
+        "FO_Interaction_Tower_PartyRecruitmentUI_InteractionTitle": "파티 모집 게시판",
+        "FO_Interaction_Tower_EnterUI_InteractionTitle": "던전 입장",
+        "TEXT_INTERACTION_FIX": "수리하기",
+        "TEXT_INTERACTION_CARRY": "옮기기",
+        "FO_Interaction_SE_MagicCircle_InteractionTitle": "마법진 활성화",
+        "FO_Interaction_SE_FixDevice_InteractionTitle": "정화장치 수리",
+        "FO_Interaction_Tower_EnterUI_InDungeon_InteractionTitle": "다음 층으로 이동",
+        "FO_Interaction_Tower_GoOut_InteractionTitle": "경계로 이동",
+        "TEXT_INTERACTION_BATTLEGROUND_SYLVASTATUE": "실반 변신하기",
+        "TEXT_INTERACTION_BATTLEGROUND_PYROSTATUE": "파일로 변신하기",
+        "FO_Interaction_BattleGround_BuildingGlobe_InteractionTitle": "납품하기",
+        "Interaction_To_Talk_MonstersMind_ConfirmMessageText": "마물의 내면으로 이동됩니다. 이동하시겠습니까?",
+        "Interaction_To_Use_FortressTorch_kRed_InteractionTitle": "불 끄기",
+        "Interaction_To_Use_FurNest_InteractionTitle": "보충하기",
+        "Interaction_To_PartyInsFieldEvent_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?",
+        "Interaction_To_TumgirAbyssDungeon_ConfirmMessageText": "^<c=@Notification_Highlight>유적의 환영석^</c>을 1개 소모하여 툼기르의 수장고 던전으로 이동됩니다. 이동하시겠습니까?",
+        "FO_Interaction_PurifySanctuary_Portable_InteractionTitle": "붉은 서리 아이템 정화",
+        "ContentEntry_PartyDungeon_InteractionTitle": "협력 던전 입장하기",
+        "ContentEntry_Arena_InteractionTitle": "투기장 입장하기",
+        "ContentEntry_BattleGrounds_InteractionTitle": "전장 입장하기",
+        "ContentEntry_LawlessWilds_InteractionTitle": "격전지 입장하기",
+        "FO_Interaction_BG_SealMode_AirRaid_InteractionTitle": "에어 레이드 변신하기",
+        "FO_Interaction_BG_SealMode_Blitz_InteractionTitle": "블릿츠 변신하기",
+        "TEXT_INTERACTION_NOANROOM_ENTER_A07": " ^<imgf=IMG_Marker_CodexExploration_Normal>^<c=@Codex_ACH_HN>탐사 - 들판에서 만난 작은 친구^</c> 입장",
+        "TEXT_INTERACTION_NOANROOM_ENTER_A03": " ^<imgf=IMG_Marker_CodexExploration_Normal>^<c=@Codex_ACH_HN>탐사 - 상자 속의 작은 친구^</c> 입장",
+        "TEXT_INTERACTION_NOANROOM_ENTER_A11": " ^<imgf=IMG_Marker_CodexExploration_Normal>^<c=@Codex_ACH_HN>탐사 - 하늘을 나는 작은 친구^</c> 입장",
+        "TEXT_INTERACTION_NOANROOM_ENTER_SE_WINE": "^<imgf=IMG_Marker_CodexSpinoff_Normal>^<c=@Codex_SPINOFF>외전 - 리베르타 상단의 골칫거리^</c> 입장",
+        "Interaction_To_Mirror_Normal_001_InteractionTitle": "^<imgf=IMG_TeamBattle_Team_01> ^<c=@ItemGradekB>수호자의 영체^</c>",
+        "Interaction_To_Mirror_Advance_001_InteractionTitle": "^<imgf=IMG_TeamBattle_Team_02> ^<c=@ItemGradekA>지제이의 영체^</c>",
+        "Interaction_To_Mirror_Unique_001_InteractionTitle": "^<imgf=IMG_TeamBattle_Team_03> ^<c=@ItemGradekAA>클레이의 영체^</c>",
+        "Interaction_To_Mirror_Legendary_001_InteractionTitle": "^<c=@ItemGradekSS>로엔의 영체^</c>",
+        "Interaction_To_Mirror_Dissmiss_InteractionTitle": "떠나 보내기",
+        "Interaction_To_Mirror_Dissmiss_ConfirmMessageText": "영체를 떠나 보냅니다. 영력이 일부 돌아옵니다.",
+        "FO_Interaction_L13_FE_IceBreak_InteractionTitle": "녹이기",
+        "TEXT_INTERACTION_RO_WOOD_0": "[테스트용]4~8레벨 모피채집 인터랙션",
+        "TEXT_INTERACTION_RO_WOOD_1": "[테스트용]8~15레벨 모피채집 인터랙션",
+        "Interaction_To_Mirror_Normal_InteractionTitle": "영체 부르기",
+        "Interaction_To_Mirror_Move_InteractionTitle": "영체 옮기기",
+        "Interaction_To_Mirror_Move_ConfirmMessageText": "다른 곳으로 영체를 옮기겠습니까?",
+        "Interaction_To_Mirror_Move_Normal_001_InteractionTitle": "^<c=@ItemGradekB>수호자의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Normal_002_InteractionTitle": "^<c=@ItemGradekB>결사자의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Normal_003_InteractionTitle": "^<c=@ItemGradekB>현자의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Normal_004_InteractionTitle": "^<c=@ItemGradekB>추적자의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_001_InteractionTitle": "^<c=@ItemGradekA>소피아의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_002_InteractionTitle": "^<c=@ItemGradekA>헨리의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_003_InteractionTitle": "^<c=@ItemGradekA>베니의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_004_InteractionTitle": "^<c=@ItemGradekA>엔비의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_005_InteractionTitle": "^<c=@ItemGradekA>지제이의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_006_InteractionTitle": "^<c=@ItemGradekA>얀주니언의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_007_InteractionTitle": "^<c=@ItemGradekA>루테인의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_008_InteractionTitle": "^<c=@ItemGradekA>멜빈의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_009_InteractionTitle": "^<c=@ItemGradekA>테오도르의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_010_InteractionTitle": "^<c=@ItemGradekA>로티의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Advance_011_InteractionTitle": "^<c=@ItemGradekA>이스카의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Unique_001_InteractionTitle": "^<c=@ItemGradekAA>다빈치의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Unique_002_InteractionTitle": "^<c=@ItemGradekAA>헨슨의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Unique_003_InteractionTitle": "^<c=@ItemGradekAA>제니스의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Unique_004_InteractionTitle": "^<c=@ItemGradekAA>클레이의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Legendary_001_InteractionTitle": "^<c=@ItemGradekSS>로엔의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_Unique_004_001_InteractionTitle": "^<c=@ItemGradekAA>클레이의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_001_InteractionTitle": "^<c=@ItemGradekAA>각성된 소피아의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_002_InteractionTitle": "^<c=@ItemGradekAA>각성된 헨리의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_003_InteractionTitle": "^<c=@ItemGradekAA>각성된 베니의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_004_InteractionTitle": "^<c=@ItemGradekAA>각성된 엔비의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_005_InteractionTitle": "^<c=@ItemGradekAA>각성된 지제이의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_006_InteractionTitle": "^<c=@ItemGradekAA>각성된 얀주니언의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_007_InteractionTitle": "^<c=@ItemGradekAA>각성된 루테인의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_008_InteractionTitle": "^<c=@ItemGradekAA>각성된 멜빈의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_009_InteractionTitle": "^<c=@ItemGradekAA>각성된 테오도르의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_010_InteractionTitle": "^<c=@ItemGradekAA>각성된 로티의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_011_InteractionTitle": "^<c=@ItemGradekAA>각성된 이스카의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoAdvance_012_InteractionTitle": "^<c=@ItemGradekAA>각성된 로버트의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoUnique_001_InteractionTitle": "^<c=@ItemGradekAA>각성된 다빈치의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoUnique_002_InteractionTitle": "^<c=@ItemGradekAA>각성된 헨슨의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoUnique_003_InteractionTitle": "^<c=@ItemGradekAA>각성된 제니스의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoUnique_004_InteractionTitle": "^<c=@ItemGradekAA>각성된 클레이의 영체^</c> 옮기기",
+        "Interaction_To_Mirror_Move_EvoUnique_004_001_InteractionTitle": "^<c=@ItemGradekAA>각성된 클레이의 영체^</c> 옮기기",
+        "TEXT_INTERACTION_SHOP_SKILLORDER": "주문서 상점 이용하기",
+        "Interaction_To_Mirror_Move_Advance_012_InteractionTitle": "^<c=@ItemGradekA>로버트의 영체^</c> 옮기기",
+        "Interaction_To_MagicDollMoving_AnswerA_InteractionTitle": "제출하기",
+        "Interaction_To_MagicDollMoving_AnswerA_ConfirmMessageText": "관측 결과는 바꿀 수 없습니다. 결과를 제출하시겠습니까?",
+        "FO_Interaction_PurifySanctuary_Rift_InteractionTitle": "수리하기",
+        "FO_Interaction_PurifySanctuary_Rift_ConfirmMessageText": "불안정한 쉐르미르의 천구를 수리하시겠습니까? 수리에는 ^<c=Msg_Warning>성소의 쐐기^</c> 아이템과 ^<c=@Msg_Warning>수리 시간 10초^</c>가 소요됩니다.",
+        "TEXT_INTERACTION_NPC_DEFAULT": "대화하기",
+        "TEXT_INTERACTION_PC_DEFAULT": "대화하기",
+        "FO_Interaction_Codex_DimensionPortal_toNix_InteractionTitle": "에테리온에서 ^<c=@MK_D_Dialogue>하늘 쐐기^</c>를 이용해 ^<c=@MK_D_Quote>닉스^</c>로 이동",
+        "FO_Interaction_Codex_DimensionPortal_toEtherionDock_InteractionTitle": "^<c=@MK_D_Quote>차원진^</c>을 이용해 ^<c=@MK_D_Dialogue>에테리온 조선소^</c>로 이동",
+        "Interaction_To_PartyInsFieldEvent_kOne_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party> ^<c=@Chat_Party>최대 플레이 인원은 1명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_kTwo_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party_2> ^<c=@Chat_Party>최대 플레이 인원은 2명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_kThree_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party_3> ^<c=@Chat_Party>최대 플레이 인원은 3명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_kFour_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party_4> ^<c=@Chat_Party>최대 플레이 인원은 4명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_kFive_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party_5> ^<c=@Chat_Party>최대 플레이 인원은 5명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_kSix_ConfirmMessageText": "진행 장소로 이동합니다. 이동하시겠습니까?\r\n^<imgf=Tex_MarkUp_Party_6> ^<c=@Chat_Party>최대 플레이 인원은 6명입니다.^</c>",
+        "Interaction_To_PartyInsFieldEvent_Out_ConfirmMessageText": "현재 공간에서 벗어납니다.\r\n이동하시겠습니까?\r\n이 공간에 남은 인원이 있어야 재입장이 가능합니다.",
+        "FO_Interaction_Codex_DimensionPortal_toEtherion_InteractionTitle": "^<c=@MK_D_Quote>차원진^</c>을 이용해 닉스 상공의 ^<c=@MK_D_Dialogue>에테리온^</c>으로 이동"
+      },
+      "KeysToMetaData": {
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_018": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_SHEARING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_010": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_011": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_012": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_013": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_014": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_015": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_016": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_017": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_018": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_019": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_020": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_021": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_022": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_023": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_024": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_TOOLTIP_PROCESSING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_PC_THEMEFESTA": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_019": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_020": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_021": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_022": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_023": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_024": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_025": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_026": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_027": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_010": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_011": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_012": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_013": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_014": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_015": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_016": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_017": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_018": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_019": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_020": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_021": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_022": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_023": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FURNITURE_024": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_PURCHASE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_MOVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_ABYSSSTATUE_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CLEANSE": {
+          "MetaInfo": ""
+        },
+        "Interaction_Codex_Housing_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CARRY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_BoxPush": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_ABSORPTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_ROCKBREAKER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_THUNDERBREAKER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_PC_WOS_EP_MOVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_PORTAL": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_L07_Portal_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_SHADOWSTATUE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_SOLARSTATUE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RAID_ENTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_Common": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_MACHINING_Common": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_FRUNTURE_Common": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_COOKINGETC": {
+          "MetaInfo": ""
+        },
+        "Interaction_SE_CookFirePit_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_SE_Cookies_1s_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_SE_Cookies_3s_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_BED_01_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_BED_01_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_BED_01_03": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CHAIR_01_01": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CHAIR_01_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CHAIR_01_03": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Tower_PartyDungeonUI_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Tower_PartyRecruitmentUI_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Tower_EnterUI_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FIX": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CARRY": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_SE_MagicCircle_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_SE_FixDevice_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Tower_EnterUI_InDungeon_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Tower_GoOut_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_SYLVASTATUE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BATTLEGROUND_PYROSTATUE": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_BattleGround_BuildingGlobe_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Talk_MonstersMind_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Use_FortressTorch_kRed_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Use_FurNest_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_TumgirAbyssDungeon_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PurifySanctuary_Portable_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "ContentEntry_PartyDungeon_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "ContentEntry_Arena_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "ContentEntry_BattleGrounds_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "ContentEntry_LawlessWilds_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_BG_SealMode_AirRaid_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_BG_SealMode_Blitz_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NOANROOM_ENTER_A07": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NOANROOM_ENTER_A03": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NOANROOM_ENTER_A11": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NOANROOM_ENTER_SE_WINE": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Normal_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Advance_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Unique_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Legendary_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Dissmiss_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Dissmiss_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_L13_FE_IceBreak_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_WOOD_0": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_WOOD_1": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Normal_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Normal_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Normal_002_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Normal_003_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Normal_004_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_002_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_003_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_004_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_005_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_006_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_007_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_008_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_009_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_010_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_011_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Unique_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Unique_002_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Unique_003_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Unique_004_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Legendary_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Unique_004_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_002_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_003_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_004_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_005_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_006_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_007_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_008_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_009_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_010_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_011_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoAdvance_012_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoUnique_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoUnique_002_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoUnique_003_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoUnique_004_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_EvoUnique_004_001_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_SKILLORDER": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_Mirror_Move_Advance_012_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_MagicDollMoving_AnswerA_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_MagicDollMoving_AnswerA_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PurifySanctuary_Rift_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PurifySanctuary_Rift_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_017": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_016": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_015": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_014": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_013": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_012": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_011": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_010": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_GATHER_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_L09_ARKEUMINVASION_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_L09_ARKEUMINVASION_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_PC_ROEN_MOVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_026": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_025": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_024": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_023": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_022": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_021": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_020": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_019": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_018": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TURN_OFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TURN_ON": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_EMPTYHOUSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_OTHERHOUSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HOUSING_DOOR_MYHOUSE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_017": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_016": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_015": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_014": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_013": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_012": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_011": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_010": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_009": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_008": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_007": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_006": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_005": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_004": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_003": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CONTRACT_COOK_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREE_GIFT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREEDECO_STAR": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREEDECO_SOCKS": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREEDECO_LIGHTBALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREEDECO_SNOWFLAKE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TREEDECO_BELL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_TEAM_MANAGER_ERR_OPPOSITE_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_TEAM_MANAGER_ERR_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_TEMP_OWNER_TEAM_ERR_OPPOSITE_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_TEMP_OWNER_TEAM_ERR_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_TEAM_ERR_OPPOSITE_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_TEAM_ERR_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_GUILD_SIEGE_ERR_OPPOSITE_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_OWNER_GUILD_SIEGE_ERR_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_CASTLE_OWNER_KEEPER_ERR_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_COND_ENABLE_CASTLE_OWNER_KEEPER_ERR_OPPOSITE_MSG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_AkiumTotem": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_HealingMagicCircle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_COOK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_ARENA_MERCHANT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_EE_BodyFluid_DELIVER_002": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_EE_BodyFluid_DELIVER_001": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_CRAFT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_MANANUCLEUS_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_PAINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_SPORES": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_SOUNDPUZZLESTART": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_BID": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_HEALINGCAMPFIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_DRINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_COIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_WISH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_DOG_PLAY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_DOG_EAT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_CAMPFIRE_SIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_ShipStoppingLever_Off": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_ShipStoppingLever_On": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CODEX_SEAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_HELP": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_PUTDOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FaeferFlower": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_Codex_HandsOn": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_Codex4_Sophia_Sub3": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_Codex4_Sophia_Sub1": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_BESTWORST_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_GUILD_MANAGER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_NobleSpirit": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_Soulfruit_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_EE_ElfSpirit_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_OBSIDIANSHARD_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_SPECIALDUNGEON_IN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_ROTATIONEVENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_LOGGING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_MINNIG": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_REMAIN_DROP_COUNT_GARDENING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_KEYBOXOPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST_DUNGEONWAYPOINT_WARPLIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST_DUNGEONWAYPOINT_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST_MEMORIALRECORD_CO": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST_TERRITORYFOG_REGIONVIEW": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST_TERRITORYFOG_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILD_RAID_OUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILDAGIT_CASTLE_OUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILDAGIT_DEFAILT_OUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILDAGIT_CASTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILDAGIT_DEFAILT": {
+          "MetaInfo": ""
+        },
+        "TEXT_DE_TALISMAN_REGISTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_LEVER_DOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_HOOK_Higher": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_HOOK_Default": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_SOULFRAGMENT_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_GET_ITEM": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_HUNTERWOLF_Decoy": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_REGION_VIEW": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_LEAVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_ENTER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_PORTALSTATUE_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_ORIGINSTATUE_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_CARAVAN_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_BLOODYMUSHROOM_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_MANAFLOOD_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_MOONLIGHT_DISTURB": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_GLUDIODUNGEON": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_TITANCARGO": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_REMOVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_BELLFLOWERSEED_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_OVERLORD_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_HUNTERWOLF_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_TOMBSTONE_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_ORCFIRE_RETRIEVE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_OVERLORD_POLYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_DECO": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_GATHER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_DELIVER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_INJECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_KILL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_BURN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_DIGUP": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_TALK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_CHECK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_DESTROY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_USE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_COLLECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TO_GET": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_OPERATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_WHISPERION_THROW": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_OATH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_BEAUTYSHOP": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERTACTION_FO_WAREHOUSEDOOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_MAPTABLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_IMPRINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DELIVERRING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_ELEMENTAL_DELIVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_ELEMENTAL_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_WARP_MAPIN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_WARP_MAPOUT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTEACTION_FO_WARP_BOOKING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_TERRITORYFOG_OPEN": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_DELIVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_FOOD": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_SPEARTHROW": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_CARRIER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_DESTROYER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_JUMPER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_POLYMORPH_CRASHER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_CONTRACT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_EXCHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_TAX_DELIVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_VIEWPOINT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_HIGHMERCENARY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_MIDDLEMERCENARY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_LOWMERCENARY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_DELIVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_EXCHANGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_SKILLBOOK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_CONSUMEALL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_ENROLLMENT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_GATHERING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_DE_EXTINGUISH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_GUILDSTRAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CASTLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_STORAGE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RECOVERY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_POLYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_ACCESSORY": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_ETC": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_ARMOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_WEAPON": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_DRINK": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_SKILL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_GUILD": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_ETC": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_ARMOR": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_WEAPON": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_NPC_TEST": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_INQUIRE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_TIMETRAVEL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_UNPLOYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_PLOYMORPH": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_PLUNDER": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_FLAGGING": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_RESURRECTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_THRONE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_SPRINKLE": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_PC_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_WOOD": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_HERB": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_RO_MINERAL": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_CRAFT_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_SHOP_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_ITEM_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Codex_DimensionPortal_toNix_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Codex_DimensionPortal_toEtherionDock_InteractionTitle": {
+          "MetaInfo": ""
+        },
+        "TEXT_INTERACTION_FO_DEFAULT": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kOne_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kTwo_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kThree_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kFour_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kFive_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_kSix_ConfirmMessageText": {
+          "MetaInfo": ""
+        },
+        "Interaction_To_PartyInsFieldEvent_Out_ConfirmMessageText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

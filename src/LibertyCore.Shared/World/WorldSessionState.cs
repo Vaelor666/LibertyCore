@@ -152,6 +152,8 @@ public sealed class WorldSessionState(Guid sessionId, int listenPort)
 
     public int ActiveCastMontageSeq { get; set; }
 
+    public uint ActiveCastMontageSlotType { get; set; }
+
     public int MorphStateSeqA { get; set; }
 
     public int MorphStateSeqB { get; set; }
@@ -212,6 +214,11 @@ public sealed class NpcRuntimeState
     public required int MaxHp { get; set; }
     public int Level { get; init; } = 18;
     public float MoveSpeed { get; set; } = 400.0f;
+    public float WalkSpeed { get; set; } = 220.0f;
+    public float RunSpeed { get; set; } = 400.0f;
+    public IReadOnlyList<NpcPatrolWaypoint> PatrolWaypoints { get; set; } = [];
+    public int PatrolWaypointIndex { get; set; }
+    public DateTimeOffset PatrolPauseUntilUtc { get; set; } = DateTimeOffset.MinValue;
     public float AggroRangeCm { get; init; } = 1200.0f;
     public float CollisionRadiusCm { get; init; } = 50.0f;
     public bool IsHostile { get; init; }

@@ -1,0 +1,1012 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDialogue_L01",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDialogue_L01",
+    "StringTable": {
+      "TableNamespace": "TLDialogue_L01",
+      "KeysToEntries": {
+        "D_TI_B01_NPC_Contract_Tutorial_001_DialogueStr": "저항군 의뢰에 대해 묻는다.",
+        "D_L01N_Codex_001_C01_PastPeople_001_DialogueStr": "사, 살려줘!",
+        "D_L01N_Codex_001_C01_Yan_001_DialogueStr": "어서 이곳을 벗어나야 한다.",
+        "D_L01N_Codex_001_C01_Yan_003_DialogueStr": "무기를 바꿔 상대하거라!",
+        "D_L01N_Codex_001_C03_Asure_001_DialogueStr": "저 충만한 위스페리온의 기운을 보게! 흥이 절로 나지 않나?!",
+        "D_L01N_Codex_001_C03_GolemRepairManB_SPK_001_DialogueStr": "토이호! 돌이 튈 수도 있으니 조심하게 친구!",
+        "D_L01N_Codex_001_C03_Lottie_TimeLine_003_DialogueStr": "자, 그럼 이제 그믐달 마을로 출발해 볼까?",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_001_DialogueStr": "다른 무기는 익숙하지 않지? 내가 좀 알려줄게.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_004_DialogueStr": "장검, 양손검, 단검 등은 근거리 전투에서 사용하는 무기야.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_004_PC_DialogueStr": "근거리 무기에 대해 묻는다",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_005_DialogueStr": "그중에서 장검은 방패와 함께 사용하고, 주로 최전방에 서서 동료들을 지키는 역할을 해.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_006_DialogueStr": "원거리에서 싸우는 걸 좋아하면 장궁, 석궁, 지팡이, 마법봉 등을 추천할게.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_006_PC_DialogueStr": "원거리 무기에 대해 묻는다",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_007_DialogueStr": "마법봉은 주로 전투 중 다친 동료들을 치유하는 역할을 해.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_008_DialogueStr": "맘에 드는 걸 골랐어? 그럼 여기 허수아비에 한번 사용해 봐!",
+        "D_L01N_Codex_001_C03_Nodeam_001_DialogueStr": "오늘 같은 날은 창고 운영 안 한다브! 축제라브, 축제!",
+        "D_L01N_Codex_001_C03_WhispRepariManB_SPK_001_DialogueStr": "특별한 날이라 그런지 클레이 님도 오셨다는군.",
+        "D_L01N_Codex_001_C03_WhispRepariManC_SPK_001_DialogueStr": "도움은 사절이네. 이건 온전히 내 몫이라구!",
+        "D_L01N_Codex_001_C03_WhispTeacher_001_DialogueStr": "기간트리테가 이렇게 가까이 지나가는 건 처음 봐요.",
+        "D_L01N_Codex_001_C05_BimertzSupporter_001_DialogueStr": "그렇게 자꾸 보지 말게, 옷이 불에 타서....",
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_001_DialogueStr": "혹시 내 얘기 들리는 사람 없어?",
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_002_DialogueStr": "저기 다친 사람이 있는데….",
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_003_DialogueStr": "내 목소리가 들리면 위스페리온으로 와 줘!",
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_004_DialogueStr": "날 따라와!",
+        "D_L01N_Codex_001_C05_HurtResistance_001_DialogueStr": "고마워요. 저기 위스페리온 쪽에도 포탄이 떨어졌는데 한번 살펴봐 주시겠어요?",
+        "D_L01N_Codex_001_C05_HurtResistance_002_DialogueStr": "위스페리온 쪽을 한번 살펴봐 주세요.",
+        "D_L01N_Codex_001_C05_Lottie_001_DialogueStr": "비머츠 아저씨랑 어떻게든 방법을 찾아볼게.",
+        "D_L01N_Codex_001_C05_ResistanceA_001_DialogueStr": "그믐달 마을 사람들은 괜찮을까?",
+        "D_L01N_Codex_001_C05_ResistanceB_SPK_001_DialogueStr": "설마 기간트리테가 오는 날을 노린 건가?!",
+        "D_L01N_Codex_001_C05_ResistanceC_SPK_001_DialogueStr": "어쩌지?! 어서 그믐달 마을을 지원하러 가야 하는데....",
+        "D_L01N_Codex_001_C05_ResistanceE_001_DialogueStr": "위스페리온이 걱정돼...!",
+        "D_L01N_Codex_001_C05_ResistanceF_SPK_001_DialogueStr": "포탄이 위스페리온 쪽에도 떨어졌어!",
+        "D_L01N_Codex_001_C05_ResistanceG_SPK_001_DialogueStr": "대체 어떤 놈들이 이런 짓을…",
+        "D_L01N_Codex_001_C06_Clay_TimeLine_001_DialogueStr": "안 됩니다. 카이라 님! 지금 섣불리 병력을 움직이면 위험합니다!",
+        "D_L01N_Codex_001_C06_Clay_TimeLine_002_DialogueStr": "무슨 방법이... 엇?! 누군가 옵니다!",
+        "D_L01N_Codex_001_C06_DarkMoonResistanceC_TimeLine_001_DialogueStr": "아키움 놈들이 오크들을 앞세워 옵니다!",
+        "D_L01N_Codex_001_C06_DarkMoonResistanceC_TimeLine_001_Speaker": "저항군 병사",
+        "D_L01N_Codex_001_C06_DarkMoonResistanceD_TimeLine_002_DialogueStr": "카이라 님! 클레이 님! 마을에 사람들이 남아 있습니다!",
+        "D_L01N_Codex_001_C06_DarkMoonResistanceD_TimeLine_002_Speaker": "저항군 병사",
+        "D_L01N_Codex_001_C06_Helpy_001_DialogueStr": "여기야, 여기!",
+        "D_L01N_Codex_001_C06_Helpy_002_DialogueStr": "내가 그토록 기다려 온 아이를 만나다니, 너무 기뻐!",
+        "D_L01N_Codex_001_C06_Helpy_003_DialogueStr": "솔직히 나도 어떻게 된 일인지 잘 모르겠어.",
+        "D_L01N_Codex_001_C06_Helpy_003_PC_DialogueStr": "어떻게 된 일인지 묻는다",
+        "D_L01N_Codex_001_C06_Helpy_004_DialogueStr": "하지만 우리가 만나게 된 건, 네 특별한 힘이 위스페리온에 반응해서야.",
+        "D_L01N_Codex_001_C06_Helpy_005_DialogueStr": "지금은 일단 위스페리온을 괴롭히는 나쁜 녀석들을 혼내주러 가자!",
+        "D_L01N_Codex_001_C06_Helpy_006_DialogueStr": "음? 활공 변신을 하면 갈 수 있는데?",
+        "D_L01N_Codex_001_C06_Helpy_006_PC_DialogueStr": "길이 무너져 내려갈 수 없다고 한다",
+        "D_L01N_Codex_001_C06_Helpy_007_DialogueStr": "원래 별을 품은 아이들은 누구나 자연스럽게 할 수 있는데....",
+        "D_L01N_Codex_001_C06_Helpy_008_DialogueStr": "괜찮아. 내가 도와줄게. 잠깐만 기다려봐.",
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_001_DialogueStr": "이얏!",
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_002_DialogueStr": "자, 이제 마음껏 활공 변신을 할 수 있을 거야.",
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_003_DialogueStr": "무서워하지 말고, 뛰어서 하늘을 날아 봐!",
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_004_DialogueStr": "그렇지! 잘했어!",
+        "D_L01N_Codex_001_C06_Kaira_TimeLine_001_DialogueStr": "크윽, 당장 주민들을 구출해야 해!",
+        "D_L01N_Codex_001_C06_Kaira_TimeLine_002_DialogueStr": "제길! 도르래가 부서졌으니 지원군도 못 올 텐데...!",
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_001_DialogueStr": "아키움 군단과 오크 전사들이여, 위스페리온의 힘이 최고치에 달하고 있다!",
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_002_DialogueStr": "모두 위스페리온의 별 조각을 빼내고 이곳에 있는 별을 품은 자들을 잡아들여라!",
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLine_003_DialogueStr": "그것으로 우리 자로스 님이 카자르 님께 크게 인정받을 것이다!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_001_DialogueStr": "이제 됐습니다! ",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_002_DialogueStr": "이제 이쪽 길도 열겠습니다. 잠시 비켜 서세요!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_003_DialogueStr": "격노의 창!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_004_DialogueStr": "모두 충격에 대비하세요!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_005_DialogueStr": "조심하십시오! 킹 베르테는 흑마법 실험으로 만든 강력한 오크입니다!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_006_DialogueStr": "그럼 부탁드립니다. 파괴의 창!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_007_DialogueStr": "그럼 부탁드립니다. 격노의 창!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_008_DialogueStr": "이쪽은 이제 됐어. 아까 그 사람쪽은?",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_009_DialogueStr": "저 포탑을 먼저 부수겠습니다! 돌격해주세요!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_010_DialogueStr": "킹 베르테? 어서 카이라님과 합류해야합니다!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_011_DialogueStr": "자 어서 가시죠!",
+        "D_L01N_Codex_001_C07_Clay_TImeLine_012_DialogueStr": "파괴의 창! 조금만 더 힘내세요! ",
+        "D_L01N_Codex_001_C07_DarkMoonResistanceC_TimeLine_001_DialogueStr": "이, 이건 너무 크잖아...!",
+        "D_L01N_Codex_001_C07_DarkMoonResistanceC_TimeLine_001_Speaker": "저항군 병사",
+        "D_L01N_Codex_001_C07_DarkMoonResistanceD_TimeLine_001_DialogueStr": "우리 이길 수 있는 거야?",
+        "D_L01N_Codex_001_C07_DarkMoonResistanceD_TimeLine_001_Speaker": "저항군 병사",
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_001_DialogueStr": "저 클레이라는 사람 엄청 대단한 마법사 같아!",
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_002_DialogueStr": "자, 가자~! 위스페리온을 지키러!",
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_003_DialogueStr": "혹시라도 네가 다치면 내가 세계수의 잎으로 치료해 줄게! 너무 걱정하지 마!",
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_004_DialogueStr": "엄청 큰 오크가 나타났어!",
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_001_DialogueStr": "지금이다! 모두 돌격하라!",
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_002_DialogueStr": "킹 베르테가 온다!",
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_004_DialogueStr": "물러서지 마라! 위스프 섬은 반드시 우리가 지킨다!",
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_005_DialogueStr": "킹 베르테의 격노 공격에 적절한 방어스킬을 사용하라!",
+        "D_L01N_Codex_001_C08_Helpy_001_DialogueStr": "드디어 깨어났구나!",
+        "D_L01N_Codex_001_C08_Helpy_002_DialogueStr": "깨어나서 다행이야! 얼마나 걱정했다고!",
+        "D_L01N_Codex_001_C08_Helpy_003_DialogueStr": "기억 안 나? 네가 ^<c=@MK_D_Dialogue>별 조각의 힘^</c>으로 그 커다란 오크를 날려버렸어!",
+        "D_L01N_Codex_001_C08_Helpy_003_PC_DialogueStr": "어떻게 된 일인지 묻는다",
+        "D_L01N_Codex_001_C08_Helpy_004_DialogueStr": "정말? 갑자기 네 몸이 보랏빛으로 빛나더니, 커다란 오크 눈에 도끼를 푸악~!",
+        "D_L01N_Codex_001_C08_Helpy_004_PC_DialogueStr": "기억이 잘 안 난다고 한다",
+        "D_L01N_Codex_001_C08_Helpy_005_DialogueStr": "그 오크가 ^<c=@MK_D_Dialogue>보랏빛^</c>으로 퍼~~~엉! 하고 폭발했다니까?! 정말 대단했다구! 그나저나 몸은 좀 괜찮은 거야?",
+        "D_L01N_Codex_001_C08_Helpy_006_DialogueStr": "그래? 갑자기 ^<c=@MK_D_Dialogue>별 조각의 힘^</c>을 너무 많이 써서 그런 건가?",
+        "D_L01N_Codex_001_C08_Helpy_006_PC_DialogueStr": "오른팔이 좀 이상한 것 같다고 한다",
+        "D_L01N_Codex_001_C08_Helpy_007_DialogueStr": "그럼 ^<c=@MK_D_Dialogue>클레이^</c>라는 사람한테 물어보러 가자! 그렇지 않아도 널 만나고 싶다고 했거든!",
+        "D_L02_Codex_01_StorageManagerA_C00_01_02_DialogueStr": "마티네를 찾아왔다고 한다",
+        "D_L02_Codex_01_StorageManagerA_C00_01_03_DialogueStr": "켁! 누, 누구를 말하는 건지 모르겠다브! 그런 형제는 모른다브! 맡길 물건 없으면 그냥 가보라브!",
+        "D_L02_Codex_01_StorageManagerA_C00_01_04_DialogueStr": "클레이에게 받은 증표를 보인다",
+        "D_L02_Codex_01_StorageManagerA_C00_01_05_DialogueStr": "앗, 이건 클레이 형제의 증표라브! 형제, 클레이 형제랑 아는 사이였냐브?! 마티네 형제는 지금 사정이 있어 숨어 있다브. 먼저 ^<c=@MK_D_Place>신관^</c>한테 가서 이야기해 보라브.",
+        "D_L02_Codex_01_StorageManagerA_C00_02_01_DialogueStr": "신관의 위치를 묻는다",
+        "D_L02_Codex_01_StorageManagerA_C00_02_02_DialogueStr": "아이나르 신관은 ^<c=@MK_D_Dialogue>광장 동쪽^</c>에 있는 출입구 근처에 있다브.",
+        "D_L02_Codex_01_StorageManagerA_C00_03_01_DialogueStr": "그 이야기를 하긴 아직 이르다브....\n때가 되면 다시 와라브!",
+        "D_L01N_Codex_001_C01_AkiumGhostKnight_001_DialogueStr": "별... 조각....",
+        "D_L01N_Codex_001_C01_AkiumGhostKnight_002_DialogueStr": "크윽!!",
+        "D_L01N_Codex_001_C01_AkiumGhostMagician_001_DialogueStr": "모두 별 조각을 바쳐라!",
+        "D_L01N_Codex_001_C01_AkiumGhostMagician_002_DialogueStr": "네놈의 별 조각도 가져가 주마!",
+        "D_L01N_Codex_001_C02_Benny_SPK_001_DialogueStr": "아, 로티! 지도 안 가져갔네! 네가 좀 가져다줄래?",
+        "D_L01N_Codex_001_C02_Benny_SPK_002_DialogueStr": "지도가 필요하대서 기껏 그려줬더니, 하여튼 참....",
+        "D_L01N_Codex_001_C02_Benny_SPK_003_DialogueStr": "자, 이제 출발하면 되겠다.",
+        "D_L01N_Codex_001_C02_Benny_SPK_004_DialogueStr": "저쪽 계단으로 빨리 나가 봐.",
+        "D_L01N_Codex_001_C02_Benny_SPK_005_DialogueStr": "로티 따라잡으려면 서둘러야 할 거야.",
+        "D_L01N_Codex_001_C03_Domure_SPK_001_DialogueStr": "오, 로티~ 가는 길에 위스페리온을 볼 수 있겠구나. 알았다!",
+        "D_L01N_Codex_001_C03_GolemRepairManA_SPK_001_DialogueStr": "캬하! 기간트리테 정말 멋지더군!",
+        "D_L01N_Codex_001_C03_Konel_001_DialogueStr": "새 무기는 옆에 있는 연습용 허수아비에게 시험해 보거라.",
+        "D_L01N_Codex_001_C03_Konel_SPK_001_DialogueStr": "오, 네가 웬일이냐? 드디어 다른 무기를 써볼 생각이 든 게냐?",
+        "D_L01N_Codex_001_C03_Konel_SPK_002_DialogueStr": "훈련장에는 상황에 따라 사용할 수 있는 다양한 무기가 준비되어 있단다.",
+        "D_L01N_Codex_001_C03_Lottie_01_001_DialogueStr": "{gva_PcName}! 웬일로 나왔어?",
+        "D_L01N_Codex_001_C03_Lottie_02_001_DialogueStr": "앗! 안 그래도 가지러 가던 참이었는데. 고마워!",
+        "D_L01N_Codex_001_C03_Lottie_02_001_PC_DialogueStr": "지도를 건네준다",
+        "D_L01N_Codex_001_C03_Lottie_03_001_DialogueStr": "아, 그거~ 그믐달 마을에 수리할 게 있어서 말이야.",
+        "D_L01N_Codex_001_C03_Lottie_03_001_PC_DialogueStr": "그믐달 마을은 무슨 일로 가냐고 묻는다",
+        "D_L01N_Codex_001_C03_Lottie_03_002_DialogueStr": "아, 그래! 너 나온 김에 나랑 같이 훈련장 갈래? 오랜만에 몸도 좀 풀어야지.",
+        "D_L01N_Codex_001_C03_Lottie_04_001_DialogueStr": "그렇게 급한 일은 아니라고 했어. 게다가 오늘은 기간트리테가 위스페리온 근처를 지나가는 날이잖아.",
+        "D_L01N_Codex_001_C03_Lottie_04_001_PC_DialogueStr": "그러다 늦지 않을지 묻는다",
+        "D_L01N_Codex_001_C03_Lottie_04_002_DialogueStr": "위스페리온의 기운이 아주 충만해진 모습을 볼 수 있을 거야. 우리도 오늘은 여유 있게 가자고.",
+        "D_L01N_Codex_001_C03_Lottie_04_003_DialogueStr": "이참에 너도 훈련장에서 다른 무기들 좀 만져 봐. 언제까지 그 부러진 검만 들고 다닐 수는 없잖아.",
+        "D_L01N_Codex_001_C03_Lottie_04_004_DialogueStr": "삭제",
+        "D_L01N_Codex_001_C03_Lottie_04_005_DialogueStr": "그리고 나서 그믐달 마을에 다녀오는 거야! 같이 갈 거지?",
+        "D_L01N_Codex_001_C03_Lottie_05_001_DialogueStr": "좋아, 가자! {gva_PcName}~",
+        "D_L01N_Codex_001_C03_Lottie_SPK_001_DialogueStr": "아, 지도 깜빡했네!",
+        "D_L01N_Codex_001_C03_Lottie_SPK_002_DialogueStr": "뭐해? 어서 들어가자~",
+        "D_L01N_Codex_001_C03_Lottie_SPK_004_DialogueStr": "도무르! 그믐달 마을에 다녀올 거야. 문 좀 열어줘!",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_002_DialogueStr": "무기를 두 가지 착용할 수 있다는 건 이미 알고 있지?",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_003_DialogueStr": "마음에 드는 무기를 착용 했다면, 그에 맞는 스킬을 다시 준비해야 해. 방어 스킬 바꾸는 것도 잊지 말고!",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_009_DialogueStr": "다양한 무기를 써보고, 너에게 맞는 무기를 찾아봐.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_010_DialogueStr": "잘하는데? 제법인걸!",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_011_DialogueStr": "그걸로 고른 거야? 너랑 잘 어울리네.",
+        "D_L01N_Codex_001_C03_WhispBoy_SPK_001_DialogueStr": "기간트리테를 만나면 큰 소리로 인사할래요!",
+        "D_L01N_Codex_001_C03_WhispGirl_SPK_001_DialogueStr": "기간트리테는 엄~청 커~다랗대!",
+        "D_L01N_Codex_001_C03_WhispPeopleA_SPK_001_DialogueStr": "우와! 방금 봤어? 진짜 기간트리테였어!",
+        "D_L01N_Codex_001_C03_WhispPeopleB_SPK_002_DialogueStr": "오늘 위스페리온 근처를 지나가는 날이라더니...!",
+        "D_L01N_Codex_001_C03_WhispRepariManA_SPK_001_DialogueStr": "토이호! 어딜 가나?",
+        "D_L01N_Codex_001_C03_WhispTeacher_SPK_001_DialogueStr": "오늘은 기간트리테라는 커다란 신수가 놀러 오는 날이에요.",
+        "D_L01N_Codex_001_C04_Lottie_SPK_001_DialogueStr": "흠... 너무 늦장을 부렸나? 이제 좀 서둘러 볼까?",
+        "D_L01N_Codex_001_C04_Lottie_SPK_002_DialogueStr": "앗! 위험해!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_003_DialogueStr": "이게 대체 무슨 일이지?! 넘어가서 확인해 보자!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_004_DialogueStr": "내가 먼저 넘어갈게. 너도 걸쇠에 갈고리를 걸고 넘어와.",
+        "D_L01N_Codex_001_C04_Lottie_SPK_005_DialogueStr": "이얏!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_006_DialogueStr": "자, 어서 서두르자!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_007_DialogueStr": "어서 갈고리로 넘어와!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_008_DialogueStr": "대체 누가 공격하는 거지?!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_009_DialogueStr": "얼른 도르래를 타고 그믐달 마을로 넘어가 보자!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_010_DialogueStr": "세상에! 누군가 잿빛 미트란들을 날려 보내고 있어!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_011_DialogueStr": "어서 처치하고 그믐달 마을로 가보자!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_012_DialogueStr": "움직임을 잘 보면서 싸워! 반격할 기회가 보일 거야!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_013_DialogueStr": "누가 이런 지독한 짓을!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_014_DialogueStr": "도르래를 타면 금방 마을에 도착할 거야!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_015_DialogueStr": "거의 다 왔어!",
+        "D_L01N_Codex_001_C04_Lottie_SPK_016_DialogueStr": "아니, 이럴 수가…!",
+        "D_L01N_Codex_001_C05_Bimertz_SPK_001_DialogueStr": "이런, 우카라크! 도르래가 무너지다니!",
+        "D_L01N_Codex_001_C05_Bimertz_SPK_002_DialogueStr": "어떤 놈들인지 몰라도 도르래에 정확히 포탄을 맞췄어. 꼭 노린 듯이 말이야.",
+        "D_L01N_Codex_001_C05_Lottie_SPK_001_DialogueStr": "비머츠 아저씨! 무슨 방법이 없을까요?",
+        "D_L01N_Codex_001_C05_Lottie_SPK_002_DialogueStr": "그믐달 마을이 걱정인데, 큰일이네….",
+        "D_L01N_Codex_001_C06_Clay_01_001_DialogueStr": "당신, 도대체 어떻게 오신 거죠? 도르래가 무너졌는데....",
+        "D_L01N_Codex_001_C06_Clay_02_001_DialogueStr": "음... 무슨 말씀이신지 잘 모르겠지만, 활공 변신을 해서 오신 걸 보니 별 조각의 힘을 가지신 분이군요.",
+        "D_L01N_Codex_001_C06_Clay_02_001_PC_DialogueStr": "속삭임의 아미토이를 만난 이야기를 한다",
+        "D_L01N_Codex_001_C06_Clay_02_002_DialogueStr": "별 조각의 힘을 지닌 사람은 특별한 존재와 소통을 할 수도 있다고 들었습니다. ",
+        "D_L01N_Codex_001_C06_Clay_02_003_DialogueStr": "아, 저는 저항군 소속 클레이 카터라고 합니다. 그런데 당신, 무척 낯이 익네요. 우리 만난 적이 있나요?",
+        "D_L01N_Codex_001_C06_Clay_03_001_DialogueStr": "아, 역시... 그때 저와 함께 탈출했던 아이들 중 하나였군요! 반갑지만 이야기는 나중에 해야겠습니다. 혹시 마을쪽으로 합류해 도움을 주실 수 있겠습니까?",
+        "D_L01N_Codex_001_C06_Clay_03_001_PC_DialogueStr": "10년 전 마을의 생존자라고 한다",
+        "D_L01N_Codex_001_C06_Clay_04_001_DialogueStr": "고맙습니다. 저는 수비대장 카이라 님과 함께 이쪽에서 아키움을 상대하며 안쪽으로 들어갈 방법을 찾아보겠습니다.",
+        "D_L01N_Codex_001_C06_Clay_04_002_DialogueStr": "당신은 먼저 마을 쪽으로 우회해서 저항군들과 함께 주민들을 구해주세요.",
+        "D_L01N_Codex_001_C06_Clay_05_001_DialogueStr": "고맙습니다. 몸조심하세요. 놈들을 몰아내고 꼭 다시 만납시다.",
+        "D_L01N_Codex_001_C06_Clay_SPK_001_DialogueStr": "제가 잠시 동안 길을 열어 드릴 테니 어서 가세요!",
+        "D_L01N_Codex_001_C07_Clay_SPK_001_DialogueStr": "자 이쪽입니다!",
+        "D_L01N_Codex_001_C07_Clay_SPK_002_DialogueStr": "그럼 부탁드립니다.",
+        "D_L01N_Codex_001_C07_Clay_SPK_003_DialogueStr": "위험해요!",
+        "D_L01N_Codex_001_C07_DarkMoonPeople_SPK_001_DialogueStr": "으아아...! 사, 살려줘!",
+        "D_L01N_Codex_001_C07_DarkMoonResistanceB_SPK_001_DialogueStr": "제길, 아키움 놈들! 오크들까지 끌고 오다니!",
+        "D_L01N_Codex_001_C07_WhispAkiumA_SPK_001_DialogueStr": "별 조각을 찾아야 한다! 모두 샅샅이 뒤져라!",
+        "D_L01N_Codex_001_C07_WhispAkiumB_SPK_001_DialogueStr": "네 놈도 별 조각을 가지고 있구나!",
+        "D_L01N_Codex_001_C07_WhispAkiumC_SPK_001_DialogueStr": "크으윽! 이럴 수가....",
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_001_DialogueStr": "이제 곧 자로스 님께서 보낸 킹 베르테가 오겠군.",
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_002_DialogueStr": "후후, 별 조각이 제 발로 찾아왔구나!",
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_003_DialogueStr": "별 조각을 바치고 순순히 죽어라!",
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_004_DialogueStr": "크윽! 이렇게 당하다니...!",
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_005_DialogueStr": "크흐흐, 어차피 너희도 다 죽을 것이다. 곧 킹 베르테가... 크어억!",
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_001_DialogueStr": "크락! 이놈들이 마지막인가?",
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_002_DialogueStr": "이놈도 별 조각을 가지고 있나?!",
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_003_DialogueStr": "별 조각을 뽑아내 주마. 크라악!",
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_001_DialogueStr": "크라락! 별것도 아닌 놈들이!",
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_002_DialogueStr": "별 조각을 내놔라!",
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_003_DialogueStr": "크라아악....",
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_001_DialogueStr": "크륵, 여긴 다 처리한 것 같다!",
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_002_DialogueStr": "아직도 살아 있는 놈이 있었군!",
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_003_DialogueStr": "별 조각은 전부 가져가자! 크라락!",
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_001_DialogueStr": "크락, 나 혼자서도 충분하다!",
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_002_DialogueStr": "여기서 죽인다! 크락!",
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_003_DialogueStr": "별 조각은 다 가져간다!",
+        "D_L01N_Codex_001_C08_Clay_01_001_DialogueStr": "당신이 킹 베르테를 쓰러뜨린 덕분에, 적들을 모두 물리칠 수 있었어요. 하늘에 열렸던 포탈도 닫혔고요.",
+        "D_L01N_Codex_001_C08_Clay_02_001_DialogueStr": "킹 베르테에게 전멸당하기 직전에, 당신이 가지고 있는 별 조각의 힘이 폭주했어요.",
+        "D_L01N_Codex_001_C08_Clay_02_001_PC_DialogueStr": "어떻게 되었는지 기억나지 않는다고 한다",
+        "D_L01N_Codex_001_C08_Clay_02_002_DialogueStr": "그 힘으로 킹 베르테를 쓰러뜨리고 위기를 넘겼습니다. 10년 전 그때, 장로님이 당신을 지켜주신 덕분에 오늘 이 위스프 섬을 구할 수 있었어요.",
+        "D_L01N_Codex_001_C08_Clay_02_003_DialogueStr": "그런데 당신... 장로님의 죽음 때문에 자책하고 있다고 들었습니다. 장로님의 죽음은 당신 때문이 아니었어요. 잘 알고 계시잖아요. 더 이상 자책하지 마세요.",
+        "D_L01N_Codex_001_C08_Clay_03_001_DialogueStr": "그보다... 몸은 괜찮나요? 당신의 그 힘, 그대로 두면 너무 위험합니다.",
+        "D_L01N_Codex_001_C08_Clay_03_001_PC_DialogueStr": "....",
+        "D_L01N_Codex_001_C08_Clay_03_002_DialogueStr": "별 조각의 힘을 가진 사람이 폭주하면 몸이 망가지거나, 심할 경우 목숨을 잃을 수도 있습니다.",
+        "D_L01N_Codex_001_C08_Clay_03_003_DialogueStr": "게다가 그렇게 강력한 별 조각은 아키움의 표적이 되기 쉽죠. 10년 전, 카자르와 칼란시아가 이 섬에 쳐들어왔던 것도 바로 그런 힘을 빼앗기 위해서였으니까요.",
+        "D_L01N_Codex_001_C08_Clay_03_004_DialogueStr": "그리고 그 힘이 폭주할 땐 무고한 사람들까지 휘말려 위험해질 수도 있어요.",
+        "D_L01N_Codex_001_C08_Clay_04_001_DialogueStr": "라슬란 영지의 캐슬러 마을에 마티네라는 친구가 있어요. 별 조각의 폭주에 대해 연구하고 있죠. 그녀라면 당신을 도울 수 있을 겁니다.",
+        "D_L01N_Codex_001_C08_Clay_04_002_DialogueStr": "여기 제 증표를 드릴게요. 창고 관리인 멜키에게 이걸 보여주면 그녀가 있는 곳을 안내해 줄 겁니다.",
+        "D_L01N_Codex_001_C08_Clay_05_001_DialogueStr": "떠날 준비가 되면, 옆에 있는 루나-0의 머리에 손을 얹어보세요. 활공 능력이 일시적으로 강화돼, 캐슬러 마을까지 갈 수 있을 겁니다. 그럼 행운을 빌게요.",
+        "D_L01N_Codex_001_C08_Clay_SPK_001_DialogueStr": "아, 드디어 깨어났군요. 이쪽으로 오세요.",
+        "D_L01N_Codex_001_C08_Kaira_SPK_001_DialogueStr": "수고했네. 모험가. 정말 대단한 활약이었어.",
+        "D_L02_Codex_01_StorageManagerA_C00_01_01_DialogueStr": "어서 오라브, 형제! 못 보던 얼굴 같다브. ^<c=@MK_D_Place>캐슬러 마을^</c>은 처음이냐브? 궁금한 게 있으면 나한테 말하라브!",
+        "FI_CD_17_DefenceAction_001_DialogueStr": "지금이다! 막아내거라!",
+        "FI_Cutscene_11_Name_E_001_DialogueStr": "문이 잘 안 열리네… 좀 도와줘.",
+        "FI_Cutscene_11_Name_E_002_DialogueStr": "뭐야, 너였어?",
+        "FI_Cutscene_11_Name_E_002_PC_DialogueStr": "베니를 도와 문을 연다",
+        "FI_Cutscene_11_Name_E_003_DialogueStr": "그나저나 땀을 왜 이렇게 흘려. 설마 너 또 그 꿈을 꾼 거야?",
+        "FI_Cutscene_11_Name_E_004_DialogueStr": "그때 일은 좀 잊어. 장로님도 네가 이러는 걸 원하지 않으실 거야.",
+        "FI_Cutscene_11_Name_E_004_PC_DialogueStr": "....",
+        "FI_Cutscene_11_Name_E_005_DialogueStr": "자, 이렇게 있지 말고, 나가서 바람이라도 쐐고 오는 게 어때?",
+        "FI_Cutscene_11_Name_E_006_DialogueStr": "그렇지! 좀 전에 로티가 그믐달 마을 간다고 나갔는데, 너도 얼른 따라가 봐!",
+        "FI_Cutscene_11_Name_E_007_DialogueStr": "나도 가고 싶지만... 뛰면 통증이 심해져서 말이야.",
+        "FI_Cutscene_11_Name_E_007_PC_DialogueStr": "같이 가자고 한다",
+        "FI_Cutscene_11_Name_E_008_DialogueStr": "로티는 분명 야성 변신으로 신나게 달리고 있을 거야. 너도 변신해서 얼른 따라가 봐.",
+        "FI_Cutscene_11_Name_S_001_DialogueStr": "거기 누구냐니깐?",
+        "FI_Skill_TuarenOrcKingVerte_FallOver_DialogueStr": "용서치 않겠다!",
+        "FI_Skill_TuarenOrcKingVerte_TakeDown_DialogueStr": "지옥으로 떨어져라!",
+        "FI_TuarenOrcKingVerte_CombatStart_1_DialogueStr": "어둠의 힘에 굴복하라!",
+        "D_L01N_Codex_001_C03_Lottie_05_001_PC_DialogueStr": "알겠다고 한다.",
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_008_PC_DialogueStr": "알겠다고 한다",
+        "D_L01N_Codex_001_C06_Clay_04_001_PC_DialogueStr": "해보겠다고 한다",
+        "D_L01N_Codex_001_C08_Clay_04_001_PC_DialogueStr": "어떻게 하면 될지 묻는다",
+        "D_L01N_Codex_001_C06_Clay_05_001_PC_DialogueStr": "알겠다고 한다",
+        "D_L01N_Codex_001_C08_Clay_05_001_PC_DialogueStr": "알겠다고 한다"
+      },
+      "KeysToMetaData": {
+        "D_L01N_Codex_001_C03_Asure_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Asure_001\nSpeaker: 잡화상 아슈르\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 세심하고 걱정이 많은 성격"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_002_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_002\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_003_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_003\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_004_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_004\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_005_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_005\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_006_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_006\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_007_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_007\nSpeaker: 그리모\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 의뢰 관리인 (비엔타 마을)"
+        },
+        "T_D_TI_EJ101_Freepass_003_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_003\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_004_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_004\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_005_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_005\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_006_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_006\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_007_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_007\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_008_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_008\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_009_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_009\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_010_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_010\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_011_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_011\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "T_D_TI_EJ101_Freepass_012_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_012\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "D_L01N_Codex_001_C03_GolemRepairManB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_GolemRepairManB_SPK_001\nSpeaker: 골렘 수리공 B\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 낙천적임, 자부심"
+        },
+        "D_L01N_Codex_001_C03_Lottie_TimeLine_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_TimeLine_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_004\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_004_PC\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_005\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_006_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_006\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_006_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_006_PC\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_007_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_007\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_008_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_008\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Nodeam_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Nodeam_001\nSpeaker: 창고지기 노딤\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 고블린. 느긋하고 자기 일에만 신경쓰는 성격"
+        },
+        "D_L01N_Codex_001_C03_WhispRepariManB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispRepariManB_SPK_001\nSpeaker: 잊섬_수리공 B\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 생긴건 무섭지만 친절하고 상냥함"
+        },
+        "D_L01N_Codex_001_C03_WhispRepariManC_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispRepariManC_SPK_001\nSpeaker: 잊섬_수리공 C\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 투박한 말투지만 자기 일에 자부심을 가짐"
+        },
+        "D_L01N_Codex_001_C03_WhispTeacher_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispTeacher_001\nSpeaker: 잊섬 선생님\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 자상함, 걱정이 많음"
+        },
+        "TEXT_RES_CODEX_DIALOGUE_SAY_YES": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_05_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C05_BimertzSupporter_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_BimertzSupporter_001\nSpeaker: 비머츠의 조수\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 수다스럽고 무슨 일에도 지지 않음"
+        },
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Helpy_TimeLine_001\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Helpy_TimeLine_002\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Helpy_TimeLine_003\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C05_Helpy_TimeLine_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Helpy_TimeLine_004\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C05_HurtResistance_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_HurtResistance_001\nSpeaker: 잊섬_저항군 Q\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 어쩔 줄 모르며 도움을 청하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C05_HurtResistance_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_HurtResistance_002\nSpeaker: 잊섬_저항군 Q\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 어쩔 줄 모르며 도움을 청하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C05_Lottie_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Lottie_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C05_ResistanceA_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceA_001\nSpeaker: 도르래 저항군 A\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 급박하게 도움을 청하는 병사"
+        },
+        "D_L01N_Codex_001_C05_ResistanceB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceB_SPK_001\nSpeaker: 도르래 저항군 B\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 걱정하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C05_ResistanceC_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceC_SPK_001\nSpeaker: 도르래 저항군 C\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 침착하게 방법을 찾는 병사"
+        },
+        "D_L01N_Codex_001_C05_ResistanceE_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceE_001\nSpeaker: 도르래 저항군 E\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 걱정하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C05_ResistanceF_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceF_SPK_001\nSpeaker: 도르래 저항군 F\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 걱정하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C05_ResistanceG_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_ResistanceG_SPK_001\nSpeaker: 도르래 저항군 G\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 방법을 생각 중인 병사"
+        },
+        "D_L01N_Codex_001_C06_Clay_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_TimeLine_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_TimeLine_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_DarkMoonResistanceC_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_DarkMoonResistanceC_TimeLine_001\nSpeaker: 활강 저항군 병사 C\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 용감하게 적진으로 향하는 병사"
+        },
+        "D_L01N_Codex_001_C06_DarkMoonResistanceC_TimeLine_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L01N_Codex_001_C06_DarkMoonResistanceD_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_DarkMoonResistanceD_TimeLine_002\nSpeaker: 활강 저항군 병사 D\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 용감하게 적진으로 향하는 병사"
+        },
+        "D_L01N_Codex_001_C06_DarkMoonResistanceD_TimeLine_002_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L01N_Codex_001_C06_Helpy_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_001\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_002\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_003\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C06_Helpy_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_004\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_005\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_006_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_006\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_006_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_006_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C06_Helpy_007_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_007\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_008_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_008\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_TimeLIne_001\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_TimeLIne_002\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_TimeLIne_003\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Helpy_TimeLIne_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Helpy_TimeLIne_004\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C06_Kaira_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Kaira_TimeLine_001\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C06_Kaira_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Kaira_TimeLine_002\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_001"
+        },
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLIne_002"
+        },
+        "D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLine_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_WhispAkiumLeader_TimeLine_003"
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_003\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_004\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_005\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_006_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_006\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_007_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_007\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_008_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_008\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_009_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_009\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_010_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_010\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_011_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_011\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_TImeLine_012_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_TImeLine_012\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_DarkMoonResistanceC_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_DarkMoonResistanceC_TimeLine_001\nSpeaker: 비머츠의 조수\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 수다스럽고 무슨 일에도 지지 않음"
+        },
+        "D_L01N_Codex_001_C07_DarkMoonResistanceC_TimeLine_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L01N_Codex_001_C07_DarkMoonResistanceD_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_DarkMoonResistanceD_TimeLine_001\nSpeaker: 비머츠의 조수\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 수다스럽고 무슨 일에도 지지 않음"
+        },
+        "D_L01N_Codex_001_C07_DarkMoonResistanceD_TimeLine_001_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Helpy_TimeLine_001\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Helpy_TimeLine_002\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Helpy_TimeLine_003\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C07_Helpy_TimeLine_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Helpy_TimeLine_004\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Kaira_TimeLine_001\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Kaira_TimeLine_002\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Kaira_TimeLine_004\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C07_Kaira_TimeLine_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Kaira_TimeLine_005\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L01N_Codex_001_C08_Helpy_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_001\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_002\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_003\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_003_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_003_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Helpy_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_004\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_004_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Helpy_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_005\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_006_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_006\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L01N_Codex_001_C08_Helpy_006_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_006_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Helpy_007_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Helpy_007\nSpeaker: 헤르피\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 어린아이 같은 느낌으로 말을 하는 아미토이. PC를 친구로 여김."
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_01_02_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_01_02\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_01_03_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_01_03\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_01_04_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_01_04\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_01_05_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_01_05\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_02_01_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_02_01\nSpeaker: 아이나르 신관 (캐슬러 마을)\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 부드럽고 온화한 성격. 다정한 목소리이지만 신념이 가득함."
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_02_02_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_02_02\nSpeaker: 아이나르 신관 (캐슬러 마을)\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 부드럽고 온화한 성격. 다정한 목소리이지만 신념이 가득함."
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_03_01_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_03_01\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "D_L01N_Codex_001_C01_AkiumGhostKnight_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_AkiumGhostKnight_001"
+        },
+        "D_L01N_Codex_001_C01_AkiumGhostKnight_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_AkiumGhostKnight_002"
+        },
+        "D_L01N_Codex_001_C01_AkiumGhostMagician_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_AkiumGhostMagician_001\nSpeaker: 어둠 마법사 람슈타인\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 아키움 마법군단\n카오스골렘-17을 테스트하기 위해 명령을 내린다."
+        },
+        "D_L01N_Codex_001_C01_AkiumGhostMagician_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_AkiumGhostMagician_002\nSpeaker: 어둠 마법사 람슈타인\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 아키움 마법군단\n카오스골렘-17을 테스트하기 위해 명령을 내린다."
+        },
+        "D_L01N_Codex_001_C02_Benny_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C02_Benny_SPK_001\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "D_L01N_Codex_001_C02_Benny_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C02_Benny_SPK_002\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "D_L01N_Codex_001_C02_Benny_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C02_Benny_SPK_003\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "D_L01N_Codex_001_C02_Benny_SPK_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C02_Benny_SPK_004\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "D_L01N_Codex_001_C02_Benny_SPK_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C02_Benny_SPK_005\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "D_L01N_Codex_001_C03_Domure_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Domure_SPK_001\nSpeaker: 도무르\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 호탕함, 자신감"
+        },
+        "D_L01N_Codex_001_C03_GolemRepairManA_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_GolemRepairManA_SPK_001\nSpeaker: 골렘 수리공 A\nSpeakerGender: Masculine\nSpeakerAge: 60대\nSpeakerDesc: 불평쟁이"
+        },
+        "D_L01N_Codex_001_C03_Konel_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Konel_001\nSpeaker: 군수 물자 관리인\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 일이 잘못되면 자기가 뒤집어쓸까봐 항상 조심하는 성격"
+        },
+        "D_L01N_Codex_001_C03_Konel_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Konel_SPK_001\nSpeaker: 군수 물자 관리인\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 일이 잘못되면 자기가 뒤집어쓸까봐 항상 조심하는 성격"
+        },
+        "D_L01N_Codex_001_C03_Konel_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Konel_SPK_002\nSpeaker: 군수 물자 관리인\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 일이 잘못되면 자기가 뒤집어쓸까봐 항상 조심하는 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_01_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_02_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_02_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_02_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C03_Lottie_03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_03_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_03_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_03_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C03_Lottie_03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_03_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_004\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_04_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_04_005\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_05_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_05_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_004\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_009_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_009\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_010_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_010\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_011_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_011\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C03_WhispBoy_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispBoy_SPK_001\nSpeaker: 잊섬 소년\nSpeakerGender: Masculine\nSpeakerAge: 10살 정도\nSpeakerDesc: 씩씩함, 개구쟁이"
+        },
+        "D_L01N_Codex_001_C03_WhispGirl_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispGirl_SPK_001\nSpeaker: 잊섬 소년\nSpeakerGender: Masculine\nSpeakerAge: 10살 정도\nSpeakerDesc: 씩씩함, 개구쟁이"
+        },
+        "D_L01N_Codex_001_C03_WhispPeopleA_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispPeopleA_SPK_001"
+        },
+        "D_L01N_Codex_001_C03_WhispPeopleB_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispPeopleB_SPK_002"
+        },
+        "D_L01N_Codex_001_C03_WhispRepariManA_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispRepariManA_SPK_001\nSpeaker: 잊섬_수리공 A\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 책임감이 강하고 항상 열심인 성격"
+        },
+        "D_L01N_Codex_001_C03_WhispTeacher_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_WhispTeacher_SPK_001\nSpeaker: 잊섬 선생님\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 자상함, 걱정이 많음"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_004\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_005\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_006_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_006\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_007_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_007\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_008_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_008\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_009_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_009\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_010_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_010\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_011_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_011\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_012_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_012\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_013_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_013\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_014_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_014\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_015_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_015\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C04_Lottie_SPK_016_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C04_Lottie_SPK_016\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C05_Bimertz_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Bimertz_SPK_001\nSpeaker: 비머츠\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 상황 판단이 빠른 만큼 급한 성격"
+        },
+        "D_L01N_Codex_001_C05_Bimertz_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Bimertz_SPK_002\nSpeaker: 비머츠\nSpeakerGender: Masculine\nSpeakerAge: 50대\nSpeakerDesc: 상황 판단이 빠른 만큼 급한 성격"
+        },
+        "D_L01N_Codex_001_C05_Lottie_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Lottie_SPK_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C05_Lottie_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C05_Lottie_SPK_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C06_Clay_01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_01_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_02_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_02_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_02_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C06_Clay_02_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_02_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_02_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_02_003\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_03_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_03_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_03_001_PC"
+        },
+        "D_L01N_Codex_001_C06_Clay_04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_04_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "TEXT_RES_CODEX_DIALOGUE_SAY_IWILLTRY": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_04_001_PC"
+        },
+        "D_L01N_Codex_001_C06_Clay_04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_04_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_05_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_05_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C06_Clay_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_SPK_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_SPK_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_SPK_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_Clay_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_Clay_SPK_003\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C07_DarkMoonPeople_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_DarkMoonPeople_SPK_001\nSpeaker: 작전지도 보는 저항군\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 고지식함, 자만심"
+        },
+        "D_L01N_Codex_001_C07_DarkMoonResistanceB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_DarkMoonResistanceB_SPK_001\nSpeaker: 작전지도 보는 드워프\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 지혜로움, 전략적임"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumA_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumA_SPK_001\nSpeaker: 잊섬_주민 C\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 호탕하고 거친 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumB_SPK_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumC_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumC_SPK_001\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_001\nSpeaker: 잊섬_저항군 C\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 다친 병사"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_002\nSpeaker: 잊섬_저항군 D\nSpeakerGender: Feminine\nSpeakerAge: 20대\nSpeakerDesc: 당황하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_003\nSpeaker: 잊섬_저항군 F\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 단호하고 침착한 병사"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_004\nSpeaker: 잊섬_저항군 G\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 당황하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_005_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispAkiumLeader_SPK_005\nSpeaker: 잊섬_저항군 H\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 걱정하고 있는 병사"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcA_SPK_001\nSpeaker: 참배하는 병사 B\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 충직함, 감성적임"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcA_SPK_002\nSpeaker: 작전지도 보는 저항군\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 고지식함, 자만심"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcA_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcA_SPK_003\nSpeaker: 잊섬_주민 B\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 쾌활하고 느긋한 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcB_SPK_001\nSpeaker: 작전지도 보는 드워프\nSpeakerGender: Masculine\nSpeakerAge: 30대\nSpeakerDesc: 지혜로움, 전략적임"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcB_SPK_002\nSpeaker: 잊섬_주민 B\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 쾌활하고 느긋한 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcB_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcB_SPK_003\nSpeaker: 잊섬_주민 B\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 쾌활하고 느긋한 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcC_SPK_001\nSpeaker: 잊섬_주민 C\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 호탕하고 거친 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcC_SPK_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcC_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcC_SPK_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcD_SPK_001\nSpeaker: 잊섬_주민 C\nSpeakerGender: Masculine\nSpeakerAge: 40대\nSpeakerDesc: 호탕하고 거친 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcD_SPK_002\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C07_WhispOrcD_SPK_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C07_WhispOrcD_SPK_003\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C08_Clay_01_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_01_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_02_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_02_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_02_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_02_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Clay_02_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_02_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_02_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_02_003\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_03_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_03_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_03_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_03_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Clay_03_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_03_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_03_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_03_003\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_03_004_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_03_004\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_04_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_04_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "TEXT_RES_CODEX_DIALOGUE_ASK_HOW": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_04_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C08_Clay_04_002_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_04_002\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_05_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_05_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Clay_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_SPK_001\nSpeaker: 클레이\nSpeakerGender: Masculine\nSpeakerAge: 20대 후반\nSpeakerDesc: 어리버리한 천재. 순수하고 재간이 많으며 마법에 있어서는 타의 추종을 불허하지만 왠지 일상에서는 한군데 빠져있다."
+        },
+        "D_L01N_Codex_001_C08_Kaira_SPK_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Kaira_SPK_001\nSpeaker: 북부 수비대장 카이라\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 단호하고 각이 잡혀 있으며 리더다운 성격"
+        },
+        "D_L02_Codex_01_StorageManagerA_C00_01_01_DialogueStr": {
+          "MetaInfo": "Name: D_L02_Codex_01_StorageManagerA_C00_01_01\nSpeaker: 창고 관리인 (캐슬러 마을)\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: 고블린. 가벼운 어조로 툭툭 던지는한 말투, 깊게 생각하지 않는 성격"
+        },
+        "FI_CD_17_DefenceAction_001_DialogueStr": {
+          "MetaInfo": "Name: FI_CD_17_DefenceAction_001\nSpeaker: 얀 장로\nSpeakerGender: Masculine\nSpeakerAge: 60대\nSpeakerDesc: 나이 지긋한 촌장으로, 과거에 아이들을 구하기 위해 자신의 목숨을 바쳤다. 지금은 유령 형태로 나타나 PC를 도와주려 한다."
+        },
+        "FI_Cutscene_11_Name_E_001_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_001\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_002_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_002\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_002_PC_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_002_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "FI_Cutscene_11_Name_E_003_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_003\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_004_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_004\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_004_PC_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_004_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "FI_Cutscene_11_Name_E_005_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_005\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_006_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_006\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_007_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_007\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_E_007_PC_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_007_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "FI_Cutscene_11_Name_E_008_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_E_008\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Cutscene_11_Name_S_001_DialogueStr": {
+          "MetaInfo": "Name: FI_Cutscene_11_Name_S_001\nSpeaker: 베니\nSpeakerGender: Masculine\nSpeakerAge: 20대\nSpeakerDesc: PC의 친구로, 순박한 편이다. 저항군으로서 열심히 일하지만 생각만큼 무언가에 뛰어나진 않다."
+        },
+        "FI_Skill_TuarenOrcKingVerte_FallOver_DialogueStr": {
+          "MetaInfo": "Name: FI_Skill_TuarenOrcKingVerte_FallOver\nSpeaker: 킹 베르테\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 위스프 섬 보스 거대 오크."
+        },
+        "FI_Skill_TuarenOrcKingVerte_TakeDown_DialogueStr": {
+          "MetaInfo": "Name: FI_Skill_TuarenOrcKingVerte_TakeDown\nSpeaker: 킹 베르테\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 위스프 섬 보스 거대 오크."
+        },
+        "FI_TuarenOrcKingVerte_CombatStart_1_DialogueStr": {
+          "MetaInfo": "Name: FI_TuarenOrcKingVerte_CombatStart_1\nSpeaker: 킹 베르테\nSpeakerGender: Masculine\nSpeakerAge: -\nSpeakerDesc: 위스프 섬 보스 거대 오크."
+        },
+        "T_D_TI_EJ101_Freepass_002_DialogueStr": {
+          "MetaInfo": "Name: T_D_TI_EJ101_Freepass_002\nSpeaker: 시스템\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 시스템 대사 / 임시 대사"
+        },
+        "D_L01N_Codex_001_C01_Yan_003_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_Yan_003\nSpeaker: 얀 장로\nSpeakerGender: Masculine\nSpeakerAge: 60대\nSpeakerDesc: 나이 지긋한 촌장으로, 과거에 아이들을 구하기 위해 자신의 목숨을 바쳤다. 지금은 유령 형태로 나타나 PC를 도와주려 한다."
+        },
+        "D_L01N_Codex_001_C01_Yan_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_Yan_001\nSpeaker: 얀 장로\nSpeakerGender: Masculine\nSpeakerAge: 60대\nSpeakerDesc: 나이 지긋한 촌장으로, 과거에 아이들을 구하기 위해 자신의 목숨을 바쳤다. 지금은 유령 형태로 나타나 PC를 도와주려 한다."
+        },
+        "D_L01N_Codex_001_C01_PastPeople_001_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C01_PastPeople_001"
+        },
+        "D_TI_B01_NPC_Contract_Tutorial_001_DialogueStr": {
+          "MetaInfo": "Name: D_TI_B01_NPC_Contract_Tutorial_001\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C03_Lottie_05_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_05_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C03_Lottie_SPK_TR_008_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C03_Lottie_SPK_TR_008_PC\nSpeaker: 로티\nSpeakerGender: Feminine\nSpeakerAge: 30대\nSpeakerDesc: 쾌활하고 느긋하며 모두의 누나 같은 성격"
+        },
+        "D_L01N_Codex_001_C06_Clay_04_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_04_001_PC"
+        },
+        "D_L01N_Codex_001_C08_Clay_04_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_04_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        },
+        "D_L01N_Codex_001_C06_Clay_05_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C06_Clay_05_001_PC"
+        },
+        "D_L01N_Codex_001_C08_Clay_05_001_PC_DialogueStr": {
+          "MetaInfo": "Name: D_L01N_Codex_001_C08_Clay_05_001_PC\nSpeaker: 플레이어 캐릭터\nSpeakerGender: Neuter\nSpeakerAge: -\nSpeakerDesc: 특별한 성격이 없음. 성별과 나이에 무관하게 사용 가능하게 번역 필요함."
+        }
+      }
+    }
+  }
+]

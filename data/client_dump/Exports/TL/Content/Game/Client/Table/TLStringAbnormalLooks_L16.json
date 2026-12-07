@@ -1,0 +1,518 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L16",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L16",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L15",
+      "KeysToEntries": {
+        "abn_NPC_L15_Dummy_UIName": "기본 인터렉션 속도 상태",
+        "TEXT_ABNORMAL_DESC_BG_Shadow_Stealth": "은신 상태",
+        "abn_BG_Shadow_Stealth": "은신",
+        "abn_BG_Solar_LightStun": "기절",
+        "TEXT_ABNORMAL_DESC_BG_Solar_LightStun": "행동 불가",
+        "abn_Polymorph_BG_Shadow_UIName": "완전한 그림자",
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_Shadow": "효과 적용 시간 동안 섀도우 변신 상태가 유지됩니다.",
+        "abn_Polymorph_BG_Solar_UIName": "완전한 빛",
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_Solar": "효과 적용 시간 동안 솔라 변신 상태가 유지됩니다.",
+        "abn_Polymorph_BG_RockBreaker_UIName": "분출하는 용암",
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_RockBreaker": "효과 적용 시간 동안 락 브레이커 변신 상태가 유지됩니다.",
+        "abn_Polymorph_BG_ThunderBreaker_UIName": "반격의 낙뢰",
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_ThunderBreaker": "효과 적용 시간 동안 썬더 브레이커 변신 상태가 유지됩니다.",
+        "abn_BG_RockBreaker_InnerFire_UIName": "화염의 파동",
+        "TEXT_ABNORMAL_DESC_BG_RockBreaker_InnerFire": "주는 피해량이 증가 합니다.",
+        "abn_BG_ThunderBreaker_EvadeMagic_UIName": "번개의 파동",
+        "TEXT_ABNORMAL_DESC_BG_ThunderBreaker_EvadeMagic": "받는 피해량이 감소하고 주는 피해량이 증가합니다.",
+        "abn_BG_RallyCry_UIName": "불굴의 함성",
+        "abn_BG_RallyCry_RankDescription_ValueIndex0": "불굴의 의지로 공격력 증가 및 대인 받는 피해가 감소합니다.\r\n피버모드에서는 효과가 소멸됩니다.",
+        "abn_BG_FOBuff_SpeedUp_UIName": "바람의 기운",
+        "abn_BG_FOBuff_SpeedUp_RankDescription_ValueIndex0": "일시적으로 이동속도 증가합니다.",
+        "abn_BG_FOBuff_Mana_UIName": "마력의 기운",
+        "abn_BG_FOBuff_Mana_RankDescription_ValueIndex0": "마나가 회복됩니다.",
+        "abn_BG_FOBuff_HealMana_UIName": "회복의 기운",
+        "abn_BG_FOBuff_HealMana_RankDescription_ValueIndex0": "체력과 마나가 동시에 회복됩니다.",
+        "abn_BG_FOBuff_Heal_UIName": "치유의 기운",
+        "abn_BG_FOBuff_Heal_RankDescription_ValueIndex0": "체력이 회복됩니다.",
+        "abn_BG_FOBuff_DefenseUp_UIName": "철벽의 기운",
+        "abn_BG_FOBuff_DefenseUp_RankDescription_ValueIndex0": "방어력이 증가합니다.",
+        "abn_BG_FOBuff_AttackUp_UIName": "맹공의 기운",
+        "abn_BG_FOBuff_AttackUp_RankDescription_ValueIndex0": "공격력 증가하고 골렘에 대한 피해를 증폭시킵니다.",
+        "abn_BG_FOBuff_AttackDefenseUp_UIName": "강철의 기운",
+        "abn_BG_FOBuff_AttackDefenseUp_RankDescription_ValueIndex0": "공격력과 방어력 상승합니다. 최대 50중첩",
+        "abn_BG_FOBuff_Solar_UIName": "빛의 기운",
+        "abn_BG_FOBuff_Solar_RankDescription_ValueIndex0": "완전한 빛의 기운이 되었습니다.\r\n귀환하여 솔라 변신석에서 변신이 가능합니다.",
+        "abn_BG_FOBuff_Shadow_UIName": "어둠의 기운",
+        "abn_BG_FOBuff_Shadow_RankDescription_ValueIndex0": "완전한 어둠의 기운이 되었습니다. \r\n귀환하여 섀도우 변신석에서 변신이 가능합니다.",
+        "abn_BG_FOBuff_Solar_Part_UIName": "빛의 기운 조각",
+        "abn_BG_FOBuff_Solar_Part_RankDescription_ValueIndex0": "빛의 기운이 담긴 조각입니다.  \r\n3개를 다 모으면 완전한 빛의 기운이 완성되어 솔라로 변신할 수 있게 됩니다. ",
+        "abn_BG_FOBuff_Shadow_Part_UIName": "어둠의 기운 조각",
+        "abn_BG_FOBuff_Shadow_Part_RankDescription_ValueIndex0": "어둠의 기운이 담긴 조각입니다.  \r\n3개를 다 모으면 완전한 어둠의 기운을 완성되어 섀도우로 변신할 수 있게 됩니다. ",
+        "abn_BG_FOBuff_Interaction_Fast_UIName": "신속한 점령의 기운",
+        "abn_BG_FOBuff_Interaction_Fast_RankDescription_ValueIndex0": "점령석을 민첩하게 조작할 수 있습니다.",
+        "abn_Polymorph_BattleMaster_UIName": "배틀 커맨더",
+        "abn_Polymorph_BattleMaster_RankDescription_ValueIndex0": "생명력과 이동속도가 증가한 상태. 동결에 걸리지 않습니다. \r\n주변에 아군이 많을수록  공격력이 강해집니다. ",
+        "abn_Polymorph_HealingMaster_UIName": "힐링 마스터",
+        "abn_Polymorph_HealingMaster_RankDescription_ValueIndex0": "생명력과 이동속도가 증가한 상태. 동결에 걸리지 않습니다. \r\n주변의 아군의 생명력을 지속적으로 회복시킵니다.",
+        "abn_NPC_L16_Dummy_UIName": "기본 조작",
+        "abn_Polymorph_BattleMaster_Aegis_Check_UIName": "배틀커맨더 수호",
+        "abn_Polymorph_BattleMaster_Aegis_Check_RankDescription_ValueIndex0": "배틀커맨더의 수호영역 안에 있습니다. \r\n공격력이 상승합니다.",
+        "abn_Polymorph_BattleMaster_Aegis_Imperfect_UIName": "배틀커맨더 수호의지",
+        "abn_Polymorph_BattleMaster_Aegis_Imperfect_RankDescription_ValueIndex0": "영역 내 아군 1명당 공격력이증가합니다.",
+        "abn_BG_FOBuff_Interaction_Fast_Rally_UIName": "불굴의 기운",
+        "abn_BG_FOBuff_Interaction_Fast_Rally_RankDescription_ValueIndex0": "불굴의 함성으로 점령석과 썬더브레이커 봉인석을 민첩하게 조작할 수 있습니다.",
+        "abn_BG_FO_CCImmune_UIName": "철벽 면역",
+        "abn_BG_FO_CCImmune_RankDescription_ValueIndex0": "상태이상에 면역이 됩니다",
+        "abn_BG_WarpArrival_RankDescription_ValueIndex0": "팀의 보호영역 안에 있습니다. \r\n공격 피해와 상태 이상 효과를 받지 않습니다.\r\n보호영역을 벗어나도 일정시간 효과가 유지됩니다.",
+        "abn_BG_PretectArea_HostilePC_UIName": "침입자의 저주",
+        "abn_BG_PretectArea_HostilePC_RankDescription_ValueIndex0": "적의 보호영역을 침범하였습니다. \r\n치명적인 피해를 입습니다.",
+        "abn_BG_WarpArrival_UIName": "전장의 수호",
+        "abn_BG_RallyCry_1_UIName": "불굴의 함성 1단",
+        "abn_BG_RallyCry_2_UIName": "불굴의 함성 2단",
+        "abn_BG_RallyCry_3_UIName": "불굴의 함성 3단",
+        "abn_BG_RallyCry_4_UIName": "불굴의 함성 4단",
+        "abn_BG_RallyCry_5_UIName": "불굴의 함성 5단",
+        "abn_BG_RallyCry_1_RankDescription_ValueIndex0": "불굴의 의지로 전장의 사기를 끌어올립니다. \r\n공격력 15% 증가, 대인 받는 피해 10% 감소.\r\n점령 시도 시 모든 상태이상 내성 및 회피 300 감소. ",
+        "abn_BG_RallyCry_2_RankDescription_ValueIndex0": "불굴의 의지로 전장의 사기를 끌어올립니다. \r\n공격력 20% 증가, 대인 받는 피해 15% 감소.\r\n점령 시도 시 모든 상태이상 내성 및 회피 200 감소. ",
+        "abn_BG_RallyCry_3_RankDescription_ValueIndex0": "불굴의 의지로 전장의 사기를 끌어올립니다. \r\n공격력 25% 증가, 대인 받는 피해 20% 감소.\r\n점령 시도 시 모든 상태이상 내성 및 회피 100 감소. ",
+        "abn_BG_RallyCry_4_RankDescription_ValueIndex0": "불굴의 의지로 전장의 사기를 끌어올립니다. \r\n공격력 30% 증가, 대인 받는 피해 20% 감소, 최대 생명력 15% 증가.\r\n점령 시도 시 모든 상태이상 내성 200 증가. ",
+        "abn_BG_RallyCry_5_RankDescription_ValueIndex0": "불굴의 의지로 전장의 사기를 끌어올립니다. \r\n공격력 35% 증가, 대인 받는 피해 20% 감소, 최대 생명력 30% 증가, 이동 속도 15% 증가.\r\n점령 시도 시 모든 상태이상 내성 300 증가. ",
+        "abn_BG_FO_Interaction_Debuff_UIName": "약점 노출",
+        "abn_BG_FO_Interaction_Debuff_RankDescription_ValueIndex0": "점령 시도시 취약해집니다. 모든 상태이상 내성, 회피, 막기 확률이 감소합니다.",
+        "abn_BG_FOBuff_Building_UIName": "건설 에너지",
+        "abn_BG_FOBuff_Building_RankDescription_ValueIndex0": "건설 에너지가 응축된 상태입니다. 건설 장치에 납품하여 건설을 할 수 있습니다.",
+        "abn_BG_FOBuff_Pyro_UIName": "염화의 기운",
+        "abn_BG_FOBuff_Pyro_Part_UIName": "염화의 기운 조각",
+        "abn_BG_FOBuff_Sylva_UIName": "숲의 기운",
+        "abn_BG_FOBuff_Sylva_Part_UIName": "숲의 기운 조각",
+        "abn_BG_FOBuff_Pyro_RankDescription_ValueIndex0": "완전한 염화의 기운이 되었습니다.\r\n귀환하여 파일로 변신석에서 변신이 가능합니다.",
+        "abn_BG_FOBuff_Pyro_Part_RankDescription_ValueIndex0": "염화의 기운이 담긴 조각입니다.  \r\n3개를 다 모으면 완전한 염화의 기운이 완성되어 파일로로 변신할 수 있게 됩니다. ",
+        "abn_BG_FOBuff_Sylva_RankDescription_ValueIndex0": "완전한 숲의 기운이 되었습니다.\r\n귀환하여 실반 변신석에서 변신이 가능합니다.",
+        "abn_BG_FOBuff_Sylva_Part_RankDescription_ValueIndex0": "숲의 기운이 담긴 조각입니다.  \r\n3개를 다 모으면 완전한 숲의 기운이 완성되어 실반으로 변신할 수 있게 됩니다. ",
+        "abn_BG_Sylva_BuildingStack_UIName": "실반의 숨결",
+        "abn_BG_Sylva_BuildingStack_RankDescription_ValueIndex0": "숲의 힘을 모아 다리와 벽을 생성할 수 있습니다. 최대 2회 숨결을 불어넣을 수 있습니다. ",
+        "abn_BG_Polymorph_Pylro_UIName": "염화의 기운",
+        "abn_BG_Polymorph_Pylro_RankDescription_ValueIndex0": "효과 시간 동안 파일로 변신 상태를 유지합니다. 이동 속도가 증가합니다.",
+        "abn_BG_Polymorph_Sylvan_UIName": "숲의 기운",
+        "abn_BG_Polymorph_Sylvan_RankDescription_ValueIndex0": "효과 시간 동안 실반 변신 상태를 유지합니다. 이동 속도가 증가합니다.",
+        "abn_BG_Sylvan_ForestGuard_FOUp_UIName": "숲의 강화기운",
+        "abn_BG_Sylvan_ForestGuard_FOUp_RankDescription_ValueIndex0": "실반의 보호로 인해 점령석의 기운이 상승합니다.",
+        "abn_BG_Sylvan_ForestGuard_PCUp_UIName": "숲의 보호",
+        "abn_BG_Sylvan_ForestGuard_PCUp_RankDescription_ValueIndex0": "실반의 보호 효과로 마나와 스태미나가 회복됩니다.",
+        "abn_BG_Pylro_FireDash_AoeGround_UIName": "염화",
+        "abn_BG_Sylvan_Entangle_Bind_UIName": "숲의 구속",
+        "abn_BG_Sylvan_Entangle_Bind_RankDescription_ValueIndex0": "숲의 기운으로 구속됩니다. \r\n일정 시간동안 이동불가.",
+        "abn_BG_Pylro_FireDash_AoeGround_RankDescription_ValueIndex0": "지속적으로 화염 피해를 입습니다.",
+        "abn_BG_Sylvan_ForestGuard_AoeGround_UIName": "숲의 보호",
+        "abn_BG_Pylro_DragonFlame_AoeGround_UIName": "염화",
+        "abn_BG_FOBuff_Building_FO_RankDescription_ValueIndex0": "응축된 건설 에너지를 담고 있습니다. 파괴 시 생성된 다리가 함께 사라집니다.",
+        "abn_BG_SealMode_FOBuff_AtkDefUp_RankDescription_ValueIndex0": "일시적으로 공격력과 방어력이 상승합니다.",
+        "abn_BG_SealMode_FOBuff_AttackUp_RankDescription_ValueIndex0": "일시적으로 공격력이 상승합니다.",
+        "abn_BG_SealMode_FOBuff_DefenseUp_RankDescription_ValueIndex0": "일시적으로 방어력이 상승합니다.",
+        "abn_BG_SealMode_FOBuff_AtksDmgr_RankDescription_ValueIndex0": "일시적으로 공격속도가 증가하고 받는 피해가 감소합니다.",
+        "NewRow_RankDescription_ValueIndex0": "일시적으로 공격속도가 증가하고 받는 피해가 감소합니다.",
+        "abn_BG_SealMode_FOBuff_MaxHp_RankDescription_ValueIndex0": "일시적으로 최대 생명력이 증가합니다.",
+        "abn_BG_SealMode_FOBuff_Gambling_Buff_UIName": "보호의 기운",
+        "abn_BG_SealMode_FOBuff_Gambling_Buff_RankDescription_ValueIndex0": "자신과 주변 아군에게 일시적으로 방어력이 증가하고 상태 이상 내성이 증가합니다.",
+        "abn_BG_SealMode_FOBuff_Gambling_DeBuff_UIName": "피에로그의 저주",
+        "abn_BG_SealMode_FOBuff_Gambling_DeBuff_RankDescription_ValueIndex0": "일시적으로 피에로그의 저주에 걸렸습니다.",
+        "abn_BG_SealMode_FOBuff_Stealth_RankDescription_ValueIndex0": "은신 및 상태 이상 면역 상태\r\n[스킬, 변신, 은신 사용 시 효과 해제]",
+        "abn_BG_SealMode_FOBuff_SpdStaUp_RankDescription_ValueIndex0": "일시적으로 이동 속도와 스테미너 재생이 증가합니다.",
+        "abn_BG_SealMode_FOBuff_Defense_Aura_UIName": "보호 효과",
+        "abn_BG_SealMode_FOBuff_Defense_Aura_RankDescription_ValueIndex0": "보호의 기운이 담긴 영역에 진입하여 방어력과 상태 이상 내성이 증가합니다.",
+        "abn_BG_SealMode_RelicEffect_Normal_UIName": "유물 운반자",
+        "abn_BG_SealMode_Normal_RelicEffect_RedTeam_RankDescription_ValueIndex0": "이동 속도, 방어력, 상태 이상 내성이 감소합니다.\r\n3분 이상 유물을 운반 중인 경우 과부하 상태가 됩니다.\r\n[점프, 워프, 변신 사용 불가]",
+        "abn_BG_SealMode_Normal_RelicEffect_BlueTeam_RankDescription_ValueIndex0": "이동 속도, 방어력, 상태 이상 내성이 감소합니다.\r\n3분 이상 유물을 운반 중인 경우 과부하 상태가 됩니다.\r\n[점프, 워프, 변신 사용 불가]",
+        "abn_BG_SealMode_Red_RelicEffect_OverTime_RedTeam_RankDescription_ValueIndex0": "이동 속도 및 상태 이상 내성이 증가합니다.\r\n3분 이상 유물을 운반 중인 경우 과부하 상태가 됩니다.\r\n[점프, 워프, 변신 사용 불가]",
+        "abn_BG_SealMode_Blue_RelicEffect_OverTime_BlueTeam_RankDescription_ValueIndex0": "이동 속도 및 상태 이상 내성이 증가합니다.\r\n3분 이상 유물을 운반 중인 경우 과부하 상태가 됩니다.\r\n[점프, 워프, 변신 사용 불가]",
+        "abn_BG_SealMode_Normal_RelicEffect_RedTeam_Aura_UIName": "동반 효과",
+        "abn_BG_SealMode_Normal_RelicEffect_RedTeam_Aura_RankDescription_ValueIndex0": "유물 운반자의 이동 속도 및 상태 이상 내성이 증가합니다.",
+        "abn_BG_SealMode_Normal_RelicGowith_RedTeam_UIName": "동반자의 기운",
+        "abn_BG_SealMode_Normal_RelicGowith_RedTeam_RankDescription_ValueIndex0": "아군 플레이어가 동반 중입니다.\r\n이동 속도 및 방어력이 증가합니다.\r\n[최대 10 중첩]",
+        "abn_BG_SealMode_Red_RelicEffect_OverTime_RedTeam_Aura_RankDescription_ValueIndex0": "유물 운반자의 이동 속도가 증가합니다.",
+        "abn_BG_SealMode_Blue_RelicEffect_OverTime_BlueTeam_Aura_RankDescription_ValueIndex0": "유물 운반자의 이동 속도가 증가합니다.",
+        "NewRow_0_RankDescription_ValueIndex0": "아군 플레이어가 동반 중입니다.\r\n이동 속도가 증가합니다.\r\n[최대 10 중첩]",
+        "NewRow_1_RankDescription_ValueIndex0": "아군 플레이어가 동반 중입니다.\r\n이동 속도가 증가합니다.\r\n[최대 10 중첩]",
+        "abn_BG_SealMode_RelicEffect_RedTeam_CD_UIName": "유물 과부하",
+        "abn_BG_SealMode_RelicEffect_RedTeam_CD_RankDescription_ValueIndex0": "체력의 5%의 피해를 지속적으로 받습니다.\r\n동반 중인 아군 1명 당 1% 피해를 감소시킵니다.\r\n[최대 5 중첩 감소]",
+        "abn_BG_SealMode_RelicEffect_BlueTeam_CD_UIName": "유물 과부하",
+        "abn_BG_SealMode_RelicEffect_BlueTeam_CD_RankDescription_ValueIndex0": "체력의 5%의 피해를 지속적으로 받습니다.\r\n동반 중인 아군 1명 당 1% 피해를 감소시킵니다.\r\n[최대 5 중첩 감소]"
+      },
+      "KeysToMetaData": {
+        "NewRow_1_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "NewRow_0_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_RelicEffect_BlueTeam_CD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_RelicEffect_RedTeam_CD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Blue_RelicEffect_OverTime_BlueTeam_Aura_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Red_RelicEffect_OverTime_RedTeam_Aura_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Normal_RelicGowith_RedTeam_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Normal_RelicGowith_RedTeam_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Normal_RelicEffect_RedTeam_Aura_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_Normal_RelicEffect_RedTeam_Aura_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_RelicEffect_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Defense_Aura_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Defense_Aura_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_SpdStaUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Stealth_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Gambling_DeBuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Gambling_DeBuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Gambling_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_Gambling_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_MaxHp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "NewRow_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_AtksDmgr_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_DefenseUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_AttackUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_SealMode_FOBuff_AtkDefUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Building_FO_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Pylro_DragonFlame_AoeGround_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_ForestGuard_AoeGround_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Pylro_FireDash_AoeGround_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_Entangle_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_Entangle_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Pylro_FireDash_AoeGround_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_ForestGuard_PCUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_ForestGuard_PCUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_ForestGuard_FOUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylvan_ForestGuard_FOUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Polymorph_Sylvan_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Polymorph_Sylvan_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Polymorph_Pylro_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Polymorph_Pylro_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylva_BuildingStack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Sylva_BuildingStack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Sylva_Part_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Sylva_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Pyro_Part_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Pyro_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Sylva_Part_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Sylva_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Pyro_Part_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Pyro_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Building_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Building_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FO_Interaction_Debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FO_Interaction_Debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_5_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_4_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_3_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_1_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_5_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_4_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_3_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_1_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_WarpArrival_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_PretectArea_HostilePC_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_PretectArea_HostilePC_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_WarpArrival_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FO_CCImmune_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FO_CCImmune_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Interaction_Fast_Rally_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Interaction_Fast_Rally_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_Aegis_Imperfect_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_Aegis_Imperfect_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_Aegis_Check_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_Aegis_Check_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_L16_Dummy_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_HealingMaster_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_HealingMaster_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BattleMaster_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Interaction_Fast_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Interaction_Fast_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Shadow_Part_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Shadow_Part_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Solar_Part_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Solar_Part_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Shadow_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Shadow_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Solar_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Solar_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_AttackDefenseUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_AttackDefenseUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_AttackUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_AttackUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_DefenseUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_DefenseUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Heal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Heal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_HealMana_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_HealMana_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Mana_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_Mana_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_SpeedUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_FOBuff_SpeedUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RallyCry_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_BG_ThunderBreaker_EvadeMagic": {
+          "MetaInfo": ""
+        },
+        "abn_BG_ThunderBreaker_EvadeMagic_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_BG_RockBreaker_InnerFire": {
+          "MetaInfo": ""
+        },
+        "abn_BG_RockBreaker_InnerFire_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_ThunderBreaker": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BG_ThunderBreaker_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_RockBreaker": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BG_RockBreaker_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_Solar": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BG_Solar_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_Polymorph_BG_Shadow": {
+          "MetaInfo": ""
+        },
+        "abn_Polymorph_BG_Shadow_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_BG_Solar_LightStun": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Solar_LightStun": {
+          "MetaInfo": ""
+        },
+        "abn_BG_Shadow_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_BG_Shadow_Stealth": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_L15_Dummy_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

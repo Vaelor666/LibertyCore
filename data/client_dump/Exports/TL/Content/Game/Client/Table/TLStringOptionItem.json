@@ -1,0 +1,113 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringOptionItem",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringOptionItem",
+    "StringTable": {
+      "TableNamespace": "TLOptionItem",
+      "KeysToEntries": {
+        "TLGame.TLOption.ChatBoilerplateMessage01_TextTitle": "1",
+        "TLGame.TLOption.ChatBoilerplateMessage02_TextTitle": "2",
+        "TLGame.TLOption.ChatBoilerplateMessage03_TextTitle": "3",
+        "TLGame.TLOption.ChatBoilerplateMessage04_TextTitle": "4",
+        "TLGame.TLOption.ChatBoilerplateMessage05_TextTitle": "5",
+        "TLGame.TLOption.ChatBoilerplateMessage06_TextTitle": "6",
+        "TLGame.TLOption.ChatBoilerplateMessage07_TextTitle": "7",
+        "TLGame.TLOption.ChatBoilerplateMessage08_TextTitle": "8",
+        "TLGame.TLOption.ChatBoilerplateMessage09_TextTitle": "9",
+        "TLGame.TLOption.ChatBoilerplateMessage10_TextTitle": "10",
+        "TLGame.TLInput.ShowBattleGroundsMatchStatus_TextTitle": "전장 현황 상세보기",
+        "TLGame.TLInput.ToggleHousingManagement_TextTitle": "주택 관리",
+        "TLGame.TLOption.SkipArtifactCutScene_TextTooltip": "아티팩트 연출 건너뛰기\r\n\r\n아티팩트 연출의 건너뛰기 여부를 설정합니다.",
+        "TLGame.TLOption.TLLineGliderCameraMode_TextTitle": "미리내 연출 카메라 적용",
+        "TLGame.TLOption.TLLineGliderCameraMode_TextTooltip": "미리내 탑승 시, 미리내 연출 카메라를 적용합니다.",
+        "TLGame.TLOption.SealedEquipPickupGrade_TextTitle": "붉은 서리 장비 아이템 자동 획득",
+        "TLGame.TLOption.SealedEquipPickupGrade_TextTooltip": "붉은 서리 장비 아이템의 획득 등급을 설정합니다.",
+        "TLGame.TLOption.SealedRunePickupGrade_TextTitle": "붉은 서리 룬 아이템 자동 획득",
+        "TLGame.TLOption.SealedRunePickupGrade_TextTooltip": "붉은 서리 룬 아이템의 획득 등급을 설정합니다.",
+        "TLGame.TLOption.SealedMaterialPickupGrade_TextTitle": "붉은 서리 잡화 아이템 자동 획득",
+        "TLGame.TLOption.SealedMaterialPickupGrade_TextTooltip": "붉은 서리 잡화 아이템의 획득 등급을 설정합니다.",
+        "TLGame.TLOption.AutoConvertItemLevel_TextTitle": "아이템 레벨",
+        "TLGame.TLOption.AutoConvertItemLevel_TextTooltip": "장비 아이템 자동 용해 조건\r\n\r\n장비 습득 시, 설정한 등급에 따라 자동으로 용해할 수 있습니다.\r\n자동 물질 변환과 중복으로 적용 시킬 수 없습니다.",
+        "TLGame.TLOption.bLockAlignToCameraInLineGlider_TextTitle": "미리내 탑승 중 마우스 조작으로 방향 제어 제한",
+        "TLGame.TLOption.bLockAlignToCameraInLineGlider_TextTooltip": "미리내 탑승 중 마우스 조작으로 방향 제어 제한\r\n\r\n미리내 탑승 중, 마우스 드래그로 카메라 변경 시, 캐릭터 진행 방향이 변경되는 것을 제한합니다.\r\n해당 설정은 클래식 조작에서만 유효합니다."
+      },
+      "KeysToMetaData": {
+        "TLGame.TLOption.SkipArtifactCutScene_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.bLockAlignToCameraInLineGlider_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.AutoConvertItemLevel_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.AutoConvertItemLevel_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedMaterialPickupGrade_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedMaterialPickupGrade_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedRunePickupGrade_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedRunePickupGrade_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedEquipPickupGrade_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.SealedEquipPickupGrade_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.TLLineGliderCameraMode_TextTooltip": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.TLLineGliderCameraMode_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLInput.ToggleHousingManagement_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLInput.ShowBattleGroundsMatchStatus_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage10_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage09_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage08_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage07_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage06_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage05_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage04_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage03_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage02_TextTitle": {
+          "MetaInfo": ""
+        },
+        "TLGame.TLOption.ChatBoilerplateMessage01_TextTitle": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

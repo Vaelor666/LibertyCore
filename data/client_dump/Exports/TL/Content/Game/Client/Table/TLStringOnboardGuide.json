@@ -1,0 +1,1985 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringOnboardGuide",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringOnboardGuide",
+    "StringTable": {
+      "TableNamespace": "TLOnboardGuide",
+      "KeysToEntries": {
+        "ContentsGuide_maxlevel_Pages_Index0_Title": "None",
+        "ContentsGuide_middle_Pages_Index0_Title": "None",
+        "WeaponGuide_Pages_Index0_Title": "None",
+        "ArenaGuide_Pages_Index0_Title": "None",
+        "RuneGuide_Pages_Index0_Title": "None",
+        "MagicPortalEvent_Pages_Index0_Title": "None",
+        "Weapon_Equip_Menu_Title": "메인 메뉴 - 장비 장착",
+        "Weapon_Equip_Menu_Pages_Index0_Title": "None",
+        "Weapon_Equip_Menu_Pages_Index1_Title": "None",
+        "Weapon_Equip_CharUI_Title": "캐릭터 - 장비 장착",
+        "Weapon_Equip_CharUI_Pages_Index0_Title": "None",
+        "Weapon_Equip_CharUI_Pages_Index1_Title": "None",
+        "Weapon_Equip_CharUI_Pages_Index2_Title": "None",
+        "Weapon_Equip_CharUI_Pages_Index3_Title": "None",
+        "Skill_Menu_Title": "메인 메뉴 - 스킬",
+        "Skill_Menu_Pages_Index0_Title": "None",
+        "Skill_Menu_Pages_Index1_Title": "None",
+        "Skill_SkillUI_Title": "스킬 - 스킬 설정",
+        "Skill_SkillUI_Pages_Index0_Title": "None",
+        "Skill_SkillUI_Pages_Index1_Title": "None",
+        "Skill_SkillUI_Pages_Index2_Title": "None",
+        "Skill_SkillUI_Pages_Index3_Title": "None",
+        "Skill_SkillUI_Pages_Index4_Title": "None",
+        "Character_Stat_Menu_Title": "메인 메뉴 - 스탯 적용",
+        "Character_Stat_Menu_Pages_Index0_Title": "None",
+        "Character_Stat_Menu_Pages_Index1_Title": "None",
+        "Character_Stat_CharUI_Title": "캐릭터 - 스탯 적용 01 (기본 구성 설명)",
+        "Character_Stat_CharUI_Pages_Index0_Title": "None",
+        "Character_Stat_CharUI_Pages_Index1_Title": "None",
+        "Character_Stat_CharUI_Pages_Index2_Title": "None",
+        "Character_Stat_CharUI_02_Title": "캐릭터 - 스탯 적용 02 (스탯 포인트 올렸을때)",
+        "Character_Stat_CharUI_02_Pages_Index0_Title": "None",
+        "Character_Stat_CharUI_02_Pages_Index1_Title": "None",
+        "Weapon_Enchant_Menu_Title": "[미사용] 메인 메뉴 - 강화",
+        "Weapon_Enchant_Menu_Pages_Index0_Title": "None",
+        "Weapon_Enchant_Menu_Pages_Index1_Title": "None",
+        "Weapon_Enchant_EnUI_01_Title": "[미사용] 장비 강화 - 강화 01(메뉴 설명)",
+        "Weapon_Enchant_EnUI_01_Pages_Index0_Title": "None",
+        "Weapon_Enchant_EnUI_02_Title": "[미사용] 장비 강화 - 강화 02(강화템 올려놓고 설명)",
+        "Weapon_Enchant_EnUI_02_Pages_Index0_Title": "None",
+        "Weapon_Enchant_EnUI_02_Pages_Index1_Title": "None",
+        "Weapon_Enchant_EnUI_02_Pages_Index2_Title": "None",
+        "Weapon_Enchant_EnUI_02_Pages_Index3_Title": "None",
+        "Weapon_EnchantTransfer_Menu_Title": "[미사용] 메인 메뉴 - 전승",
+        "Weapon_EnchantTransfer_Menu_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_Menu_Pages_Index1_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_01_Title": "[미사용] 장비 강화 - 전승 01(메뉴 설명)",
+        "Weapon_EnchantTransfer_EnUI_01_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_02_Title": "[미사용] 장비 강화 - 전승 02 (전승 탭 눌렀을 때 설명)",
+        "Weapon_EnchantTransfer_EnUI_02_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_03_Title": "[미사용] 장비 강화 - 전승 03 (전승 아이템 등록했을 때:재료 없음)",
+        "Weapon_EnchantTransfer_EnUI_03_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_03_2_Title": "[미사용] 장비 강화 - 전승 03_2 (전승 아이템 등록했을 때:재료 있음)",
+        "Weapon_EnchantTransfer_EnUI_03_2_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_04_Title": "[미사용] 장비 강화 - 전승 04 (전승 재료장비 등록했을 때)",
+        "Weapon_EnchantTransfer_EnUI_04_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_04_Pages_Index1_Title": "None",
+        "PopupGuide_Trait_Pages_Index0_Title": "None",
+        "Weapon_Trait_Menu_Title": "[미사용] 메인 메뉴 - 특성",
+        "Weapon_Trait_Menu_Pages_Index0_Title": "None",
+        "Weapon_Trait_Menu_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_01_Title": "[미사용] 장비 강화 - 특성 01(메뉴 설명)",
+        "Weapon_Trait_EnUI_01_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_02_Title": "[미사용] 장비 강화 - 특성 02 (특성 탭 눌렀을 때 설명)",
+        "Weapon_Trait_EnUI_02_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_Title": "[미사용] 장비 강화 - 특성 03 (특성 강화할 장비 등록할 때: 재료없음)",
+        "Weapon_Trait_EnUI_03_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_2_Title": "[미사용] 장비 강화 - 특성 03_2 (특성 강화할 장비 등록할 때: 특성 개방)",
+        "Weapon_Trait_EnUI_03_2_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_2_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_2_Pages_Index2_Title": "None",
+        "Weapon_Trait_EnUI_03_2_Pages_Index3_Title": "None",
+        "Weapon_Trait_EnUI_03_3_Title": "[미사용] 장비 강화 - 특성 03_3 (특성 강화할 장비 등록할 때: 특성 강화)",
+        "Weapon_Trait_EnUI_03_3_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_3_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_3_Pages_Index2_Title": "None",
+        "Weapon_Trait_EnUI_03_3_Pages_Index4_Title": "None",
+        "Weapon_Trait_EnUI_03_3_Pages_Index5_Title": "None",
+        "Craft_CraftUI_Title": "제작",
+        "Craft_CraftUI_Pages_Index0_Title": "None",
+        "Craft_CraftUI_Pages_Index1_Title": "None",
+        "Craft_CraftUI_Pages_Index2_Title": "None",
+        "Market_Menu_Title": "메인 메뉴 - 거래소",
+        "Market_Menu_Pages_Index0_Title": "None",
+        "Market_Menu_Pages_Index1_Title": "None",
+        "Market_MarketUI_01_Title": "거래소 - 구매 (메뉴 설명)",
+        "Market_MarketUI_01_Pages_Index0_Title": "None",
+        "Market_MarketUI_01_Pages_Index1_Title": "None",
+        "Market_MarketUI_01_Pages_Index2_Title": "None",
+        "Market_MarketUI_02_Title": "거래소 - 판매 (판매 탭 눌렀을 때)",
+        "Market_MarketUI_02_Pages_Index0_Title": "None",
+        "Market_MarketUI_03_Title": "[미사용] 거래소 - 거래 내역 (거래 내역 탭 눌렀을 때)",
+        "Market_MarketUI_03_Pages_Index0_Title": "None",
+        "Skill_Upgrade_Menu_Title": "메인 메뉴 - 스킬 강화",
+        "Skill_Upgrade_Menu_Pages_Index0_Title": "None",
+        "Skill_Upgrade_Menu_Pages_Index1_Title": "None",
+        "Skill_Upgrade_SkillUI_01_Title": "스킬 - 스킬 강화 01 (스킬 강화 표기 설명)",
+        "Skill_Upgrade_SkillUI_01_Pages_Index0_Title": "None",
+        "Skill_Upgrade_SkillUI_02_Title": "스킬 - 스킬 강화 02 (스킬 강화 탭 출력)",
+        "Skill_Upgrade_SkillUI_02_Pages_Index0_Title": "None",
+        "Skill_Upgrade_SkillUI_02_Pages_Index1_Title": "None",
+        "Skill_Upgrade_SkillUI_02_Pages_Index2_Title": "None",
+        "Skill_Upgrade_SkillUI_02_Pages_Index3_Title": "None",
+        "Alchemy_Menu_Title": "메인 메뉴 - 물질 변환",
+        "Alchemy_Menu_Pages_Index0_Title": "None",
+        "Alchemy_Menu_Pages_Index1_Title": "None",
+        "Alchemy_AlchemyUI_Title": "물질 변환 - 변환 가이드",
+        "Alchemy_AlchemyUI_Pages_Index0_Title": "None",
+        "Alchemy_AlchemyUI_Pages_Index1_Title": "None",
+        "Alchemy_AlchemyUI_Pages_Index2_Title": "None",
+        "Alchemy_AlchemyUI_Pages_Index3_Title": "None",
+        "Alchemy_AlchemyUI_Pages_Index4_Title": "None",
+        "Skill_Special_Menu_Title": "메인 메뉴 - 스킬 특화",
+        "Skill_Special_Menu_Pages_Index0_Title": "None",
+        "Skill_Special_Menu_Pages_Index1_Title": "None",
+        "Skill_SpecialUI_01_Title": "스킬 - 스킬 특화 (스킬 창 열었을 때 특화 탭 가이드)",
+        "Skill_SpecialUI_01_Pages_Index0_Title": "None",
+        "Skill_SpecialUI_02_Title": "스킬 - 스킬 특화 (스킬 특화 가이드)",
+        "Skill_SpecialUI_02_Pages_Index0_Title": "None",
+        "Skill_SpecialUI_02_Pages_Index1_Title": "None",
+        "Skill_SpecialUI_02_Pages_Index2_Title": "None",
+        "PD_Menu_Title": "메인 메뉴 - 협력 던전(차원진)",
+        "PD_Menu_Pages_Index0_Title": "None",
+        "PD_Menu_Pages_Index1_Title": "None",
+        "PD_PartyDungeonUI_Title": "협력 던전 - 차원진 가이드",
+        "PD_PartyDungeonUI_Pages_Index0_Title": "None",
+        "PD_PartyDungeonUI_Pages_Index1_Title": "None",
+        "PD_PartyDungeonUI_Pages_Index2_Title": "None",
+        "PD_PartyDungeonUI_Pages_Index3_Title": "None",
+        "Cooking_CookingUI_Title": "요리",
+        "Cooking_CookingUI_Pages_Index0_Title": "None",
+        "Cooking_CookingUI_Pages_Index1_Title": "None",
+        "Cooking_CookingUI_Pages_Index2_Title": "None",
+        "Cooking_CookingUI_Pages_Index3_Title": "None",
+        "Cooking_CookingUI_Pages_Index4_Title": "None",
+        "PD_ChallengeUI_Menu_Title": "메인 메뉴 - 협력 던전(도전 차원진)",
+        "PD_ChallengeUI_Menu_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_Menu_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_01_Title": "협력 던전 - 도전 차원진 01 (협력 던전 오픈 시 도전 차원진 탭 가이드)",
+        "PD_ChallengeUI_01_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_02_Title": "협력 던전 - 도전 차원진 02 (도전 차원진 프레임 오픈 시)",
+        "PD_ChallengeUI_02_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_02_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_02_Pages_Index2_Title": "None",
+        "PD_ChallengeUI_02_Pages_Index3_Title": "None",
+        "PD_ChallengeUI_02_Pages_Index4_Title": "None",
+        "PD_ChallengeUI_03_Title": "협력 던전 - 도전 차원진 03 (시즌 랭킹 팝업 출력 시)",
+        "PD_ChallengeUI_03_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_03_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_03_Pages_Index2_Title": "None",
+        "MD_Expedition_01_Title": "아미토이 원정 - 원정 가이드",
+        "MD_Expedition_01_Pages_Index0_Title": "None",
+        "MD_Expedition_01_Pages_Index1_Title": "None",
+        "MD_Expedition_01_Pages_Index2_Title": "None",
+        "MD_Expedition_01_Pages_Index3_Title": "None",
+        "MD_Expedition_01_Pages_Index4_Title": "None",
+        "MD_Expedition_02_Title": "아미토이 원정 - 보상 획득",
+        "MD_Expedition_02_Pages_Index0_Title": "None",
+        "WeeklyReward_Menu_Title": "메인 메뉴 - 주간 미션",
+        "WeeklyReward_Menu_Pages_Index0_Title": "None",
+        "WeeklyReward_Menu_Pages_Index1_Title": "None",
+        "WeeklyReward_01_Title": "주간 미션 - 기본 가이드(주간 미션 창 오픈 시)",
+        "WeeklyReward_01_Pages_Index0_Title": "None",
+        "WeeklyReward_01_Pages_Index1_Title": "None",
+        "WeeklyReward_02_Title": "주간 미션 - 보상 획득 가이드 (지난주 보상 탭 출력 시)",
+        "WeeklyReward_02_Pages_Index0_Title": "None",
+        "WeeklyReward_02_Pages_Index1_Title": "None",
+        "WeeklyReward_02_Pages_Index2_Title": "None",
+        "WaypointWarpGuide_Pages_Index0_Title": "None",
+        "Artifact_ArtifactUI_Title": "아티팩트 - 01 (장착 탭 오픈 시)",
+        "Artifact_ArtifactUI_Pages_Index0_Title": "None",
+        "Artifact_ArtifactUI_Pages_Index1_Title": "None",
+        "Artifact_ArtifactUI_Pages_Index2_Title": "None",
+        "FishCollection_FishCollectionUI_Title": "어류 도감",
+        "FishCollection_FishCollectionUI_Pages_Index0_Title": "None",
+        "FishCollection_FishCollectionUI_Pages_Index1_Title": "None",
+        "FishCollection_FishCollectionUI_Pages_Index2_Title": "None",
+        "FishCollection_FishCollectionUI_Pages_Index3_Title": "None",
+        "FishCollection_FishCollectionUI_Pages_Index4_Title": "None",
+        "WeaponSpecial_Menu_Title": "메인 메뉴 - 무기 전문화",
+        "WeaponSpecial_Menu_Pages_Index0_Title": "None",
+        "WeaponSpecial_Menu_Pages_Index1_Title": "None",
+        "WeaponSpecial_UI_Title": "무기 전문화 - 전문화 UI 오픈 시 가이드",
+        "WeaponSpecial_UI_Pages_Index0_Title": "None",
+        "Weapon_EquipSync_Title": "[미사용] 장비 강화 - 연동",
+        "Weapon_EquipSync_Pages_Index0_Title": "None",
+        "RuneBookUI_01_Title": "룬 북 - UI 오픈 시",
+        "RuneBookUI_01_Pages_Index0_Title": "None",
+        "RuneBookUI_02_Title": "룬 북 - 아이템 장착 시",
+        "RuneBookUI_02_Pages_Index0_Title": "None",
+        "Weapon_StatChange_01_Title": "스탯 전환 - 01 (장비 강화 UI 오픈 후 스탯 전환 탭 보고있을 때)",
+        "Weapon_StatChange_01_Pages_Index0_Title": "None",
+        "Weapon_StatChange_02_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)",
+        "Weapon_StatChange_02_Pages_Index0_Title": "None",
+        "PerkManage_Add_01_Title": "스킬 코어 각인 - 01 (스킬 코어 UI 오픈 후 각인 탭에서 각인 가능 무기 있을 때)",
+        "PerkManage_Add_01_Pages_Index0_Title": "None",
+        "PerkManage_Add_02_Title": "스킬 코어 각인 - 02 (각인 슬롯에 아이템 적용 시)",
+        "PerkManage_Add_02_Pages_Index0_Title": "None",
+        "PerkManage_Remove_01_Title": "스킬 코어 추출 - 01 (스킬 코어 UI 오픈 후 추출 탭에서 추출 가능 무기 있을 때)",
+        "PerkManage_Remove_01_Pages_Index0_Title": "None",
+        "PerkManage_Remove_02_Title": "스킬 코어 추출 - 02 (추출 슬롯에 아이템 적용 시)",
+        "PerkManage_Remove_02_Pages_Index0_Title": "None",
+        "RaidUI_Title": "레이드 UI",
+        "RaidUI_Pages_Index0_Title": "None",
+        "RaidUI_Pages_Index1_Title": "None",
+        "RaidUI_Pages_Index2_Title": "None",
+        "RaidUI_Pages_Index3_Title": "None",
+        "RaidUI_Pages_Index4_Title": "None",
+        "MagicPortalEvent_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Equip_Menu_GamePad_Title": "메인 메뉴 - 장비 장착(GamePad)",
+        "Weapon_Equip_Menu_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Equip_Menu_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Equip_CharUI_GamePad_Title": "캐릭터 - 장비 장착(GamePad)",
+        "Weapon_Equip_CharUI_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Equip_CharUI_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Equip_CharUI_GamePad_Pages_Index2_Title": "None",
+        "Weapon_Equip_CharUI_GamePad_Pages_Index3_Title": "None",
+        "Skill_Menu_GamePad_Title": "메인 메뉴 - 스킬(GamePad)",
+        "Skill_Menu_GamePad_Pages_Index0_Title": "None",
+        "Skill_Menu_GamePad_Pages_Index1_Title": "None",
+        "Skill_SkillUI_GamePad_Title": "스킬 - 스킬 설정 (GamePad)",
+        "Skill_SkillUI_GamePad_Pages_Index0_Title": "None",
+        "Skill_SkillUI_GamePad_Pages_Index1_Title": "None",
+        "Skill_SkillUI_GamePad_Pages_Index2_Title": "None",
+        "Skill_SkillUI_GamePad_Pages_Index3_Title": "None",
+        "Skill_SkillUI_GamePad_Pages_Index4_Title": "None",
+        "Character_Stat_Menu_GamePad_Title": "메인 메뉴 - 스탯 적용(GamePad)",
+        "Character_Stat_Menu_GamePad_Pages_Index0_Title": "None",
+        "Character_Stat_Menu_GamePad_Pages_Index1_Title": "None",
+        "Character_Stat_CharUI_01_GamePad_Title": "캐릭터 - 스탯 적용 01(스탯 설명)(GamePad)",
+        "Character_Stat_CharUI_01_GamePad_Pages_Index0_Title": "None",
+        "Character_Stat_CharUI_01_GamePad_Pages_Index1_Title": "None",
+        "Character_Stat_CharUI_02_GamePad_Title": "캐릭터 - 스탯 적용 02 (스탯 찍을 수 있는 상태)(GamePad)",
+        "Character_Stat_CharUI_02_GamePad_Pages_Index0_Title": "None",
+        "Character_Stat_CharUI_03_GamePad_Title": "[미사용] 캐릭터 - 스탯 적용 03 (스탯 상세)(GamePad)",
+        "Character_Stat_CharUI_03_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Enchant_Menu_GamePad_Title": "[미사용] 메인 메뉴 - 강화(GamePad)",
+        "Weapon_Enchant_Menu_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Enchant_Menu_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Enchant_EnUI_01_GamePad_Title": "[미사용] 장비 강화 - 강화 01(메뉴 설명)(GamePad)",
+        "Weapon_Enchant_EnUI_01_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Enchant_EnUI_02_GamePad_Title": "[미사용] 장비 강화 - 강화 02(강화템 올려놓고 설명)(GamePad)",
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index2_Title": "None",
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index3_Title": "None",
+        "Weapon_EnchantTransfer_Menu_GamePad_Title": "[미사용] 메인 메뉴 - 전승(GamePad)",
+        "Weapon_EnchantTransfer_Menu_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_Menu_GamePad_Pages_Index1_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_01_GamePad_Title": "[미사용] 장비 강화 - 전승 01(메뉴 설명)(GamePad)",
+        "Weapon_EnchantTransfer_EnUI_01_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_02_GamePad_Title": "[미사용] 장비 강화 - 전승 02 (전승 탭 눌렀을 때 설명)(GamePad)",
+        "Weapon_EnchantTransfer_EnUI_02_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_03_GamePad_Title": "[미사용] 장비 강화 - 전승 03 (전승 아이템 등록했을 때:재료 없음)(GamePad)",
+        "Weapon_EnchantTransfer_EnUI_03_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_03_2_GamePad_Title": "[미사용] 장비 강화 - 전승 03_2 (전승 아이템 등록했을 때:재료 있음)(GamePad)",
+        "Weapon_EnchantTransfer_EnUI_03_2_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Title": "[미사용] 장비 강화 - 전승 04 (전승 재료장비 등록)(GamePad)",
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Trait_Menu_GamePad_Title": "[미사용] 메인 메뉴 - 특성(GamePad)",
+        "Weapon_Trait_Menu_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_Menu_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_01_GamePad_Title": "[미사용] 장비 강화 - 특성 01(메뉴 설명)(GamePad)",
+        "Weapon_Trait_EnUI_01_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_02_GamePad_Title": "[미사용] 장비 강화 - 특성 02 (특성 탭 눌렀을 때 설명)(GamePad)",
+        "Weapon_Trait_EnUI_02_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_GamePad_Title": "[미사용] 장비 강화 - 특성 03 (특성 강화할 장비 등록: 재료없음)(GamePad)",
+        "Weapon_Trait_EnUI_03_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_2_GamePad_Title": "[미사용] 장비 강화 - 특성 03_2 (특성 강화할 장비 등록할 때: 특성 개방)(GamePad)",
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index2_Title": "None",
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index3_Title": "None",
+        "Weapon_Trait_EnUI_03_3_GamePad_Title": "[미사용] 장비 강화 - 특성 03_3 (특성 강화할 장비 등록할 때: 특성 강화)(GamePad)",
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index0_Title": "None",
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index1_Title": "None",
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index2_Title": "None",
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index4_Title": "None",
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index5_Title": "None",
+        "Craft_CraftUI_GamePad_Title": "제작(GamePad)",
+        "Craft_CraftUI_GamePad_Pages_Index0_Title": "None",
+        "Craft_CraftUI_GamePad_Pages_Index1_Title": "None",
+        "Craft_CraftUI_GamePad_Pages_Index2_Title": "None",
+        "Market_Menu_GamePad_Title": "메인 메뉴 - 거래소(GamePad)",
+        "Market_Menu_GamePad_Pages_Index0_Title": "None",
+        "Market_Menu_GamePad_Pages_Index1_Title": "None",
+        "Market_MarketUI_01_GamePad_Title": "거래소 - 구매 (메뉴 설명)(GamePad)",
+        "Market_MarketUI_01_GamePad_Pages_Index0_Title": "None",
+        "Market_MarketUI_01_GamePad_Pages_Index1_Title": "None",
+        "Market_MarketUI_01_GamePad_Pages_Index2_Title": "None",
+        "Market_MarketUI_02_GamePad_Title": "거래소 - 판매 (판매 탭 눌렀을 때)(GamePad)",
+        "Market_MarketUI_02_GamePad_Pages_Index0_Title": "None",
+        "Market_MarketUI_03_GamePad_Title": "[미사용] 거래소 - 거래 내역 (거래 내역 탭 눌렀을 때)(GamePad)",
+        "Market_MarketUI_03_GamePad_Pages_Index0_Title": "None",
+        "Skill_Upgrade_Menu_GamePad_Title": "메인 메뉴 - 스킬 강화(GamePad)",
+        "Skill_Upgrade_Menu_GamePad_Pages_Index0_Title": "None",
+        "Skill_Upgrade_Menu_GamePad_Pages_Index1_Title": "None",
+        "Skill_Upgrade_SkillUI_01_GampPad_Title": "스킬 - 스킬 강화 01 (스킬 강화 표기 설명)(GamePad)",
+        "Skill_Upgrade_SkillUI_01_GampPad_Pages_Index0_Title": "None",
+        "Skill_Upgrade_SkillUI_02_GamePad_Title": "스킬 - 스킬 강화 02 (스킬 강화 탭 출력)(GamePad)",
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index0_Title": "None",
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index1_Title": "None",
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index2_Title": "None",
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index3_Title": "None",
+        "Alchemy_Menu_GamePad_Title": "메인 메뉴 - 물질 변환(GamePad)",
+        "Alchemy_Menu_GamePad_Pages_Index0_Title": "None",
+        "Alchemy_Menu_GamePad_Pages_Index1_Title": "None",
+        "Alchemy_AlchemyUI_GamePad_Title": "물질 변환 - 변환 가이드(GamePad)",
+        "Alchemy_AlchemyUI_GamePad_Pages_Index0_Title": "None",
+        "Alchemy_AlchemyUI_GamePad_Pages_Index1_Title": "None",
+        "Alchemy_AlchemyUI_GamePad_Pages_Index2_Title": "None",
+        "Alchemy_AlchemyUI_GamePad_Pages_Index3_Title": "None",
+        "Alchemy_AlchemyUI_GamePad_Pages_Index4_Title": "None",
+        "Skill_Special_Menu_GamePad_Title": "메인 메뉴 - 스킬 특화 (GamePad)",
+        "Skill_Special_Menu_GamePad_Pages_Index0_Title": "None",
+        "Skill_Special_Menu_GamePad_Pages_Index1_Title": "None",
+        "Skill_SpecialUI_01_GamePad_Title": "스킬 - 스킬 특화 (스킬 창 열었을 때 특화 탭 가이드)(GamePad)",
+        "Skill_SpecialUI_01_GamePad_Pages_Index0_Title": "None",
+        "Skill_SpecialUI_02_GamePad_Title": "스킬 - 스킬 특화 (스킬 특화 가이드)(GamePad)",
+        "Skill_SpecialUI_02_GamePad_Pages_Index0_Title": "None",
+        "Skill_SpecialUI_02_GamePad_Pages_Index1_Title": "None",
+        "Skill_SpecialUI_02_GamePad_Pages_Index2_Title": "None",
+        "PD_Menu_GamePad_Title": "메인 메뉴 - 협력 던전(차원진)(GamePad)",
+        "PD_Menu_GamePad_Pages_Index0_Title": "None",
+        "PD_Menu_GamePad_Pages_Index1_Title": "None",
+        "PD_PartyDungeonUI_GamePad_Title": "협력 던전 - 차원진 가이드(GamePad)",
+        "PD_PartyDungeonUI_GamePad_Pages_Index0_Title": "None",
+        "PD_PartyDungeonUI_GamePad_Pages_Index1_Title": "None",
+        "PD_PartyDungeonUI_GamePad_Pages_Index2_Title": "None",
+        "PD_PartyDungeonUI_GamePad_Pages_Index3_Title": "None",
+        "Cooking_CookingUI_GamePad_Title": "요리(GamePad)",
+        "Cooking_CookingUI_GamePad_Pages_Index0_Title": "None",
+        "Cooking_CookingUI_GamePad_Pages_Index1_Title": "None",
+        "Cooking_CookingUI_GamePad_Pages_Index2_Title": "None",
+        "Cooking_CookingUI_GamePad_Pages_Index3_Title": "None",
+        "Cooking_CookingUI_GamePad_Pages_Index4_Title": "None",
+        "PD_ChallengeUI_Menu_GamePad_Title": "메인 메뉴 - 협력 던전(도전 차원진)(GamePad)",
+        "PD_ChallengeUI_Menu_GamePad_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_Menu_GamePad_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_01_GamePad_Title": "협력 던전 - 도전 차원진 01 (협력 던전 오픈 시 도전 차원진 탭 가이드)(GamePad)",
+        "PD_ChallengeUI_01_GamePad_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_02_GamePad_Title": "협력 던전 - 도전 차원진 02 (도전 차원진 프레임 오픈 시)(GamePad)",
+        "PD_ChallengeUI_02_GamePad_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_02_GamePad_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_02_GamePad_Pages_Index2_Title": "None",
+        "PD_ChallengeUI_02_GamePad_Pages_Index3_Title": "None",
+        "PD_ChallengeUI_02_GamePad_Pages_Index4_Title": "None",
+        "PD_ChallengeUI_03_GamePad_Title": "협력 던전 - 도전 차원진 03 (시즌 랭킹 팝업 출력 시)(GamePad)",
+        "PD_ChallengeUI_03_GamePad_Pages_Index0_Title": "None",
+        "PD_ChallengeUI_03_GamePad_Pages_Index1_Title": "None",
+        "PD_ChallengeUI_03_GamePad_Pages_Index2_Title": "None",
+        "MD_Expedition_01_GamePad_Title": "아미토이 원정 - 원정 가이드(GamePad)",
+        "MD_Expedition_01_GamePad_Pages_Index0_Title": "None",
+        "MD_Expedition_01_GamePad_Pages_Index1_Title": "None",
+        "MD_Expedition_01_GamePad_Pages_Index2_Title": "None",
+        "MD_Expedition_01_GamePad_Pages_Index3_Title": "None",
+        "MD_Expedition_01_GamePad_Pages_Index4_Title": "None",
+        "MD_Expedition_02_GamePad_Title": "아미토이 원정 - 보상 획득(GamePad)",
+        "MD_Expedition_02_GamePad_Pages_Index0_Title": "None",
+        "WeeklyReward_Menu_GamePad_Title": "메인 메뉴 - 주간 미션(GamePad)",
+        "WeeklyReward_Menu_GamePad_Pages_Index0_Title": "None",
+        "WeeklyReward_Menu_GamePad_Pages_Index1_Title": "None",
+        "WeeklyReward_01_GamePad_Title": "주간 미션 - 기본 가이드(주간 미션 창 오픈 시)(GamePad)",
+        "WeeklyReward_01_GamePad_Pages_Index0_Title": "None",
+        "WeeklyReward_01_GamePad_Pages_Index1_Title": "None",
+        "WeeklyReward_02_GamePad_Title": "주간 미션 - 보상 획득 가이드 (지난주 보상 탭 출력 시)(GamePad)",
+        "WeeklyReward_02_GamePad_Pages_Index0_Title": "None",
+        "WeeklyReward_02_GamePad_Pages_Index1_Title": "None",
+        "WeeklyReward_02_GamePad_Pages_Index2_Title": "None",
+        "WaypointWarpGuide_GamePad_Pages_Index0_Title": "None",
+        "Artifact_ArtifactUI_GamePad_Title": "아티팩트 - 01 (장착 탭 오픈 시)(GamePad)",
+        "Artifact_ArtifactUI_GamePad_Pages_Index0_Title": "None",
+        "Artifact_ArtifactUI_GamePad_Pages_Index1_Title": "None",
+        "Artifact_ArtifactUI_GamePad_Pages_Index2_Title": "None",
+        "FishCollection_FishCollectionUI_GamePad_Title": "어류 도감",
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index0_Title": "None",
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index1_Title": "None",
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index2_Title": "None",
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index3_Title": "None",
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index4_Title": "None",
+        "WeaponSpecial_Menu_GamePad_Title": "메인 메뉴 - 무기 전문화(GamePad)",
+        "WeaponSpecial_Menu_GamePad_Pages_Index0_Title": "None",
+        "WeaponSpecial_Menu_GamePad_Pages_Index1_Title": "None",
+        "WeaponSpecial_UI_GamePad_Title": "무기 전문화 - 전문화 UI 오픈 시 가이드(GamePad)",
+        "WeaponSpecial_UI_GamePad_Pages_Index0_Title": "None",
+        "Weapon_EquipSync_GamePad_Title": "[미사용] 장비 강화 - 연동(GamePad)",
+        "Weapon_EquipSync_GamePad_Pages_Index0_Title": "None",
+        "RuneBookUI_01_GamePad_Title": "룬 북 - UI 오픈 시",
+        "RuneBookUI_01_GamePad_Pages_Index0_Title": "None",
+        "RuneBookUI_02_GamePad_Title": "룬 북 - 아이템 장착 시",
+        "RuneBookUI_02_GamePad_Pages_Index0_Title": "None",
+        "Weapon_StatChange_01_GamePad_Title": "스탯 전환 - 01 (장비 강화 UI 오픈 후 스탯 전환 탭 보고있을 때)(GamePad)",
+        "Weapon_StatChange_01_GamePad_Pages_Index0_Title": "None",
+        "Weapon_StatChange_02_GamePad_Title": "스탯 전환 - 02 (스탯 전환 슬롯에 아이템 선택 시)(GamePad)",
+        "Weapon_StatChange_02_GamePad_Pages_Index0_Title": "None",
+        "PerkManage_Add_01_GamePad_Title": "스킬 코어 각인 - 01 (스킬 코어 UI 오픈 후 각인 탭에서 각인 가능 무기 있을 때)(GamePad)",
+        "PerkManage_Add_01_GamePad_Pages_Index0_Title": "None",
+        "PerkManage_Add_02_GamePad_Title": "스킬 코어 각인 - 02 (각인 슬롯에 아이템 적용 시)(GamePad)",
+        "PerkManage_Add_02_GamePad_Pages_Index0_Title": "None",
+        "PerkManage_Remove_01_GamePad_Title": "스킬 코어 추출 - 01 (스킬 코어 UI 오픈 후 추출 탭에서 추출 가능 무기 있을 때)(GamePad)",
+        "PerkManage_Remove_01_GamePad_Pages_Index0_Title": "None",
+        "PerkManage_Remove_02_GamePad_Title": "스킬 코어 추출 - 02 (추출 슬롯에 아이템 적용 시)(GamePad)",
+        "PerkManage_Remove_02_GamePad_Pages_Index0_Title": "None",
+        "RaidUI_GamePad_Title": "레이드 UI(GamePad)",
+        "RaidUI_GamePad_Pages_Index0_Title": "None",
+        "RaidUI_GamePad_Pages_Index1_Title": "None",
+        "RaidUI_GamePad_Pages_Index2_Title": "None",
+        "RaidUI_GamePad_Pages_Index3_Title": "None",
+        "RaidUI_GamePad_Pages_Index4_Title": "None",
+        "InterServerSiegeUI_01_Title": "인터서버 공성전 UI (참가신청)",
+        "InterServerSiegeUI_01_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_01_Pages_Index1_Title": "None",
+        "InterServerSiegeUI_01_Pages_Index2_Title": "None",
+        "InterServerSiegeUI_01_Pages_Index3_Title": "None",
+        "InterServerSiegeUI_02_Title": "인터서버 공성전 UI (매칭공개)",
+        "InterServerSiegeUI_02_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_02_Pages_Index1_Title": "None",
+        "InterServerSiegeUI_02_Pages_Index2_Title": "None",
+        "InterServerSiegeUI_03_Title": "인터서버 공성전 UI (기록)",
+        "InterServerSiegeUI_03_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_03_Pages_Index1_Title": "None",
+        "InterServerSiegeUI_01_GamePad_Title": "인터서버 공성전 UI (GamePad 참가신청)",
+        "InterServerSiegeUI_01_GamePad_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_01_GamePad_Pages_Index1_Title": "None",
+        "InterServerSiegeUI_01_GamePad_Pages_Index2_Title": "None",
+        "InterServerSiegeUI_01_GamePad_Pages_Index3_Title": "None",
+        "InterServerSiegeUI_02_GamePad_Title": "인터서버 공성전 UI (GamePad 매칭공개)",
+        "InterServerSiegeUI_02_GamePad_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_02_GamePad_Pages_Index1_Title": "None",
+        "InterServerSiegeUI_02_GamePad_Pages_Index2_Title": "None",
+        "InterServerSiegeUI_03_GamePad_Title": "인터서버 공성전 UI (GamePad 기록)",
+        "InterServerSiegeUI_03_GamePad_Pages_Index0_Title": "None",
+        "InterServerSiegeUI_03_GamePad_Pages_Index1_Title": "None",
+        "Artifact_ArtifactUI_02_Title": "아티팩트 - 02 (비교 UI 오픈 시)",
+        "Artifact_ArtifactUI_02_GamePad_Title": "아티팩트 - 02 (비교 UI 오픈 시)(GamePad)",
+        "NewRow_1_Title": "특성 UI - 특성 강화 01 (UI 오픈 시 목록 설명)",
+        "NewRow_2_Title": "[미사용] 특성 UI - 특성 강화 02 (강화 대상 아이템 선택 시)",
+        "NewRow_Title": "특성 UI - 특성 강화 01 (UI 오픈 시 목록 설명)",
+        "NewRow_0_Title": "특성 UI - 특성 강화 02 (강화 대상 아이템 선택 시)",
+        "TraitUI_EnTab_01_GamePad_Title": "특성 UI - 특성 강화 01 (UI 오픈 시 목록 설명)(GamePad)",
+        "TraitUI_EnTab_02_GamePad_Title": "[미사용] 특성 UI - 특성 강화 02 (강화 대상 아이템 선택 시)(GamePad)",
+        "PD_ChallengeUI_V2_01_Title": "협력 던전 - 도전 차원진 V2 (도전 차원진 전체 가이드)",
+        "PD_ChallengeUI_V2_01_GamePad_Title": "협력 던전 - 도전 차원진 V2 (도전 차원진 전체 가이드)(GamePad)",
+        "Housing_Setting_Title": "개인 주택 - 내 집 관리: 집 설정",
+        "Housing_Storage_Title": "개인 주택  - 내 집 관리: 창고 관리",
+        "Housing_Replace_Title": "개인 주택  - 배치",
+        "Housing_Setting_GamePad_Title": "개인 주택  - 내 집 관리: 집 설정(GamePad)",
+        "Housing_Storage_GamePad_Title": "개인 주택  - 내 집 관리: 창고 관리(GamePad)",
+        "Housing_Replace_GamePad_Title": "개인 주택  - 배치(GamePad)",
+        "Housing_Processing_Title": "개인 주택  - 재료 가공",
+        "Housing_Furniture_Title": "개인 주택  - 가구 제작",
+        "Housing_Processing_GamePad_Title": "개인 주택  - 재료 가공(GamePad)",
+        "Housing_Furniture_GamePad_Title": "개인 주택  - 가구 제작(GamePad)",
+        "TEXT_RES_OB_GUIDE_HOUSING_TITLE": "개인 주택 ",
+        "StepMissionUI_GamePad_Title": "각성의 여정(GamePad)",
+        "AchieveUI_Title": "업적 UI",
+        "AchieveUI_GamePad_Title": "업적 UI(GamePad)",
+        "Battlegrounds_Application_Title": "전장-신청",
+        "Battlegrounds_Application_MatchingPopup_Title": "전장-신청-등록팝업",
+        "Battlegrounds_Application_MatchingProgress_Title": "전장-신청-진행",
+        "Battlegrounds_Ranking_Title": "전장-랭킹",
+        "Battlegrounds_Record_Recent_Title": "전장-기록-최근",
+        "Battlegrounds_Record_Total_Title": "전장-기록-전체",
+        "Battlegrounds_Application_GamePad_Title": "전장-신청 (GamePad)",
+        "Battlegrounds_Application_MatchingPopup_GamePad_Title": "전장-신청-등록팝업 (GamePad)",
+        "Battlegrounds_Application_MatchingProgress_GamePad_Title": "전장-신청-진행 (GamePad)",
+        "Battlegrounds_Ranking_GamePad_Title": "전장-랭킹 (GamePad)",
+        "Battlegrounds_Record_Recent_GamePad_Title": "전장-기록-최근 (GamePad)",
+        "Battlegrounds_Record_Total_GamePad_Title": "전장-기록-전체 (GamePad)",
+        "GrowthNaviWidget_Title": "레벨업 성장 가이드 - 재선택",
+        "GrowthNaviWidget_GamePad_Title": "레벨업 성장 가이드 - 재선택(GamePad)",
+        "Housing_FurnitureDyeColor_Title": "개인 주택 - 가구 염색",
+        "Housing_FurnitureDyeColor_GamePad_Title": "개인 주택 - 가구 염색(GamePad)",
+        "Artifact_ArtifactUI_03_Title": "아티팩트 - 03 (세공 탭 오픈 시)",
+        "Artifact_ArtifactUI_03_GamePad_Title": "아티팩트 - 03 (세공 탭 오픈 시)(GamePad)",
+        "TraitUI_EnTab_TraitOpen_Title": "특성 UI - 개방 (강화 탭 - 개방 패널 오픈)",
+        "TraitUI_EnTab_TraitEnchant_Title": "특성 UI - 강화 (강화 탭 - 강화 패널 오픈)",
+        "TraitUI_EnTab_TraitEnchant_Pages_Index3_Title": "None",
+        "TraitUI_EnTab_TraitOpen_GamePad_Title": "특성 UI - 개방 (강화 탭 - 개방 패널 오픈)(GamePad)",
+        "TraitUI_EnTab_TraitEnchant_GamePad_Title": "특성 UI - 강화 (강화 탭 - 강화 패널 오픈)(GamePad)",
+        "OB_Purify_01_Title": "정화 UI - UI 오픈 시",
+        "OB_Purify_02_Title": "정화 UI -  정화 진행(정화 아이템 셀렉 시)",
+        "OB_Rift_00_Title": "닉스의 잔영",
+        "OB_Rift_00_Pages_Index0_Title": "닉스의 잔영",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index0_TitleText": "기본 정보",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index0_ContentText": "^<imgf=IMG_Help_Dot_Markup_01> 닉스의 잔영은 PvP가 가능한 격전지입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 1~4인 파티로 참여할 수 있으며, 소수 정예 플레이에 최적화되어 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 폭설의 영향으로 일반 닉스와 달리 체력 회복 효과가 감소합니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 일정 시간 동안 유지되는 세션 제로 진행되며, 입장 제한 없이 자유롭게 참여할 수 있습니다. 다만 세션 생성 후 일정 시간이 지나면 신규 인원은 더 이상 입장할 수 없습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 한 세션의 진행 시간은 30분입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 반복 입장이 가능하여 여러 차례 도전할 수 있습니다.",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index1_TitleText": "진행 방식",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index1_ContentText": "^<imgf=IMG_Help_Dot_Markup_01> 자원 확보\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 세션 시작 시 각 지역에 초기 1회만 생성되는 몬스터와 보물 상자가 등장합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 경쟁이 치열한 보스 대신 엘리트 몬스터를 공략하는 것도 효율적인 선택이 될 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 보스 등장\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 세션 시작 후 일정 시간 경과 시 보스 몬스터가 출현합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 보스 처치를 통해 가치 높은 보상을 획득할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 붉은 서리 아이템 획득\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 닉스의 잔영에서는 붉은 서리 아이템을 획득할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 붉은 서리 아이템 중, 상위 티어 아이템은 닉스의 잔영에서만 획득 가능합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 획득한 아이템은 즉시 사용할 수 없으며, 먼저 정화의 성소를 찾아 정화해야 합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 정화가 완료되면 아이템이 붉은 서리 가방에서 일반 가방으로 이동하며 장착 및 사용이 가능합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 정화는 보유한 정화 포인트 한도 내에서만 진행할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 탈출\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 세션 시작 후 5분이 지나면 탈출 포트를 사용하여 전장 이탈이 가능합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 각 사냥터에는 2개씩, 총 10개의 탈출 포트가 배치됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 시간이 지날수록 일부 탈출 포트가 사라져 탈출 경로가 제한됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 전리품을 손에 넣고 무사히 탈출하는 것이 닉스의 잔영의 핵심 목표입니다.",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index2_TitleText": "특이사항",
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index2_ContentText": "^<imgf=IMG_Help_Dot_Markup_01> 사망 및 전리품 손실\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 아이템을 소지한 상태로 사망하면 전리품을 잃을 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 정화를 완료하지 않은 상태로 전장을 이탈해도 획득한 아이템을 모두 잃게 됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 안전 가방에 등록된 아이템은 사망 시에도 보호됩니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 수풀 활용\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 닉스의 잔영 곳곳에는 은신이 가능한 수풀이 존재합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 수풀 내부에 숨어 있으면 다른 이용자가 같은 수풀에 진입하기 전까지 내부를 확인할 수 없습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 수풀 안의 대상은 타겟팅할 수 없습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 매복, 추적 회피, 은신 등 다양한 전술에 활용할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 전용 아이템 활용\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 얼어붙은 주문서를 사용하여 추격을 따돌리거나 교전 위치를 변경하는 등 다양한 전술적 활용이 가능합니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 미리내 활성화\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 미리내는 세션 진행 후 일정 시간이 지나면 활성화되며, 전장의 흐름과 이용자들의 동선에 영향을 미칠 수 있습니다."
+      },
+      "KeysToMetaData": {
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index2_ContentText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index2_TitleText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index1_ContentText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index1_TitleText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index0_ContentText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Paragraphs_Index0_TitleText": {
+          "MetaInfo": ""
+        },
+        "OB_Rift_00_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_02_Title": {
+          "MetaInfo": ""
+        },
+        "OB_Purify_01_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_TraitEnchant_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_TraitOpen_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_TraitEnchant_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_TraitEnchant_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_TraitOpen_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_FurnitureDyeColor_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_FurnitureDyeColor_Title": {
+          "MetaInfo": ""
+        },
+        "GrowthNaviWidget_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "GrowthNaviWidget_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Record_Total_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Record_Recent_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Ranking_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_MatchingProgress_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_MatchingPopup_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Record_Total_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Record_Recent_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Ranking_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_MatchingProgress_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_MatchingPopup_Title": {
+          "MetaInfo": ""
+        },
+        "Battlegrounds_Application_Title": {
+          "MetaInfo": ""
+        },
+        "AchieveUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "AchieveUI_Title": {
+          "MetaInfo": ""
+        },
+        "StepMissionUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_OB_GUIDE_HOUSING_TITLE": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Furniture_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Processing_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Furniture_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Processing_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Replace_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Storage_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Setting_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Replace_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Storage_Title": {
+          "MetaInfo": ""
+        },
+        "Housing_Setting_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_V2_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_V2_01_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "TraitUI_EnTab_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "NewRow_0_Title": {
+          "MetaInfo": ""
+        },
+        "NewRow_Title": {
+          "MetaInfo": ""
+        },
+        "NewRow_2_Title": {
+          "MetaInfo": ""
+        },
+        "NewRow_1_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "InterServerSiegeUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EquipSync_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EquipSync_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_UI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_UI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "WaypointWarpGuide_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_01_GampPad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_01_GampPad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index5_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_2_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_2_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_03_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_03_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_02_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_02_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_01_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_01_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_01_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_GamePad_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_GamePad_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_GamePad_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_GamePad_Title": {
+          "MetaInfo": ""
+        },
+        "MagicPortalEvent_GamePad_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RaidUI_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_02_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Remove_01_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_02_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PerkManage_Add_01_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_02_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_StatChange_01_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RuneBookUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EquipSync_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EquipSync_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_UI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_UI_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponSpecial_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "FishCollection_FishCollectionUI_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Artifact_ArtifactUI_Title": {
+          "MetaInfo": ""
+        },
+        "WaypointWarpGuide_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_02_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_01_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeeklyReward_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_02_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "MD_Expedition_01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_ChallengeUI_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Cooking_CookingUI_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_PartyDungeonUI_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "PD_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SpecialUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Special_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_AlchemyUI_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Alchemy_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_SkillUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Upgrade_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_03_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_MarketUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Market_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Craft_CraftUI_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Pages_Index5_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_3_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_EnUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Trait_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "PopupGuide_Trait_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_04_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_2_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_03_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_EnUI_01_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_EnchantTransfer_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_02_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Enchant_EnUI_01_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_CharUI_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Character_Stat_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Pages_Index4_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_SkillUI_Title": {
+          "MetaInfo": ""
+        },
+        "Skill_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_Pages_Index3_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_Pages_Index2_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_CharUI_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_Pages_Index1_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Weapon_Equip_Menu_Title": {
+          "MetaInfo": ""
+        },
+        "MagicPortalEvent_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "RuneGuide_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "ArenaGuide_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "WeaponGuide_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "ContentsGuide_middle_Pages_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "ContentsGuide_maxlevel_Pages_Index0_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="972982491" id="Polymorph_Skill_EP_S_Skill_set_SE" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="눈싸움 서포터 여름" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="972654811" id="Skill_EP_S_WaterBring" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972720347">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_S_WaterBring" default_skill_id_disable="true">
+                  <if_abnormal_state abnormal_state_id="abn_SE_EventEffect" min_count="1">
+                    <set_skill skill_id="Skill_EP_S_WaterBring" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972785883" id="Skill_EP_S_WarmWind" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971278555">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_S_WarmWind" default_skill_id_disable="true">
+                  <if_abnormal_state abnormal_state_id="abn_SE_EventEffect" min_count="3">
+                    <set_skill skill_id="Skill_EP_S_WarmWind" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="971344091" id="Skill_EP_S_WaterStealth" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971409627">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_S_WaterStealth" default_skill_id_disable="true">
+                  <if_abnormal_state abnormal_state_id="abn_EP_S_Stealth_Context" min_count="0">
+                    <set_skill skill_id="Skill_EP_S_WaterStealth_Context" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state abnormal_state_id="abn_SE_EventEffect" min_count="5">
+                    <set_skill skill_id="Skill_EP_S_WaterStealth" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972398228" id="Skill_EP_S_WaterShot" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972463764">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_S_WaterShot" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_SE_EventEffect" min_count="0">
+                    <set_skill skill_id="Skill_EP_S_WaterShot" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

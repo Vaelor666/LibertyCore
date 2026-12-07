@@ -1,0 +1,346 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSpecialShopCategoryTable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSpecialShopCategoryTable",
+    "StringTable": {
+      "TableNamespace": "TLSpecialShopCategoryTable",
+      "KeysToEntries": {
+        "Newbie_CategoryName": "모험 지원",
+        "Comback_CategoryName": "모험 지원",
+        "HotDeal_CategoryName": "핫딜 상품",
+        "Recommand_CategoryName": "추천",
+        "Membership_CategoryName": "솔리시움의 축복 플러스",
+        "AppearanceWeapon_CategoryName": "무기 꾸미기",
+        "Event_CategoryName": "이벤트",
+        "Event_boutique_CategoryName": "미러 부티크 컬렉션",
+        "Polymorph_CategoryName": "변신 / 아미토이",
+        "Appearance_CategoryName": "꾸미기",
+        "Consumable_CategoryName": "소모품",
+        "PassTicket_CategoryName": "패스",
+        "Charge_CategoryName": "재화",
+        "Mileage_CategoryName": "마일리지",
+        "Pass_CategoryName": "패스 상점",
+        "Pass_240103_CategoryName": "패스 상점",
+        "Pass_240131_CategoryName": "패스 상점",
+        "Pass_240228_CategoryName": "패스 상점",
+        "Pass_240327_CategoryName": "패스 상점",
+        "Pass_240424_CategoryName": "패스 상점",
+        "Pass_240522_CategoryName": "패스 상점",
+        "Pass_240619_CategoryName": "패스 상점",
+        "Pass_240724_CategoryName": "패스 상점",
+        "Pass_240821_CategoryName": "패스 상점",
+        "Pass_240925_CategoryName": "패스 상점",
+        "Pass_241030_CategoryName": "패스 상점",
+        "Pass_241204_CategoryName": "패스 상점",
+        "Pass_250108_CategoryName": "패스 상점",
+        "Pass_250212_CategoryName": "패스 상점",
+        "Pass_250312_CategoryName": "패스 상점",
+        "Pass_250409_CategoryName": "패스 상점",
+        "Pass_250416_welcome_CategoryName": "패스 상점",
+        "Pass_250507_CategoryName": "패스 상점",
+        "Pass_250528_Hyper_CategoryName": "패스 상점",
+        "Pass_250528_Hyper5500_CategoryName": "패스 상점",
+        "Pass_250604_CategoryName": "패스 상점",
+        "Pass_240724_Incubating_CategoryName": "패스 상점",
+        "Pass_HB_241204_CategoryName": "패스 상점",
+        "ICB_HotDeal_CategoryName": "핫딜 상품",
+        "HB2_Only_CategoryName": "하이퍼 부스팅",
+        "Recommand_HB2_CategoryName": "추천",
+        "Membership_HB2_CategoryName": "솔리시움의 축복 플러스",
+        "AppearanceWeapon_HB2_CategoryName": "무기 꾸미기",
+        "Event_HB2_CategoryName": "이벤트",
+        "Polymorph_HB2_CategoryName": "변신 / 아미토이",
+        "Appearance_HB2_CategoryName": "꾸미기",
+        "Consumable_HB2_CategoryName": "소모품",
+        "PassTicket_HB2_CategoryName": "패스",
+        "Charge_HB2_CategoryName": "재화",
+        "Mileage_HB2_CategoryName": "마일리지",
+        "Pass_A_Pre_230926_CategoryName": "프리미엄",
+        "Pass_A_Sea_230926_CategoryName": "시즌",
+        "Pass_A_Gen_230926_CategoryName": "일반",
+        "Recommand_AGS_CategoryName": "추천",
+        "WeaponCosmetics_AGS_CategoryName": "무기 꾸미기",
+        "Polymorph_AGS_CategoryName": "변신 / 아미토이 / 무덤",
+        "Cosmetics_AGS_CategoryName": "꾸미기",
+        "Consumable_AGS_CategoryName": "소모품",
+        "Pass_AGS_CategoryName": "패스",
+        "Ornamental_AGS_CategoryName": "꾸밈 주화",
+        "Charge_AGS_CategoryName": "재화",
+        "Pass_A_Sea_241031_CategoryName": "시즌",
+        "Pass_A_Gen_241031_CategoryName": "일반",
+        "Pass_A_Sea_241205_CategoryName": "시즌",
+        "Pass_A_Gen_241205_CategoryName": "일반",
+        "Pass_A_Pre_241205_CategoryName": "프리미엄",
+        "EPass_A_Sea_241212_CategoryName": "시즌",
+        "EPass_A_Gen_241212_CategoryName": "일반",
+        "Pass_A_Gen_250109_CategoryName": "일반",
+        "Pass_A_Sea_250109_CategoryName": "시즌",
+        "Pass_A_Sea_250213_CategoryName": "시즌",
+        "Pass_A_Gen_250213_CategoryName": "일반",
+        "Pass_A_Pre_250213_CategoryName": "프리미엄",
+        "Pass_A_Sea_250306_CategoryName": "시즌",
+        "Pass_A_Gen_250306_CategoryName": "일반",
+        "Pass_A_Sea_250313_CategoryName": "시즌",
+        "Pass_A_Gen_250313_CategoryName": "일반",
+        "Pass_A_Sea_250410_CategoryName": "시즌",
+        "Pass_A_Gen_250410_CategoryName": "일반",
+        "Pass_A_Pre_250410_CategoryName": "프리미엄",
+        "Pass_A_Sea_250508_CategoryName": "시즌",
+        "Pass_A_Gen_250508_CategoryName": "일반",
+        "Pass_A_Sea_250605_CategoryName": "시즌",
+        "Pass_A_Gen_250605_CategoryName": "일반"
+      },
+      "KeysToMetaData": {
+        "Pass_A_Gen_250605_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250605_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250508_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250508_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Pre_250410_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250410_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250410_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250313_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250313_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250306_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250306_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Pre_250213_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250213_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250213_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_250109_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_250109_CategoryName": {
+          "MetaInfo": ""
+        },
+        "EPass_A_Gen_241212_CategoryName": {
+          "MetaInfo": ""
+        },
+        "EPass_A_Sea_241212_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Pre_241205_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_241205_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_241205_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_241031_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_241031_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Charge_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Ornamental_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Consumable_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Cosmetics_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Polymorph_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "WeaponCosmetics_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Recommand_AGS_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Gen_230926_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Sea_230926_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_A_Pre_230926_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Mileage_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Charge_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "PassTicket_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Consumable_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Appearance_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Polymorph_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Event_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "AppearanceWeapon_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Membership_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Recommand_HB2_CategoryName": {
+          "MetaInfo": ""
+        },
+        "HB2_Only_CategoryName": {
+          "MetaInfo": ""
+        },
+        "ICB_HotDeal_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_HB_241204_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240724_Incubating_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250604_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250528_Hyper5500_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250528_Hyper_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250507_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250416_welcome_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250409_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250312_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250212_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_250108_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_241204_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_241030_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240925_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240821_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240724_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240619_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240522_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240424_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240327_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240228_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240131_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_240103_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Pass_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Mileage_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Charge_CategoryName": {
+          "MetaInfo": ""
+        },
+        "PassTicket_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Consumable_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Appearance_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Polymorph_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Event_boutique_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Event_CategoryName": {
+          "MetaInfo": ""
+        },
+        "AppearanceWeapon_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Membership_CategoryName": {
+          "MetaInfo": ""
+        },
+        "Recommand_CategoryName": {
+          "MetaInfo": ""
+        },
+        "HotDeal_CategoryName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

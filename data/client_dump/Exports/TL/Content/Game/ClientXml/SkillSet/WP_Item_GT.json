@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="940579728" id="WP_Item_GT" revision="0" description="아이템 권갑 스킬" feature_tag="UP_B032" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="950606736" id="SkillSet_WP_Item_Gear_GT_01_1" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="권갑 기어 - 혈폭" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="950541200">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_01_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_01_1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="950737808" id="SkillSet_WP_Item_Gear_GT_01_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - 혈폭(PVE)">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="950672272">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_01_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_01_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="950868880" id="SkillSet_WP_Item_Gear_GT_01_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="권갑 기어 - 혈폭(PVP)" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="950803344">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_01_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_01_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="950999952" id="SkillSet_WP_Item_Gear_GT_02_1" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - 지진파">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="950934416">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_02_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_02_1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953228176" id="SkillSet_WP_Item_Gear_GT_02_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="권갑 기어 - 지진파 (PVE)" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953162640">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_02_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_02_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953359248" id="SkillSet_WP_Item_Gear_GT_02_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - 지진파 (PVP)">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953293712">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_02_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_02_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953490320" id="SkillSet_WP_Item_Gear_GT_05_1" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - [A] 일격타 공격력 증가">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953424784">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953621392" id="SkillSet_WP_Item_Gear_GT_05_2" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - [A] 불굴의 갑각 재사용 시간 감소">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953555856">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_2" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_2" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953752464" id="SkillSet_WP_Item_Gear_GT_05_3" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - [A] 혈식 자원 소모량 감소">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953686928">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_3" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_3" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="953883536" id="SkillSet_WP_Item_Gear_GT_05_4" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - [A] 위협증폭 지속 시간 증가">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953818000">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_4" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_4" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="954014608" id="SkillSet_WP_Item_Gear_GT_05_5" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="권갑 기어 - [P] 도발의 달인 방어력/피해증가 효과 증가">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="953949072">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_5" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_5" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="954145680" id="SkillSet_WP_Item_Gear_GT_05_6" skill_slot_affinity="kNotAssigned" skill_type="kPassiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="권갑 기어 - [P] 무력화/위협분석 지속 시간 증가" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="954080144">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Gear_GT_05_6" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Gear_GT_05_6" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="954417524" is_basic_attack="false" is_for_polymorphed_only="false" description="라슬란&amp;스톤가드 필보 무기 - 아즈라엘" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_StoneGuard_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="954351988">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_StoneGuard_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_StoneGuard_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="954679771" is_basic_attack="false" is_for_polymorphed_only="false" description="닉스 필보 무기 - 투반" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_NIX_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="954614235">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_NIX_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_NIX_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="954811303" is_basic_attack="false" is_for_polymorphed_only="false" description="톨랜드 필보무기 - 레비아탄" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_Talandre_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="954745767">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_Talandre_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_Talandre_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="955074650" is_basic_attack="false" is_for_polymorphed_only="false" description="심연 이벤트 무기" unlock_level="1" id="SkillSet_WP_Item_AbyssEvent_T3_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="955009114">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_AbyssEvent_T3_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_AbyssEvent_T3_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="955205729" is_basic_attack="false" is_for_polymorphed_only="false" description="T2 협던 무기 - 지진검 포지션" unlock_level="1" id="SkillSet_WP_Item_Boss_Dungeon_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="955140193">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_Dungeon_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_Dungeon_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957434063" is_basic_attack="false" is_for_polymorphed_only="false" description="T3 협던 무기 - 루시엔의 심판검 포지션" unlock_level="1" id="SkillSet_WP_Item_Boss_Dungeon_GT_02" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957368527">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_Dungeon_GT_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_Dungeon_GT_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957565166" is_basic_attack="false" is_for_polymorphed_only="false" description="닉스 협던 무기" unlock_level="1" id="SkillSet_WP_Item_Boss_Dungeon_GT_03" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957499630">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_Dungeon_GT_03" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_Dungeon_GT_03" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="957696300" is_basic_attack="false" is_for_polymorphed_only="false" description="닉스 - 쉐르미르" unlock_level="1" id="SkillSet_WP_Item_NIXField_Dungeon_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="957630764">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_NIXField_Dungeon_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_NIXField_Dungeon_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940618899" is_basic_attack="false" is_for_polymorphed_only="false" description="그냥 필드" unlock_level="1" id="SkillSet_WP_Item_Field_Common_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="940815507">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Field_Common_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Field_Common_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940749972" is_basic_attack="false" is_for_polymorphed_only="false" description="닉스 - 필드 1" unlock_level="1" id="SkillSet_WP_Item_Field_NIX_GT_01" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="940946580">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Field_NIX_GT_01" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Field_NIX_GT_01" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940881047" is_basic_attack="false" is_for_polymorphed_only="false" description="닉스 - 필드 2" unlock_level="1" id="SkillSet_WP_Item_Field_NIX_GT_02" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="941077655">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Field_NIX_GT_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Field_NIX_GT_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="941012121" is_basic_attack="false" is_for_polymorphed_only="false" description="협던" unlock_level="1" id="SkillSet_WP_Item_Boss_Dungeon_GT_04" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="941208729">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_Boss_Dungeon_GT_04" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_Boss_Dungeon_GT_04" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="940599096" is_basic_attack="false" is_for_polymorphed_only="false" description="톨랜드 필보무기 - 레비아탄 (광성)" unlock_level="1" id="SkillSet_WP_Item_FieldBoss_Talandre_GT_02" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="7" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="940795704">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WP_Item_FieldBoss_Talandre_GT_02" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_Item_FieldBoss_Talandre_GT_02" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

@@ -1,0 +1,122 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_Weapon_Staff",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_Weapon_Staff",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_Weapon_Staff",
+      "KeysToEntries": {
+        "abn_Burn_FireBlast_UIName": "착화",
+        "abn_Burn_FireBlast_RankDescription_ValueIndex0": "일정 시간 동안 피해 받음",
+        "abn_Burn_FireBlast_weak_UIName": "착화",
+        "abn_Burn_FireBlast_weak_RankDescription_ValueIndex0": "일정 시간 동안 피해 받음",
+        "abn_WP_Item_ArchBoss_T2_ST_01_Slow_UIName": "델루즈 노아의 우박",
+        "abn_WP_Item_Boss_T2_ST_01_deBuff_Bind_UIName": "빙결 돌풍",
+        "abn_WP_Item_Boss_T2_ST_01_deBuff_Bind_RankDescription_ValueIndex0": "이동 불가",
+        "abn_WP_ST_S_BringSkill_BringOn_UIName": "구원의 손길",
+        "abn_WP_ST_S_IceFreeze_Bind_UIName": "빙결 무덤",
+        "abn_WP_ST_S_IceFreeze_Bind_RankDescription_ValueIndex0": "이동 불가",
+        "abn_WP_ST_S_IceFreeze_Bind_trait3_UIName": "빙결 무덤",
+        "abn_WP_ST_S_IceFreeze_Bind_trait3_RankDescription_ValueIndex0": "이동 불가",
+        "abn_WP_ST_S_IceSpear_trait2_Bind_UIName": "얼음창",
+        "abn_WP_ST_S_IceSpear_trait2_Bind_RankDescription_ValueIndex0": "이동 불가",
+        "abn_WP_ST_S_LongBuff_01_UIName": "어드밴스 스피리츠",
+        "abn_WP_ST_S_LongBuff_01_RankDescription_ValueIndex0": "최대 생명력과 최대 마나가 각각 $[ST_LongBuff_01_MaxHp.tooltip1], $[ST_LongBuff_01_MaxMp.tooltip1] 증가합니다.",
+        "abn_WP_ST_S_LongBuff_02_UIName": "어드밴스 에너지",
+        "abn_WP_ST_S_LongBuff_02_RankDescription_ValueIndex0": "마법 공격력과 마법 명중이 각각 $[ST_LongBuff_02_MagicAttackUp_Max.tooltip1], $[ST_LongBuff_02_MagicAccuracyUp_Max.tooltip1] 증가합니다.",
+        "abn_WP_ST_S_LongBuff_04_UIName": "어드벤스 엘리멘트",
+        "abn_WP_ST_S_LongBuff_04_RankDescription_ValueIndex0": "속성 증폭이 $[ST_LongBuff_04_ElementAmplificationUp.tooltip1] 증가합니다.",
+        "abn_WP_ST_S_Powerattack_Buff_UIName": "심판의 낙뢰",
+        "abn_WP_ST_S_SilenceToleranceBuff_Immune_Cool_RankDescription_ValueIndex0": "반향의 철벽 재발동 제한시간",
+        "abn_WP_ST_S_SlowDuration_Mastery_DynamicStat_RankDescription_ValueIndex0": "지팡이 번개 스킬 피해 +$[WM_ST_HIGH_ATK_Lightning.tooltip1]%",
+        "abn_WP_ST_S_WideAreaPowerAttack_healdebuff_Ice_UIName": "델루즈 노아의 우박",
+        "abn_WP_Item_Boss_T3_ST_01_Temptation_UIName": "마녀 숭배자의 유혹",
+        "abn_WP_Item_Boss_T3_ST_01_Temptation_RankDescription_ValueIndex0": "공포: 매혹 상태\r\n대인 받는 피해 +$[WP_Item_Boss_T3_ST_01_PvPDamageDealtModifier.tooltip1]%",
+        "abn_WP_Item_ArchBoss_T2_ST_02_DoubleDefence_RankDescription_ValueIndex0": "모든 강타 회피 -$[WP_Item_ArchBoss_T2_ST_02_AdjustStat.tooltip1]",
+        "abn_WP_Item_ArchBoss_T2_ST_02_DoubleDefence_UIName": "분노한 델루즈 노아의 우박"
+      },
+      "KeysToMetaData": {
+        "abn_WP_Item_Boss_T3_ST_01_Temptation_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Boss_T3_ST_01_Temptation_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_WideAreaPowerAttack_healdebuff_Ice_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_SlowDuration_Mastery_DynamicStat_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_SilenceToleranceBuff_Immune_Cool_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_Powerattack_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_04_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_04_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_02_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_02_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_01_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_LongBuff_01_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceSpear_trait2_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceSpear_trait2_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceFreeze_Bind_trait3_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceFreeze_Bind_trait3_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceFreeze_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_IceFreeze_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_ST_S_BringSkill_BringOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Boss_T2_ST_01_deBuff_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_Boss_T2_ST_01_deBuff_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_WP_Item_ArchBoss_T2_ST_01_Slow_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Burn_FireBlast_weak_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Burn_FireBlast_weak_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Burn_FireBlast_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_Burn_FireBlast_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

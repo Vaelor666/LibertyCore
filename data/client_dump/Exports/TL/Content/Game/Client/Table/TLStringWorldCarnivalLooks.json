@@ -1,0 +1,185 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringWorldCarnivalLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringWorldCarnivalLooks",
+    "StringTable": {
+      "TableNamespace": "TLWorldCarnivalLooks",
+      "KeysToEntries": {
+        "WC_001_SubDescText": "보상 교환 기간",
+        "WC_003_SubDescText": "보상 교환 기간",
+        "WC_004_SubDescText": "보상 교환 기간",
+        "WC_GM_EFFECT_001_TitleText": "이벤트 - 솔란트 획득 50% 증가",
+        "WC_GM_EFFECT_002_TitleText": "이벤트 - 솔란트 획득 100% 증가",
+        "WC_GM_EFFECT_003_TitleText": "이벤트 - 솔란트 획득 200% 증가",
+        "WC_GM_WeaponMastery_001_TitleText": "이벤트 - 무기 전문화 획득량 50% 증가",
+        "WC_GM_WeaponMastery_002_TitleText": "이벤트 - 무기 전문화 획득량 100% 증가",
+        "WC_GM_WeaponMastery_003_TitleText": "이벤트 - 무기 전문화 획득량 200% 증가",
+        "WC_GM_Exp_001_TitleText": "이벤트 -경험치 획득 50% 증가",
+        "WC_GM_Exp_002_TitleText": "이벤트 -경험치 획득 100% 증가",
+        "WC_GM_Exp_003_TitleText": "이벤트 -경험치 획득 200% 증가",
+        "WC_GM_Cue_001_TitleText": "꾸밈 - 1주년 배경",
+        "WC_056_DescText": "가을밤의 특별한 축제! \r\n솔리시움 호박 축제가 다시 찾아왔어요! \r\n\r\n맛있는 축제 음식도 맛보고, 무서운 파수꾼이 지키는 호박밭도 탐험하며, 특별한 상품들도 만나보세요! \r\n\r\n^<c=@Notification_Highlight>하나. 무서운 이웃들과의 만남!^</c>\r\n\r\n톨랜드의 ^<c=@Notification_Highlight>진리의 신전^</c>, ^<c=@Notification_Highlight>베르칸트 대저택^</c>, ^<c=@Notification_Highlight>크림슨 대저택^</c> 입구에는 무서운 분장을 하고 호박 축제를 즐기는 이웃들이 나타난다고 합니다. 그들에게 말을 걸면 ^<c=@Notification_Highlight>호박 파수견^</c> 으로 변신하고 ^<c=@Notification_Highlight>특별한 버프^</c> 를 받을 수 있다고 하니 놓치지 마세요!\r\n\r\n^<c=@Notification_Highlight>둘. 호박 축제 던전 - 악몽의 호박밭!^</c>\r\n\r\n호박 축제 기간에만 열리는 특별한 던전, ^<c=@Notification_Highlight>악몽의 호박밭^</c>에 도전해보세요. 무시무시한 호박들과 스릴 넘치는 모험이 기다립니다. 던전을 클리어하고 ^<c=@Notification_Highlight>캔디 콘^</c>으로 보상 상자를 열면, 차원 호박과 하우징 제작 재료, 코스튬, 유희 변신 등을 획득할 수 있습니다. 출석부로 캔디 콘을 모은 다음, 호박밭을 지키는 파수꾼들에게 도전해 보세요! \r\n\r\n^<c=@Notification_Highlight>셋. 차원 호박 교환!^</c>\r\n\r\n축제에서 모은 차원 호박을 각 거점의 ^<c=@Notification_Highlight>차원 호박 교환원^</c>에게 주면 상품으로 교환할 수 있습니다. 호박 축제를 기념할 머리 장식과 유희 변신, 하우징 가구 등 다양한 상품을 만나보세요! \r\n\r\n^<c=@Notification_Highlight>넷. 달콤한 호박 요리와 낚시!^</c>\r\n\r\n라슬란과 스톤가드의 ^<c=@Notification_Highlight>호박 축제 방랑 상인^</c>에게 요리용 호박을 구입해, ^<c=@Notification_Highlight>고스트 호박 라떼^</c>와 ^<c=@Notification_Highlight>호박 케이크^</c>를 만들어보세요!  화덕이 있는 곳이라면 어디서든 특별한 호박 요리를 만들 수 있습니다. 또한 축제 기간에는 방랑 상인에게 구입한 미끼용 호박으로 알록달록 ^<c=@Notification_Highlight>젤리 물고기^</c>와 ^<c=@Notification_Highlight>호박 캔디 잉어^</c>도 낚을 수 있답니다. 낚시를 통해 달콤하고 재미있는 물고기들을 만나보세요.\r\n\r\n아참! 이 즐거운 축제에 아미토이들이 빠질 수 없죠! \r\n호박 축제와 인연이 깊은 ^<c=@Notification_Highlight>호박 등불 이지^</c>와 ^<c=@Notification_Highlight>오싹오싹 드림프^</c>, ^<c=@Notification_Highlight>둥둥이 찌르르^</c>, ^<c=@Notification_Highlight>유령 신부 잉키^</c>, ^<c=@Notification_Highlight>촛불 유령 잉키^</c>와 함께 원정대를 꾸려보세요. 어떤 지역으로 원정을 가든 최대한의 효과를 누릴 수 있습니다. \r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_061_TitleText": "솔리시움 큰별나무 대축제",
+        "WC_061_DescText": "하얀 눈이 내리는 밤, 큰별나무에 별빛이 내려앉으면 ^<c=@Notification_Highlight>솔리시움 큰별나무 대축제^</c>가 시작됩니다. \r\n\r\n하나. 외전 코덱스 ‘^<c=@Notification_Highlight>별밤의 수호 요정^</c>’과 이벤트 투기장 ‘^<c=@Notification_Highlight>아미토이 눈싸움 축제^</c>’를 플레이하고 축제의 분위기를 한껏 즐겨보세요.\r\n\r\n둘. ^<c=@Notification_Highlight>기간트리테^</c> 위에서 기다리고 있는 ^<c=@Notification_Highlight>빨간 모자 보바^</c>와 대화하고 모험에 도움이 되는 버프를 받아보세요.\r\n\r\n셋. 각 거점에서 ‘^<c=@Notification_Highlight>외로워 보이는 마을 주민^</c>’을 만나 ^<c=@Notification_Highlight>큰별나무 선물 상자^</c>를 건네면, 그 답례로 ^<c=@Notification_Highlight>하우징 가구^</c>를 받을 수 있습니다.\r\n\r\n넷. 다양한 활동을 통해 모은 ^<c=@Notification_Highlight>큰별나무 주화^</c>를 각 마을의 ^<c=@Notification_Highlight>큰별나무 주화 교환원^</c>에게 가져가세요. 프리미엄 커스터마이징, 머리장식, 모션 등 풍성한 상품으로 교환할 수 있습니다.\r\n\r\n또한 이벤트 기간 동안 전용 미끼로 낚을 수 있는 ^<c=@Notification_Highlight>황금 물고기^</c>와 아미토이 원정에서 얻을 수 있는 ^<c=@Notification_Highlight>축제 요리^</c>까지 즐길 거리가 한가득!\r\n\r\n올겨울을 따스하게 만들어줄 솔리시움 큰별나무 대축제,\r\n지금 함께 즐겨보아요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요! ^</c>",
+        "WC_058_1_TitleText": "2주년: 개발자의 편지는 어디에?!",
+        "WC_058_1_DescText": "2주년: NOVA DAY 별의 축제는 재미있게 즐기고 계신가요? \r\n\r\n여러분의 큰 사랑에 보답하고자, 감사의 마음을 담은 ^<c=@Notification_Highlight>Throne and Liberty 팀의 편지^</c>를 준비했습니다! \r\n\r\n \r\n\r\n이제 편지를 배달할 전령들이 여러분께 도착할 때가 됐는데...\r\n\r\n어라? 잠시만요! 편지를 들고 차원을 건너간 전령들에게 문제가 생긴 모양입니다. \r\n\r\n차원진 상태가 조금 불안하더라니, 역시 그냥 넘어가질 않네요! \r\n\r\n \r\n\r\n모험가님의 도움이 필요합니다. \r\n\r\n전령들을 찾아 편지를 무사히 받아주세요!\r\n\r\n \r\n\r\n외전 코덱스 ^<c=@Notification_Highlight>차원을 넘어온 편지^</c>를 선택하여 진행할 수 있습니다.\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_062_TitleText": "럭키 뉴 이어: 새별의 선물",
+        "WC_062_DescText": "새로운 한해의 밤하늘을 수놓는 별빛,\r\n소망을 가득 품은 새별과 함께 특별한 이벤트가 찾아왔습니다!\r\n\r\n^<c=@Notification_Highlight>하나. 하늘에서 내려오는 새별의 선물^</c>\r\n\r\n^<c=@Notification_Highlight>각 마을 광장^</c>에 새별의 기운이 모여들면\r\n잠시 후, 하늘에서 ^<c=@Notification_Highlight>새별의 선물^</c>들이 떨어집니다.\r\n새별의 선물을 찾아 열어보세요. \r\n모험에 도움이 되는 멋진 선물들을 만날 수 있을 거예요.\r\n\r\n^<c=@Notification_Highlight>둘. 소망을 품은 새별 등불^</c>\r\n\r\n솔리시움 곳곳에 ^<c=@Notification_Highlight>새별 등불^</c>이 나타났습니다.\r\n새별 등불을 얻으면 그 안에 담긴 ^<c=@Notification_Highlight>소망의 별^</c>을 손에 넣을 수 있어요.\r\n은은하게 빛나는 별부터 찬란하게 타오르는 별까지!\r\n각기 다른 빛을 품은 소망의 별들은, 그 빛의 깊이만큼 행운을 전해줄 거예요.\r\n\r\n모험가 여러분과 맞이하는 새로운 한 해.\r\n새별이 건네는 소망의 빛이 여러분의 여정에 따뜻한 행운으로 함께하길 바랍니다.\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>\r\n",
+        "WC_051_DescText": "비상 상황입니다!\r\n아키움 군단이 솔리시움 전역을 침공하려 한다는 첩보를 입수했습니다.\r\n\r\n솔리시움의 평화를 지켜낼 수 있도록, ^<c=@Notification_Highlight>아키움 군단의 침공^</c>을 ^<c=@Notification_Highlight>저지^</c>해 주십시오.\r\n침공 지점에 출현한 아키움 군단과 마력석을 모두 제거하고, 그들이 소환한 필드 보스를 처치해야 합니다.\r\n\r\n침공을 저지하고 획득한 ^<c=@Notification_Highlight>아키움 인장^</c>은 각 마을의 ^<c=@Notification_Highlight>아키움 인장 교환원^</c>에게 가져가십시오.\r\n^<c=@Notification_Highlight>유니크 장비 성장석 재료^</c>를 비롯해 ^<c=@Notification_Highlight>아미토이^</c>, ^<c=@Notification_Highlight>위장 변신^</c> 등 다양한 상품과 교환할 수 있습니다.\r\n\r\n지금 바로 무기를 들고 아키움 군단의 침공을 막아 주십시오!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요! ^</c>",
+        "WC_064_TitleText": "길드 이벤트",
+        "WC_064_DescText": "길드 이벤트_퀸 블렌디",
+        "WC_065_TitleText": "길드 이벤트",
+        "WC_065_DescText": "길드 이벤트_테벤트",
+        "WC_045_DescText": "길드 소집령이 떨어졌습니다!\r\n그동안 쌓아온 길드의 실력으로 아크보스를 상대할 시간입니다.\r\n \r\n이벤트 기간 동안, ^<c=@Notification_Highlight>아크보스^</c>가 ^<c=@Notification_Highlight>길드레이드^</c>에서도 모습을 드러냅니다.\r\n준비된 길드만이 재앙을 상대할 수 있는 법!\r\n \r\n길드원들과 함께 전략을 세우고, 아크보스를 소환해 처치해 보세요.\r\n아크보스의 이름에 걸맞은 보상을 획득할 수 있습니다.\r\n \r\n지금, 길드의 이름으로 아크보스를 토벌하세요!\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_066_DescText": "2026년 붉은 말의 해가 밝았습니다.\r\n지금 바로 솔리시움에 깃든 새해의 행운과 축복을 누리세요!\r\n\r\n하나. ^<c=@Notification_Highlight>행운의 붉은 말^</c>이 솔리시움을 축복하기 위해 가져온 등불을 잃어버렸다고 해요. ^<c=@Notification_Highlight>붉은 말의 등불^</c>을 가져다주고, ^<c=@Notification_Highlight>행운 봉투^</c>에 담긴 보답을 받아보세요! \r\n\r\n둘. 각 거점에서 ‘^<c=@Notification_Highlight>외로워 보이는 마을 주민^</c>’을 만나 ^<c=@Notification_Highlight>2026 연하장^</c>을 건네면, 그 답례로 ^<c=@Notification_Highlight>하우징 가구^</c>를 받을 수 있습니다. 주민마다 서로 다른 선물을 준비했다고 하니, 누가 어떤 답례를 건네는지 확인해 보세요. \r\n\r\n셋. 모험을 즐기며 모은 ^<c=@Notification_Highlight>새해주화^</c>를 각 마을의 ^<c=@Notification_Highlight>새해주화 교환원^</c>에게 가져가세요. 프로필 프레임을 비롯한 다양한 상품으로 교환할 수 있습니다.\r\n\r\n행운과 축복이 가득한 해피 루나 뉴 이어 축제, 지금 함께 즐겨보세요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요! ^</c>",
+        "WC_068_TitleText": "아크보스 출현 더블 업!",
+        "WC_068_DescText": "솔리시움 전역에서 마력이 증폭하고 있습니다.\r\n그 영향으로 아크보스들의 활동이 더욱 거세지고 있습니다.\r\n\r\n이벤트 기간 동안, 출현 일정에 맞춰 \r\n^<c=@Notification_Highlight>아크보스^</c>와 ^<c=@Notification_Highlight>광성 아크보스^</c>가 각각 ^<c=@Notification_Highlight>4종^</c>씩 동시에 ^<c=@Notification_Highlight>출현^</c>합니다.\r\n\r\n지금 바로,\r\n더욱 강력해진 아크보스들의 위협에 맞서 도전해 보세요.\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_067_TitleText": "벚꽃 스프린트 페스타",
+        "WC_067_DescText": "따스한 햇살 아래 만물이 생동하는 계절,\r\n봄의 설렘을 가득 담은 ^<c=@Notification_Highlight>벚꽃 스프린트 페스타^</c>가 여러분을 찾아옵니다!\r\n\r\n^<c=@Notification_Highlight>하나. 야성 변신 축제!^</c>\r\n\r\n야성 변신으로 펼쳐지는 박진감 넘치는 경기! \r\n^<c=@Notification_Highlight>질주^</c>, ^<c=@Notification_Highlight>수영^</c>, ^<c=@Notification_Highlight>활공 경기^</c>에 참여해 실력을 뽐내보세요! 승패와 관계없이 참여만 해도 벚꽃주화를 받을 수 있어요.\r\n\r\n^<c=@Notification_Highlight>둘. 하늘에서 내려오는 벚꽃 선물 상자!^</c>\r\n\r\n각 마을 광장에 봄의 기운이 모여들면 잠시 후, 하늘에서 ^<c=@Notification_Highlight>벚꽃 선물 상자^</c>가 떨어집니다. 상자를 찾아 열어보세요. 벚꽃주화를 비롯해 모험에 도움이 되는 멋진 선물들을 만날 수 있어요.\r\n\r\n^<c=@Notification_Highlight>셋. 탐험가 오레몽!^</c>\r\n\r\n봄을 만끽하기 위해 ^<c=@Notification_Highlight>탐험가 오레몽^</c>이 찾아왔습니다. 이벤트 기간 한정으로 벚꽃 스프린트 상자와 함께 특별한 상품을 구입할 수 있으니, 꼭 만나보세요!\r\n\r\n^<c=@Notification_Highlight>넷. 매일 찾아오는 봄의 선물!^</c>\r\n\r\n이벤트 기간 동안 출석만 해도, 벚꽃주화와 벚꽃 요리 아이템이 가득한 ^<c=@Notification_Highlight>벚꽃 스프린트 상자^</c>를 획득할 수 있습니다. 매일 접속해 봄의 선물을 놓치지 마세요.\r\n\r\n^<c=@Notification_Highlight>다섯. 벚꽃주화를 모아 특별한 보상을!^</c>\r\n\r\n다채로운 활동을 통해 모은 ^<c=@Notification_Highlight>벚꽃주화^</c>를 각 마을의 ^<c=@Notification_Highlight>벚꽃주화 교환원^</c>에게 가져가면, 특별한 상품들로 교환할 수 있어요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>\r\n",
+        "WC_069_TitleText": "행운의 별을 찾아라!",
+        "WC_069_DescText": "하늘에서 반짝이는 빛이 떨어집니다.\r\n행운을 가득 담은 행운의 별 이벤트가 찾아왔습니다!\r\n\r\n정해진 시간이 되면 ^<c=@Notification_Highlight>각 마을 광장^</c>에 ^<c=@Notification_Highlight>행운의 별^</c>이 떨어집니다.\r\n\r\n광장 곳곳에서 행운의 별을 찾아 상호작용해 보세요.\r\n별이 품고 있던 행운과 함께 모험에 도움이 되는 다양한 선물을 만나볼 수 있습니다.\r\n\r\n하늘에서 내려온 행운의 별을 찾아 특별한 선물의 주인공이 되어보세요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_070_TitleText": "광성 아크보스 대공습!",
+        "WC_201_TitleText": "명장의 주화 리워드 UP!",
+        "WC_201_DescText": "명장의 주화 리워드 UP! 이벤트가 시작됩니다.\r\n\r\n^<c=@Notification_Highlight>특수 상점^</c>에서 판매 중인 무기 외형, 변신, 아미토이, 코스튬 등을 구매하고 ^<c=@Notification_Highlight>명장의 주화^</c>를 획득하세요! \r\n\r\n특별한 상품에 깃든 정교한 장인의 숨결이 명장의 주화에 담겨 전해집니다.\r\n\r\n획득한 명장의 주화는 각 마을의 ^<c=@Notification_Highlight>명장의 주화 교환원^</c>에게 가져가면 특별한 상품으로 교환할 수 있습니다. \r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_073_TitleText": "시공의 흔적 보상 더블업!",
+        "WC_073_DescText": "최근 솔리시움 대륙 곳곳에서 발견되는 ^<c=@Notification_Highlight>시공의 흔적^</c>에서 더욱 강력한 반응이 감지되고 있습니다.\r\n\r\n수많은 모험가들이 시공의 흔적이 남긴 ^<c=@Notification_Highlight>유물^</c>에서 더욱 풍성한 전리품을 확보했다는 소식을 전해오고 있는데요.\r\n\r\n이벤트 기간 동안, 시공의 특이점과 유물낚시 명소의 유물을 통해 ^<c=@Notification_Highlight>특급 저항군의 훈장^</c>을 ^<c=@Notification_Highlight>2배^</c>로 획득할 수 있습니다.\r\n\r\n시공의 흔적을 추적하고, 더 많은 전리품을 획득할 절호의 기회를 놓치지 마세요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_202_TitleText": "행운의 보급 상자를 찾아라!",
+        "WC_202_DescText": "솔리시움 곳곳에서 발견되는 ^<c=@Notification_Highlight>미스틱 글로브^</c>와 ^<c=@Notification_Highlight>미스틱 포탈^</c>에 특별한 행운이 깃들었습니다.\r\n\r\n이벤트 기간 동안 미스틱 글로브와 미스틱 포탈에 상호작용 시 ^<c=@Notification_Highlight>행운의 보급 상자^</c>를 추가로 획득할 수 있는데요.\r\n\r\n솔리시움 탐험도 즐기고, 성장에 도움이 되는 재화까지 획득할 수 있는 특별한 기회!\r\n\r\n더욱 풍성해진 보상과 함께 특별한 모험을 떠나보세요.\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>",
+        "WC_072_TitleText": "솔리시움 서머 페스타",
+        "WC_072_DescText": "무더위를 시원하게 날려줄 여름 한정 이벤트, ^<c=@Notification_Highlight>솔리시움 서머 페스타^</c>가 시작됩니다!\r\n\r\n다양한 활동으로 ^<c=@Notification_Highlight>물놀이 주화^</c>를 모으고, 보상을 획득하세요.\r\n\r\n하나. 아미토이로 변신해 펼치는 짜릿한 ^<c=@Notification_Highlight>물풍선 싸움^</c>!\r\n둘. 마을 광장에 떨어지는 ^<c=@Notification_Highlight>행운의 별^</c> 찾기!\r\n셋. 솔리시움 곳곳에서 ^<c=@Notification_Highlight>물놀이 오레몽^</c> 만나기!\r\n\r\n모은 물놀이 주화는 각 마을의 ^<c=@Notification_Highlight>물놀이 주화 교환원^</c>에게 가져가 다양한 상품으로 교환하실 수 있습니다.\r\n\r\n올여름을 시원하게 만들어줄 솔리시움 서머 페스타!\r\n지금 바로 솔리시움에서 만나보세요!\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요! ^</c>",
+        "WC_070_DescText": "솔리시움 전역에서 마력이 증폭하고 있습니다.\r\n그 영향으로 광성 아크보스들의 활동이 더욱 거세지고 있습니다.\r\n\r\n이벤트 기간 동안, 출현 일정에 맞춰 \r\n^<c=@Notification_Highlight>광성 아크보스^</c>가 각각 ^<c=@Notification_Highlight>4종^</c>씩 동시에 ^<c=@Notification_Highlight>출현^</c>합니다.\r\n\r\n지금 바로,\r\n더욱 강력해진 광성 아크보스들의 위협에 맞서 도전해 보세요.\r\n\r\n^<c=@Notification_Highlight>더 자세한 내용은 공식 홈페이지의 공지사항을 확인해 주세요!^</c>"
+      },
+      "KeysToMetaData": {
+        "WC_070_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_072_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_202_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_202_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_073_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_073_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_201_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_201_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_070_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_069_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_069_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_067_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_067_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_068_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_068_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_066_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_045_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_065_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_065_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_064_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_064_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_051_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_062_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_062_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_058_1_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_058_1_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_061_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_061_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_056_DescText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_Cue_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_Exp_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_Exp_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_Exp_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_WeaponMastery_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_WeaponMastery_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_WeaponMastery_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_EFFECT_003_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_EFFECT_002_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_GM_EFFECT_001_TitleText": {
+          "MetaInfo": ""
+        },
+        "WC_004_SubDescText": {
+          "MetaInfo": ""
+        },
+        "WC_003_SubDescText": {
+          "MetaInfo": ""
+        },
+        "WC_001_SubDescText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

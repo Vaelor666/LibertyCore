@@ -1,0 +1,144 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringHelpParagraph",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringHelpParagraph",
+    "StringTable": {
+      "TableNamespace": "TLHelpParagraph",
+      "KeysToEntries": {
+        "Help_World_Region_Personality_Message_00_ParagraphInfo_Index0_Title": "내용",
+        "Help_GroupContetns_ArenaHud_Title_00_ParagraphInfo_Index0_Title": "투기장 UI 구성",
+        "Help_GroupContetns_Raid_Title_00_ParagraphInfo_Index0_Title": "투기장 UI 구성",
+        "Help_GroupContetns_Raid_Title_01_ParagraphInfo_Index0_Title": "투기장 UI 구성",
+        "Help_GroupContetns_Raid_Title_02_ParagraphInfo_Index0_Title": "투기장 UI 구성",
+        "Help_GroupContetns_Raid_Title_03_ParagraphInfo_Index0_Title": "투기장 UI 구성",
+        "Help_Housing_Default_Title_00_ParagraphInfo_Index0_Title": "개인 주택",
+        "Help_Housing_Default_Message_00_ParagraphInfo_Index0_Title": "개인 주택.",
+        "Help_Housing_Default_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 개인 주택은 획득한 가구를 배치하여 자신의 주택을 꾸미는 시스템입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 플레이어는 월드에 존재하는 주택을 구매하고 소유할 수 있으며, 다른 플레이어가 자신의 주택을 방문하도록 설정할 수 있습니다.",
+        "Help_Housing_House_Title_00_ParagraphInfo_Index0_TitleInfo_Index0": "주택",
+        "Help_Housing_House_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 주택 종류\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 월드의 여러 위치에 주택이 위치하고 있으며, 각 주택은 아래의 기준에 따라 분류됩니다.\r\n　　^<imgf=IMG_Help_Arrow_Markup_01> 소속 영지: 주택이 속한 영지에 따라 분류됩니다. 새로운 주택을 구매하기 위해서는 ^<imgf=IMG_Housing_PurchaseHouse>'주택 구매권' 아이템이 필요합니다.\r\n　　^<imgf=IMG_Help_Arrow_Markup_01> 크기: 주택의 규모에 따라 '^<imgf=IMG_Housing_Door_kLarge> 대형', '^<imgf=IMG_Housing_Door_kMiddle > 중형', '^<imgf=IMG_Housing_Door_kSmall> 소형', '^<imgf=IMG_Housing_Door_kBase> 지하실'로 구분됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 각 주택은 개별 창고를 가집니다. 해당 주택에 가구를 배치하기 위해서는 가구가 먼저 '주택 창고'로 이동되어야 합니다. \r\n　　^<imgf=IMG_Help_Arrow_Markup_01> 주택의 크기에 따라 창고의 최대 크기가 다릅니다.\r\n\r\n^<imgf=IMG_Help_Dot_Markup_01> 주택 소유\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 구매 가능 주택 개수가 남은 경우, 새로운 주택을 구매할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 플레이어는 월드에서 최대 4채의 주택을 소유할 수 있으며, 그 중 한 곳을 '대표 주택'으로 설정할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> '대표 주택'으로 설정된 주택은 타 플레이어의 방문이 허용됩니다.",
+        "Help_Housing_House_Title_00_ParagraphInfo_Index0_Title": "주택",
+        "Help_Housing_HousingPower_Title_00_ParagraphInfo_Index0_Title": "주택 자산",
+        "Help_Housing_HousingPower_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 가구 가치\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 모든 ^<imgf=IMG_Housing_Furniture>가구는 고유의 '가치' 수치를 가집니다.\r\n\r\n^<imgf=IMG_Help_Dot_Markup_01> 주택 자산\r\n 　^<imgf=IMG_Help_Arrow_Markup_01> ^<imgf=IMG_Housing_HousePower>'주택 자산'은 해당 주택의 ^<imgf=IMG_Housing_Storage>'창고'에 보관된 가구들의 가치에 의해 결정됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 주택 별로 창고 수량 내에서 주택 자산에 포함될 수 있는 수량이 정해져 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 주택 창고에 보관된 가구 중, 가치가 높은 순서대로 합산하여 '주택 자산'이 산정됩니다.\r\n\r\n^<imgf=IMG_Help_Dot_Markup_01> 영지 최고 자산\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 하나의 영지 내에 여러 채의 주택을 소유한 경우, 그중 가장 높은 '주택 자산'인 주택이 해당 '영지 최고 자산'이 됩니다.\r\n\r\n^<imgf=IMG_Help_Dot_Markup_01> 전체 자산\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 플레이어가 소유한 모든 주택의 '주택 자산'을 더한 총합입니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> '전체 자산'은 캐릭터 명함에 표시되며, 명함 설정에서 노출 여부를 변경할 수 있습니다.",
+        "Help_Housing_HousingDoor_Title_00_ParagraphInfo_Index0_Title": "문 상호 작용",
+        "Help_Housing_HousingDoor_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 월드에 있는 주택의 문과 상호작용 시 아래의 행동을 할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 내 주택 방문: 소유 중인 해당 위치의 주택으로 입장합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 빈 주택 방문: 소유자가 없는 주택의 내부 구조를 확인하기 위해 입장합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 주택 구매: '빈 주택' 상태의 주택을 구매합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 주택 이사: 기존 주택을 제거하고 새로운 주택을 구매합니다. 기존 주택 창고에 있던 모든 가구는 새로운 주택의 창고로 이동됩니다.",
+        "Help_Housing_HousieVisit_Title_00_ParagraphInfo_Index0_Title": "다른 플레이어 주택 방문",
+        "Help_Housing_HousieVisit_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 타 플레이어의 캐릭터 명함을 통해서, 해당 플레이어의 \"대표 주택\"으로 입장할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 해당 플레이어가 명함에서 노출을 하지 않거나, 주택의 입장 권한을 제한한 경우에는 방문할 수 없습니다.",
+        "Help_Housing_HouseManagement_TItle_00_ParagraphInfo_Index0_Title": "주택 관리",
+        "Help_Housing_HouseManagement_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 내 주택 관리\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 주택 정보 확인: 소유한 주택의 목록을 보여주고, 각 주택 자산을 확인할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 대표 주택 변경: 소유한 주택 중 1곳을 '대표 주택'으로 설정할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 방문객 설정: 내 대표 주택에 방문할 수 있는 다른 플레이어의 조건을 설정할 수 있습니다.\r\n　　^<imgf=IMG_Help_Arrow_Markup_01> 설정된 조건을 하나라도 만족하는 플레이어는 내 대표 주택에 방문할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 달성 보상: '전체 자산' 수치에 따라 주택을 구매할 수 있는 권한이 해금되거나, 추가 보상을 획득할 수 있습니다.\r\n\r\n^<imgf=IMG_Help_Dot_Markup_01> 창고 관리\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 배치할 '생활 가방'에 있는 가구를 주택의 '주택 창고'로 이동 시킬수 있습니다.\r\n\t　^<imgf=IMG_Help_Arrow_Markup_01> 각 주택의 '주택 창고'에 있는 가구만, 해당 주택에 배치할 수 있습니다.\r\n\t　^<imgf=IMG_Help_Arrow_Markup_01> ^<c=@UI_TXT_Red_Disable> '주택 창고'로 이동시킨 가구는 다시 '가방'으로 이동시킬 수 없습니다.^</c>\r\n　^<imgf=IMG_Help_Arrow_Markup_01> '주택 창고'에서 다른 '주택 창고'로 가구를 이동 시키는 경우, '^<imgf=IMG_Housing_MoveFurniture>가구 이동권'이 필요합니다.",
+        "Help_Housing_HouseReplacement_Title_00_ParagraphInfo_Index0_Title": "배치 하기",
+        "Help_Housing_HouseReplacement_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> 현재 입장한 주택에 가구를 배치할 수 있는 기능입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 배치 모드에서는 해당 주택 창고에 넣어놓은 가구만 배치할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 가구 배치 외에 벽지와 바닥재를 변경할 수 있습니다.",
+        "TEXT_RES_HELP_ACHIEVEMENT_MESSAGE_00": "^<imgf=IMG_Help_Dot_Markup_01> 게임 플레이 중 달성한 다양한 활동과 성취를 기록하고 확인할 수 있는 시스템입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 전투, 탐험, 생활 등 여러 영역에서 업적을 달성하고 보상을 획득할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 업적 점수는 달성 시 자동으로 획득되며, 아이템 보상은 [보상 받기] 버튼을 눌러야 수령할 수 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 명함에 업적 점수를 전시할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 특정 업적 달성 시 전용 칭호 및 특별한 보상이 제공됩니다.\t",
+        "Help_World_Region_PersonalityType_Message_01_ParagraphInfo_Index0_MessageInfo_Index6": "^<imgf=IMG_Help_Dot_Markup_01> 무법 지역\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 플레이어 간 전투가 가능합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 같은 파티가 아닌 모두를 적으로 판단합니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 캐릭터가 사망했을 때, 사망 페널티를 받습니다.",
+        "Help_GroupContents_Purifying_Title_02_ParagraphInfo_Index0_Title": "쉐르미르의 천구",
+        "Help_GroupContents_Purifying_Message_02_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>쉐르미르의 천구^</c>를 활성화 해야 정화를 실행할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>쉐르미르의 천구^</c>를 활성화하기 위해서는 닉스 지역 필드 이벤트 못과 불씨의 맹세를 수행하거나, ^<c=@Notification_Highlight>닉스의 잔영^</c> 탈출에 성공해야 합니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> 필드 주문서인 ^<c=@Notification_Highlight>휴대용 쉐르미르의 천구^</c>가 있으면 닉스 지역 내에서 언제든지 천구를 소환할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>닉스의 잔영^</c> 내 비치된 간이 쉐르미르의 천구는 ^<c=@Notification_Highlight>성소의 쐐기^</c> 아이템을 사용해야 활성화할 수 있습니다.",
+        "Help_GroupContents_SealedItem_Title_00_ParagraphInfo_Index0_Title": "붉은 서리 아이템",
+        "Help_GroupContents_SealedItem_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 닉스에서만 드랍되는 희귀한 성질의 아이템입니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 닉스 지역 돌발 이벤트와 ^<c=@Notification_Highlight>닉스의 잔영^</c> 몬스터를 사냥해 획득할 수 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 닉스 지역에서만 사용 가능한 ^<c=@Notification_Highlight>붉은 서리 가방^</c>에만 보관됩니다.",
+        "Help_GroupContents_SealedItem_Title_01_ParagraphInfo_Index0_Title": "붉은 서리 아이템의 유실",
+        "Help_GroupContents_SealedItem_Message_01_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 상황에 따라 유실되는 속성을 가지고 있습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 만약 닉스 지역 밖으로 이탈할 경우 소지한 ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 모두 사라집니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 만약 게임을 종료한다면 소지한 ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 모두 사라집니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 닉스 지역 내에서 사망할 경우 ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 모두 사라집니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> ^<c=@Notification_Highlight>닉스의 잔영^</c>에서 사망할 경우 ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 정해진 확률에 따라 필드에 드랍됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> ^<c=@Notification_Highlight>닉스의 잔영^</c>에서 탈출할 경우 정화하지 않은 ^<c=@Notification_Highlight>붉은 서리 아이템^</c>은 모두 사라집니다.\r\n",
+        "Help_GroupContents_SealedItem_Title_02_ParagraphInfo_Index0_Title": "안전 가방",
+        "Help_GroupContents_SealedItem_Message_02_ParagraphInfo_Index0_MessageInfo_Index0": "^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>붉은 서리 가방^</c>에는 사망 시에도 일부 아이템을 보전할 수 있는 ^<c=@Notification_Highlight>안전 가방^</c> 기능이 있습니다.\r\n^<imgf=IMG_Help_Dot_Markup_01> ^<c=@Notification_Highlight>안전 가방^</c> 슬롯에 보관한 아이템은 사망 시에도 유실되지 않고 인벤토리에 남습니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 사망 시 ^<c=@Notification_Highlight>안전 가방^</c>에 보관한 아이템은 보존됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> ^<c=@Notification_Highlight>닉스의 잔영^</c>에서 탈출할 경우 ^<c=@Notification_Highlight>안전 가방^</c>에 보관한 아이템은 보존됩니다.\r\n　^<imgf=IMG_Help_Arrow_Markup_01> 닉스 지역 이탈, 게임 종료 등  ^<c=@Notification_Highlight>붉은 서리 가방^</c>이 비활성화 되는 모든 경우 ^<c=@Notification_Highlight>안전 가방^</c>의 아이템은 보존되지 않습니다."
+      },
+      "KeysToMetaData": {
+        "Help_Housing_HouseManagement_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HouseReplacement_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HouseReplacement_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_HELP_ACHIEVEMENT_MESSAGE_00": {
+          "MetaInfo": ""
+        },
+        "Help_World_Region_PersonalityType_Message_01_ParagraphInfo_Index0_MessageInfo_Index6": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_Purifying_Title_02_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_Purifying_Message_02_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Title_01_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Message_01_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Title_02_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContents_SealedItem_Message_02_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HouseManagement_TItle_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousieVisit_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousieVisit_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousingDoor_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousingDoor_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousingPower_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_HousingPower_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_House_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_House_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_House_Title_00_ParagraphInfo_Index0_TitleInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_Default_Message_00_ParagraphInfo_Index0_MessageInfo_Index0": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_Default_Message_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_Housing_Default_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContetns_Raid_Title_03_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContetns_Raid_Title_02_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContetns_Raid_Title_01_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContetns_Raid_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_GroupContetns_ArenaHud_Title_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        },
+        "Help_World_Region_Personality_Message_00_ParagraphInfo_Index0_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

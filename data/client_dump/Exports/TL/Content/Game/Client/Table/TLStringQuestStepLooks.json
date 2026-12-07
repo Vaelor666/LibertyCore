@@ -1,0 +1,665 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringQuestStepLooks",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringQuestStepLooks",
+    "StringTable": {
+      "TableNamespace": "TLQuestStepLooks",
+      "KeysToEntries": {
+        "T_PD_FB_ElderTurncoat_Step_Title": "협력 던전 Step 이름",
+        "PD_L07_P07_S01_Title": "첫 번째 방벽의 감시자",
+        "PD_L07_P07_S02_Title": "두 번째 방벽의 감시자",
+        "PD_L07_P07_S03_Title": "폭주한 어둠의 정령",
+        "PD_L07_P07_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P01_S01_Title": "결계의 회랑으로",
+        "PD_L07_P01_S02_Title": "결계 해제하고 기동대장 처치",
+        "PD_L07_P01_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P02_S01_Title": "첫 번째 결계 해제",
+        "PD_L07_P02_S02_Title": "두 번째 결계 해제",
+        "PD_L07_P02_S03_Title": "세 번째 결계 해제",
+        "PD_L07_P02_S04_Title": "네 번째 결계 해제",
+        "PD_L07_P02_S05_Title": "마지막 결계 해제",
+        "PD_L07_P02_S06_Title": "혼돈의 야수",
+        "PD_L07_P02_S07_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P03_S01_Title": "동굴 침투",
+        "PD_L07_P03_S02_Title": "산란장",
+        "PD_L07_P03_S03_Title": "맹독지대",
+        "PD_L07_P03_S04_Title": "여왕의 방",
+        "PD_L07_P03_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P04_S01_Title": "어둠술사 처치",
+        "PD_L07_P04_S02_Title": "결계의 회랑으로",
+        "PD_L07_P04_S03_Title": "결계 해제하고 기동대장 처치",
+        "PD_L07_P04_S04_Title": "종말의 선고자",
+        "PD_L07_P04_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P22_S01_Title": "더 깊은 심연 속으로",
+        "PD_L07_P22_S02_Title": "심판의 길",
+        "PD_L07_P22_S03_Title": "불과 독의 결계",
+        "PD_L07_P22_S04_Title": "은백의 심판자",
+        "PD_L07_P22_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P05_S01_Title": "첫 번째 결계 해제",
+        "PD_L07_P05_S02_Title": "두 번째 결계 해제",
+        "PD_L07_P05_S03_Title": "세 번째 결계 해제",
+        "PD_L07_P05_S04_Title": "네 번째 결계 해제",
+        "PD_L07_P05_S05_Title": "마지막 결계 해제",
+        "PD_L07_P05_S06_Title": "파멸의 괴수",
+        "PD_L07_P05_S07_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P06_S01_Title": "동굴 침투",
+        "PD_L07_P06_S02_Title": "산란장",
+        "PD_L07_P06_S03_Title": "맹독지대",
+        "PD_L07_P06_S04_Title": "여왕의 방",
+        "PD_L07_P06_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P08_S01_Title": "아키두 오크의 어둠술 저지하기",
+        "PD_L07_P08_S02_Title": "불타는 길 열기",
+        "PD_L07_P08_S03_Title": "응축된 어둠의 힘 파괴하기",
+        "PD_L07_P08_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P09_S01_Title": "용암굴 열쇠 획득하기",
+        "PD_L07_P09_S02_Title": "용암굴에서 납치된 선원 찾기",
+        "PD_L07_P09_S02_01_Title": "집행관 처치",
+        "PD_L07_P09_S03_Title": "카라빔 제단으로 이동하기",
+        "PD_L07_P09_S04_Title": "외딴섬의 지배자",
+        "PD_L07_P09_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P10_S01_Title": "경비 해제",
+        "PD_L07_P10_S02_Title": "암호 해제",
+        "PD_L07_P10_S03_Title": "죽음의 비명",
+        "PD_L07_P10_S04_Title": "뒤틀린 신앙",
+        "PD_L07_P10_S05_Title": "비명 수집가",
+        "PD_L07_P10_S06_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P11_S01_Title": "해안가",
+        "PD_L07_P11_S02_Title": "안개 숲",
+        "PD_L07_P11_S03_Title": "성채로 향하는 길",
+        "PD_L07_P11_S04_Title": "폭발 실험장",
+        "PD_L07_P11_S05_Title": "가이탄의 성",
+        "PD_L07_P11_S06_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P12_S01_Title": "용암굴 내부로 진입하기",
+        "PD_L07_P12_S02_Title": "공포에 질린 상단원 구출하기",
+        "PD_L07_P12_S03_Title": "카라빔 제단으로 이동하기",
+        "PD_L07_P12_S04_Title": "무자비한 섬의 폭군",
+        "PD_L07_P12_S05_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P13_S01_Title": "첫 번째 방벽의 감시자",
+        "PD_L07_P13_S02_Title": "두 번째 방벽의 감시자",
+        "PD_L07_P13_S03_Title": "폭주한 죽음의 정령",
+        "PD_L07_P13_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P14_S01_Title": "아키두 오크의 어둠술 저지하기",
+        "PD_L07_P14_S02_Title": "불타는 길 열기",
+        "PD_L07_P14_S03_Title": "응축된 어둠의 힘 파괴하기",
+        "PD_L07_P14_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P15_S08_Title": "저항군 부관과 대치 중인 오우거 처치",
+        "PD_L07_P15_S07_Title": "저항군 지휘관과 함께 오우거 처치",
+        "PD_L07_P15_S02_Title": "흉폭한 학살자",
+        "PD_L07_P15_S03_Title": "처형장으로 향하는 길",
+        "PD_L07_P15_S04_Title": "마법 장벽 해제",
+        "PD_L07_P15_S05_Title": "오우거의 지배자",
+        "PD_L07_P15_S06_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P16_S01_Title": "감옥의 수문장",
+        "PD_L07_P16_S02_Title": "가시꽃 마녀",
+        "PD_L07_P16_S03_Title": "날카로운 가시꽃 총사령관",
+        "PD_L07_P16_S04_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P16_S05_Title": "첫번째 거울을 통해 이동하기",
+        "PD_L07_P16_S06_Title": "거울을 통해 나가기",
+        "PD_L07_P16_S07_Title": "길을 막는 분수대",
+        "PD_L07_P16_S08_Title": "알현실을 지키는 근위대",
+        "PD_L07_P17_S01_Title": "예배당 내부로 진입하기",
+        "PD_L07_P17_S02_Title": "광기의 예배",
+        "PD_L07_P17_S03_Title": "정화의 의식",
+        "PD_L07_P17_S04_Title": "제물 의식 저지하기",
+        "PD_L07_P17_S05_Title": "공포의 근원 처치",
+        "PD_L07_P17_S06_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P18_S01_Title": "가시정원의 지하",
+        "PD_L07_P18_S02_Title": "미로 속의 검사",
+        "PD_L07_P18_S03_Title": "저주받은 마법사",
+        "PD_L07_P18_S04_Title": "목화술의 마녀",
+        "PD_L07_P18_S06_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P19_S01_Title": "아키움 군단 저지",
+        "PD_L07_P19_S02_Title": "봉인 해제",
+        "PD_L07_P19_S03_Title": "크림슨의 비밀",
+        "PD_L07_P19_S04_Title": "실험 저지",
+        "PD_L07_P19_S05_Title": "생물 병기",
+        "PD_L07_P19_S06_Title": "크림슨의 수장",
+        "PD_L07_P19_S07_Title": "마법진을 이용해 던전 나가기",
+        "PD_L07_P20_S01_Title": "호박 대왕의 감옥",
+        "PD_L07_P20_S02_Title": "거대 호박을 찾아서",
+        "PD_L07_P20_S03_Title": "호박밭의 파수꾼",
+        "PD_L07_P20_S04_Title": "위험 구역 돌파",
+        "PD_L07_P20_S05_Title": "호박밭의 주인",
+        "PD_L07_P20_S06_Title": "호박밭의 주인",
+        "CSD_L12_L01_S01_Title": "그림 속 세계로",
+        "CSD_L12_L01_S02_Title": "또 다른 그림의 초대",
+        "CSD_L12_N01_S01_Title": "어둠을 섬기는 자들",
+        "CSD_L12_N02_S01_Title": "죽음을 노래하는 소환사",
+        "CSD_L12_N03_S01_Title": "목적을 잃은 골렘",
+        "CSD_L12_N04_S01_Title": "강철의 전사들",
+        "CSD_L12_M01_S01_Title": "아슬아슬 공중 곡예",
+        "CSD_L12_M02_S01_Title": "타이밍을 읽는 자",
+        "CSD_L12_M03_S01_Title": "수로에서 살아남기",
+        "CSD_L12_M04_S01_Title": "불빛이 바뀌는 순간",
+        "CSD_L12_B01_S01_Title": "강철 거신병",
+        "CSD_L12_B02_S01_Title": "깨어난 전사들의 원혼",
+        "CSD_L12_B03_S01_Title": "정리를 위한 정돈",
+        "CSD_L12_B04_S01_Title": "얼음을 녹이는 활력",
+        "CSD_L12_B05_S01_Title": "재앙의 거목전사",
+        "CSD_L12_B06_S01_Title": "봉인된 용암 마수",
+        "CSD_L12_B07_S01_Title": "필수적인 방어",
+        "CSD_L12_B08_S01_Title": "붉은 만월의 포효",
+        "RAID_L11_P01_A03_S01_Title": "마녀의 은신처",
+        "RAID_L11_P01_A03_S02_Title": "변종 고위 마법사",
+        "RAID_L11_P01_A03_S03_Title": "변종 학살자",
+        "RAID_L11_P01_A03_S04_Title": "마녀의 분노",
+        "RAID_L11_P01_A03_S05_Title": "보랏빛 마녀",
+        "RAID_L11_P01_A01_S01_Title": "절벽 속 유적지",
+        "RAID_L11_P01_A01_S02_Title": "추종자들의 의식",
+        "RAID_L11_P01_A01_S03_Title": "수문장의 관문",
+        "RAID_L11_P01_A01_S04_Title": "제단의 수문장",
+        "RAID_L11_P01_A02_S01_Title": "불과 얼음의 회랑",
+        "RAID_L11_P01_A02_S02_Title": "열쇠를 가진 그라모트",
+        "RAID_L11_P01_A02_S03_Title": "그라모트의 우두머리",
+        "RAID_L11_P01_A02_S04_Title": "화염과 혹한의 피조물",
+        "RAID_L11_P01_A03_S06_Title": "혼돈에서의 귀환",
+        "PD_L07_P23_S01_Title": "궁전의 입구",
+        "PD_L07_P23_S02_Title": "궁전으로의 초대",
+        "PD_L07_P23_S03_Title": "다가오는 망자",
+        "PD_L07_P23_S04_Title": "첫번째 징벌자",
+        "PD_L07_P23_S05_Title": "몰려오는 망자",
+        "PD_L07_P23_S06_Title": "시련 선택",
+        "PD_L07_P23_S07_Title": "굶주린 학살자",
+        "PD_L07_P23_S08_Title": "궁전의 주인",
+        "ID_TOG_InProgress_Eliminate_Difficulty_01_Title": "구역 돌파",
+        "ID_TOG_End_Fail_Title": "돌파 실패",
+        "PD_L07_P27_S01_Title": "서리 숨결 동굴 입구\t",
+        "PD_L07_P27_S02_Title": "미지의 벌레",
+        "PD_L07_P27_S04_Title": "얼어붙은 벌레",
+        "PD_L07_P27_S06_Title": "푸른서리 문지기",
+        "PD_L07_P27_S07_Title": "혹한의 괴수"
+      },
+      "KeysToMetaData": {
+        "PD_L07_P07_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P27_S02_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_End_Fail_Title": {
+          "MetaInfo": ""
+        },
+        "ID_TOG_InProgress_Eliminate_Difficulty_01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S08_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P23_S01_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S06_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_S04_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_S03_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_S02_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_S04_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_S03_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_S02_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S05_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S04_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S03_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S02_Title": {
+          "MetaInfo": ""
+        },
+        "RAID_L11_P01_A03_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B08_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B07_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B06_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B05_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B04_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B03_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_B01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_M04_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_M03_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_M02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_M01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_N04_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_N03_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_N02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_N01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_L01_S02_Title": {
+          "MetaInfo": ""
+        },
+        "CSD_L12_L01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P20_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P19_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P18_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P17_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S08_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P16_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P15_S08_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P14_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P13_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P12_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P11_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P10_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S02_01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P09_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P08_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P08_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P08_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P08_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P06_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P05_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P22_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P04_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P03_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S07_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S06_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S05_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P02_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_S04_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P01_S01_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P07_S03_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P07_S02_Title": {
+          "MetaInfo": ""
+        },
+        "PD_L07_P07_S01_Title": {
+          "MetaInfo": ""
+        },
+        "T_PD_FB_ElderTurncoat_Step_Title": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

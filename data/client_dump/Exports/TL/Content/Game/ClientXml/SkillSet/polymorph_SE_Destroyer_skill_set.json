@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="969542554" id="polymorph_SE_Destroyer_skill_set" revision="0" description="외전. 시즈골렘 스톤크래셔 스킬셋" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="970263450" unlock_level="1" is_basic_attack="false" description="어스퀘이크" is_for_polymorphed_only="false" id="SkillSet_Siege_SW_Destroyer_Earthquake_SE" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton01">
+      <context uid="0" description="기본 단계" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="970197914" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Siege_SW_Destroyer_Earthquake_SE" skill_id_disable="false" description="어스퀘이크-한손검" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="970394522" unlock_level="1" is_basic_attack="false" description="디제스터" is_for_polymorphed_only="false" id="SkillSet_Siege_SW_Destroyer_Disaster_SE" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kButton02">
+      <context uid="0" description="기본 단계" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="970328986" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Siege_SW_Destroyer_Disaster_SE" skill_id_disable="false" description="디제스터-한손검" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="970001306" unlock_level="1" is_basic_attack="false" description="거스트" is_for_polymorphed_only="false" id="SkillSet_Siege_SW_Destroyer_Gust_SE" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="기본 단계" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="969935770" description="한손검">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="Skill_Siege_SW_Destroyer_Gust_SE" skill_id_disable="false" description="거스트-한손검" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

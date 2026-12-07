@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="969026577" id="Polymorph_SE_RelicLift_Fire_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="탐욕의 탑. 구슬 옮기기. Fire" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="969878703" id="SkillSet_Polymorph_RelicLift_Fire_Putdown" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="내려놓기" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969813167" description="down">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="down">
+                <complex default_skill_id="Skill_PC_RelicLift_Fire_Putdown" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="969747473" id="SkillSet_Polymorph_RelicLift_Fire" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" description="화염구" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969681937" description="fire">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="fire">
+                <complex default_skill_id="Skill_PC_RelicLift_Attack_Fire" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="968927505" id="SkillSet_Polymorph_RelicLift_Fire_MoveSpeedUp" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="969124153" description="MoveSpeedUp">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="MoveSpeedUp">
+                <complex default_skill_id="Skill_PC_RelicLift_Normal_MoveSpeedUp" default_skill_id_disable="false" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

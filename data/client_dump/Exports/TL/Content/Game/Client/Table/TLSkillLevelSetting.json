@@ -1,0 +1,42 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLSkillLevelSetting",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLSkillLevelSetting",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLInfoSkillLevelSetting'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "1": {
+        "UID": 0,
+        "SkillGrade": "ESkillGrade::kB",
+        "FirstSkillLevel": 1
+      },
+      "2": {
+        "UID": 0,
+        "SkillGrade": "ESkillGrade::kA",
+        "FirstSkillLevel": 6
+      },
+      "3": {
+        "UID": 0,
+        "SkillGrade": "ESkillGrade::kAA",
+        "FirstSkillLevel": 11
+      },
+      "4": {
+        "UID": 0,
+        "SkillGrade": "ESkillGrade::kS",
+        "FirstSkillLevel": 16
+      },
+      "5": {
+        "UID": 0,
+        "SkillGrade": "ESkillGrade::kSS",
+        "FirstSkillLevel": 21
+      }
+    }
+  }
+]

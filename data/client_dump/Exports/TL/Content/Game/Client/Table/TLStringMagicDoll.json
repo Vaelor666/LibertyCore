@@ -1,0 +1,1781 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringMagicDoll",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringMagicDoll",
+    "StringTable": {
+      "TableNamespace": "TLStringMagicDoll",
+      "KeysToEntries": {
+        "TEXT_RES_EVENT_SAMPLE": "#예시",
+        "TEXT_RES_MD_Succubee_Skin_002_Name": "반딧불이 서큐비",
+        "TEXT_RES_MD_Succubee_Skin_001_Descrption": "노란 나비 날개 옷을 예쁘게 차려입은 서큐비. 호기심이 많아서 궁금한 곳에는 위험해도 꼭 들어가 보고 싶어 한다. 다른 서큐비들에 비해 유난히 밤에 돌아다니는 것을 좋아하는데, 다행히 더듬이 발광 모자를 쓰고 있어서 길을 잃어버리는 경우는 없는 편이다.",
+        "TEXT_RES_MD_Succubee_Skin_002_Descrption": "노란 나비 날개 옷을 예쁘게 차려입은 서큐비. 호기심이 많아서 궁금한 곳에는 위험해도 꼭 들어가 보고 싶어 한다. 다른 서큐비들에 비해 유난히 밤에 돌아다니는 것을 좋아하는데, 다행히 더듬이 발광 모자를 쓰고 있어서 길을 잃어버리는 경우는 없는 편이다.",
+        "TEXT_RES_MD_Succubee_Skin_001_Name": "반딧불이 서큐비",
+        "TEXT_RES_MD_Timitran_Skin_002_Name": "무한상상 슈니",
+        "TEXT_RES_MD_Timitran_Skin_002_Descrption": "상상력이 풍부한 아미토이 슈니. 기발한 아이디어가 떠오를 때마다 머리 위로 푸른 꽃이 피어난다. 이 꽃의 향기를 맡으면 누구나 아이디어가 샘솟는다고 한다. 친절한 무한상상 슈니는 주변에 영감이 필요한 사람에게 꽃을 한 송이씩 선물해 주고 있다.",
+        "TEXT_RES_MD_Timitran_Skin_003_Name": "무한상상 슈니",
+        "TEXT_RES_MD_Timitran_Skin_003_Descrption": "상상력이 풍부한 아미토이 슈니. 기발한 아이디어가 떠오를 때마다 머리 위로 푸른 꽃이 피어난다. 이 꽃의 향기를 맡으면 누구나 아이디어가 샘솟는다고 한다. 친절한 무한상상 슈니는 주변에 영감이 필요한 사람에게 꽃을 한 송이씩 선물해 주고 있다.",
+        "TEXT_RES_MD_Timitran_Lv5_Name": "솜사탕 나무 슈니",
+        "TEXT_RES_MD_Timitran_Lv5_Descrption": "천과 나무 소재로 만든 봉제 아미토이. 친구가 되면 도움 되는 정보들을 무심한 척 던지며 졸졸 따라다닌다. 한 겨울 포근하게 눈 쌓인 나무의 형상을 하고 있는데 자세히 보면 솜사탕과 작은 보석들이 붙어 있다.",
+        "TEXT_RES_MD_Lycan_A_Skin_003_Name": "페스티벌 울피",
+        "TEXT_RES_MD_Lycan_A_Skin_003_Descrption": "축제가 있는 곳은 어디든 찾아가는 페스티벌 울피. 더욱 흥겨운 축제를 위해, 처음에는 화려한 가발을, 그다음에는 멋진 의상을, 마지막에는 재미있는 안경을 준비하여 점점 더 범상치 않은 모습이 되었다. 이제 울피는 어디를 가도 환영받는 존재감 넘치는 스타가 되었다.",
+        "TEXT_RES_MD_Bugbear_Lv3_Name": "빨간 모자 오기",
+        "TEXT_RES_MD_Bugbear_Lv3_Descrption": "순수하고 착한 오우거 아미토이. 힘없는 할머니를 괴롭히는 못된 늑대를 혼내주고 예쁜 빨간 두건을 보답으로 받았다. 바람이 불어도 날아가지 않도록 단단히 묶어 놓았다.",
+        "TEXT_RES_MD_DeathBringer_Lv4_Name": "바게트 스켈티",
+        "TEXT_RES_MD_DeathBringer_Lv4_Descrption": "허세 가득 귀여운 친구, 바게트 스켈티. 어떻게 하면 자신이 무섭게 보일까 늘 고민하고 있다. 이 때문에 무시무시한 낫까지 장만했지만, 배고플 때 먹기 위해 칼날 대신 바게트 빵을 달아놓은 것은 비밀이다.",
+        "TEXT_RES_MD_Yeti_Skin_003_Name": "장미 신사 슬로티",
+        "TEXT_RES_MD_Yeti_Skin_003_Descrption": "언젠가 만날 영혼의 단짝을 위해 멋진 프러포즈를 준비하는 슬로티. 처음에는 무척 어설펐지만, 친구들의 조언 덕분에 새하얀 턱시도와 멋진 중절모, 화려한 꽃다발까지 갖추게 되었다. 언젠가는 반드시 좋은 결과가 있을 거라는 자신감에 가득 차 있다.",
+        "TEXT_RES_MD_Elder_Skin_003_Name": "장미 요정 잉키",
+        "TEXT_RES_MD_Elder_Skin_003_Descrption": "향기로운 봄이 절정에 이르면, 만개한 장미꽃을 물고 찾아오는 장미 요정 잉키. 잉키의 장미꽃을 받은 사람은 천생연분을 만나게 된다고 전해진다. 머리에 장식한 커다란 장미는 그렇게 이어진 어느 연인이 선물한 것인데, 더 많은 이들이 하루빨리 잉키의 꽃을 받을 수 있도록 예쁜 날개를 달아두었다고 한다.",
+        "TEXT_RES_MD_MutantPlant_Skin_003_Name": "장미 화분 포핀",
+        "TEXT_RES_MD_MutantPlant_Skin_003_Descrption": "사시사철 아름다운 꽃을 피워내는 장미 화분 포핀. 따뜻한 햇볕과 알맞은 토양, 적당한 물 주기도 중요하지만, 가장 큰 비결은 끝없는 관심과 애정이라고 이야기한다. 포핀은 어떤 꽃이든 잘 가꾸지만, 그중에서도 특히 장미를 좋아해서, 색색의 장미로 가득한 화원을 만드는 것이 꿈이라고 한다.",
+        "TEXT_RES_MD_LavaGolem_Lv4_Name": "타닥타닥 라바록",
+        "TEXT_RES_MD_LavaGolem_Lv4_Descrption": "뛰어난 요리 실력을 가진 타닥타닥 라바록. 뜨거운 뿔을 불쏘시개처럼 활용해서 아무리 센 불도 순식간에 피워낸다. 완벽한 불 조절로 일류 요리를 만들지만 막상 자신이 먹을 요리는 새까맣게 태워서 먹는 특이한 식성을 가지고 있다.",
+        "TEXT_RES_MD_MutantPlant_A_Lv2_Name": "푸른 새순 포핀",
+        "TEXT_RES_MD_MutantPlant_A_Lv2_Descrption": "천진난만한 모험가의 친구, 푸른 새순 포핀. 아직은 작고 여린 새순이 다칠까 내심 걱정 중이다. 하지만 늘 밝은 목소리로 모험가를 격려한다. 푸른 새순 포핀과 함께라면 지루할 틈이 없다.",
+        "TEXT_RES_MD_Turtle_A_Skin_001_Name": "보물섬 님버",
+        "TEXT_RES_MD_Turtle_A_Skin_001_Descrption": "독특한 모양의 단추들을 수집하는 님버. 마음에 쏙 드는 단추를 찾으면, 잃어버리지 않도록 등딱지에 잘 달아 둔다. 님버가 수영을 할 때면, 다채롭게 빛나는 단추들 덕분에 등딱지가 마치 물에 동동 떠 있는 작은 보물섬처럼 보인다고 한다.",
+        "TEXT_RES_MD_Golem_Skin_003_Name": "기간트리테 락키",
+        "TEXT_RES_MD_Golem_Skin_003_Descrption": "신수 기간트리테의 꽃덤불 속에서 태어났지만, 짖궂은 새들의 장난으로 땅에 떨어지고 말았다. 처음에는 신수의 품으로 돌아가기 위해 모험가를 따라 나섰는데, 너무 흥미로운 나머지 먼저 세상을 충분히 구경한 다음 천천히 돌아가기로 했다. 고향을 잊지 않기 위해 항상 기간트리테 모자를 쓰고 있다.",
+        "TEXT_RES_MD_Timitran_Lv1_Name": "폭신 나무 슈니",
+        "TEXT_RES_MD_Timitran_Lv1_Descrption": "천과 나무 소재로 만든 봉제 아미토이. 외형은 미트란을 닮았지만 전혀 무섭지 않고 귀엽다. 퉁명스러운 듯하지만 다정다감하고 배려심이 많다.",
+        "TEXT_RES_MDStone_Item_Descrption": "아미토이 소환석. 지정된 아미토이를 획득할 수 있다.",
+        "TEXT_RES_MD_MutantPlant_A_Lv3_Name": "용감한 꽃눈 포핀",
+        "TEXT_RES_MD_MutantPlant_A_Lv3_Descrption": "천진난만한 모험가의 친구, 용감한 꽃눈 포핀. 머리 위로 핀 옹골찬 꽃눈처럼 굳건한 용기를 갖고 있다. 그 용기로 때론 발랄하게, 때론 듬직하게 모험가를 북돋는다. 함께 있으면 그 어떤 모험도 두렵지 않다!",
+        "TEXT_RES_MD_Penguin_Skin_003_Name": "요리 천재 퐁구",
+        "TEXT_RES_MD_Penguin_Skin_003_Description": "따뜻한 요리 한 접시로 마음을 전할 수 있다고 믿는 요리 천재 퐁구. 방황하던 시절, 우연히 만난 하드보일드 퐁구와 스프 한 그릇을 나누어 먹으며 요리의 진짜 의미를 깨달았다. 요리 천재라 불리는 지금도, 마음을 움직이는 궁극의 요리를 완성하기 위해 세상 곳곳을 누비며 견문을 넓혀가고 있다.",
+        "TEXT_RES_MD_Adentus_Skin_003_Name": "낚시왕 아투",
+        "TEXT_RES_MD_Adentus_Skin_003_Description": "낚싯대 한 자루로 세상을 평정한 낚시왕 아투. 매일 허탕만 치던 가난한 낚시꾼이었지만, 우연히 만난 하드보일드 퐁구의 조언으로 수면 아래의 싸움에서 승리하는 법을 깨달았다. 낚시왕이 된 지금도, 아직 맛보지 못한 짜릿한 대결을 기대하며 물가가 있는 곳이라면 어디든 낚싯대를 드리운다.",
+        "TEXT_RES_MD_Calanthia_A_Name": "해맑은 칼리",
+        "TEXT_RES_MD_Calanthia_A_Descrption": "온 세상을 공포로 몰아넣었던 보랏빛 마녀를 본뜬 아미토이. 줄곧 어두운 밀실에 갇혀 있다가 모험가에게 발견되어 세상 밖으로 나왔다. 모든 것이 새롭고 낯설지만, 모험가가 곁에 있기에 두려움보다는 호기심이 가득한 즐거운 여행을 하고 있다. 보랏빛 마녀의 사념이 일부 깃들어, 이따금 처음 보는 물건의 사용법을 알거나 생소한 기억들을 떠올릴 때가 있다.",
+        "TEXT_RES_MD_BlackElder_Skin_001_Name": "귀공녀 아니스",
+        "TEXT_RES_MD_BlackElder_Skin_001_Description": "밝은 미소가 사랑스러운 귀공녀 아니스. 모두의 귀감이 되기 위해 매사에 모범을 보이려 노력한다. 상냥한 아니스는 이야기를 나눌 때도 항상 친절한데, 뼈가 있는 말도 적절한 은유와 재치를 담아 전하는 수준 높은 화법을 구사한다.",
+        "TEXT_RES_MD_Light_Skin_001_Name": "치어리더 빛나냥",
+        "TEXT_RES_MD_Light_Skin_001_Descrption": "언제나 밝은 기운이 넘치는 치어리더 빛나냥. 몸집은 작지만 누구보다 크게 환호하는 빛나냥의 응원에는 뜨거운 열정과 흔들림 없는 믿음이 담겨 있다. 아무리 지치고 어려운 길이라도, 빛나냥과 함께하면 값진 승리와 멋진 도전의 기억만이 찬란하게 빛난다.",
+        "TEXT_RES_MD_Light_A_Name": "팔랑 빅토링",
+        "TEXT_RES_MD_Light_A_Descrption": "호기심 많은 빛의 아미토이. 팔랑 빅토링은 신기한 구경거리가 있으면 팔랑팔랑 날개를 펄럭이며 찾아온다. 특히 관심을 가지는 것은 새로운 전술이나 무기라서, 그것들을 구경하러 전장에 자주 나타난다. 빅토링이 나타나는 진영은 승리하는 일이 많아서 승리의 요정이라고도 불리고 있다. 하지만 수줍음이 많아서 꼭꼭 숨어 구경하기 때문에 발견하기는 쉽지 않다.",
+        "TEXT_RES_MD_Bugbear_LV2_Name": "팡팡 오기",
+        "TEXT_RES_MD_Bugbear_LV2_Descrption": "순수하고 착한 오우거 아미토이. 활동적인 성격이라 툭하면 봉제선이 터지곤 한다. 더 꼼꼼히 꿰매 놓았지만 언제 또 터질지 알 수 없다.",
+        "TEXT_RES_MD_LesserDragon_Skin_003_Name": "금빛 바람 해츨리",
+        "TEXT_RES_MD_LesserDragon_Skin_003_Descrption": "바람의 신 벤티우스를 모시는 금빛 바람 해츨리. 신의 계시를 전하기 위해 지상에 내려왔다가, 솔리시움의 아름다움에 푹 빠지고 말았다. 어렵게 휴가를 받은 해츨리는 친구들과 조금이라도 더 시간을 보내기 위해, 찬란한 금빛 비늘에 의지해 밤새 모험을 즐긴다고 한다.",
+        "TEXT_RES_MD_DHog_A_Skin_001_Name": "빨간 리본 호키",
+        "TEXT_RES_MD_DHog_A_Skin_001_Descrption": "풍성한 리본이 유난히 잘 어울리는 빨간 리본 호키. 수줍음이 많아 늘 고개 숙인 채 조용히 지내던 호키를 위해, 친구들이 커다란 리본을 선물해 주었다. 따뜻한 마음에 용기를 얻은 호키는, 아직 사람들 앞이 익숙하진 않지만, 누군가 다가오면 발그레 미소 지으며 조금씩 마음 여는 법을 배워가고 있다.",
+        "TEXT_RES_MD_SkullKnight_Red_Skin_001_Name": "풍류검객 리치오",
+        "TEXT_RES_MD_SkullKnight_Red_Skin_001_Descrption": "비쩍 마른 몸과 달리 바르고 굳센 의지를 가진 풍류검객 리치오. 산으로 들로 놀러 다니며 술이나 즐기는 한량이지만, 군자의 성품과 뛰어난 무예를 숨기고 있다. 무릇 군자는 성급해서는 안 되는 법. 불의를 보면 세 번 참은 다음 비로소 일어나 뒷짐을 지고 걸어온다. 사람들은 그의 활약에 감사하면서도 속으론 느려터진 걸음걸이를 답답해하고 있다.",
+        "TEXT_RES_MD_MutantPlant_05_Name": "피어난 봄 포핀",
+        "TEXT_RES_MD_MutantPlant_05_Descrption": "천진난만한 모험가의 친구, 피어난 봄 포핀. 아름드리 봄 나무와 같이 싱그러운 활기를 품고 있다. 덕분에 곁에 있으면 모험이 즐겁게 느껴지기도 한다. 특히 그 미소는 바라보기만 해도 행복할 정도로 해맑다.",
+        "Thiel_DefaultLevelSetting_DisplayName": "티엘",
+        "Herpy_0_DefaultLevelSetting_DisplayName": "작은 속삭임",
+        "Helpie_0_DefaultLevelSetting_DisplayName": "작은 속삭임",
+        "LunaZero_DefaultLevelSetting_DisplayName": "루나제로",
+        "MD_Penguin_01_DefaultLevelSetting_DisplayName": "아장아장 퐁구",
+        "MD_Penguin_01_Description": "펭귄을 닮은 아미토이. 졸려 보이는 눈과 달리 재빠르고 날렵한 몸놀림의 소유자. 하지만 아직은 스텝을 제대로 배우지 못해서 아장아장 조심조심 성장 중이다.",
+        "MD_Penguin_02_DefaultLevelSetting_DisplayName": "뿌띠뿌띠 퐁구",
+        "MD_Penguin_02_Description": "펭귄을 닮은 아미토이. 즐거우면 얼굴이 노란색으로 변하는데, 모험가랑 다닌 이후 언제나 노란색이다. 머리 위의 리본은 춤을 출 때 머리가 흘러내리지 않도록 묶은 것이다.",
+        "MD_Penguin_03_DefaultLevelSetting_DisplayName": "뒤뚱뒤뚱 퐁구",
+        "MD_Penguin_03_Description": "펭귄을 닮은 아미토이. 언제나 흥이 넘쳐서 삶 속에 춤이 스며있다. 뒤뚱뒤뚱 선보이는 자신의 춤으로 모두를 정복하겠다는 야심의 소유자이기도 하다. 춤을 출 때 팔 동작을 잘 보이게 하려고 반팔을 입은 것은 아는 사람들만 아는 비밀이다.",
+        "MD_Penguin_04_DefaultLevelSetting_DisplayName": "뽀송뽀송 퐁구",
+        "MD_Penguin_04_Description": "펭귄을 닮은 아미토이. 추위를 타서 펭귄계의 이단아라고 불리기도 한다. 따뜻하게 입고, 아이스크림 먹기를 좋아하고, 온천욕도 즐긴다는 소문이 있다.",
+        "MD_Penguin_05_DefaultLevelSetting_DisplayName": "몽글몽글 퐁구",
+        "MD_Penguin_05_Description": "펭귄을 닮은 아미토이. 모험가와 다니는 것이 즐거운 여행이라고 생각한다. 신나는 여행을 위해서 모험가에게 들려줄 노래를 준비했지만 거기에 맞는 춤을 아직 완성 못했다. 모험이 끝나기 전에는 춤을 완성하겠다고 한다.",
+        "MD_Dandi_01_DefaultLevelSetting_DisplayName": "단디",
+        "MD_Dandi_01_Description": "테스트용 아미토이다.",
+        "MD_Penguin_Skin_001_DefaultLevelSetting_DisplayName": "겨울축제 퐁구",
+        "MD_Penguin_Skin_001_Description": "즐거운 겨울 축제를 기다리며 항상 신이 나 있는 겨울축제 퐁구. 착한 아이에게만 선물을 나눠준다는 전설 속 인물의 옷을 본뜬 도톰한 빨간색 옷을 즐겨 입는다. 선물을 받기 위해 항상 착한 아이가 되려고 노력하지만 눈싸움만은 참기 힘들다.",
+        "MD_Penguin_Skin_002_DefaultLevelSetting_DisplayName": "위잉위잉 퐁구",
+        "MD_Penguin_Skin_002_Description": "달콤한 꿀을 좋아하는 위잉위윙 퐁구. 벌들의 감시를 피해 신선한 꿀을 훔쳐먹으려고 꿀벌 의상을 입고 다닌다. 하지만 꿀을 많이 먹은 탓일까? 옷이 작아져 버려서 이제 벗을 수 없지만 후회는 없다.",
+        "MD_DesertFox_01_DefaultLevelSetting_DisplayName": "촐랑이 샥쿤",
+        "MD_DesertFox_01_Description": "촐랑거리는 사막 여우 아미토이. 모래바람을 일으키면서 신나게 사막을 뛰어다니기 위해서 지금은 휴식 중이다. 사막을 횡단하는 모험가를 따라왔는데, 생각보다 재미있어서 계속 따라다니기로 마음먹었다.",
+        "MD_DesertFox_02_DefaultLevelSetting_DisplayName": "명랑이 샥쿤",
+        "MD_DesertFox_02_Description": "명랑한 사막 여우 아미토이. 다운되는 기분이란 절대 있을 수 없다고 생각한다. 언제나 즐거운 일들로 가득 찬 세상을 살아가는 것을 큰 기쁨이라고 생각하며 오늘도 폴짝 뛴다. 내일은 더 즐거운 일이 일어날 거라고 생각한다.",
+        "MD_DesertFox_03_DefaultLevelSetting_DisplayName": "멋쟁이 샥쿤",
+        "MD_DesertFox_03_Description": "스카프를 두른 사막 여우 아미토이. 목에 두른 붉은색 스카프가 패션의 완성이라고 외치는 패션계의 보스. 패션 감각이 부족한 모험가와 함께 다니면서 모험가의 스타일을 바꾸겠다는 꿈이 있다.",
+        "MD_DesertFox_04_DefaultLevelSetting_DisplayName": "짤랑이 샥쿤",
+        "MD_DesertFox_04_Description": "목에 방울을 단 사막 여우 아미토이. 누가 달아준 방울인지는 오래되어서 기억나지 않는다. 하지만 친구가 폴짝 뛸 때마다 나는 방울 소리를 좋아했다고 기억하고 있다. 혹시라도 그 친구를 다시 만날까 생각하며 방울을 달고 다닌다.",
+        "MD_DesertFox_05_DefaultLevelSetting_DisplayName": "껄렁 대장 샥쿤",
+        "MD_DesertFox_05_Description": "대장 사막 여우 아미토이. 각지의 샥쿤을 통솔할 수 있는 카리스마를 가진 껄렁 대장 샥쿤. 그의 명령이면 촐랑거리던 샥쿤들이 모두 얼음이 된다. 하지만 카리스마 넘치는 껄렁 대장 샥쿤도 친구인 모험가 앞에서는 장난꾸러기가 된다.",
+        "MD_DesertFox_Skin_001_DefaultLevelSetting_DisplayName": "빨간코 샥쿤",
+        "MD_DesertFox_Skin_001_Description": "순록의 뿔을 단 사막 여우 아미토이. 눈 내리는 밤, 하늘을 나는 신비로운 순록을 보고 그를 따라 뿔을 만들어 머리 위에 달았다. 물론 뿔이 있다고 하늘을 날 순 없지만, 폴짝폴짝 눈 내린 땅 위를 높게 뛰어오르며 그날 밤의 추억을 떠올리곤 한다. 하지만 추위 속에서 너무 오래 뛰는 바람에 코가 빨개졌다.",
+        "MD_DesertFox_Skin_002_DefaultLevelSetting_DisplayName": "신사 샥쿤",
+        "MD_DesertFox_Skin_002_Description": "품격 있게 차려 입은 사막 여우 아미토이. 특별히 주문한 외눈 안경은 폴짝폴짝 모래 언덕을 뛰어다녀도 절대 몸에서 떨어지지 않는다. 멋진 모험가는 멋진 아미토이가 만든다는 신념으로, 자신부터 말쑥한 옷차림과 재치 있는 화법을 익히기 위해 노력하고 있다.",
+        "MD_Golem_01_DefaultLevelSetting_DisplayName": "돌돌 아기 락키",
+        "MD_Golem_01_Description": "고향 트루티잔에서 굴러굴러 솔리시움까지 왔다는 차돌 아미토이. 삼만 년 전부터 살았다고는 하는데 하는 행동은 영락없이 귀여운 꼬맹이. 물속에 빠지면 가라앉을 수 있으니 함께 수영할 땐 조심해야 한다.",
+        "MD_Golem_02_DefaultLevelSetting_DisplayName": "미운 일곱 살 락키",
+        "MD_Golem_02_Description": "장난기가 가득한 미운 일곱 살 락키. 차돌에 어울리는 별명인지는 잘 모르겠지만 하는 행동을 보면 영락없다. 툭하면 장난을 치고 제멋대로 돌아다니다가, 관심을 못 받으면 다시 데굴데굴 굴러 옆으로 돌아온다.",
+        "MD_Golem_03_DefaultLevelSetting_DisplayName": "모난 사춘기 락키",
+        "MD_Golem_03_Description": "울퉁불퉁 모난 사춘기 락키. 마음만은 누구보다 뾰족하지만 굴러다니다 보니 그래도 완전히 모나지는 못했다. 좌충우돌 되는 대로 부딪히면서 자기 가고 싶은 대로 움직인다. 과연, 언제쯤 철이 들지!",
+        "MD_Golem_04_DefaultLevelSetting_DisplayName": "방랑 청춘 락키",
+        "MD_Golem_04_Description": "이리저리 구르고 구르다 보니 세상을 떠도는 것에 맛을 들인 방랑 청춘 락키. 이리 데굴 저리 데굴 사람들과 어울리는 게 즐겁다는 걸 알게 되었다. 아닌 척하지만 동반자에게는 은근슬쩍 친절하게 말을 걸어준다.",
+        "MD_Golem_05_DefaultLevelSetting_DisplayName": "자유 영혼 락키",
+        "MD_Golem_05_Description": "별세계에서 온 것 같은 버섯 모자를 쓰고 무슨 일에도 둥글둥글 반응하는 자유 영혼 락키. 온 세상을 굴러다니면서 한없이 넓어진 마음 덕분에 가끔은 엉뚱한 소리를 해서 엉뚱해 보인다. 가끔 그냥 멈춰서 있다면 자연의 영혼을 느끼고 있는 것이니 건드리지 말자.",
+        "MD_Golem_Skin_001_DefaultLevelSetting_DisplayName": "꽃밭 위의 락키",
+        "MD_Golem_Skin_001_Description": "향긋한 꽃내음을 풍기는 꽃밭 위의 락키. 울퉁불퉁한 몸으로 이리저리 구르다 실수로 꽃밭에 떨어졌다. 그 덕에 머리 위로 꽃송이를 얹게 되었는데, 향기로운 꽃이 퍽 마음에 든 모양이다. 내친김에 꽃목걸이도 만들어 보며, 달콤한 꽃향기를 만끽하고 있다.",
+        "MD_Golem_Skin_002_DefaultLevelSetting_DisplayName": "파티 피플 락키",
+        "MD_Golem_Skin_002_Description": "파티를 즐기는 파티 피플 락키. 친구들과 성대한 파티를 즐기고 싶어 수개월 동안 초대장을 작성했다. 대륙 끝에 사는 친구에게까지 초대장을 보내고 친구들에게 나눠줄 파티용 안경을 직접 만들고 있다.",
+        "MD_Yeti_01_DefaultLevelSetting_DisplayName": "백설귀염 슬로티",
+        "MD_Yeti_01_Description": "순진무구하며 어눌한 설인 아미토이. 둥근 손으로 최선을 다하지만 아직 셋까지 밖에 셀 수 없다. 언젠가 다섯을 세면 모험가에게 다섯 가지 도움을 주고 싶다고 한다.",
+        "MD_Yeti_02_DefaultLevelSetting_DisplayName": "천진낭만 슬로티",
+        "MD_Yeti_02_Description": "순진무구하며 어눌한 설인 아미토이. 하얀 눈 내리는 날 숨바꼭질하길 좋아한다. 얼굴만 가리면 안 들킨다고 생각하는 위장의 천재! 하지만 아쉽게도 검은색 몸이 너무 눈에 잘 띈다.",
+        "MD_Yeti_03_DefaultLevelSetting_DisplayName": "순진뭉구 슬로티",
+        "MD_Yeti_03_Description": "순진무구하며 어눌한 설인 아미토이. 자신의 친구인 모험가를 도와주겠다고 둥근 주먹을 휘두르며 다닌다. 한번 알려주면 절대 까먹지 않는 나름 명석한 두뇌의 소유자이다. 아직 아는 게 정말 적을뿐.",
+        "MD_Yeti_04_DefaultLevelSetting_DisplayName": "혈기완성 슬로티",
+        "MD_Yeti_04_Description": "순진무구하며 어눌한 설인 아미토이. 한번 친구는 영원한 친구라고 생각하기 때문에 모험가를 도와주기 위해서 눈에 불을 켜고 다닌다. 강력한 단추 방패로 무장한 몸을 날려 모험가를 보호하려는 열혈 보디가드!",
+        "MD_Yeti_05_DefaultLevelSetting_DisplayName": "설국왕자 슬로티",
+        "MD_Yeti_05_Description": "순진무구하며 어눌한 설인 아미토이. 손수 조각한 뿔을 머리 위에 올리고 대관식 예행연습을 하고 있다. 둥근 손으로 뿔을 조각할 정도로 섬세한 손재주를 가지고 있다.",
+        "MD_Yeti_Skin_001_DefaultLevelSetting_DisplayName": "바다가욤 슬로티",
+        "MD_Yeti_Skin_001_Description": "바다 동네로 이사 간 친구를 만나러 가고 싶지만 수영을 못해서 망설이던 슬로티. 이제는 친구가 보내준 멋진 상어 옷을 입어서 거센 파도도 두렵지 않다. 친구를 만나러 바다로 가던 중 모험가도 같은 방향이라는 말에 동행을 시작한다.",
+        "MD_Yeti_Skin_002_DefaultLevelSetting_DisplayName": "야성충만 슬로티",
+        "MD_Yeti_Skin_002_Description": "순진무구하며 어눌한 설인 아미토이. 도끼질 몇 번 만에 나무를 쓰러뜨리는 강한 힘의 소유자. 도끼질에 특별한 기술을 갖고 있어서 굳은살 없는 부드러운 손을 유지하고 있다. 다들 이 비결을 궁금해하지만 아무도 답을 들은 사람이 없다.",
+        "MD_Elder_01_DefaultLevelSetting_DisplayName": "단벌 신사 잉키",
+        "MD_Elder_01_Description": "아름다운 보석을 넣어 만든 아미토이. 스스로 수백 년을 살아온 불사의 장로라고 여기는 듯하지만, 진실은 알 수 없다. 옷 가방을 잃어버려서 지금은 단벌이다. 모험가를 따라다니면서 옷 가방을 찾고 있다.",
+        "MD_Elder_02_DefaultLevelSetting_DisplayName": "고뇌하는 작가 잉키",
+        "MD_Elder_02_Description": "아름다운 보석을 넣어 만든 아미토이. 불사로 살아온 세월을 책으로 담으려고 했지만 기억이 희미해져버렸다. 잃어버린 기억을 되찾기 위해서 모험가를 따라나섰다. 함께 다니며 열심히 기록 중이라고 하는데, 책이 언제 나올지는 아무도 모른다.",
+        "MD_Elder_03_DefaultLevelSetting_DisplayName": "준비된 모험가 잉키",
+        "MD_Elder_03_Description": "아름다운 보석을 넣어 만든 아미토이. 다양한 모험담을 탐독하며 모험을 꿈꿔왔지만 막상 길을 떠나진 못하고 망설여왔다. 그때 모험가를 만나서 과감하게 따라나섰다. 책으로 쌓은 지식이 많아서 종종 모험가에게 도움 되는 이야기를 해준다.",
+        "MD_Elder_04_DefaultLevelSetting_DisplayName": "근엄한 마법사 잉키",
+        "MD_Elder_04_Description": "아름다운 보석을 넣어 만든 아미토이. 마법사 스승님이 선물로 준 푸른 모자를 자랑하며 다닌다. 이 모자를 쓰지 않고는 외출을 하지 않아서 지난 십일 년 동안 집 안에만 있었다는 괴짜이다.",
+        "MD_Elder_05_DefaultLevelSetting_DisplayName": "어둠의 예언자 잉키",
+        "MD_Elder_05_Description": "아름다운 보석을 넣어 만든 아미토이. 붉은 눈은 미래를 보고 다른 쪽 눈은 과거를 볼 수 있다고 전해진다. 정작 지금 일어나는 일은 볼 수 없어서 모험가에게 의지하며 다니고 있다. 대신 모험가의 앞날을 위한 조언을 아끼지 않는다고 한다.",
+        "MD_Elder_Skin_001_DefaultLevelSetting_DisplayName": "꼬까옷 잉키",
+        "MD_Elder_Skin_001_Description": "꼬까옷을 입은 여행자 잉키. 세계 여러 나라를 여행하던 중 동방의 한 나라에서 꼬까옷을 선물 받았다. 무척 마음에 들어서 계속 입고 다니자 친구들도 모두 꼬까옷에 반해 너도나도 입고 싶어 했다. 지금도 모험가와 함께 다니며 꼬까옷을 뽐내고 있다.",
+        "MD_Elder_Skin_002_DefaultLevelSetting_DisplayName": "명탐정 잉키",
+        "MD_Elder_Skin_002_Description": "모르는 것 빼고 다 아는 잉키. 아무도 생각하지 못한 기상천외한 발상으로 사건의 실마리를 찾아낸다. 항상 자신의 멋진 추리를 들려주고 싶어 하지만 들으려는 사람이 거의 없다. 사라진 양말 한 짝, 어딘가로 굴러간 동전 한 닢을 특히 잘 찾는다.",
+        "MD_MutantPlant_01_DefaultLevelSetting_DisplayName": "아기 씨앗 포핀",
+        "MD_MutantPlant_01_Description": "천진난만한 모험가의 친구, 아기 씨앗 포핀. 쾌활하고 적극적인 성격 덕분에 인기가 많다. 때론 아기 씨앗 포핀의 순수함에 힐링 되기도 한다. 모험에 활기를 더해주는 최고의 여행 친구.",
+        "MD_MutantPlant_04_DefaultLevelSetting_DisplayName": "최초의 꽃망울 포핀",
+        "MD_MutantPlant_04_Description": "천진난만한 모험가의 친구, 최초의 꽃망울 포핀. 향긋한 꽃망울로 모두를 웃게 만든다. 친구를 즐겁게 하는 것이 자신의 낙이라 생각하는 듯. 언젠가 커다란 꽃을 피워 행복한 세상을 만드는 것이 꿈이다.",
+        "MD_MutantPlant_A_Skin_001_DefaultLevelSetting_DisplayName": "알록달록 단풍 포핀",
+        "MD_MutantPlant_A_Skin_001_Description": "마음씨 따뜻한 포핀은 언제나 친구들의 고민을 듣고 정성 어린 조언을 건네주었다. 친구들은 다정다감한 포핀에게 고맙다는 인사를 잊지 않았다. 그때마다 포핀은 괜스레 부끄러워졌고, 머리 위에 돋은 푸른 잎도 하나둘 발그레하게 물들었다. 어느덧 포핀의 이파리는 알록달록 단풍으로 가득하게 되었다. 알록달록 단풍 포핀은 이제 모험가의 여정을 함께하며 그의 고민을 들어준다.",
+        "MD_MutantPlant_A_Skin_002_DefaultLevelSetting_DisplayName": "행복이 만개한 포핀",
+        "MD_MutantPlant_A_Skin_002_Description": "천진난만한 모험가의 친구, 행복이 만개한 포핀. 모험가를 위하는 일편단심이 머리 위로 커다란 해바라기를 피웠다. 자신의 행복이 모험가에게 닿길 바라는 듯, 해바라기가 항상 모험가를 향해 활짝 피어있다. 그 덕분인지, 살랑이는 꽃잎을 바라보면 절로 웃음이 나온다.",
+        "MD_Timitran_02_DefaultLevelSetting_DisplayName": "폭신 둥지 슈니",
+        "MD_Timitran_02_Description": "천과 나무 소재로 만든 봉제 아미토이. 말을 툭툭 거칠게 던지지만 알고 보면 다 도움이 되는 정보다. 머리에 핀 알록달록한 꽃들과 파랑새 둥지가 특징이다.",
+        "MD_Timitran_03_DefaultLevelSetting_DisplayName": "바다 품은 슈니",
+        "MD_Timitran_03_Description": "천과 나무 소재로 만든 봉제 아미토이. 상대에 대한 따뜻한 마음을 들키고 싶지 않아서 무신경한 척 말하지만, 듣다 보면 다 드러난다. 머리에는 바다 분위기를 물씬 풍기는 불가사리, 산호 같은 장식을 달고 있다.",
+        "MD_Timitran_04_DefaultLevelSetting_DisplayName": "가을 단풍 슈니",
+        "MD_Timitran_04_Description": "천과 나무 소재로 만든 봉제 아미토이. 부끄러움이 많아 자신의 마음을 들키지 않으려고 무심한 척한다. 외형 전체에서 깊은 가을의 정취가 느껴진다. 머리에는 붉은 단풍잎과 도토리를 든 귀여운 다람쥐 장식이 붙어 있다.",
+        "MD_Timitran_Skin_001_DefaultLevelSetting_DisplayName": "낚시꾼 슈니",
+        "MD_Timitran_Skin_001_Description": "잔뜩 신이 난 낚시꾼 슈니. 무더운 태양 앞에서도 낚싯대만 들면 기운이 펄펄 난다. 물고기를 낚는 일은 별로 없는 듯하지만 선글라스를 걸친 폼은 꽤나 그럴듯하다. 물가에 갈 때는 기특하게도 꼬박꼬박 구명조끼를 챙겨간다.",
+        "MD_Succubee_01_DefaultLevelSetting_DisplayName": "장난꾸러기 서큐비",
+        "MD_Succubee_01_Description": "박쥐를 닮은 아미토이. 장난꾸러기 서큐비는 단것과 노는 걸 제일 좋아한다. 게으름 피우며 제멋대로 장난을 친다.",
+        "MD_Succubee_02_DefaultLevelSetting_DisplayName": "엉큼이 서큐비",
+        "MD_Succubee_02_Description": "박쥐를 닮은 아미토이. 노는 걸 좋아하고 게으름 피우기 일쑤지만, 장난치기에는 진심이라서 열과 성을 다한다. 오늘은 또 어떤 장난을 칠지 고민 중이다.",
+        "MD_Succubee_03_DefaultLevelSetting_DisplayName": "악동 서큐비",
+        "MD_Succubee_03_Description": "박쥐를 닮은 아미토이. 매사에 제멋대로이고 장난치면서 웃는 모습 때문에 사악해 보이지만, 속마음은 여리고 착하다. 그렇다고 장난을 멈추지는 않는다.",
+        "MD_Succubee_04_DefaultLevelSetting_DisplayName": "뻔뻔쟁이 서큐비",
+        "MD_Succubee_04_Description": "박쥐를 닮은 아미토이. 예전에는 단것을 먹으면 검은 뿔로 짠 것을 먹으면 흰 뿔로 변했다고 한다. 지금은 달고 짠 것을 번갈아 먹어서인지 한쪽은 검은색, 한쪽은 흰색이 되었다. 장난도 단짠단짠한 장난을 친다고 한다.",
+        "MD_Succubee_05_DefaultLevelSetting_DisplayName": "대마왕 서큐비",
+        "MD_Succubee_05_Description": "박쥐를 닮은 아미토이. 언제나 제멋대로이며 장난꾸러기인 서큐비들 중의 최강자이다. 마음먹은 것을 꼭 해내고 마는 의지의 소유자. 아무도 막을 수 없기에 방심해서는 안 된다.",
+        "MD_Succubee_Skin_002_DefaultLevelSetting_DisplayName": "체크메이트 서큐비",
+        "MD_Succubee_Skin_002_Description": "체스를 잘 두는 악동 아미토이. 체스 최강자로 이름을 날리다 보니 이젠 상대해 주는 이가 없다. 결국, 오른손, 왼손 한 번씩 두며 혼자 실력을 쌓고 있다. 혼자 하는 체스가 재미없어지면 근처에서 벌어지는 경기를 보러 가는데, 지고 있는 선수에게 훈수를 둬서 승패를 바꿔놓기도 한다. 그래서 '훈수의 악동'이라고 불린다.",
+        "MD_SkullKnight_Red_01_DefaultLevelSetting_DisplayName": "훈련병 리치오",
+        "MD_SkullKnight_Red_01_Description": "아직은 전장이 어색한 훈련병 리치오. 모험가를 지키는 것을 최고의 명예라고 생각하지만, 현재의 부족함을 알고 있다. 모험가를 열심히 따라다니면서 수련 중이다.",
+        "MD_SkullKnight_Red_02_DefaultLevelSetting_DisplayName": "경비 대원 리치오",
+        "MD_SkullKnight_Red_02_Description": "전장의 위험을 감지하고 위험을 경고하는 경비 대원 리치오. 모험가를 따라서 야전과 던전을 넘나들며 맹훈련 중이다. 그러면서도 경비 임무에도 소홀하지 않는 성실한 동료이다.",
+        "MD_SkullKnight_Red_03_DefaultLevelSetting_DisplayName": "붉은 기사 리치오",
+        "MD_SkullKnight_Red_03_Description": "명예를 아는 든든한 붉은 기사 리치오. 전장의 든든한 전우로 이만한 친구를 만나기 어렵다. 고난과 역경을 헤쳐나가기 위해서 오늘도 고군분투 중이다.",
+        "MD_SkullKnight_Red_04_DefaultLevelSetting_DisplayName": "검은 기사 리치오",
+        "MD_SkullKnight_Red_04_Description": "근엄한 투구를 쓴 검은 기사 리치오. 검은 기사 리치오에게 전장은 놀이터에 불과하다. 검은 기사의 발아래 적장들은 머리를 조아릴 것이다.",
+        "MD_SkullKnight_Red_05_DefaultLevelSetting_DisplayName": "대장군 리치오",
+        "MD_SkullKnight_Red_05_Description": "전장의 통솔자 대장군 리치오. 모험가를 위하는 진정한 동료이자 전우. 그의 돌도끼가 위력을 발휘하면 백전백승이다.",
+        "MD_SkullKnight_Red_Skin_002_DefaultLevelSetting_DisplayName": "황금투구 리치오",
+        "MD_SkullKnight_Red_Skin_002_Description": "황금투구가 돋보이는 아미토이. 뼈만 남은 약골이었으나 청소솔로 장식한 멋진 투구를 쓰고 병사가 되었다. 전투에 관한 지식은 일절 없지만 항상 용기가 넘친다. 실상은 아직 부대의 막내라 참전은 못 하고 아끼는 투구를 벗어서 열심히 청소할 뿐이다.",
+        "MD_SkullKnight_Red_Skin_003_DefaultLevelSetting_DisplayName": "핑크천사 리치오",
+        "MD_SkullKnight_Red_Skin_003_Description": "인연 깊은 두 사람의 사랑을 엮어주는 핑크천사 리치오. 사랑의 기운을 감지하면 손목의 나침반이 방향을 알려준다. 작고 귀여운 날개로 파닥파닥 날아가서 하트 화살을 뿅! 화살은 백발백중 빗나간 적이 없다. 지금도 더 많은 사랑을 퍼뜨리기 위해 모험가의 곁에서 함께 여행하고 있다.",
+        "MD_Bugbear_01_DefaultLevelSetting_DisplayName": "귀요미 오기",
+        "MD_Bugbear_01_Description": "순수하고 착한 오우거 아미토이. 먹어도 먹어도 배가 고파서 툭하면 맛있는 요리를 달라고 보채곤 한다. 이때 먹을 것을 주면 방실방실 웃으며 귀엽게 춤을 춘다.",
+        "MD_Bugbear_04_DefaultLevelSetting_DisplayName": "바스락 오기",
+        "MD_Bugbear_04_Description": "순수하고 착한 오우거 아미토이. 머리에 나뭇잎을 얹고 수풀 속에 숨어 있다가갑자기 튀어 올라 놀라게 하는 걸 좋아한다. 먼저 눈치채더라도 모르는 척 어울려 주자.",
+        "MD_Bugbear_05_DefaultLevelSetting_DisplayName": "메탈 오기",
+        "MD_Bugbear_05_Description": "순수하고 착한 오우거 아미토이. 금속과 가죽의 광택을 몸살 나게 좋아해서 장신구 상점만 데려가면 구경하느라 시간 가는 줄 모른다.",
+        "MD_Bugbear_Skin_001_DefaultLevelSetting_DisplayName": "팽팽 오기",
+        "MD_Bugbear_Skin_001_Description": "동방에서 온 여행자에게 새해 선물로 팽이와 팽이채를 선물 받았다. 팽이 왕이 되려고 한창 특훈 중이다. 팽이를 돌릴 때면 팽이와 동화되어 '절대 쓰러지지 않아!'를 반복적으로 외치며 빙글빙글 돈다. 하지만 어지러운 탓에 자주 넘어진다.",
+        "MD_Bugbear_Skin_002_DefaultLevelSetting_DisplayName": "란란 오기",
+        "MD_Bugbear_Skin_002_Description": "알에서 갓 태어나 아직 껍질을 벗지 못한 란란 오기. 텅 빈 둥지에서 깨어나 밤새 엄마, 아빠를 기다렸지만 끝내 아무도 나타나지 않았다. 씩씩한 란란 오기는 스스로 엄마와 아빠를 찾기 위해 모험을 떠났다. 보랏빛 장식 깃털과 자줏빛 날개를 지닌 이를 본다면 란란 오기에게 알려주자.",
+        "MD_Talus_01_DefaultLevelSetting_DisplayName": "꼬마바위 탈렘",
+        "MD_Talus_01_Description": "가장 작은 골렘형 아미토이. 아직 꼬마바위라서 하고 싶은 말은 많은데 잘 표현하지 못한다. 그래서 끔뻑이는 눈으로 자신의 감정을 표현한다.\t",
+        "MD_Talus_02_DefaultLevelSetting_DisplayName": "으쓱 으쓱 탈렘",
+        "MD_Talus_02_Description": "거대 골렘 탈루스를 본떠 어깨에 큼지막하고 단단한 돌을 얹은 골렘형 아미토이. 당당한 모습으로 주변을 위협하듯 어깨를 으쓱이고 다니지만 진짜로 해를 끼치진 않는다. 툭하면 자기가 아는 정보를 쿨하게 읊조리면서 동행자에게 지식을 자랑한다.",
+        "MD_Talus_03_DefaultLevelSetting_DisplayName": "뾰족새싹 탈렘",
+        "MD_Talus_03_Description": "탈루스를 본뜬 모습이었으나 귀여운 새싹이 돋은 새싹 골렘 아미토이. 큼지막한 돌 주먹을 휘두르며 뽐내지만 파릇하게 달려있는 새싹 때문에 위협적이긴커녕 귀엽다. 걱정이 많은 편이라 수줍게 이것저것 참견하며 도우려고 한다.",
+        "MD_Talus_04_DefaultLevelSetting_DisplayName": "너풀 덩굴 탈렘",
+        "MD_Talus_04_Description": "단단한 몸체 이곳저곳을 부드러운 덩굴이 휘감아 화려하게 너풀거리는 골렘 아미토이. 골렘이지만 섬세한 성격이라 함부로 대하면 삐쳐버리고 만다. 가만히 내버려 두면 스스로 이곳저곳 다니다가 쓸만한 정보를 물고 와주곤 한다.",
+        "MD_Talus_05_DefaultLevelSetting_DisplayName": "정글 친구 탈렘",
+        "MD_Talus_05_Description": "화려하게 장식된 돌의 몸체를 가졌지만 식물을 사랑해 온 몸에 이파리를 휘감고 다니는 골렘형 아미토이. 사실은 싸움을 싫어하는 상냥한 성격이라 커다란 팔과 위협적인 이빨은 위협용이 아니라 장난용으로 쓰인다. 몸에서 자라고 있는 이파리가 정글처럼 무성해지는 것이 꿈이다.",
+        "MD_Talus_Skin_001_DefaultLevelSetting_DisplayName": "얼음꽁꽁 탈렘",
+        "MD_Talus_Skin_001_Description": "좋아하는 아이스크림을 매일 먹다 보니 몸이 꽁꽁 얼어버린 아미토이. 좋아하는 아이스크림을 남들과도 나누고 싶어 가게를 여는 것이 꿈이다. 아이스크림을 만드는 얼음 마법을 배우기 위하여 학비를 마련 중이다.",
+        "MD_Talus_Skin_002_DefaultLevelSetting_DisplayName": "철썩 바다 탈렘",
+        "MD_Talus_Skin_002_Description": "바닷가에서 노느라 단단한 바위 몸통이 이리저리 둥글게 깎인 골렘 아미토이. 바다를 좋아해 온몸에 바다에서 얻은 친구들의 흔적이 가득하다. 언젠가는 몸에 붙은 불가사리 군, 소라 양과 함께 저 먼바다 끝까지 가보는 것이 꿈이다.",
+        "MD_SkullArcher_01_DefaultLevelSetting_DisplayName": "슬쩍이 쌔비",
+        "MD_SkullArcher_01_Description": "전설을 꿈꾸는 슬쩍이 쌔비. 자신도 풋내기지만 모험가는 자신보다 더 풋내기라고 생각한다. 그래서 툴툴거리는 말투로 조언을 건넨다.",
+        "MD_SkullArcher_02_DefaultLevelSetting_DisplayName": "날치기 쌔비",
+        "MD_SkullArcher_02_Description": "전설이 되고 싶은 날치기 쌔비. 겉모습은 까칠하지만 속마음은 따뜻하며, 사냥도 채집도 모두 다 잘하고 싶은 욕심쟁이다. 욕심 관리가 관건.",
+        "MD_SkullArcher_03_DefaultLevelSetting_DisplayName": "괴도 쌔비",
+        "MD_SkullArcher_03_Description": "전설적인 괴도 쌔비. 마음만 먹으면 모든 것을 훔칠 수 있어 일부러 마음을 먹지 않는 수행을 시작했다고 한다. 그래서인지 훔치고 싶은 마음과 훔치고 싶지 않은 마음이 얼굴에 나란히 드러나있다. 오늘도 훔칠지 안 훔칠지 자신도 모른다고 한다.",
+        "MD_SkullArcher_04_DefaultLevelSetting_DisplayName": "의적 쌔비",
+        "MD_SkullArcher_04_Description": "전설의 의적 쌔비. 말보다는 행동으로 보여주는 것이 우선이라고 생각해서 입을 가렸다고 한다. 그러자 무서워 보인다는 아이들의 요청으로 예쁜 입이 다시 생겼다. 미소가 아름다운 의적 쌔비는 훔친 재물을 어떻게 나눠야 할지 고민 중이다.",
+        "MD_SkullArcher_05_DefaultLevelSetting_DisplayName": "도적왕 쌔비",
+        "MD_SkullArcher_05_Description": "전설의 도적왕 쌔비. 훔치지 않아도 훔쳐지는 경지에 이른 도인의 풍모를 가졌다. 풋내기인 모험가를 자신의 후계자라고 생각하며 조언을 아끼지 않는다. 다정하지 못한 말투가 더 유익하다는 개똥철학을 가지고 있다.",
+        "MD_SkullArcher_Skin_002_DefaultLevelSetting_DisplayName": "위장 산적 쌔비",
+        "MD_SkullArcher_Skin_002_Description": "산적들의 진귀한 보물이 탐나서 산적으로 위장한 쌔비. 의외로 유유자적하고 자연 친화적인 산적 생활이 취향에 맞아서 보물을 탈취하겠다는 초심을 잃고 말았다. 어떻게 해야 하나 고민하던 중에 모험가를 만났는데, 모험이 끝나기 전에는 마음을 정하려고 한다.",
+        "MD_Adentus_01_DefaultLevelSetting_DisplayName": "싸움꾼 아투",
+        "MD_Adentus_01_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 싸움꾼 아투. 저돌적이고 호전적이지만 공정하고 정의로운 것을 좋아해서 규칙을 잘 지킨다. 싸울 때도 휴식 시간을 철저하게 지킨다.",
+        "MD_Adentus_02_DefaultLevelSetting_DisplayName": "싸움 대장 아투",
+        "MD_Adentus_02_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 싸움 대장 아투. 무서운 아덴투스를 닮았다고 비슷한 이름이 붙여졌다. 싸움을 좋아하고 저돌적이지만 공정하고 정의로운 성격이다. 뾰족하고 긴 덧니와 나뭇가지 같은 머리, 녹색 피부가 특징이다.",
+        "MD_Adentus_03_DefaultLevelSetting_DisplayName": "낭만 주먹 아투",
+        "MD_Adentus_03_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 낭만 주먹 아투. 불의를 보면 참지 않으며 의리가 강하다. 항상 짙은 갈색 두건을 두르고 다닌다. 상대를 위협하기 위해 해골 장식을 하고 있지만, 아무도 두려워하지 않는다.",
+        "MD_Adentus_04_DefaultLevelSetting_DisplayName": "차돌 주먹 아투",
+        "MD_Adentus_04_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 차돌 주먹 아투. 승부 근성이 강하며 주먹이 돌같이 단단하다. 아덴투스와 가장 닮아서 아이들이 무서워하기도 하지만, 거친 아투들 중에서 마음이 가장 여린 편. 쇠사슬과 가죽옷 그리고 해골 장식 허리띠를 두르고 있다.",
+        "MD_Adentus_05_DefaultLevelSetting_DisplayName": "주먹 챔피언 아투",
+        "MD_Adentus_05_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 주먹 챔피언 아투. 절대 물러서는 법이 없으며, 자신이 매우 강력한 전사라고 생각한다. 흰머리를 잔뜩 세우고 쇠사슬과 뿔이 달린 견갑 방어구를 두르고 다닌다.",
+        "MD_Adentus_Skin_001_DefaultLevelSetting_DisplayName": "락스타 아투",
+        "MD_Adentus_Skin_001_Description": "거친 싸움꾼의 기질과 자부심을 갖고 있는 락스타 아투. 주먹으로 뒷골목을 제패했던 과거를 청산하고 뮤지션이 되었지만, 불의는 참을 수 없다. 뾰족하게 세운 붉은 머리에 징 박힌 가죽조끼를 입고, 영혼의 단짝 기타와 함께한다.",
+        "MD_SpiritTreeGuardian_01_DefaultLevelSetting_DisplayName": "숲의 묘목 새로기",
+        "MD_SpiritTreeGuardian_01_Description": "그랜드 엘론을 닮은 아미토이. 일광욕이 취미이다. 새롭게 자라기 시작한 나뭇잎이 마음에 드는지 강물에 비춰보는 시간이 점점 늘어나고 있다.",
+        "MD_SpiritTreeGuardian_02_DefaultLevelSetting_DisplayName": "숲의 친구 새로기",
+        "MD_SpiritTreeGuardian_02_Description": "그랜드 엘론을 닮은 아미토이. 귀여운 나뭇잎 귀와 풍성한 나무는 새로기의 자랑이다. 아직 잎이 여리기 때문에 함부로 만지면 무척 싫어한다.",
+        "MD_SpiritTreeGuardian_03_DefaultLevelSetting_DisplayName": "숲의 현자 새로기",
+        "MD_SpiritTreeGuardian_03_Description": "그랜드 엘론을 닮은 아미토이. 귀여운 나무로 이루어진 작은 숲을 소중히 짊어지고 있다. 건강한 숲을 위해 매일 아침 맑은 물에 목욕을 한다.",
+        "MD_SpiritTreeGuardian_04_DefaultLevelSetting_DisplayName": "숲의 신비 새로기",
+        "MD_SpiritTreeGuardian_04_Description": "그랜드 엘론을 닮은 아미토이. 눈송이가 보고 싶다는 소원을 가진 나무를 등에 업고 다닌다. 나무의 설렘이 신비한 빛이 되어 새로기의 뿔을 밝힌다.",
+        "MD_SpiritTreeGuardian_05_DefaultLevelSetting_DisplayName": "숲의 수호신 새로기",
+        "MD_SpiritTreeGuardian_05_Description": "그랜드 엘론을 닮은 아미토이. 숲을 사랑하는 새로기가 수호신이 되었다. 숲에 대한 걱정이 너무 많은 나머지머리에 노란 낙엽이 졌다.",
+        "MD_SpiritTreeGuardian_Skin_001_DefaultLevelSetting_DisplayName": "큰별나무 새로기",
+        "MD_SpiritTreeGuardian_Skin_001_Description": "겨울 축제 준비를 조금씩 꾸미다 보니 장식이 거대해졌다. 친구들이 쉽게 찾아올 수 있도록 반짝이는 큰별을 머리 위에 달았다.이것을 보고 찾아오는 친구들이 한 명씩 늘더니 이젠 몇 명인지 셀 수 없을 정도이다.",
+        "MD_SpiritTreeGuardian_Skin_002_DefaultLevelSetting_DisplayName": "숲의 사랑꾼 새로기",
+        "MD_SpiritTreeGuardian_Skin_002_Description": "사랑에 빠지자 머리 위에 한 송이 꽃이 피어났다. 사랑이 커지자 꽃송이도 점점 늘어나 머리 위를 덮었다. 더 이상 마음을 숨길 수 없어진 새로기는 이제 상대에게 고백하려고 한다. 만약 꽃이 진다고 해도 숲의 사랑꾼 새로기의 사랑은 변치 않을 것이다.",
+        "MD_Imp_01_DefaultLevelSetting_DisplayName": "눈 맑은 드림프",
+        "MD_Imp_01_Description": "악마 중 임프를 닮은 아미토이. 상대를 무장 해제 시키는 촉촉한 눈망울을 소유하고 있다. 눈빛 덕분인지 자칭 백전무패라고 한다.",
+        "MD_Imp_02_DefaultLevelSetting_DisplayName": "대왕 송곳니 드림프",
+        "MD_Imp_02_Description": "악마 중 임프를 닮은 아미토이. 모험가를 자신보다 하수라고 생각하고 있다. 사춘기 때 빠진 사랑니를 목에 걸고 다니며 행운의 상징이라고 생각한다.",
+        "MD_Imp_03_DefaultLevelSetting_DisplayName": "털복슬이 드림프",
+        "MD_Imp_03_Description": "악마 중 임프를 닮은 아미토이. 붉은 몸 때문에 화났다는 오해를 자주 받지만 매사에 장난치길 좋아한다. 좋아하는 매콤 코이코이탕을 훔쳐먹다가 탕에 빠져서 몸이 붉게 물들었다는 소문이 있다.",
+        "MD_Imp_04_DefaultLevelSetting_DisplayName": "푸르딩딩 드림프",
+        "MD_Imp_04_Description": "악마 중 임프를 닮은 아미토이. 얼음 계열 마법을 배워 오겠다며 마계 밖으로 나왔지만 마법은 배우지 못하고 몸만 푸른색으로 변해버렸다. 색이 변한 이후, 다양한 의상을 입어보면서 패션 감각이 좋아졌다.",
+        "MD_Imp_05_DefaultLevelSetting_DisplayName": "대마왕 드림프",
+        "MD_Imp_05_Description": "악마 중 임프를 닮은 아미토이. 강력함의 대명사인 대마왕 드림프는 세상에서 일어나는 신기한 일들을 구경하기 위해 모험가와 동행 중이다. 호기심도 많아서 모험가가 사고를 치기를 두근두근 기다리고 있다.",
+        "MD_Imp_Skin_001_DefaultLevelSetting_DisplayName": "오싹오싹 드림프",
+        "MD_Imp_Skin_001_Description": "축제에서 가장 멋진 의상을 선보이고 싶었던 드림프는 너무 오랜 시간을 고민하느라 뒤늦게 시장에 도착했다. \n그러나 멋진 옷감은 다른 친구들이 이미 다 가져가고, 남은 것은 잡화점에서 간신히 구한 붕대 뿐이었다. \n드림프는 할 수 없이 붕대를 칭칭 감고 축제에 나타났는데, 오히려 그 모습이 신선하고 특이해서 모두의 칭찬을 받았다. \n덕분에 드림프는 행복하게 축제를 즐길 수 있었다. ",
+        "MD_Icegolem_01_DefaultLevelSetting_DisplayName": "과묵한 이지",
+        "MD_Icegolem_01_Description": "설원의 순록들과 친구가 되고 싶은 과묵한 이지. 오랫동안 설원 위를 지켰지만 친구를 찾기 힘들었다. 그때 나타난 순록들을 보고 가까이 다가가고 싶어 이마에 비슷한 뿔을 만들어 달았다. 친구를 위해서 자신을 바꿀 줄 아는 친구.",
+        "MD_Icegolem_02_DefaultLevelSetting_DisplayName": "순백의 현자 이지",
+        "MD_Icegolem_02_Description": "설원을 여행하는 순백의 현자 이지. 긴 시간 추위를 감내한 덕분에 인내의 지혜를 깨우쳤다. 때때로 현자와 같이 모험가에게 여러 가르침을 주고 있다. 말수가 적어 조금 이해하기 어려울 때도 있지만 말이다.",
+        "MD_Icegolem_Skin_001_DefaultLevelSetting_DisplayName": "보름달 이지",
+        "MD_Icegolem_Skin_001_Description": "밤하늘을 밝히는 둥근 달은 이지에게 동경의 대상이었다. 달을 꼭 만나겠다고 마음먹은 이지는 모험에 나섰고 조각구름과 설익은 감을 만났다. 이들은 달을 찾아 오랜 여정을 함께 했다. 시련과 고난으로 성숙해진 이지는 어느새 동경하던 달의 모습을 닮아있었다. 조각구름은 뭉게구름이 되었고 감도 알맞게 익었다.\n모험가와 새로운 여정을 약속한 보름달 이지는 뭉게구름이 너무 멀리 가지 않게, 잘 익은 감이 가지에서 떨어지지 않게 조심하며 동행하고 있다.",
+        "MD_Icegolem_Skin_002_DefaultLevelSetting_DisplayName": "꼬마 눈사람 이지",
+        "MD_Icegolem_Skin_002_Description": "친구들과 신나게 눈싸움을 하다가 커다란 눈사람이 되어버린 이지. 친구들은 눈 속에 파묻힌 이지를 꺼내 주려 했지만, 눈이 단단히 얼어서 떨어지지 않자, 가지고 있던 모자와 목도리를 따뜻하게 둘러 주었다. 크게 감동받은 이지는 친구들의 멋진 선물이 땅에 떨어지지 않도록 몸을 뒤덮은 눈이 녹지 않게 늘 조심하고 있다.",
+        "MD_DeathBringer_02_DefaultLevelSetting_DisplayName": "오드아이 스켈티",
+        "MD_DeathBringer_02_Description": "허세 가득 귀여운 친구, 오드아이 스켈티. 어둠 속에서도 번뜩이는 두 눈을 달아 자신의 위엄을 완성했다. 지금 자기 모습에 꽤 만족하는 것 같지만, 그런 생각마저 귀여울 뿐이다.",
+        "MD_DeathBringer_Skin_001_DefaultLevelSetting_DisplayName": "스노클링 스켈티",
+        "MD_DeathBringer_Skin_001_Description": "바닷속 신비한 세계를 사랑하는 스노클링 스켈티. 아름다운 산호초와 작은 물고기들을 만날 때, 스켈티의 마음은 한없이 두근거린다. 크고 무서운 물고기가 나타나면 조용히 자리를 떠나곤 하는데, 손에 든 작살은 그저 바닷속 쓰레기를 줍기 위해 마련한 것이라고 한다.",
+        "MD_BlackElder_01_DefaultLevelSetting_DisplayName": "삐죽삐죽 아니스",
+        "MD_BlackElder_01_Description": "거짓말을 숨기지 못하는 삐쭉삐쭉 아니스. 거짓말을 할 때마다 뿔이 점점 자라나서 몰래 숨어서 뿔을 조금씩 갈아낸다는 소문이 있다. 정말이냐고 물어보면 '아니'라고 대답한다.",
+        "MD_BlackElder_02_DefaultLevelSetting_DisplayName": "나불나불 아니스",
+        "MD_BlackElder_02_Description": "쉬지 않고 말하는 나불나불 아니스. 사실 떠드는 것은 아니스가 아니라 모자이지만 사람들은 구분하지 못한다. 처음에는 말주변이 없어서 도움을 받기 위해 쓴 모자인데, 이제는 모자에 달린 입이 쉬지 않고 떠들어 고생하고 있다.",
+        "MD_BlackElder_Skin_002_DefaultLevelSetting_DisplayName": "새싹 요정 아니스",
+        "MD_BlackElder_Skin_002_Description": "봄이 되면 연둣빛 새싹을 틔우기 위해 눈코 뜰 새 없이 바빠지는 새싹 요정 아니스. 최적의 시기를 놓치지 않기 위해 누구보다 힘쓰고 있지만, 힘들지 않느냐고 물어보면 늘 '아니'라고 대답한다.",
+        "MD_Lycan_A_01_DefaultLevelSetting_DisplayName": "푸르릉 울피",
+        "MD_Lycan_A_01_Description": "바다 사나이들과 함께 대양을 누볐던 늑대 인간 아미토이. 극지방의 빙하와 열대의 해일을 뚫고 종횡무진 바다를 누볐다. 이제 바다에서의 모험은 충분히 즐겼으니, 대륙에서 즐거움을 찾을 차례이다. 정든 배에서 하선하던 중 모험가를 만나서 함께 여행을 시작했다. ",
+        "MD_Lycan_A_02_DefaultLevelSetting_DisplayName": "으르렁 울피",
+        "MD_Lycan_A_02_Description": "친구를 보호하는 늑대인간 아미토이. 약한 친구들을 보호하기 위해서 힘을 키우기 시작했다. 강한 쇠사슬로 근력을 키우다 보니 바위처럼 강한 신체를 가지게 되었다. ",
+        "MD_Lycan_A_Skin_001_DefaultLevelSetting_DisplayName": "해상 구조대 울피",
+        "MD_Lycan_A_Skin_001_Description": "든든하게 해변을 지키는 늑대인간 울피. 어릴 적, 물에 빠진 울피를 어느 모험가가 구해준 것이 계기가 되어 해상 구조대가 되었다. 수영하기 전에 준비 운동은 필수! 물놀이 주의사항을 어기면 빨간 모자를 쓴 울피가 커다란 호루라기를 불며 달려온다.",
+        "MD_Lycan_A_Skin_002_DefaultLevelSetting_DisplayName": "스키 선수 울피",
+        "MD_Lycan_A_Skin_002_Description": "겨울만 되면 신이 나는 스키 선수 울피. 아무리 가파른 설원이라도 시원하게 가로지르며 화려한 눈꽃을 흩뿌린다. 우연히 겨울 산에서 조난당한 모험가를 구해 준 뒤로, 더욱 스키를 좋아하게 되었다. 체온을 지켜 줄 스키복과 햇살을 막아 줄 고글, 잘 손질된 스키를 갖추며 더욱 완벽해진 울피는 오늘도 눈보라를 일으키며 높은 설원을 질주하고 있다.",
+        "MD_Goblin_01_DefaultLevelSetting_DisplayName": "조경사 꼬블",
+        "MD_Goblin_01_Description": "환상의 정원을 만들고 싶은 조경사 꼬블. 부모님에게 황폐해진 정원을 물려받은 조경사 꼬블은 재건을 위해서 막대한 공사비가 필요하게 되었다. 게다가 정원의 흙더미에서 정체불명의 괴수까지 나와서 총체적 난국이다. 조경사 꼬블은 괴수에 맞설 힘을 기르고 공사비를 마련하기 위해서 모험가를 따라나섰다.",
+        "MD_Goblin_02_DefaultLevelSetting_DisplayName": "창고 설계사 꼬블",
+        "MD_Goblin_02_Description": "완벽한 창고 건축을 꿈꾸는 창고 설계사 꼬블. 창고는 고블린들 중에서 최고의 만능 제작자 경지에 올라야만 만들 수 있다. 이 경지에 오른 창고 설계사 꼬블은 모험가의 능력을 보고 감탄하며 걸맞은 창고를 만들어 주겠다고 한다. 창고 설계사 꼬블은 모험가의, 모험가에 의한, 모험가만을 위한 최적의 창고를 만들기 위해 늘 정보를 수집 중이다.",
+        "MD_Spirit_01_DefaultLevelSetting_DisplayName": "곰곰이 찌르르",
+        "MD_Spirit_01_Description": "커다란 천을 둘러쓴 깜찍한 유령 아미토이. 곰곰이 생각에 빠져 길을 가다 무언가와 부딪혀서 모자가 성할 날이 없다. 주로 고민하는 건 친구들을 놀라게 할 방법이다.",
+        "MD_Spirit_Skin_001_DefaultLevelSetting_DisplayName": "해적 선장 찌르르",
+        "MD_Spirit_Skin_001_Description": "한때 거친 바다를 호령하던 해적 선장 찌르르. 폭풍이 몰아치고 집채만 한 파도가 배를 집어삼키던 날, 까무룩 정신을 잃었다가 깨어나 보니 홀로 난파선에 남아있었다. 이제 찌르르에게 남은 것은 낡은 해적 모자뿐. 찌르르는 소중한 모자를 장식할 완벽한 깃털을 찾기 위해 다시 한번 모험을 시작했다.",
+        "MD_Spirit_02_DefaultLevelSetting_DisplayName": "깔깔이 찌르르",
+        "MD_Spirit_02_Description": "커다란 천을 둘러쓴 깜찍한 유령 아미토이. 소란스럽고 눈에 띄는 것을 좋아한다. 조용한 곳에 갑자기 나타나 큰 소리로 깔깔 웃으며 주변을 동동 떠다니곤 한다.",
+        "MD_Turtle_01_DefaultLevelSetting_DisplayName": "뾰족뾰족 님버",
+        "MD_Turtle_01_Description": "사막 위를 쏘다니는 뾰족뾰족 님버. 거친 모래 속을 뚫기 위해 뿔 달린 등딱지를 꿰매 달았다. 너무 쏘다닌 탓에 한쪽 눈이 떨어져서 급하게 다른 단추를 붙여 해결했다. 덕분에 독특해진 두 눈이 썩 마음에 드는 눈치이다.",
+        "MD_Turtle_02_DefaultLevelSetting_DisplayName": "반짝반짝 님버",
+        "MD_Turtle_02_Description": "사막 위를 쏘다니는 반짝반짝 님버. 호기심이 발동할 때마다 눈빛이 더욱 반짝인다. 어두운 밤에도 빛나는 두 눈 덕분에 많은 걸 볼 수 있다. 때론 자신이 본 다양한 정보 덕분에 모험가에게 유용한 조언을 주기도 한다.",
+        "MD_DHog_01_DefaultLevelSetting_DisplayName": "쭈뼛이 호키",
+        "MD_DHog_01_Description": "거친 외모와 달리 여리고 부끄러움을 많이 타는 호키. 아침에 일어나면 머리부터 매만지고 차근차근 외출 준비를 한다. 부끄러움이 너무 많은 나머지 철저하게 본래 얼굴을 숨기지 않고서는 밖에 나가지 못한다고 한다. 최근에는 색을 바꾼 노란 머리가 마음에 들지 않아서 거울 앞에서 보내는 시간이 점점 늘고 있다.",
+        "MD_DHog_02_DefaultLevelSetting_DisplayName": "숨은 재주꾼 호키",
+        "MD_DHog_02_Description": "거친 외모와 달리 여리고 부끄러움을 많이 타는 호키. 노래와 춤을 좋아하지만 아무도 안 볼 때만 몰래 실력을 보인다. 우연히 이 모습을 본 친구가 몹시 감동하여 자주색 꽃다발을 선물했는데, 무척 마음에 들었는지 꽃잎으로 온몸을 치장했다. 오늘도 숨은 재주꾼 호키는 자기 자신에게만 보여줄 춤을 맹연습 중이다.",
+        "MD_DarkSpirit_Shaikal_01_DefaultLevelSetting_DisplayName": "어둠의 샤이칼",
+        "MD_DarkSpirit_Shaikal_01_Description": "소심한 어둠의 샤이칼. 겁이 많아 작은 소리에도 깜짝깜짝 잘 놀라며 바로 숨어버린다. 하지만 관심을 주지 않으면 빼꼼 고개를 내밀고 수줍어하며 자기 여기 있다고 알려준다.",
+        "MD_DarkSpirit_Shaikal_02_DefaultLevelSetting_DisplayName": "빛의 샤이키",
+        "MD_DarkSpirit_Shaikal_02_Description": "눈이 부신 빛의 샤이키. 일정 계획은 기본. 맡은 일을 척척 철두철미하게 해내는 똑똑이. 밝고 낙천적이라 함께 일하면 웃음이 난다. 머문 자리에 먼지 한 톨 남지 않는다고 해서 너무 깔끔 떠는 것은 아니냐고 하지만 그렇지 않다. 똑 부러지게 일을 처리할 뿐이다.",
+        "MD_LesserDragon_01_DefaultLevelSetting_DisplayName": "재잘재잘 해츨리",
+        "MD_LesserDragon_02_DefaultLevelSetting_DisplayName": "쩌렁쩌렁 해츨리",
+        "MD_Drake_01_DefaultLevelSetting_DisplayName": "으쌰으쌰 티크미",
+        "MD_Drake_02_DefaultLevelSetting_DisplayName": "키득키득 티크미",
+        "MD_LavaGolem_02_DefaultLevelSetting_DisplayName": "넘실넘실 라바록",
+        "MD_LavaGolem_Skin_001_DefaultLevelSetting_DisplayName": "호박 등불 이지",
+        "MD_LavaGolem_Skin_001_Description": "항상 얼어붙어 있는 이지는 가을밤 호박 축제에서 평소와 다른 특별한 의상을 입고 싶었다. 그래서 불을 다루는 친구에게 부탁해 반짝반짝 빛이 나는 귀여운 호박 등불 의상을 만들었다. 이지는 너무너무 더웠지만 친구들이 놀라는 모습에 즐거워하고 있다.",
+        "MD_Basilisk_A_01_DefaultLevelSetting_DisplayName": "직진우선 바실이",
+        "MD_Basilisk_A_01_Description": "직진밖에 모르는 바실리스크 아미토이. 어지러운 세상에서 길을 잃지 않기 위해 두 눈을 똑바로 떴다. 지금 가는 길이 맞는 길인지 고민하다가 결국은 무조건 직진만 하기로 했다. 혼자서는 직진밖에 못 하지만 모험가를 따라다닐 땐 예외!",
+        "MD_Basilisk_A_02_DefaultLevelSetting_DisplayName": "외강내유 바실이",
+        "MD_Vampire_A_01_DefaultLevelSetting_DisplayName": "거만이 뱀피오",
+        "MD_Vampire_A_01_Description": "아미토이 중 가장 근사한 저택을 가지고 있는 뱀파이어 아미토이. 한때는 몰락한 영주에게 속아 전재산을 잃었지만, 모험가의 도움으로 영주를 잡고 돈도 되찾아, 꿈에 그리던 멋진 저택과 집사, 하인들을 거느리게 되었다. 모처럼 훌륭한 저택의 주인이 되었지만, 너무 거만해져서 모험가와 함께 여러 귀족들을 찾아다니며 기품 있는 행동과 교양을 배우고 있다.",
+        "MD_Vampire_A_02_DefaultLevelSetting_DisplayName": "재력가 뱀피오",
+        "MD_LivingArmor_01_DefaultLevelSetting_DisplayName": "식탁보 포크링",
+        "MD_LivingArmor_02_DefaultLevelSetting_DisplayName": "화덕 장갑 포크링",
+        "MD_Porcupine_01_DefaultLevelSetting_DisplayName": "풋풋풋 코이코",
+        "MD_Porcupine_02_DefaultLevelSetting_DisplayName": "아롱아롱 코이코",
+        "MD_Porcupine_02_Description": "행복을 영롱한 눈에 담는 아롱아롱 코이코. 수정 눈망울을 가진 아롱아롱 코이코는 가장 행복한 순간을 눈 안에 담는 능력이 있다. 모험가와 함께 본 폭죽놀이가 가장 행복했던 기억이기에 지금 눈 안에 담겨있다. 다음에는 어떤 행복한 기억을 담을 수 있을까?",
+        "MD_Dandi_DefaultLevelSetting_DisplayName": "단디",
+        "MD_Sseri_DefaultLevelSetting_DisplayName": "쎄리",
+        "MD_Light_DefaultLevelSetting_DisplayName": "샤방 빛나냥",
+        "MD_Light_Description": "희망찬 하루를 꿈꾸는 아미토이.\n두근두근오늘은 또 어떤 신나는 일이 일어날지, 샤방 빛나냥은 오늘도 즐겁다.\n언제나 밝게 웃는 웃음쟁이이며 이 웃음은 빠르게 주위로 퍼져나간다. 빛나냥이 지나간 자리는 웃음뿐이다 라는 말이 있다.",
+        "MD_Dark_DefaultLevelSetting_DisplayName": "독뿔 장군잉",
+        "MD_Dark_Description": "원대한 꿈을 가진 어둠의 아미토이. \n독뿔 장군잉은 세상을 지배하겠다는 야망을 가졌다. 하지만 귀여운 외모 때문에 아무도 겁을 먹지 않아서, 시작도 하기 전에 패배감을 맛보았다. 이번에는 꼭 성공하겠다며 독한 마음을 먹은 장군잉은 커다란 뿔이 달린 투구와 갑옷을 구해 입었다. 마침내 무시무시한 모습이 된 장군잉은 다시 세상을 정복하기 위한 대장정에 나섰다.\t",
+        "MD_Dark_A_DefaultLevelSetting_DisplayName": "크릉 어둡냥",
+        "MD_Dark_A_Description": "세상을 어둡게 하고 싶은 아미토이. \n크릉 어둡냥은 지금의 세상이 너무 밝고 눈부셔서 사물의 본질을 제대로 볼 수 없다고 생각한다. 뿔에서 나오는 강력한 마력을 내뿜어 세상을 어둡게 만들려고 하지만 아직은 힘이 많이 부족하다. 보다 강력한 마력을 손에 넣기 위해서 여기저기 크릉거리며 다니고 있다.",
+        "MD_Spirit_03_DefaultLevelSetting_DisplayName": "둥둥이 찌르르",
+        "MD_Spirit_03_Description": "커다란 천을 둘러쓴 깜찍한 유령 아미토이. 소란스럽고 눈에 띄는 것을 좋아한다. 조용한 곳에 갑자기 나타나 큰 소리로 깔깔 웃으며 주변을 동동 떠다니곤 한다.",
+        "MD_Penguin_Cont_001_DefaultLevelSetting_DisplayName": "보헤미안 퐁구",
+        "MD_Penguin_Cont_001_Description": "정처 없는 방황의 시기를 끝내고 새로운 모험 준비를 마친 아미토이. 외롭고 삐뚤어져 있던 시기, 하드보일드 퐁구를 만나 모험의 낭만과 멋을 알게 되었다. 진정한 모험을 즐기려면 좋은 동료가 필요하다는 조언에 따라 지금껏 최고의 동료를 기다려왔다. 이제 그는 오랫동안 꿈꾸던 모험의 첫발을 내딛으려 한다.",
+        "MD_Lycan_A_Lv5_001_DefaultLevelSetting_DisplayName": "바다빛 울피",
+        "MD_Lycan_A_Lv5_001_Description": "어느 쾌활한 모험가가 청량한 바다의 색을 듬뿍 담아 물들여 준 바다빛 울피. 모험가만큼이나 시원시원한 성격을 가진 울피는 어디를 가든 친구를 잔뜩 사귀어서, 해가 지도록 물놀이를 즐기곤 한다.",
+        "MD_Lycan_A_Lv5_002_DefaultLevelSetting_DisplayName": "봄빛 울피",
+        "MD_Lycan_A_Lv5_002_Description": "어느 다정한 모험가가 고운 빛깔의 꽃잎을 모아 부드러운 색조로 물들여 준 봄빛 울피. 몸에 두른 두꺼운 쇠사슬에도 탐스러운 꽃망울을 장식해 주었다. 따뜻한 햇볕을 받으며, 언젠가 그 안에서 예쁜 꽃이 활짝 피어나는 상상을 하는 것이 울피의 가장 큰 행복이다.",
+        "MD_Calanthia_B_DefaultLevelSetting_DisplayName": "혼돈의 칼리",
+        "MD_Dark_Dragaile_DefaultLevelSetting_DisplayName": "드라가일 어둡냥",
+        "MD_Dark_Dragaile_Description": "옛 궁전의 폐허에서 태어난 드라가일 어둡냥. 고룡의 화석으로 만들어져 영원히 궁전을 지킬 운명이었지만, 친절한 모험가 덕분에 속박에서 풀려나 함께 폐허를 떠날 수 있었다. 처음에는 돌로 된 날개를 움직이기가 쉽지 않았지만, 이제는 많이 익숙해져 제법 씩씩하게 날아다닌다.",
+        "MD_LavaGolem_Radeath_DefaultLevelSetting_DisplayName": "라데스 라바록",
+        "MD_LavaGolem_Radeath_Description": "화염과 얼음에 뒤덮인 옛 궁전의 폐허에서 태어난 라데스 라바록. 혹독한 환경에서 살아남기 위해, 불꽃 같은 열정과 얼음 같은 냉정한 마음이 작은 몸 안에 공존하게 되었다. 사람들은 이 작은 친구에 대한 경외의 마음을 담아, 물불 안 가리는 라바록이라 부르곤 하였다.",
+        "MD_Calanthia_B_Description": "세상을 혼돈으로 몰아넣었던 보랏빛 마녀를 본뜬 아미토이. 고풍스러운 금속 테와 섬세하게 세공된 보라빛 보석이 마치 후광처럼 등 뒤를 장식하고 있다. 칼리는 이 아름답고 기품 있는 모습을 자랑스럽게 생각하지만, 때때로 보랏빛 마녀의 어두운 감정이 사납게 밀려와 혼란스러울 때가 있다.",
+        "TEXT_RES_MD_Imp_01_Skin_001_Name": "수리 장인 핀",
+        "TEXT_RES_MD_Imp_01_Skin_001_Description": "드림프의 친척 아미토이. 장난기가 가득한 드림프와 달리 성실한 노력형이다. 뭐든지 수리하고 싶어 수리 장인이 되었지만, 실수가 잦아서 실력이 열정을 따라가지 못하는 게 아쉽다. 하지만 오늘도 내일도 수리할 만한 것을 찾아서 세상을 여행한다.",
+        "TEXT_RES_MD_DeathBringer_Skin_002_Name": "빗자루 마녀 스켈티",
+        "TEXT_RES_MD_DeathBringer_Skin_002_Description": "새카만 옷을 입고 둥실둥실 날아다니는 빗자루 마녀 스켈티. 깔끔한 것을 좋아해서, 항상 커다란 빗자루를 들고 다니며 길에 쌓인 쓰레기나 낙엽을 쓸어낸다. 처음에는 으스스한 모습에 거리를 두던 사람들도 이제는 스켈티를 도와 함께 길을 쓸곤 한다.",
+        "MD_Vampire_A_02_Description": "땅과 저택을 소유한 뱀파이어 아미토이. 왕국에서 나온 사람들에게 의심을 받아 쫓겨날 뻔 한 적도 있지만, 그의 이름을 아는 이가 워낙 많고, 함께 일했던 사람들이 나타나 신분을 증명해 준 덕분에 다행히 자리를 지킬 수 있었다. 그는 저택에서 행복하게 살 수 있었지만, 이제는 남을 도울 힘이 생겼기 때문에, 한동안은 모험가와 다니며 어려운 사람들을 돕기로 했다.",
+        "TEXT_RES_MD_Adentus_Skin_002_Name": "안전제일 아투",
+        "TEXT_RES_MD_Adentus_Skin_002_Description": "베네룩스 기숙사, 강철신용조합 연수원 등 굵직한 공사를 수없이 맡아 온 현장 감독. 오늘도 안전제일을 외치며 일꾼들의 장비와 컨디션을 매의 눈으로 살피고 있다. 휴식 시간 엄수는 기본! 아투와 함께라면 가장 안전하게 최고의 건물을 완성할 수 있다.",
+        "TEXT_RES_MD_DeathBringer_Skin_003_Name": "행복기원 스켈티",
+        "TEXT_RES_MD_DeathBringer_Skin_003_Description": "행복기원 스켈티 디스크립션",
+        "TEXT_RES_MD_LesserDragon_Lv2_Name": "메아리 해츨리",
+        "TEXT_RES_MD_LesserDragon_Lv2_Descrption": "깊은 계곡을 사랑하는 메아리 해츨리. 신나게 계곡을 탐험하다가, 어디선가 도움을 구하는 메아리 소리가 울려 퍼지면 가장 먼저 찾아간다. 수줍음이 많은 해츨리는 금방 사라져 버리지만, 해츨리의 귓가에는 도움받은 사람들의 감사의 메아리가 멀리까지 전해지곤 한다.",
+        "MD_LesserDragon_01_Description": "오래된 사원이나 버려진 고성을 사랑하는 재잘재잘 해츨리. 세월이 남긴 멋진 상흔을 보존하기 위해, 함부로 유적을 파헤치는 이들이 나타나면 재잘재잘 숨 쉴 틈도 없이 잔소리 공격을 퍼붓는다. 으스스한 고성에서 알 수 없는 기척이 느껴진다면, 재잘재잘 해츨리가 잔소리할 타이밍을 기다리고 있는 것일지도 모른다.",
+        "MD_LesserDragon_02_Description": "독특한 모양의 바위를 사랑하는 쩌렁쩌렁 해츨리. 암석이 많은 황야나 산을 찾아서 발굽으로 땅을 다지고, 뿔로 돌을 갈아 멋진 풍경을 만들곤 한다. 가끔 돌이 구르거나 잘못 부딪치는 바람에 쩌렁쩌렁 커다란 소리를 내기도 하지만, 어디까지나 실수일 뿐, 난폭한 행동에는 관심이 없다고 한다.",
+        "TEXT_RES_MD_LesserDragon_Lv1_Name": "흥얼이 해츨리",
+        "TEXT_RES_MD_LesserDragon_Lv3_Name": "쿨쿨쿨 해츨리",
+        "TEXT_RES_MD_LesserDragon_Skin_001_Name": "가왕 해츨리",
+        "TEXT_RES_MD_LesserDragon_Lv1_Descrption": "싱그러운 숲을 사랑하는 흥얼이 해츨리. 풀잎 사이에 누워 콧노래를 부르다가, 둥지에서 떨어진 아기 새를 돕거나, 위기에 처한 작은 동물들을 도와주곤 한다. 덕분에 해츨리의 노랫소리가 들릴 때면, 숲은 그 어느 때보다 평화로워진다.",
+        "TEXT_RES_MD_LesserDragon_Lv3_Descrption": "고요한 늪을 사랑하는 쿨쿨쿨 해츨리. 평소에는 시원한 물속에서 쿨쿨 잠을 자고 있지만, 누군가 늪을 더럽히거나 친구들을 괴롭히면, 수면 위로 떠올라 칠흑 같은 몸체를 드러낸다. 잠이 덜 깬 탓에 별다른 말은 하지 않지만, 분위기만으로도 충분히 무서워서, 자연을 훼손하는 나쁜 버릇을 고치는 데는 상당히 효과가 좋다고 한다.",
+        "TEXT_RES_MD_LesserDragon_Skin_001_Descrption": "솔리시움 최고의 목소리를 가진 가왕 해츨리. 공연장을 가득 메운 관객들이 가왕의 이름을 외치면 어느 순간 도도하게 등장한다. 청중의 환호와 함께 시작되는 해츨리의 노래는 시간과 공간을 잊게 만들고, 마지막 곡이 끝나면 모두 한마음이 되어 다음 곡을 청한다. 이 순간 가왕 해츨리는 어떤 고귀한 보석보다 화려하게 빛난다.",
+        "TEXT_RES_MD_SkullArcher_Skin_001_Name": "백발백중 쌔비",
+        "TEXT_RES_MD_SkullArcher_Skin_001_Description": "활을 쏘면 반드시 명중한다는 백발백중 쌔비. 아무 데나 화살을 쏘면 과녁이 스스로 찾아와 맞는다는 소문까지 돌지만, 정작 그는 자신의 실력에 만족하지 못하고 있다. 화살 한 발로 백 개의 과녁을 꿰뚫는 그날까지, 쌔비의 맹렬한 훈련은 계속된다.",
+        "TEXT_RES_MD_Imp_Skin_002_Name": "올드스쿨 드림프",
+        "TEXT_RES_MD_Imp_Skin_002_Description": "진정한 멋과 낭만을 즐기는 올드스쿨 드림프. 음악을 들으며 혼자만의 시간을 즐길 때가 많지만, 이야기가 통하는 친구라면 밤이 새도록 함께 리듬을 타는 것도 마다하지 않는다.",
+        "TEXT_RES_MD_Doguri_Name": "도구리",
+        "TEXT_RES_MD_Doguri_Description": "도구리 Desc",
+        "MD_LavaGolem_02_Description": "차가운 바다를 사랑하는 넘실넘실 라바록. 바다를 너무 사랑한 나머지, 해변의 소라게처럼 검은 돌을 껍질 삼아 뒤집어 썼다. 그가 바다에 뛰어들면 수많은 불티가 사방으로 흩날린다. 소라게로 착각하고 함부로 만지면 화상을 입을 수 있으니 주의할 것!",
+        "MD_LivingArmor_02_Description": "멋진 요리를 선보이기 위해 뜨거운 불 앞을 지키는 화덕 장갑 포크링. 두툼한 화덕 장갑만 있다면, 뜨거운 열기 속에서도 안심하고 요리를 할 수 있다. 덥고 힘든 일이지만, 왕성 식구들이 따뜻한 요리를 맛보고 즐기는 것이 화덕 장갑 포크링의 가장 큰 보람이다.",
+        "MD_LivingArmor_01_Description": "왕성의 식탁을 관리하는 식탁보 포크링. 식당의 분위기는 식탁보가 좌우한다는 사명감으로, 매번 색다른 천을 이용해 다양한 연출을 선보였다. 새 식탁보를 찾으러 왕성을 나섰으나, 계속해서 멋진 식탁보가 나타나는 바람에 지금까지 여행을 계속하고 있다.",
+        "MD_Porcupine_Skin_001_Name": "추장 코이코",
+        "MD_Porcupine_Skin_001_Description": "추장 코이코 Desc",
+        "MD_Drake_Skin_001_Name": "제왕 티크미",
+        "MD_Drake_Skin_001_Description": "제왕 티크미 Desc",
+        "MD_Vampire_A_Skin_002_Name": "파자마 파티 뱀피오",
+        "MD_Vampire_A_Skin_002_Description": "파자마 파티 뱀피오 Desc",
+        "MD_LivingArmor_Skin_002_Name": "마스터 셰프 포크링",
+        "MD_LivingArmor_Skin_002_Description": "마스터 셰프 포크링 Desc",
+        "MD_Basilisk_Skin_002_Name": "흰동가리 바실이",
+        "MD_Basilisk_Skin_002_Description": "흰동가리 바실이 Desc",
+        "MD_Drake_Skin_002_Name": "바람의 신수 티크미",
+        "MD_Drake_Skin_002_Description": "바람의 신수 티크미 Desc",
+        "MD_DHog_Skin_002_Name": "산림보호원 호키",
+        "MD_DHog_Skin_002_Description": "자그마한 산을 지키는 산림보호원 호키. 산 속 여기저기를 살피다가, 볕이 잘 드는 곳을 발견하면 조용히 명상을 즐기기도 한다. 키 큰 나무의 푸른 잎과 풍성한 덤불의 초록 빛을 보호색으로 가지고 있어서, 눈이 밝은 모험가도 눈치채지 못하고 지나갈 때가 많다.",
+        "MD_DHog_Nerzatoum_Name": "네르자툼 호키",
+        "MD_DHog_Nerzatoum_Description": "귀여운 상아가 매력적인 네르자툼 호키. 푸른 마력이 감도는 혹한의 빙벽에서 태어났다. 한동안은 코로 작은 얼음 덩어리를 들어 톡 던지거나, 앙증맞은 발을 콩콩 굴러서 살얼음을 쪼개는 것이 유일한 낙이었는데, 그 모습을 지켜보던 모험가가 파란 리본을 선물하며 함께 떠날 것을 제안했다. 영리하고 호기심 많은 호키는 금세 여행에 적응했다. 그리고 유쾌하고 든든한 모습으로 모험가에게 둘도 없는 최고의 동료가 되었다.",
+        "MD_DeathBringer_Skin_004_Name": "루시엔 스켈티",
+        "MD_DeathBringer_Skin_004_Description": "하얀 망토를 멋지게 차려입은 루시엔 스켈티. 밤하늘에서 쏟아진 별빛 속에서 태어났다. 죄인을 정화하는 성스러운 낫을 가지고 있지만, 아직 힘도 경험도 부족하기에, 자신의 무기를 제대로 사용할 수 있도록 모험가 곁에서 수련을 계속하고 있다.",
+        "TEXT_RES_MD_Yeti_Skin_004_Name": "방앗간 슬로티",
+        "TEXT_REX_MD_Yeti_Skin_004_Description": "달 토끼에게 전수받은 비결로 세상에서 가장 맛있는 떡을 만드는 방앗간 슬로티. 자신이 만든 떡이 너무 맛있어서 야금야금 주워 먹다 보면, 항상 팔 게 부족해져서 밤새 다시 떡방아를 찧는다. 그래서 슬로티는 바람이 선선하고 보름달이 대낮처럼 주변을 밝히는 가을밤을 가장 좋아한다고 한다.",
+        "MD_Penguin_Cont_002_Name": "노란 모자 퐁구",
+        "MD_Penguin_Cont_002_Description": "오직 노란 색 모자만 만드는 괴짜 장인 퐁구. 귀족들의 모자를 만드는 유명한 장인이었지만, 한 어린이와 친구가 된 이후로는 비 오는 날이나 어두운 밤에도 눈에 잘 띄는 노란 색 모자만 만들며 아이들의 안전에 힘쓰고 있다. 예전의 명성은 모두 사라졌지만, '노란 모자 퐁구'라 불리는 지금이 더 행복하다고 말한다.",
+        "MD_Penguin_Cont_003_Name": "얼음 조각가 퐁구",
+        "MD_Penguin_Cont_003_Description": "단단한 얼음을 깎아 아름다운 예술품을 만들어내는 얼음 조각가 퐁구. 공구를 쥔 두 손은 언제나 차갑지만, 조각에 대한 열정만큼은 누구보다 뜨겁다고 한다.",
+        "TEXT_RES_MD_Turtle_A_Skin_002_Name": "달빛 님버",
+        "TEXT_RES_MD_Turtle_A_Skin_002_Descrption": "신비한 달빛의 마법을 품은 님버. 밤하늘을 좋아하는 달빛 님버는 달님의 총애를 받아 아름다운 자수정 가시를 갖게 되었다. 이 자수정은 어두운 곳에서도 부드러운 빛과 따뜻한 온기를 내뿜으며, 휴식이 필요한 친구들에게 행복한 꿈을 선사한다.",
+        "MD_LivingArmor_Skin_001_Name": "디저트 포크링",
+        "MD_LivingArmor_Skin_001_Description": "달콤한 디저트가 있는 곳엔 반드시 나타나는 디저트 포크링. 포크에 묻어 있는 과일 잼으로 그날 먹은 디저트를 추측할 수 있다. 디저트를 좋아하는 모험가라면 두말할 것 없는 최고의 동반자!",
+        "MD_Goblin_A_Skin_002_Name": "만능 해결사 꼬블",
+        "MD_Goblin_A_Skin_002_Description": "환한 표정이 인상적인 만능 해결사 꼬블. 힘이 아주 세지만, 문제를 해결할 때는 힘보다 대화를 선호한다. 단, 원하는 대답이 나올 때까지 해맑은 표정으로 계속 따라다닌다는 무시무시한 소문이 있다.",
+        "TEXT_RES_MD_Elder_Skin_004_Name": "밤의 무도가 잉키",
+        "TEXT_RES_MD_Elder_Skin_004_Description": "달도 뜨지 않는 까만 밤, 가장 짙은 그림자 속에서 나타나 혼자만의 무도회를 즐긴다는 밤의 무도가 잉키. 누구든 그 춤을 보면 알 수 없는 힘에 이끌려 행방이 묘연해진다는 소문이 있다. 용감한 모험가들은 괴담의 진실을 파헤치기 위해 일부러 잉키를 찾아다니기도 한다.",
+        "TEXT_RES_MD_Spirit_Skin_002_Name": "할로 찌르르",
+        "TEXT_RES_MD_Spirit_Skin_002_Description": "악몽의 밤, 악행을 저지른 사람을 찾아가 밤새 혼내준다는 할로 찌르르. 그림자 속에서 슬그머니 나타나, 뾰족한 뿔로 콕콕 찌르며 해가 뜰 때까지 술래잡기를 한다. 억울한 사람들의 속을 시원하게 뚫어주는 찌르르는 호박 축제를 찾아오는 여러 유령 중 가장 환영받는 손님이다.",
+        "TEXT_RES_MD_Spirit_Skin_003_Name": "촛불 유령 찌르르",
+        "MD_Basilisk_A_02_Description": "사막의 최강자 바실리스크 아미토이. 길이 없다면 길을 만드는 강력한 돌파력을 갖고 있다. 모래를 뿜으며 돌진하는 그를 아무도 막을 수 없다. 하지만, 친구들에겐 늘 양보하는 유순한 외강내유 바실이다. 모험가와의 동행이 언제나 즐겁다고 한다.",
+        "MD_Goblin_A_Skin_001_Name": "스타일리스트 꼬블",
+        "MD_Goblin_A_Skin_001_Description": "외모 고민에 시달리는 아미토이들에게 맞춤형 솔루션을 제공하는 스타일리스트 꼬블. 자신이 쓰고 있는 연분홍빛 모자처럼 꾸민 듯, 안 꾸민 듯 자연스럽고 멋스러운 연출에 일가견이 있다. 각자 다른 고민을 가지고 찾아오지만, 언제나 완벽한 해법을 가지고 있어서, 상담이 끝나면 어떤 아미토이든 자신의 모습을 더욱 사랑하게 된다고 한다.",
+        "TEXT_RES_MD_Spirit_Skin_003_Description": "일 년 중 가장 어두운 악몽의 밤이 찾아오면, 스산한 분위기의 저택을 찾아다니며 촛불을 밝힌다는 촛불 유령 찌르르. 겁먹은 사람들을 돕는 것뿐이라고 말하지만, 식탁보 아래 숨어 있다가 갑자기 튀어나오는 것을 보면, 그저 장난을 치고 싶은 것이 분명하다.",
+        "TEXT_RES_MD_Vampire_A_Skin_001_Name": "붉은 장미 뱀피오",
+        "TEXT_RES_MD_Vampire_A_Skin_001_Description": "언제나 장밋빛 미래를 꿈꾸는 붉은 장미 뱀피오. 정교한 마법으로 제작된 왼쪽 눈으로 미래를 볼 수 있다. 뱀피오와 함께 모험하면, 언제나 최고의 선택을 할 수 있지만, 인기가 너무 많아서 기회를 얻기가 쉽지 않다. 모자에 장식할 아름다운 장미를 선물한다면 호감을 얻을 수 있을지도.",
+        "MD_Porcupine_Skin_002_Name": "별빛 눈망울 코이코",
+        "MD_Porcupine_Skin_002_Description": "큰별나무처럼 따뜻한 마음을 가진 별빛 눈망울 코이코. 어두운 밤, 친구들이 길을 헤매지 않도록 예쁜 두 눈을 반짝이며 앞장서서 안내한다. 보답으로 어느 모험가에게 받은 빨간 목도리는 코이코가 가장 아끼는 소중한 보물이다.",
+        "MD_Drake_02_Description": "항상 즐거운 키득키득 티크미. 세상만사 즐거움을 다 가진 듯 언제나 유쾌하다. 화난 듯한 표정 때문에 오해를 받을 때도 있지만, 잠시만 옆에 있어 보면 어느새 함께 키득키득 웃게 된다. 우울한 모험가에게 꼭 필요한 아미토이.",
+        "MD_Drake_01_Description": "몸도 마음도 튼튼한 으쌰으쌰 티크미. 용광로처럼 끓어오르는 열정과 활기를 지니고 있어서, 주변에도 좋은 영향을 준다. 으쌰으쌰 티크미와 함께 있으면, 아파서 기운이 없는 사람도 순식간에 활력이 돌며 의욕이 넘친다고 한다.",
+        "MD_SkullArcher_Skin_003_Name": "겨울 사냥꾼 쌔비",
+        "MD_SkullArcher_Skin_003_Description": "겨울이 오면 눈 덮인 산을 바쁘게 오르내리는 겨울 사냥꾼 쌔비. 쌔비의 사냥감은 동물들이 다니는 길에 함부로 덫을 놓거나, 겨울잠 자는 친구들을 위협하는 밀렵꾼들이다. 따끔따끔한 쌔비의 화살을 잔뜩 맞으면, 아무리 끈질긴 사람도 다시는 숲에 나타나지 않는다고 한다.",
+        "MD_DarkSpirit_Shaikal_03_Name": "겨울 방학 샤이키",
+        "MD_DarkSpirit_Shaikal_03_Description": "신나는 방학을 맞이한 겨울 방학 샤이키. 흰 눈이 펑펑 내리면 멋진 눈사람을 만들기 위해 따뜻한 털 모자와 털목도리, 털장갑까지 준비했다. 목표는 세상에서 가장 큰 눈사람을 만드는 것이지만 정작 만들어지는 것은 마음 깊이 남아 있는 그리운 친구의 모습이라고 한다.",
+        "MD_Icegolem_LV3_DefaultLevelSetting_DisplayName": "수정 고드름 이지",
+        "MD_Icegolem_LV3_Description": "설원이 살짝 녹았다가 얼어서 고드름이 생겨버린 수정 고드름 이지. 눈밭에 오래 서있던 탓에 머리 위의 고드름이 그대로 굳어버렸다. 종종 고드름을 떼어내 오독오독 간식으로 먹기도 한다.",
+        "MD_LavaGolem_LV2_DefaultLevelSetting_DisplayName": "후끈후끈 라바록",
+        "MD_LavaGolem_LV2_Description": "추위를 모르는 후끈후끈 라바록. 화상을 입힐 것만 같은 외형과 달리, 찜질하기 딱 좋은 열기가 난다. 물 속에 함께 있으면 알맞은 온도의 목욕물을 만들어 준다. 반신욕을 할 때 최고의 동반자!",
+        "MD_Icegolem_LV2_UIName": "보송 눈송 이지",
+        "MD_Icegolem_LV2_Description": "머리 위에 보송한 눈 모자를 쓰고 있는 보송 눈송 이지. 찬바람이 눈송이 끝을 쓸어올려 멋들어진 모양을 만들어주었다. 춥지 않냐고 물어보면 포근하고 행복하다고 말하는데, 표정 변화가 크지 않아 정말인지는 알 수 없다.",
+        "TEXT_RES_MD_BlackElder_LV1_Name": "울렁울렁 아니스",
+        "MD_BlackElder_LV1_Description": "질문에 대한 울렁증을 가진 울렁울렁 아니스. 질문을 받을 때마다 늘 '아니'라는 대답만 한다. 이 때문에 주관이 뚜렷해 보이지만, 실은 긴장을 많이 해서 아무 말이나 하는 것이다. 울렁증 때문에 온몸이 보라색이 되어버려 망토를 뒤집어썼다.",
+        "MD_Drake_LV1_UIName": "꿀잠이 티크미",
+        "MD_Drake_LV1_Description": "눕자마자 곯아떨어지는 능력을 지닌 꿀잠이 티크미. 사실은 지금도 수면 상태지만 억지로 한쪽 눈을 뜨고 있다. 반대편 눈은 아름다운 꿈을 꾸고 있는 중이라고 한다.",
+        "MD_Drake_LV2_UIName": "냠냠이 티크미",
+        "MD_Drake_LV2_Description": "음식을 맛있게 먹는 냠냠이 티크미. 어찌나 잘 먹는지, 밥 먹기 싫어하는 아이들도 바로 식욕이 생길 정도다. 치카치카 양치도 잘해서, 깨끗하고 하얀 이를 가지고 있다.",
+        "MD_Porcupine_01_Description": "성격이 급한 풋풋풋 코이코. 과일을 너무 좋아해서 열매가 맺히기만 하면 덜 익은 풋과일을 바로 먹어치우고 만다. 처음에는 풋과일의 떫은맛에 털이 바짝 섰지만, 이젠 제법 익숙해졌다. 하지만 표정만큼은 숨길 수가 없다.",
+        "MD_SkullKnight_Red_Skin_005_UIName": "황금 물고기 리치오",
+        "MD_SkullKnight_Red_Skin_005_Description": "은혜를 입으면 반드시 보답하는 황금 물고기 리치오. 은인의 소원이라면 낡은 나무통을 새것으로 바꾸는 일부터, 호화로운 궁전을 지어주는 일까지 어떤 부탁이든 들어준다. 심지어 무리하게 욕심을 부리면, 양심이라는 귀중한 마음을 보답으로 받을 수 있다고 한다.",
+        "MD_BlackElder_LV5_UIName": "소곤소곤 아니스",
+        "MD_BlackElder_LV5_Description": "진짜 하고 싶은 말은 모자 안에 이야기하는 소곤소곤 아니스. 어느 순간, 속마음을 다 말하면 상처 입는 건 자신임을 알게 되었다. 진정으로 하고 싶은 말을 모자 안에 속삭이자, 그 말이 쌓여 모자가 점점 커졌다. 모자를 벗는 순간 그 안에서 무슨 말이 튀어나올지 몰라 잘 때도 벗지 않는다.",
+        "MD_Lycan_A_Lv1_UIName": "갸르릉 울피",
+        "MD_Lycan_A_Lv1_Description": "충직한 늑대인간 아미토이. 주인의 명령이라면 꼭 해내는 근성을 가지고 있다. 가끔 야생 본능이 튀어나와 갈등하기도 하지만 결국 우선시되는 건 언제나 주인의 명령이다.",
+        "MD_Timitran_Skin_003_UIName": "개구리 공주 슈니",
+        "MD_Timitran_Skin_003_Description": "따뜻한 사랑을 듬뿍 받으며 자란 개구리 공주 슈니. 솜씨 좋은 유모들이 종종 맛있는 빵과 멋진 옷을 보내주곤 한다. 아름다운 숲이나 호수에서 새들과 함께 노래하며 춤추는 것을 가장 좋아한다.",
+        "MD_Succubee_Skin_003_UIName": "황금 깃털 서큐비",
+        "MD_Succubee_Skin_003_Description": "타오르는 불꽃처럼 아름다운 깃털을 가진 황금 깃털 서큐비. 왕실 정원에 자라는 황금 사과를 가장 좋아한다. 깃털을 노리는 악동들을 모험 속으로 이끌곤 하는데, 모든 시련을 이겨내면 커다란 행운과 용기, 지혜를 손에 넣을 수 있다고 한다.",
+        "MD_Elder_Skin_005_UIName": "메이드 잉키",
+        "MD_Elder_Skin_005_Description": "귀여운 드레스를 입은 메이드 잉키. 작은 체구와 민첩한 몸놀림으로 저택 곳곳을 누비며, 숨겨진 비밀들을 하나둘 알아냈다. 낮에는 성실한 고용인이지만, 밤이 되면 놀라운 관찰력을 가진 정보원이 된다. 특히 접시를 깨뜨리고 몰래 숨겨둔 사람은 반드시 찾아내니 주의할 것!",
+        "MD_Elder_Skin_006_UIName": "사이버 펑크 잉키",
+        "MD_Elder_Skin_006_Description": "사이버 펑크 잉키 Desc"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_MD_Adentus_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Adentus_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Calanthia_A_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Calanthia_A_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_BlackElder_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_BlackElder_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Light_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Light_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Light_A_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Light_A_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Bugbear_LV2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Bugbear_LV2_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DHog_A_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DHog_A_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_SkullKnight_Red_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_SkullKnight_Red_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_05_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_05_Descrption": {
+          "MetaInfo": ""
+        },
+        "Thiel_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "Herpy_0_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "Helpie_0_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "LunaZero_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Dandi_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Dandi_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DesertFox_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Golem_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Yeti_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_A_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_A_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_A_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_MutantPlant_A_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_003_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Bugbear_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Talus_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Adentus_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_SpiritTreeGuardian_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_04_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_04_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_05_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_05_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Imp_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Skin_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Turtle_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Turtle_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Turtle_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Turtle_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LesserDragon_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LesserDragon_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_Skin_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_A_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_A_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_A_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_01_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_02_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Dandi_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Sseri_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Light_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Light_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_A_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_A_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_03_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Spirit_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv5_001_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv5_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv5_002_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv5_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Calanthia_B_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_Dragaile_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Dark_Dragaile_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_Radeath_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_Radeath_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Calanthia_B_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Imp_01_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Imp_01_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_02_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Adentus_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Adentus_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv2_Descrption": {
+          "MetaInfo": ""
+        },
+        "MD_LesserDragon_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LesserDragon_02_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv1_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Lv3_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LesserDragon_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_SkullArcher_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_SkullArcher_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Imp_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Imp_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Doguri_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Doguri_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Vampire_A_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Yeti_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_Nerzatoum_Name": {
+          "MetaInfo": ""
+        },
+        "MD_DHog_Nerzatoum_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_Skin_004_Name": {
+          "MetaInfo": ""
+        },
+        "MD_DeathBringer_Skin_004_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Yeti_Skin_004_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_REX_MD_Yeti_Skin_004_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_003_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Penguin_Cont_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Turtle_A_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Turtle_A_Skin_002_Descrption": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "MD_LivingArmor_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_A_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_A_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Elder_Skin_004_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Elder_Skin_004_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Spirit_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Spirit_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Spirit_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Basilisk_A_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_A_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Goblin_A_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Spirit_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Vampire_A_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Vampire_A_Skin_001_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_Skin_002_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_02_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "MD_SkullArcher_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_03_Name": {
+          "MetaInfo": ""
+        },
+        "MD_DarkSpirit_Shaikal_03_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_LV3_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_LV3_Description": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_LV2_DefaultLevelSetting_DisplayName": {
+          "MetaInfo": ""
+        },
+        "MD_LavaGolem_LV2_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_LV2_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Icegolem_LV2_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_BlackElder_LV1_Name": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_LV1_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_LV1_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_LV1_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_LV2_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Drake_LV2_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Porcupine_01_Description": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_005_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_SkullKnight_Red_Skin_005_Description": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_LV5_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_BlackElder_LV5_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv1_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Lycan_A_Lv1_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_Skin_003_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Timitran_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LavaGolem_Lv4_Descrption": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_Skin_003_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Succubee_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_005_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_005_Description": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_006_UIName": {
+          "MetaInfo": ""
+        },
+        "MD_Elder_Skin_006_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Penguin_Skin_003_Description": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Penguin_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_A_Lv3_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_A_Lv3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MDStone_Item_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Lv1_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Lv1_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Golem_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Golem_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Turtle_A_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Turtle_A_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_A_Lv2_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_A_Lv2_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_LavaGolem_Lv4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_MutantPlant_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Elder_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Elder_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Yeti_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Lv4_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_DeathBringer_Lv4_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Bugbear_Lv3_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Bugbear_Lv3_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Lycan_A_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Lycan_A_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Lv5_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Lv5_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Skin_003_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Skin_003_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Skin_002_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Timitran_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Succubee_Skin_001_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Succubee_Skin_002_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Succubee_Skin_001_Descrption": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_MD_Succubee_Skin_002_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_EVENT_SAMPLE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

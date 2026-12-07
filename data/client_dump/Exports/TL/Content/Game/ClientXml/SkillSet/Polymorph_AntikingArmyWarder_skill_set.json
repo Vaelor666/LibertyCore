@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="972362136" id="Polymorph_AntikingArmyWarder_skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="고문실 간수장 스킬셋" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="972034541" id="SkillSet_AntikingArmyWarder_Swing_Polymorph" skill_slot_affinity="kPrimeSkill" skill_type="kActiveSkill" is_basic_attack="true" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="휘두르기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972100208">
+            <default uid="0" is_toggle_slot="true">
+              <combo_state_default description="휘두르기">
+                <complex default_skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <complex default_skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <complex default_skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_Swing_Polymorph" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_02>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972528538" id="SkillSet_AntikingArmyWarder_Swipe_Polymorph" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="회전베기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972069896">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="회전 베기">
+                <complex default_skill_id="Skill_AntikingArmyWarder_Swipe_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_Swipe_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972135501" id="SkillSet_AntikingArmyWarder_FuryAttack_Polymorph" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="마구베기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972201126">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="마구 베기">
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackB_Polymorph" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackC_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_02>
+              <combo_state_03>
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_03>
+              <combo_state_04>
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_04>
+              <combo_state_05>
+                <complex default_skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_FuryAttackA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_05>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972266972" id="SkillSet_AntikingArmyWarder_DeathA_Polymorph" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="토막예고">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972856922">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="토막예고">
+                <complex default_skill_id="Skill_AntikingArmyWarder_DeathA_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_DeathA_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972922537" id="SkillSet_AntikingArmyWarder_DeathB_Polymorph" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="토막">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" unlock_level="1" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972988126">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default description="토막">
+                <complex default_skill_id="Skill_AntikingArmyWarder_DeathB_Polymorph" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_AntikingArmyWarder_DeathB_Polymorph" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

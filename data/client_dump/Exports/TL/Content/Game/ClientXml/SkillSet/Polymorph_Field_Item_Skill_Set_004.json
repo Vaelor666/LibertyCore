@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="965412764" id="Polymorph_Field_Item_Skill_Set_004" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true" description="필드 아이템 스킬 세트 4">
+  <skill_complex_list>
+    <skill_complex guid="965216156" id="SkillSet_Field_Item_BarrelRide" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="드럼통 버티기">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965281692" description="드럼통 버티기">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_BarrelRide_Polymorph" default_skill_id_disable="false" description="드럼통 버티기" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965944903" id="SkillSet_Field_Item_RussianRouletteBox_Summon" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="러시안 룰렛 박스 소환">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965748295" description="러시안 룰렛 박스 소환">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_RussianRouletteBox_Summon" default_skill_id_disable="false" description="러시안 룰렛 박스 소환" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965992490" id="SkillSet_Field_Item_TorchLight_Polymorph" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="횃불 변신">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965795882" description="횃불 변신">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_TorchLight_Polymorph" default_skill_id_disable="false" description="횃불 변신" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="965998074" id="SkillSet_Field_Item_Pipe_Play_Polymorph" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="악기 연주 변신">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1" description="기본 단계">
+        <presets>
+          <preset guid="965801466" description="악기 연주 변신">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Item_Pipe_Play_Polymorph" default_skill_id_disable="false" description="악기 연주 변신" />
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

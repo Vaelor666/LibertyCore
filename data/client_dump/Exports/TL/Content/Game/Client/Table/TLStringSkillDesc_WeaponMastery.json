@@ -1,0 +1,835 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_WeaponMastery",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_WeaponMastery",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "WM_BO_0_TITLE": "조화의 정신",
+        "WM_BO_0_TEXT": "마나 재생 $[WM_Bow_0_CostRegen.tooltip1] 증가",
+        "WM_BO_11_TITLE": "이슬의 활기",
+        "WM_BO_11_TEXT": "생명력 재생 $[WM_Bow_11_HpRegen.tooltip1] 증가",
+        "WM_BO_12_TITLE": "항마의 연무",
+        "WM_BO_12_TEXT": "스킬 피해 저항 $[WM_Bow_12_SkillResistanceUp.tooltip1] 증가",
+        "WM_BO_13_TITLE": "은총의 노래",
+        "WM_BO_13_TEXT": "^<c=@SkillTooltipAbnormal>쇠약^</c> 제외 모든 ^<c=@SkillTooltipAbnormal>상태이상^</c> 내성 $[WM_Bow_13_AllToleranceUp.tooltip1] 증가",
+        "WM_BO_21_TITLE": "억압의 쐐기",
+        "WM_BO_21_TEXT": "^<c=@SkillTooltipAbnormal>속박^</c> 적중 $[WM_Bow_21_BindAccuracyUp.tooltip1] 증가",
+        "WM_BO_22_TITLE": "질풍 화살촉",
+        "WM_BO_22_TEXT": "스킬 재사용 속도 $[WM_Bow_22_CooldownModifierUp.tooltip1]% 증가",
+        "WM_BO_23_TITLE": "유령 올가미",
+        "WM_BO_23_TEXT": "^<c=@SkillTooltipAbnormal>속박^</c> 지속 시간 $[WM_Bow_23_BindDurationUp.tooltip1]초 증가",
+        "WM_BO_31_TITLE": "뾰족한 가시",
+        "WM_BO_31_TEXT": "최대 피해 $[WM_Bow_31_MaxAttackUp.tooltip1] 증가",
+        "WM_BO_32_TITLE": "필멸의 시위",
+        "WM_BO_32_TEXT": "스킬 피해 증폭 $[WM_Bow_32_SkillAmplificationUp.tooltip1] 증가",
+        "WM_BO_33_TITLE": "잔혹한 사수",
+        "WM_BO_33_TEXT": "치명타 피해 $[WM_Bow_33_CriticalDamageUp.tooltip1]% 증가",
+        "WM_CR_0_TITLE": "신묘한 재생",
+        "WM_CR_0_TEXT": "마나 재생 $[WM_Crossbow_0_CostRegenUp.tooltip1] 증가",
+        "WM_CR_11_TITLE": "단짝의 조화",
+        "WM_CR_11_TEXT": "아미토이 회복량 $[WM_Crossbow_11_MagicDollRecoveryUp.tooltip1]% 증가",
+        "WM_CR_12_TITLE": "극한의 회복",
+        "WM_CR_12_TEXT": "생명력 재생 $[WM_Crossbow_12_HpRegenUp.tooltip1] 증가",
+        "WM_CR_13_TITLE": "정제된 손끝",
+        "WM_CR_13_TEXT": "마나 소모 효율 $[WM_Crossbow_13_CostEfficiencyUp.tooltip1]% 증가",
+        "WM_CR_21_TITLE": "침착한 조준",
+        "WM_CR_21_TEXT": "원거리 강타 적중 $[WM_Crossbow_21_RangeDoubleAttackUp.tooltip1] 증가",
+        "WM_CR_22_TITLE": "차가운 시야",
+        "WM_CR_22_TEXT": "원거리 명중 $[WM_Crossbow_22_RangeAccuracyUp.tooltip1] 증가",
+        "WM_CR_23_TITLE": "쾌속의 걸음",
+        "WM_CR_23_TEXT": "이동 속도 $[WM_Crossbow_23_MoveSpeedUp.tooltip1]% 증가",
+        "WM_CR_31_TITLE": "냉정한 분노",
+        "WM_CR_31_TEXT": "부무기 발동 확률 $[WM_Crossbow_31_OffhandAttackSpeedUp.tooltip1]% 증폭",
+        "WM_CR_32_TITLE": "질풍의 사격",
+        "WM_CR_32_TEXT": "공격 속도 $[WM_Crossbow_32_AttackSpeedUp.tooltip1]% 증가",
+        "WM_CR_33_TITLE": "잔혹한 상처",
+        "WM_CR_33_TEXT": "가하는 원거리 피해 $[WM_Crossbow_33_RangeAttackDamageUp.tooltip1]% 증가",
+        "WM_ST_0_TITLE": "찬란한 평정",
+        "WM_ST_0_TEXT": "마나 재생 $[WM_Staff_0_CostRegenUp.tooltip1] 증가",
+        "WM_ST_11_TITLE": "주문 탄력성",
+        "WM_ST_11_TEXT": "마나 소모 효율 $[WM_Staff_11_CostEfficiencyUp.tooltip1]% 증가",
+        "WM_ST_12_TITLE": "마나의 축복",
+        "WM_ST_12_TEXT": "마나 재생 $[WM_Staff_12_CostRegenUp.tooltip1] 증가",
+        "WM_ST_13_TITLE": "반향 보호막",
+        "WM_ST_13_TEXT": "^<c=@SkillTooltipAbnormal>침묵^</c> 내성 $[WM_Staff_13_SilenceToleranceUp.tooltip1] 증가",
+        "WM_ST_21_TITLE": "치명적 주술",
+        "WM_ST_21_TEXT": "마법 치명타 $[WM_Staff_21_CriticalAttackUp.tooltip1] 증가",
+        "WM_ST_22_TITLE": "마력 증폭술",
+        "WM_ST_22_TEXT": "스킬 피해 증폭 $[WM_Staff_22_SkillAmplificationUp.tooltip1] 증가",
+        "WM_ST_23_TITLE": "기묘한 시공",
+        "WM_ST_23_TEXT": "스킬 재사용 속도 $[WM_Staff_23_CooldownModifierUp.tooltip1]% 증가",
+        "WM_ST_31_TITLE": "화염의 상처",
+        "WM_ST_31_TEXT": "^<c=@SkillTooltipAbnormal>착화^</c> 피해량 $[WM_Staff_31_BurnDamageUp.tooltip1]% 증가",
+        "WM_ST_32_TITLE": "발화 촉진술",
+        "WM_ST_32_TEXT": "^<c=@SkillTooltipAbnormal>착화^</c> 확률 $[WM_Staff_32_BurnChanceUp.tooltip1]% 증가",
+        "WM_ST_33_TITLE": "잔혹한 파괴",
+        "WM_ST_33_TEXT": "가하는 마법 피해 $[WM_Staff_33_MagicAttackDamageUp.tooltip1]% 증가",
+        "WM_DA_0_TITLE": "고요한 질주",
+        "WM_DA_0_TEXT": "이동 속도 $[WM_Dagger_0_MoveSpeedUp.tooltip1]% 증가",
+        "WM_DA_11_TITLE": "약화 면역력",
+        "WM_DA_11_TEXT": "약화 지속시간 $[WM_Dagger_11_DebuffDurationDown.tooltip1]% 감소",
+        "WM_DA_12_TITLE": "회피의 달인",
+        "WM_DA_12_TEXT": "모든 회피 $[WM_Dagger_12_EvasionUp.tooltip1] 증가",
+        "WM_DA_13_TITLE": "강인한 의지",
+        "WM_DA_13_TEXT": "^<c=@SkillTooltipAbnormal>쇠약^</c> 내성 $[WM_Dagger_13_WeakenToleranceUp.tooltip1] 증가",
+        "WM_DA_21_TITLE": "쇠약의 공포",
+        "WM_DA_21_TEXT": "^<c=@SkillTooltipAbnormal>쇠약^</c> 적중 $[WM_Dagger_21_WeakenAccuracyUp.tooltip1] 증가",
+        "WM_DA_22_TITLE": "암연의 침묵",
+        "WM_DA_22_TEXT": "^<c=@SkillTooltipAbnormal>침묵^</c> 적중 $[WM_Dagger_22_SilenceAccuracyUp.tooltip1] 증가",
+        "WM_DA_23_TITLE": "기민한 판단",
+        "WM_DA_23_TEXT": "스킬 재사용 속도 $[WM_Dagger_23_CooldownModifierUp.tooltip1]% 증가",
+        "WM_DA_31_TITLE": "숙달된 양손",
+        "WM_DA_31_TEXT": "부무기 발동 확률 $[WM_Dagger_31_OffhandAttackSpeedUp.tooltip1]% 증폭",
+        "WM_DA_32_TITLE": "깊은 복수심",
+        "WM_DA_32_TEXT": "치명타 피해 $[WM_Dagger_32_CriticalDamageUp.tooltip1]% 증가",
+        "WM_DA_33_TITLE": "광기의 흥분",
+        "WM_DA_33_TEXT": "공격 속도 $[WM_Dagger_33_AttackSpeedUp.tooltip1]% 증가",
+        "WM_SW_0_TITLE": "노련한 막기",
+        "WM_SW_0_TEXT": "방패 방어 확률 $[WM_SwordShield_0_BlockChanceUp.tooltip1]% 증가",
+        "WM_SW_11_TITLE": "부패한 검신",
+        "WM_SW_11_TEXT": "^<c=@SkillTooltipAbnormal>쇠약^</c> 적중 $[WM_SwordShield_11_WeakenAccuracyUp.tooltip1] 증가",
+        "WM_SW_12_TITLE": "철벽의 태세",
+        "WM_SW_12_TEXT": "방패 방어 확률 $[WM_SwordShield_12_BlockChanceUp.tooltip1]% 증가",
+        "WM_SW_13_TITLE": "불굴의 용기",
+        "WM_SW_13_TEXT": "^<c=@SkillTooltipAbnormal>기절^</c> 내성 $[WM_SwordShield_13_StunToleranceUp.tooltip1] 증가",
+        "WM_SW_21_TITLE": "불패의 인내",
+        "WM_SW_21_TEXT": "보스 인내력 $[WM_SwordShield_21_BossCriticalDefense.tooltip1] 증가",
+        "WM_SW_22_TITLE": "혼신의 방어",
+        "WM_SW_22_TEXT": "보스 피해량 경감 $[WM_SwordShield_22_BossDamageReduction.tooltip1] 증가",
+        "WM_SW_23_TITLE": "정벌의 심판",
+        "WM_SW_23_TEXT": "보스 추가 피해량 $[WM_SwordShield_23_BossBonusAttackPower.tooltip1] 증가",
+        "WM_SW_31_TITLE": "냉정한 돌진",
+        "WM_SW_31_TEXT": "^<c=@SkillTooltipAbnormal>충돌^</c> 적중 $[WM_SwordShield_31_CollideAmplificationUp.tooltip1] 증가",
+        "WM_SW_32_TITLE": "강철의 육체",
+        "WM_SW_32_TEXT": "^<c=@SkillTooltipAbnormal>충돌^</c> 내성 $[WM_SwordShield_32_CollideResistanceUp.tooltip1] 증가",
+        "WM_SW_33_TITLE": "분노의 검날",
+        "WM_SW_33_TEXT": "스킬 재사용 속도 $[WM_SwordShield_33_CooldownModifierUp.tooltip1]% 증가",
+        "WM_SW2_0_TITLE": "숙련된 활력",
+        "WM_SW2_0_TEXT": "생명력 재생 $[WM_Sword2h_0_HPRegen.tooltip1] 증가",
+        "WM_SW2_11_TITLE": "굳건한 의지",
+        "WM_SW2_11_TEXT": "마법 방어 $[WM_Sword2h_11_MagicArmorUp.tooltip1] 증가",
+        "WM_SW2_12_TITLE": "올가미 극복",
+        "WM_SW2_12_TEXT": "^<c=@SkillTooltipAbnormal>속박^</c> 내성 $[WM_Sword2h_12_BindToleranceUp.tooltip1] 증가",
+        "WM_SW2_13_TITLE": "과감한 걸음",
+        "WM_SW2_13_TEXT": "이동 속도 $[WM_Sword2h_13_MoveSpeedUp.tooltip1]% 증가",
+        "WM_SW2_21_TITLE": "극한의 충격",
+        "WM_SW2_21_TEXT": "^<c=@SkillTooltipAbnormal>기절^</c> 적중 $[WM_Sword2h_21_StunAccuracyUp.tooltip1] 증가",
+        "WM_SW2_22_TITLE": "완전한 기절",
+        "WM_SW2_22_TEXT": "^<c=@SkillTooltipAbnormal>기절^</c> 시간 $[WM_Sword2h_22_StunDurationUp.tooltip1]초 증가",
+        "WM_SW2_23_TITLE": "단호한 결단",
+        "WM_SW2_23_TEXT": "스킬 재사용 속도 $[WM_Sword2h_23_CooldownModifierUp.tooltip1]% 증가",
+        "WM_SW2_31_TITLE": "거친 파괴력",
+        "WM_SW2_31_TEXT": "추가 피해량 $[WM_Sword2h_31_DamageUp.tooltip1] 증가",
+        "WM_SW2_32_TITLE": "맹렬한 공격",
+        "WM_SW2_32_TEXT": "공격 속도 $[WM_Sword2h_32_AttackSpeedUp.tooltip1]% 증가",
+        "WM_SW2_33_TITLE": "흉포한 눈빛",
+        "WM_SW2_33_TEXT": "근거리 강타 적중 $[WM_Sword2h_33_DoubleAttackUp.tooltip1] 증가",
+        "WM_WA_0_TITLE": "순수한 치유",
+        "WM_WA_0_TEXT": "스킬 회복량 $[WM_WandGrimoire_0_HealSkillEfficiencyUp.tooltip1]% 증가",
+        "WM_WA_11_TITLE": "마녀의 계약",
+        "WM_WA_11_TEXT": "^<c=@SkillTooltipAbnormal>저주^</c> 피해량 $[WM_WandGrimoire_11_CurseDamageUp.tooltip1]% 증가",
+        "WM_WA_12_TITLE": "재생의 명상",
+        "WM_WA_12_TEXT": "마나 재생 $[WM_WandGrimoire_12_CostRegenUp.tooltip1] 증가",
+        "WM_WA_13_TITLE": "탐욕의 속주",
+        "WM_WA_13_TEXT": "스킬 재사용 속도 $[WM_WandGrimoire_13_CooldownModifierUp.tooltip1]% 증가",
+        "WM_WA_21_TITLE": "깊숙한 고통",
+        "WM_WA_21_TEXT": "마법 치명타 $[WM_WandGrimoire_21_CriticalAttackUp.tooltip1] 증가",
+        "WM_WA_22_TITLE": "구원의 고행",
+        "WM_WA_22_TEXT": "스킬 회복량 $[WM_WandGrimoire_22_HealSkillEfficiencyUp.tooltip1]% 증가",
+        "WM_WA_23_TITLE": "무자비 망령",
+        "WM_WA_23_TEXT": "강타 적중 $[WM_WandGrimoire_23_DoubleAttackUp.tooltip1] 증가",
+        "WM_WA_31_TITLE": "정신의 집중",
+        "WM_WA_31_TEXT": "마나 소모 효율 $[WM_WandGrimoire_31_CostEfficiencyUp.tooltip1]% 증가",
+        "WM_WA_32_TITLE": "저주의 시간",
+        "WM_WA_32_TEXT": "^<c=@SkillTooltipAbnormal>저주^</c> 지속 시간 $[WM_WandGrimoire_32_CurseDurationUp.tooltip1]초 증가",
+        "WM_WA_33_TITLE": "징벌의 주문",
+        "WM_WA_33_TEXT": "스킬 피해 증폭 $[WM_WandGrimoire_33_SkillAmplificationUp.tooltip1] 증가",
+        "WM_SP_0_TITLE": "강철의 태세",
+        "WM_SP_0_TEXT": "피해량 경감 $[WM_Spear_0_DamageReductionUp.tooltip1] 증가",
+        "WM_SP_11_TITLE": "관통의 창날",
+        "WM_SP_11_TEXT": "방패 방어 확률 관통 $[WM_Spear_11_ShieldPenetration.tooltip1]% 증가",
+        "WM_SP_12_TITLE": "무퇴의 결의",
+        "WM_SP_12_TEXT": "근거리, 원거리, 마법 인내력 $[WM_Spear_12_AllCriticalDefense.tooltip1] 증가",
+        "WM_SP_13_TITLE": "단호한 돌진",
+        "WM_SP_13_TEXT": "이동 속도 $[WM_Spear_13_MoveSpeedUp.tooltip1]% 증가",
+        "WM_SP_21_TITLE": "노련한 궤적",
+        "WM_SP_22_TITLE": "뜨거운 불꽃",
+        "WM_SP_21_TEXT": "상태이상 적중 $[WM_Spear_21_AllAccuracyUp.tooltip1] 증가",
+        "WM_SP_22_TEXT": "^<c=@SkillTooltipAbnormal>발화^</c> 피해량 $[WM_Spear_22_BurnDamageUp.tooltip1]% 증가",
+        "WM_SP_23_TITLE": "섬멸의 의지",
+        "WM_SP_23_TEXT": "스킬 피해 증폭 $[WM_Spear_23_SkillAmplificationUp.tooltip1] 증가",
+        "WM_SP_31_TITLE": "만반의 준비",
+        "WM_SP_31_TEXT": "스킬 재사용 속도 $[WM_Spear_31_CooldownModifierUp.tooltip1]% 증가",
+        "WM_SP_32_TITLE": "굳건한 정신",
+        "WM_SP_32_TEXT": "스킬 피해 저항 $[WM_Spear_32_SkillPowerResistance.tooltip1] 증가",
+        "WM_SP_33_TITLE": "극한의 탄력",
+        "WM_SP_33_TEXT": "공격 속도 $[WM_Spear_33_AttackSpeedUp.tooltip1]% 증가",
+        "WM_Common_ManaMeteor_NAME": "낙화",
+        "WM_Common_ManaMeteor_DESC": "최대 마나를 10% 사용 후 공격을 적중하면 대상 주변 1m 반경에 기본 피해의 $[WM_Common_ManaMeteor_DD.tooltip1]% 만큼 피해를 주는 화염을 떨어뜨립니다. $[WM_Common_ManaMeteor_Duration.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_TimeBomb_NAME": "시한폭탄",
+        "WM_Common_TimeBomb_DESC": "공격 스킬 사용 시 자신에게 $[WM_Common_Timebomb_Duration.tooltip1]초 유지되는 시한폭탄을 3회까지 중첩합니다. 제어 스킬로 피해를 입히면 최대 3명의 대상에게 시한폭탄을 발사해 3초 뒤 대상 주변 3m 반경에 중첩 당 최대 체력의 $[WM_Common_Timebomb_Stack1_DD.tooltip1]% 만큼 무조건 명중하는 고정 피해를 줍니다. $[WM_Common_Timebomb_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_AddManaAttack_NAME": "용오름",
+        "WM_Common_AddManaAttack_DESC": "내 마나가 60% 이상일 때 사용 스킬로 공격 시마다 현재 마나의 $[WM_CommonSkill_AddManaAttack_AddCost.tooltip1]%를 추가 소모하여 기본 피해의 $[WM_CommonSkill_AddManaAttack_DD.tooltip1]% 피해를 주고 현재 마나의 $[WM_CommonSkill_AddManaAttack_ManaDD.tooltip1]% 만큼 추가 피해를 줍니다. 스킬 당 1회만 발동됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령, 재앙의 광선^</c>",
+        "WM_Common_DefenceKnockBack_NAME": "대항의 기세",
+        "WM_Common_DefenceKnockBack_DESC": "방어 스킬로 $[WM_Common_DefenceKnockBack_Timer.tooltip1]초 내 격노 공격을 3회 방어하면 5m 반경 내 대상에게 기본 피해의 $[WM_CommonSkill_DefenceKnockBack_DD.tooltip1]% 피해를 주고 ^<c=@SkillTooltipAbnormal>충돌: 밀어냄^</c> 효과를 줍니다. $[WM_Common_DefenceKnockBack_CoolDown.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_HP50perBuff_NAME": "위기극복",
+        "WM_Common_HP50perBuff_DESC": "체력이 50% 미만인 경우 $[WM_Common_HP50perBuff_Duration.tooltip1]초 동안 공격 속도가 $[WM_Common_HP50perBuff_AttackSpeed.tooltip1]% 증가하고 스킬 재사용 속도가 $[WM_Common_HP50perBuff_SkillCoolDown.tooltip1]% 증가합니다. $[WM_Common_HP50perBuff_CoolDown.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_HP50perBuff_Abnormal_DESC": "공격 속도 +$[WM_Common_HP50perBuff_AttackSpeed.tooltip1]%\r\n스킬 재사용 속도 +$[WM_Common_HP50perBuff_SkillCoolDown.tooltip1]%",
+        "WM_Common_HealField_NAME": "회생의 샘",
+        "WM_Common_HealField_DESC": "자신 또는 파티원의 체력이 30% 미만일 때 사용 스킬로 생명력 회복 효과를 주면 $[WM_Common_HealField_Duration.tooltip1]초동안 자신 또는 파티원에게 적용되는 1m 범위의 생명의 샘이 생성됩니다. 60초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_Projectile_NAME": "파괴창",
+        "WM_Common_Projectile_DESC": "공격 스킬 7회 적중 시 한명의 대상에게 기본 피해의 $[WM_Common_Projectile_DD.tooltip1]% 만큼 피해를 주는 파괴창을 발사합니다. 스킬 당 1회만 중첩됩니다. 5초의 재발동 제한 시간이 적용됩니다. 대상의 막기 확률을 무시합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>꿰뚫는 창^</c> 통합 전문화 스킬과 중복 사용이 불가능합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령, 재앙의 광선^</c>",
+        "WM_Common_Text_Indomitable": "불굴의 태세",
+        "WM_Common_Text_LightningAttack": "전광석화",
+        "WM_Common_Text_Venom": "맹독사",
+        "WM_Common_Desc_Indomitable": "생명력을 5초 동안 90% 이상으로 유지하면 활성화 됩니다. 피격 시 $[WM_Common_Indomitable_Shield_Duration.tooltip1]초 동안 불굴의 $[WM_Common_Indomitable_Shield.tooltip1]배 만큼 체력을 가진 보호막이 발동됩니다. 60초의 재발동 제한 시간이 적용됩니다. \r\n\r\n^<c=@UI_TXT_Red_Disable>바람의 장막^</c> 통합 전문화 스킬과 재사용 시간을 공유합니다.",
+        "WM_Common_Desc_LightningAttack": "이동을 10초 동안 유지하면 활성화 됩니다. 공격 적중 시 $[WM_Common_LightningAttack_Duration.tooltip1]초 동안 연쇄되는 번개가 발동하며 기본 피해의 $[WM_Common_LightningAttack_DD.tooltip1]% 만큼 피해를 줍니다. 연쇄되는 번개 발동 효과는 1초에 최대 10회만 적용됩니다. 대상이 ^<c=@SkillTooltipAbnormal>젖음^</c>, 자신이 건 ^<c=@SkillTooltipAbnormal>서리^</c> 상태면 반경 5m 내의 다른 적들에게 최대 2회까지 추가로 전이됩니다. 발동 시 30초의 재발동 제한 시간이 적용됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>번개로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "WM_Common_Desc_Venom": "전투 상태에서 제자리를 4초 동안 유지하면, 9초 동안 맹독 주입 스킬과 동일한 효과가 발동됩니다. 스킬 사용으로 이동 시에는 제자리 유지가 풀리지 않습니다. 발동 시 60초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_PotentialAbility_DESC": "투지, 기량, 지혜, 통찰, 불굴이 1 증가합니다.",
+        "WM_Common_ReadyToKill_DESC": "적 처치 시 생존 스킬의 재사용 시간이 3초 감소합니다. 20초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_CCAllToleranceUp_NAME": "저항의 본능",
+        "WM_Common_CCAllToleranceUp_DESC": "기절, 석화, 수면, 침묵, 속박, 충돌 효과에 걸릴 때 $[WM_Common_CCAllToleranceUp_Duration.tooltip1]초 동안 모든 상태 이상 내성이 $[WM_Common_CCAllToleranceUp_ValueUp.tooltip1] 증가합니다. $[WM_Common_CCAllToleranceUp_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_UnseenThreat_NAME": "결투자",
+        "WM_Common_UnseenThreat_DESC": "내 주위 반경 4m 내 적이 1명만 있을 때 대인 피해가 $[WM_Common_UnseenThreat_Buff.tooltip1]% 증가하고, 아군 1명 마다 대인 받는 피해가 $[WM_Common_UnseenThreat_Debuff_1.tooltip1]% 증가합니다. 대인 받는 피해는 최대 $[WM_Common_UnseenThreat_Debuff_3.tooltip1]% 까지 증가합니다.",
+        "WM_Common_GuardianStatUp_NAME": "수호자의 각성",
+        "WM_Common_GuardianStatUp_DESC": "수호자 변신 시 지속 시간 동안 투지, 기량, 지혜, 통찰, 불굴이 $[WM_Common_GuardianStatUp_Ability.tooltip1] 증가합니다.",
+        "WM_Common_GuardianAllToleranceUp_NAME": "수호자의 축복",
+        "WM_Common_GuardianAllToleranceUp_DESC": "수호자 변신 시 지속 시간 동안 모든 상태 이상 내성이 $[WM_Common_GuardianAllToleranceUp_ValueUp.tooltip1] 증가하고, 대상을 공격할 때마다 생명력을 $[WM_Common_GuardianAllToleranceUp_HP.tooltip1] 회복합니다.",
+        "WM_Common_FriendlyShieldUp_NAME": "결속된 방패",
+        "WM_Common_FriendlyShieldUp_DESC": "내 주위 반경 4m 내 아군 1명 마다 받는 보호막 생명력이 $[WM_Common_FriendlyShieldUp_Buff_1.tooltip1]% 증가합니다. 받는 보호막 생명력은 최대 $[WM_Common_FriendlyShieldUp_Buff_3.tooltip1]% 까지 증가합니다.",
+        "WM_Common_BuffGivenUp_NAME": "생존 강화",
+        "WM_Common_BuffGivenUp_DESC": "생존 스킬 사용 시 $[WM_Common_BuffGivenUp_Duration.tooltip1]초 동안 강화 지속 시간이 $[WM_Common_BuffGivenUp_Buff.tooltip1]% 증가합니다. $[WM_Common_BuffGivenUp_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_BattleState_NAME": "전투 준비",
+        "WM_Common_BattleState_DESC": "대상에게 공격 또는 피격 시 $[WM_Common_BattleState_Duration.tooltip1]초 동안 기본 피해가 $[WM_Common_BattleState_AttackUp.tooltip1]% 증가하고, 모든 상태 이상 적중이 $[WM_Common_BattleState_CCAccuracy.tooltip1] 증가합니다. $[WM_Common_CDStatUp_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_MoveShield_NAME": "바람의 장막",
+        "WM_Common_MoveShield_DESC": "기동 스킬 사용 시 $[WM_Common_MoveShield_Duration.tooltip1]초 동안 통찰의 $[WM_Common_MoveShield_Shield.tooltip1]배 만큼 체력을 가진 보호막이 발동됩니다. $[WM_Common_MoveShield_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다. \r\n\r\n^<c=@UI_TXT_Red_Disable>불굴의 태세^</c> 통합 전문화 스킬과 재사용 시간을 공유합니다.",
+        "WM_Common_ShieldDebuff_NAME": "방어 무력화",
+        "WM_Common_ShieldDebuff_DESC": "제어, 전술 스킬 5회 적중 시 $[WM_Common_ShieldDebuff_Duration.tooltip1]초 동안 대상의 막기 확률을 $[WM_Common_ShieldDebuff_Debuff.tooltip1]% 감소시킵니다. $[WM_Common_ShieldDebuff_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령^</c>",
+        "WM_Common_CDStatUp_NAME": "고통 극복",
+        "WM_Common_CDStatUp_DESC": "쇠약: 독, 착화, 저주, 파열, 발화 효과에 걸린 후 10초 이내에 적 공격 시 $[WM_Common_CDStatUp_Duration.tooltip1]초 동안 모든 강타 적중, 모든 치명타가 $[WM_Common_CDStatUp_Buff.tooltip1] 증가합니다. $[WM_Common_CDStatUp_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다.",
+        "WM_Common_BossDamageUp_NAME": "피의 욕망",
+        "WM_Common_BossDamageUp_DESC": "초당 마나를 $[WM_Common_BossDamageUp_Cost.tooltip1]% 소모하여 5초마다 보스 강타 적중, 보스 치명타가 $[WM_Common_BossDamageUp_DoubleAttackUP.tooltip1] 증가합니다. 최대 3중첩.",
+        "WM_Common_Projectile_Upgrade_NAME": "꿰뚫는 창",
+        "WM_Common_Projectile_Upgrade_DESC": "공격 스킬 10회 적중 시 한명의 대상에게 기본 피해의 $[WM_Common_Projectile_Upgrade_DD.tooltip1]% 만큼 피해를 주는 꿰뚫는 창을 발사합니다. 스킬 당 1회만 중첩됩니다. $[WM_Common_Projectile_Upgrade_Cooltime.tooltip1]초의 재발동 제한 시간이 적용됩니다. 대상의 막기 확률을 무시합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>파괴창^</c> 통합 전문화 스킬과 중복 사용이 불가능합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>적용 불가 스킬^</c>\r\n^<c=@SkillTooltipChange>대자연의 시위, 흑풍령, 천둥령, 재앙의 광선^</c>"
+      },
+      "KeysToMetaData": {
+        "WM_ST_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_DA_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_DA_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_WA_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_WA_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_SP_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_SP_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_Common_ManaMeteor_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_ManaMeteor_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_TimeBomb_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_TimeBomb_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_AddManaAttack_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_AddManaAttack_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_DefenceKnockBack_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_DefenceKnockBack_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_HP50perBuff_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_HP50perBuff_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_HP50perBuff_Abnormal_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_HealField_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_HealField_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Projectile_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Text_Indomitable": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Text_LightningAttack": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Text_Venom": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Desc_Indomitable": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Desc_LightningAttack": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Desc_Venom": {
+          "MetaInfo": ""
+        },
+        "WM_Common_PotentialAbility_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_ReadyToKill_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_CCAllToleranceUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_CCAllToleranceUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_UnseenThreat_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_UnseenThreat_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_GuardianStatUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_GuardianStatUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_GuardianAllToleranceUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_GuardianAllToleranceUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_FriendlyShieldUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_FriendlyShieldUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_BuffGivenUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_BuffGivenUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_BattleState_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_BattleState_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_MoveShield_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_MoveShield_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_ShieldDebuff_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_ShieldDebuff_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_CDStatUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_CDStatUp_DESC": {
+          "MetaInfo": ""
+        },
+        "WM_Common_BossDamageUp_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_Common_Projectile_Upgrade_NAME": {
+          "MetaInfo": ""
+        },
+        "WM_CR_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_CR_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_CR_0_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_33_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_33_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_32_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_32_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_31_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_31_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_23_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_23_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_22_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_22_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_21_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_21_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_13_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_13_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_12_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_12_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_11_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_11_TITLE": {
+          "MetaInfo": ""
+        },
+        "WM_BO_0_TEXT": {
+          "MetaInfo": ""
+        },
+        "WM_BO_0_TITLE": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="949123164" id="CP_SW_DEM_002" revision="0" description="글루미 제스터 바르바슨" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="949188700" id="SkillSet_CP_SW_DEM_002_Passive_Polymorph" is_basic_attack="false" is_for_polymorphed_only="true" description="변신 패시브 스킬" unlock_level="1" unlock_condition="kPolymorphLevel" skill_enchant_category="kNone" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kNotAssigned">
+      <context uid="0" description="1레벨" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="948992092">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_SW_DEM_002_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_SW_DEM_002_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" description="2레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="949057628">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_SW_DEM_002_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_SW_DEM_002_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" description="3레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="949909596">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_SW_DEM_002_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_SW_DEM_002_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="3" description="4레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="4" max_skill_level="4">
+        <presets>
+          <preset guid="949975132">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_SW_DEM_002_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_SW_DEM_002_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="4" description="5레벨" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="5" max_skill_level="5">
+        <presets>
+          <preset guid="949778524">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="CP_SW_DEM_002_Passive1" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="CP_SW_DEM_002_Passive1" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

@@ -1,0 +1,3246 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillPcLooks_Common",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillPcLooks_Common",
+    "StringTable": {
+      "TableNamespace": "TLSkillPcLooks_Common",
+      "KeysToEntries": {
+        "CP_BO_ELF_002_WindArea_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_BO_ELF_002_WindArea_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_CR_Ske_001_Passive_Normal_UIName": "프렌지 본즈",
+        "CP_CR_Ske_001_Passive_Normal_RankDescription_ValueIndex0": "광분 상태가 되어 치명타 적중 후 다음 공격의 부무기 공격 확률이 $[CP_CR_Ske_001_Passive_Normal_OffHandUp.tooltip1]% 증가하게 됩니다.",
+        "CP_CR_Ske_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_CR_Ske_001_Passive_Normal_OffHandUp.tooltip1]%",
+        "CP_CR_Ske_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_CR_Ske_001_Passive_Normal_OffHandUp.tooltip1]%",
+        "CP_CR_Ske_001_Passive_Polymorph_RankDescription_ValueIndex0": "전역 스킬 재사용 속도가 $[CP_CR_Ske_001_Passive_Polymorph_GlobalCooldownUp.tooltip1]% 증가합니다.",
+        "CP_CR_Ske_001_Passive_Polymorph_RankDescription_ValueIndex1": "전역 스킬 재사용 속도가 $[CP_CR_Ske_001_Passive_Polymorph_GlobalCooldownUp.tooltip1]% 증가합니다.\r\n이전 5 초간 스킬로 소모한 마나에 비례한 보호력을 가진 초자연적 방어막이 5초 마다 생성됩니다.(M12 임시: 생명력 30의 보호막을 생성합니다.)",
+        "CP_CR_Ske_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_CR_Ske_001_Passive_Polymorph_GlobalCooldownUp.tooltip1]%",
+        "CP_CR_Ske_001_Passive_Polymorph_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_CR_Ske_001_Passive_Polymorph_GlobalCooldownUp.tooltip1]%",
+        "CP_CR_Ske_001_Passive_Polymorph_AwakeningOptionList_ValueIndex0": "이전 5 초간 스킬로 소모한 마나에 비례한 보호력을 가진 초자연적 방어막이 5초 마다 생성됩니다.(M12 임시: 생명력 30의 보호막을 생성합니다.)",
+        "CP_DA_Vmp_001_Passive_Normal_UIName": "래피드 일루션",
+        "CP_DA_Vmp_001_Passive_Normal_RankDescription_ValueIndex0": "중독된 대상을 공격 시 모든 이동 스킬의 재사용 시간이 $[CP_DA_Vmp_001_Passive_Normal_MoveSkillCooldown.tooltip1] 초 감소하는 자기 환각을 걸게 됩니다.",
+        "CP_DA_Vmp_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_DA_Vmp_001_Passive_Normal_MoveSkillCooldown.tooltip1] 초",
+        "CP_DA_Vmp_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_DA_Vmp_001_Passive_Normal_MoveSkillCooldown.tooltip1] 초",
+        "CP_DA_Vmp_001_Passive_Polymorph_RankDescription_ValueIndex0": "대상을 처치하면 $[CP_DA_Vmp_001_Passive_Polymorph_Heal.tooltip1] 만큼 생명력을 회복하고, 그 만큼 치명이 6초 동안 증가하는 피의 환각에 빠집니다.",
+        "CP_DA_Vmp_001_Passive_Polymorph_RankDescription_ValueIndex1": "대상을 처치하면 $[CP_DA_Vmp_001_Passive_Polymorph_Heal.tooltip1] 만큼 생명력을 회복하고, 그 만큼 치명이 6초 동안 증가하는 피의 환각에 빠집니다.\r\n핏빛 안개를 만들어 그 속에서 나의 원거리 회피는 $[CP_DA_Vmp_001_Passive_Polymorph_Buff.tooltip1] 증가되고, 적의 회복 효과는 $[CP_DA_Vmp_001_Passive_Polymorph_Debuff.tooltip1]% 감소합니다.",
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_DA_Vmp_001_Passive_Polymorph_Heal.tooltip1]",
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_DA_Vmp_001_Passive_Polymorph_CriticalUp.tooltip1]",
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_DA_Vmp_001_Passive_Polymorph_Heal.tooltip1]",
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_DA_Vmp_001_Passive_Polymorph_CriticalUp.tooltip1]",
+        "CP_DA_Vmp_001_Passive_Polymorph_AwakeningOptionList_ValueIndex0": "핏빛 안개를 만들어 그 속에서 나의 원거리 회피는 $[CP_DA_Vmp_001_Passive_Polymorph_Buff.tooltip1] 증가되고, 적의 회복 효과는 $[CP_DA_Vmp_001_Passive_Polymorph_Debuff.tooltip1]% 감소합니다.",
+        "CP_Orc_001_CooldownReduction_UIName": "브루탈 디스토션",
+        "CP_Orc_001_CooldownReduction_RankDescription_ValueIndex0": "기본 공격 적중 시 ^<c=@SkillTooltipChange>0.4초^</c>만큼 수호자 소환의 재사용 시간이 감소합니다.",
+        "CP_Orc_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]%",
+        "CP_Orc_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]%",
+        "CP_Orc_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]",
+        "CP_Orc_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]",
+        "CP_Orc_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]%",
+        "CP_Orc_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]%",
+        "CP_Orc_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]",
+        "CP_Orc_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]",
+        "CP_Plt_001_Passive_CoolDownReduction_UIName": "크리퍼 디스토션",
+        "CP_Plt_001_Passive_CoolDownReduction_RankDescription_ValueIndex0": "상태이상 적중 시 ^<c=@SkillTooltipChange>$[CP_Plt_001_Passive_CoolDownReduction.tooltip1]초^</c> 만큼 수호자 소환의 재사용 시간이 감소합니다. 쇠약 효과에는 발동하지 않습니다.",
+        "CP_Plt_001_Passive_CoolDownReduction_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_Plt_001_Passive_CoolDownReduction.tooltip1]초",
+        "CP_Plt_001_Passive_CoolDownReduction_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_Plt_001_Passive_CoolDownReduction.tooltip1]초",
+        "CP_Plt_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]%",
+        "CP_Plt_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]%",
+        "CP_Plt_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Vow_Stat_PER.tooltip1]",
+        "CP_Plt_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_BO_Plt_001_Vow_Stat_DEX.tooltip1]",
+        "CP_Plt_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]%",
+        "CP_Plt_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]%",
+        "CP_Plt_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Vow_Stat_PER_SUMMON.tooltip1]",
+        "CP_Plt_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_BO_Plt_001_Vow_Stat_DEX_SUMMON.tooltip1]",
+        "CP_Plt_001_WideBind_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_Plt_001_WideBind_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_Ske_001_Polymorph_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_CR_Ske_001_Passive_Polymorph_GlobalCooldownUp.tooltip1]%",
+        "CP_Ske_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_DEX.tooltip1]%",
+        "CP_Ske_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_PER.tooltip1]%",
+        "CP_Ske_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_DEX.tooltip1]",
+        "CP_Ske_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_PER.tooltip1]",
+        "CP_Ske_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_DEX_Summon.tooltip1]",
+        "CP_Ske_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_PER_Summon.tooltip1]",
+        "CP_Ske_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_DEX_Summon.tooltip1]",
+        "CP_Ske_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_CR_SKE_001_Vow_Stat_PER_Summon.tooltip1]",
+        "CP_ST_Vmp_001_CooldownReduction_UIName": "크림슨 디스토션",
+        "CP_ST_Vmp_001_CooldownReduction_RankDescription_ValueIndex0": "스킬 피해 적중 시 ^<c=@SkillTooltipChange>0.8초^</c>만큼 수호자 소환의 재사용 시간이 감소합니다.",
+        "CP_SW2_Und_002_WidePull_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_SW2_Und_002_WidePull_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_SW_DEM_002_Passive1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_SW_DEM_002_Passive1_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_BO_Plt_001_Passive_Normal_CriticalAttackUp.tooltip1]%",
+        "CP_SW_Vmp_001_CooldownReduction_UIName": "블러디 디스토션",
+        "CP_SW_Vmp_001_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW_Vmp_001_Passive2_AccuracyDown.tooltip1]",
+        "CP_SW_Vmp_001_Passive2_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW_Vmp_001_Passive2_AccuracyDown.tooltip1]",
+        "CP_SW_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]%",
+        "CP_SW_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]%",
+        "CP_SW_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]",
+        "CP_SW_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]",
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]%",
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]%",
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]",
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]",
+        "CP_Vmp_001_CooldownReduction_UIName": "이모탈 디스토션",
+        "CP_Vmp_001_CooldownReduction_RankDescription_ValueIndex0": "치명타 적중 시  ^<c=@SkillTooltipChange>0.8초^</c> 만큼 수호자 소환의 재사용 시간이 감소합니다.",
+        "CP_Vmp_001_Polymorph_Passive2_RankDescription_ValueIndex0": "치명타 피해량이 $[CP_DA_Vmp_001_Passive_Polymorph_CriticalUp.tooltip1]% 만큼 증가하고, 적 처치 시 마다 $[CP_DA_Vmp_001_Passive_Polymorph_CriticalUp.tooltip1]% 만큼 추가로 증가합니다.",
+        "CP_Vmp_001_Polymorph_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_DA_Vmp_001_Passive_Polymorph_Buff.tooltip1]%",
+        "CP_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]%",
+        "CP_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]%",
+        "CP_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR.tooltip1]",
+        "CP_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]",
+        "CP_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_Dex_Summon.tooltip1]%",
+        "CP_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_STR_Summon.tooltip1]%",
+        "CP_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_Dex_Summon.tooltip1]",
+        "CP_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_STR_Summon.tooltip1]",
+        "CP_WA_Dem_001_Passive_Normal_UIName": "스컴피 터치",
+        "CP_WA_Dem_001_Passive_Normal_RankDescription_ValueIndex0": "회복스킬을 사용하면 변신의 재사용 대기시간이 $[CP_Dem_001_Passive_CoolDownReduction.tooltip1] 초 감소하게 됩니다.",
+        "CP_WA_Dem_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_WA_Dem_001_Passive_Normal_SpeedDown.tooltip1]%",
+        "CP_WA_Dem_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_WA_Dem_001_Passive_Normal_SpeedDown.tooltip1]%",
+        "CP_WA_Dem_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_WA_Dem_001_Passive_Normal_SpeedDown.tooltip1]%",
+        "CP_WA_Dem_001_Passive_Normal_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_WA_Dem_001_Passive_Normal_SpeedDown.tooltip1]%",
+        "FO_C_DefaultUse_UIName": "사용하기",
+        "FO_C_DefaultUse_Swim_UIName": "사용하기",
+        "FO_Interaction_Arena_Buff_01_Stealth_UIName": "주입하기",
+        "FO_Interaction_Arena_Buff_02_AttckPower_UIName": "주입하기",
+        "FO_Interaction_Arena_Buff_03_DamageShield_UIName": "주입하기",
+        "FO_Interaction_Bid_UIName": "경매 입찰하기",
+        "FO_Interaction_BossStone_UIName": "사용하기",
+        "FO_Interaction_Contract_MedicinalHerb_UIName": "수집하기",
+        "FO_Interaction_Contract_PurifiedStone_UIName": "수집하기",
+        "FO_Interaction_Contract_Task_UIName": "수집하기",
+        "FO_Interaction_Cornelus_DeathAura_UIName": "제거하기",
+        "FO_Interaction_Default_Dist10m_UIName": "사용하기",
+        "FO_Interaction_MagicPocket_UIName": "획득하기",
+        "FO_Interaction_MagicPocket_WC_003_UIName": "획득하기",
+        "FO_Interaction_MagicPortal_UIName": "획득하기",
+        "FO_Interaction_PlunderFlag_UIName": "사용하기",
+        "FO_Interaction_Raise_Flag_UIName": "사용하기",
+        "FO_Interaction_RegionStone_UIName": "사용하기",
+        "NPC_Interaction_Default_UIName": "대화하기",
+        "PC_RK_Eclipse_UIOptions_Index0_Name": "None",
+        "Skill_AncientSandworm_Appear_copy_UIName": "튀어오르기",
+        "Skill_AncientSandworm_Appear_copy_RankDescription_ValueIndex0": "튀어오릅니다.",
+        "Skill_AncientSandworm_DisAppear_copy_UIName": "땅으로 숨기",
+        "Skill_AncientSandworm_DisAppear_copy_RankDescription_ValueIndex0": "땅으로 숨습니다.",
+        "Skill_AntikingArmyWarder_DeathA_Polymorph_UIName": "참수 준비",
+        "Skill_AntikingArmyWarder_DeathB_Polymorph_UIName": "참수",
+        "Skill_AntikingArmyWarder_FuryAttackA_Polymorph_UIName": "마구 베기",
+        "Skill_AntikingArmyWarder_FuryAttackB_Polymorph_UIName": "마구 베기",
+        "Skill_AntikingArmyWarder_FuryAttackC_Polymorph_UIName": "마구 베기",
+        "Skill_AntikingArmyWarder_Swing_Polymorph_UIName": "휘두르기",
+        "Skill_AntikingArmyWarder_Swipe_Polymorph_UIName": "회전 베기",
+        "Skill_FO_Absorption_UIName": "흡수하기",
+        "Skill_FO_AbsorptionH_UIName": "흡수하기. 상단 45도",
+        "Skill_FO_Absorption_2s_UIName": "흡수하기",
+        "Skill_FO_Absorption_3s_UIName": "흡수하기",
+        "Skill_FO_AdrianasBox_002_UIName": "사용하기",
+        "Skill_FO_AntikingWarder_01_UIName": "제자리 조작",
+        "Skill_FO_BothHandsTouch_5s_UIName": "양손들기",
+        "Skill_FO_Burn_UIName": "태우기",
+        "Skill_FO_CCG_Eclipse_UIName": "초월의 권능 : 일식의 유물",
+        "Skill_FO_CCG_FlowOfRain_UIName": "초월의 권능 : 폭우의 유물",
+        "Skill_FO_ChairSit_Looping_UIName": "의자 앉기",
+        "Skill_FO_Common_FeastDish_Eat_UIName": "잔치요리 먹기",
+        "Skill_FO_Common_HighB_2s_UIName": "제자리 조작",
+        "Skill_FO_Common_HighB_3s_UIName": "제자리 조작",
+        "Skill_FO_Common_LowB_10s_UIName": "제자리앉아조작",
+        "Skill_FO_Common_LowB_2s_UIName": "제자리앉아조작",
+        "Skill_FO_Common_LowB_30s_UIName": "제자리앉아조작",
+        "Skill_FO_Common_LowB_3s_UIName": "제자리앉아조작",
+        "Skill_FO_Common_Low_10sec_UIName": "낮은 자세 조작 10초",
+        "Skill_FO_Common_Low_3sec_UIName": "드랍 FO 조작",
+        "Skill_FO_Common_Low_5sec_UIName": "낮은 자세 조작 5초",
+        "Skill_FO_Common_Mid_10sec_UIName": "낮은 자세 조작 10초",
+        "Skill_FO_Common_MusicPlay_UIName": "사용하기",
+        "Skill_FO_Common_scale_01_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_02_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_03_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_04_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_05_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_06_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_Common_scale_07_UIName": "소리나는 돌 인터렉션",
+        "Skill_FO_CorruptedFruit_Interaction_UIName": "수집하기",
+        "Skill_FO_EffectBox_UIName": "사용하기",
+        "Skill_FO_Horizon_Low_UIName": "와이어 아이템",
+        "Skill_FO_Horizon_Low_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Injection_UIName": "주입하기",
+        "Skill_FO_InjectionH_UIName": "주입하기. 상단 45도",
+        "Skill_FO_InjectionH_100s_UIName": "주입하기",
+        "Skill_FO_InjectionH_300s_UIName": "해체하기",
+        "Skill_FO_InjectionH_30s_UIName": "주입하기",
+        "Skill_FO_Injection_1s_UIName": "불 켜기",
+        "Skill_FO_Injection_3s_UIName": "주입하기",
+        "Skill_FO_Injection_5s_UIName": "주입하기",
+        "Skill_FO_Injection_FireEE_UIName": "불의 기운 주입하기",
+        "Skill_FO_Inspection_UIName": "조사하기",
+        "Skill_FO_LowB_9s_PD_UIName": "사용하기",
+        "Skill_FO_MapTable_UIName": "사용하기",
+        "Skill_FO_Occupation_20s_UIName": "점령하기",
+        "Skill_FO_Occupation_5s_UIName": "점령하기",
+        "Skill_FO_Occupation_7s_UIName": "점령하기",
+        "Skill_FO_PassItem_UIName": "건네주기",
+        "Skill_FO_PassItem_1s_UIName": "건네주기",
+        "Skill_FO_PassItem_2s_UIName": "건네주기",
+        "Skill_FO_PassItem_3s_UIName": "건네주기",
+        "Skill_FO_PickUp_2s_UIName": "줍기",
+        "Skill_FO_PickUp_3s_UIName": "줍기",
+        "Skill_FO_Read_UIName": "읽기",
+        "Skill_FO_Receive_UIName": "받기",
+        "Skill_FO_ResistantBow_UIName": "사용하기",
+        "Skill_FO_ResistantBox_UIName": "사용하기",
+        "Skill_FO_ResistantStaff_UIName": "사용하기",
+        "Skill_FO_Silentpray_UIName": "묵념하기",
+        "Skill_FO_Soar_High_UIName": "와이어 스킬",
+        "Skill_FO_Soar_High_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_High_InAir_UIName": "와이어 스킬",
+        "Skill_FO_Soar_High_InAir_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_High_Rocket_UIName": "와이어 스킬",
+        "Skill_FO_Soar_High_Rocket_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_High_Rocket_InAir_UIName": "와이어 스킬",
+        "Skill_FO_Soar_High_Rocket_InAir_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_UIName": "와이어 아이템",
+        "Skill_FO_Soar_Low_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_Arena_UIName": "와이어 아이템",
+        "Skill_FO_Soar_Low_Arena_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_InAir_UIName": "와이어 스킬",
+        "Skill_FO_Soar_Low_InAir_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_InAir_Arena_UIName": "와이어 스킬",
+        "Skill_FO_Soar_Low_InAir_Arena_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_Kimerking_UIName": "와이어 스킬",
+        "Skill_FO_Soar_Low_Kimerking_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Soar_Low_Magicportal_UIName": "와이어 아이템",
+        "Skill_FO_Soar_Low_Magicportal_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_FO_Straw_UIName": "태우기",
+        "Skill_FO_Throw_UIName": "던지기",
+        "Skill_FO_Throw_1s_UIName": "던지기",
+        "Skill_FO_Throw_2s_UIName": "던지기",
+        "Skill_FO_Totem_UIName": "제사 지내기",
+        "Skill_FO_TreeDeco_Bell_3s_UIName": "제자리 조작",
+        "Skill_FO_TreeDeco_LightBall_3s_UIName": "제자리 조작",
+        "Skill_FO_TreeDeco_SnowFlake_3s_UIName": "제자리 조작",
+        "Skill_FO_TreeDeco_Socks_3s_UIName": "제자리 조작",
+        "Skill_FO_TreeDeco_Star_3s_UIName": "제자리 조작",
+        "Skill_FO_TreeDeco_Village_3s_UIName": "제자리 조작",
+        "SKill_FO_ViewPoint_UIName": "사용하기",
+        "Skill_FO_WolfTail_UIName": "납품하기",
+        "Skill_FO_Write_UIName": "작성하기",
+        "Skill_FO_Write_4s_UIName": "작성하기",
+        "Skill_Icegolem_Hide_UIName": "숨기",
+        "Skill_Icegolem_Hide_RankDescription_ValueIndex0": "몸을 웅크려 숨습니다.",
+        "Skill_Icegolem_Hide_Dispel_UIName": "숨기 해제",
+        "Skill_Icegolem_Hide_Dispel_RankDescription_ValueIndex0": "숨기가 해제됩니다.",
+        "Skill_Icegolem_IceArea_UIName": "눈보라",
+        "Skill_Icegolem_IceArea_RankDescription_ValueIndex0": "눈보라 스킬을 사용하여 지정한 영역에 불을 끌 수 있습니다.",
+        "Skill_InsectVampireFly_Flying_UIName": "비행",
+        "Skill_InsectVampireFly_Flying_RankDescription_ValueIndex0": "날아서 자리를 옮길 수 있지만 보스에게 발각될 수 있습니다.",
+        "Skill_InsectVampireFly_Landing_UIName": "착륙",
+        "Skill_InsectVampireFly_Landing_RankDescription_ValueIndex0": "자리를 옮길 수 없지만 보스와 박쥐의 공격을 피할 수 있습니다.",
+        "Skill_Interaction_Coin_UIName": "동전 던지기",
+        "Skill_Interaction_Drink_UIName": "마시기",
+        "Skill_Interaction_Feed_UIName": "먹이주기",
+        "Skill_Interaction_Play_UIName": "놀아주기",
+        "Skill_Interaction_To_Burn_UIName": "불태우기",
+        "Skill_Interaction_To_Check_UIName": "조사하기",
+        "Skill_Interaction_To_Collect_UIName": "수집하기",
+        "Skill_Interaction_To_Deliver_UIName": "납품하기",
+        "Skill_Interaction_To_Destroy_UIName": "파괴하기",
+        "Skill_Interaction_To_Digup_UIName": "들춰내기",
+        "Skill_Interaction_To_Get_UIName": "획득하기",
+        "Skill_Interaction_To_Inject_UIName": "주입하기",
+        "Skill_Interaction_To_Kill_UIName": "처치하기",
+        "Skill_Interaction_To_Open_UIName": "열어보기",
+        "Skill_Interaction_To_Remove_UIName": "제거하기",
+        "Skill_Interaction_To_Talk_UIName": "대화하기",
+        "Skill_Interaction_To_Use_UIName": "사용하기",
+        "Skill_Interaction_Wish_UIName": "소원 빌기",
+        "Skill_Interaction_Wish_WC_035_UIName": "소원 빌기",
+        "Skill_Item_Potion_Cancel_UIName": "변신 해제",
+        "Skill_Item_Potion_Cancel_UIOptions_Index0_Name": "변신 해제",
+        "Skill_Item_Soar_Test2_UIName": "와이어 스킬",
+        "Skill_Item_Soar_Test2_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_Item_Soar_Test3_UIName": "와이어 스킬",
+        "Skill_Item_Soar_Test3_RankDescription_ValueIndex0": "특정 지형에 사용하면서 해당 지형으로 이동합니다.",
+        "Skill_Item_Test_Tooltip_UIOptions_Index0_Option": "0도",
+        "Skill_Item_Test_Tooltip_UIOptions_Index1_Option": "0도",
+        "Skill_Item_Test_Tooltip_UIOptions_Index2_Name": "생명력 회복",
+        "Skill_Item_Test_Tooltip_UIOptions_Index2_Option": "0",
+        "Skill_Item_Toy_Firework_101_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_101_14day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_101_3day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_101_7day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_201_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_201_14day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_201_3day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_201_7day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_202_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_202_14day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_202_3day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_202_7day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_301_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_301_14day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_301_3day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_301_7day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_302_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_302_14day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_302_3day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_302_7day_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_303_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_304_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_305_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Firework_306_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Throw_101_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Throw_101_UIOptions_Index0_Name": "None",
+        "Skill_Item_Toy_Throw_101_SkillTooltipOptionList_Index0_OptionParameter": "kNone",
+        "Skill_Item_Toy_Throw_101_SkillTooltipOptionList_Index1_OptionParameter": "kNone",
+        "Skill_Item_Toy_Throw_101_AwakeningOptionList_ValueIndex0": "kNone",
+        "Skill_Item_Toy_Throw_Test_RankDescription_ValueIndex1": "FALSE",
+        "Skill_Item_Toy_Throw_Test_UIOptions_Index0_Name": "None",
+        "Skill_Item_Toy_Throw_Test_SkillTooltipOptionList_Index0_OptionParameter": "kNone",
+        "Skill_Item_Toy_Throw_Test_SkillTooltipOptionList_Index1_OptionParameter": "kNone",
+        "Skill_Item_Toy_Throw_Test_AwakeningOptionList_ValueIndex0": "kNone",
+        "Skill_MidgetDancer_DanceA_UIName": "고블린 춤: 피날레!",
+        "Skill_MidgetDancer_DanceA_RankDescription_ValueIndex0": "흥겨운 마무리를 위한 춤이다브!",
+        "Skill_MidgetDancer_DanceB_UIName": "고블린 춤: 덩실덩실",
+        "Skill_MidgetDancer_DanceB_RankDescription_ValueIndex0": "덩실덩실 춤 춰 보자브!",
+        "Skill_MidgetDancer_DanceC_UIName": "고블린 춤: 흔들흔들",
+        "Skill_MidgetDancer_DanceC_RankDescription_ValueIndex0": "왼쪽 먼저 흔들라브!",
+        "Skill_MidgetDancer_DanceD_UIName": "고블린 춤: 다같이!",
+        "Skill_MidgetDancer_DanceD_RankDescription_ValueIndex0": "다같이 놀아보자브!",
+        "Skill_Polymorph_Crow_UIName": "까마귀",
+        "Skill_Polymorph_Crow_RankDescription_ValueIndex0": "까마귀 변신",
+        "Skill_Polymorph_Crow_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_Crow_UIOptions_Index0_Option": "까마귀",
+        "Skill_Polymorph_Crow_UIOptions_Index1_Name": "지속 시간",
+        "Skill_Polymorph_Crow_UIOptions_Index1_Option": "30분",
+        "Skill_Polymorph_Dancer_Down_UIName": "아래로",
+        "Skill_Polymorph_Dancer_Down_RankDescription_ValueIndex0": "흔들흔들 아래로!!",
+        "Skill_Polymorph_Dancer_Fail_Shake_UIName": "뚝딱이 탈출",
+        "Skill_Polymorph_Dancer_Fail_Shake_RankDescription_ValueIndex0": "열심히 누르다보면 뚝딱이에서 탈출할 수도 있습니다.",
+        "Skill_Polymorph_Dancer_Left_UIName": "왼쪽으로",
+        "Skill_Polymorph_Dancer_Left_RankDescription_ValueIndex0": "흔들흔들 왼쪽으로!!",
+        "Skill_Polymorph_Dancer_Right_UIName": "오른쪽으로",
+        "Skill_Polymorph_Dancer_Right_RankDescription_ValueIndex0": "흔들흔들 오른쪽으로!!",
+        "Skill_Polymorph_Dancer_Up_UIName": "위로",
+        "Skill_Polymorph_Dancer_Up_RankDescription_ValueIndex0": "흔들흔들 위로!!",
+        "Skill_Polymorph_DeathKnight_UIName": "데스나이트",
+        "Skill_Polymorph_DeathKnight_RankDescription_ValueIndex0": "데스나이트 변신",
+        "Skill_Polymorph_DeathKnight_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_DeathKnight_UIOptions_Index0_Option": "데스나이트",
+        "Skill_Polymorph_DeathKnight_UIOptions_Index1_Name": "지속 시간",
+        "Skill_Polymorph_DeathKnight_UIOptions_Index1_Option": "30분",
+        "Skill_Polymorph_Dispel2_UIName": "변신 해제",
+        "Skill_Polymorph_Dispel2_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_Dispel2_UIOptions_Index0_Option": "변신 해제",
+        "Skill_Polymorph_Occupant_RiposteMethod_UIName": "리포스트 메소드",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex0": "영역 내 모든 적의 생명력 재생 $[Polymorph_Occupant_Aura_HPRegen_AdjustStat.mul,-0.01]%, 마나 재생 $[Polymorph_Occupant_Aura_CostRegen_AdjustStat.mul,-0.01]%, 이동 속도 25%를 감소시키고, 피격경직 시간을 $[Polymorph_Occupant_Aura_HittedStopDurationModifier_AdjustStat.mul,0.01]%증가시킵니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex1": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex2": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex3": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex4": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex5": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex6": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex7": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_UIName": "리포스트 메소드",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex0": "영역 내 모든 적의 생명력 재생 $[Polymorph_Occupant_Aura_HPRegen_AdjustStat.mul,-0.01]%, 마나 재생 $[Polymorph_Occupant_Aura_CostRegen_AdjustStat.mul,-0.01]%, 이동 속도 25%를 감소시키고, 피격경직 시간을 $[Polymorph_Occupant_Aura_HittedStopDurationModifier_AdjustStat.mul,0.01]%증가시킵니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex1": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex2": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex3": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex4": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex5": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex6": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex7": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_UIName": "리포스트 메소드",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex0": "영역 내 모든 적의 생명력 재생 $[Polymorph_Occupant_Aura_HPRegen_AdjustStat.mul,-0.01]%, 마나 재생 $[Polymorph_Occupant_Aura_CostRegen_AdjustStat.mul,-0.01]%, 이동 속도 25%를 감소시키고, 피격경직 시간을 $[Polymorph_Occupant_Aura_HittedStopDurationModifier_AdjustStat.mul,0.01]%증가시킵니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex1": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex2": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex3": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex4": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex5": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex6": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex7": "영역 내 모든 적의 생명력 재생, 마나 재생, 이동 속도를 감소시키고, 피격경직 시간을 증가시킵니다. 오라는 하나씩만 사용할 수 있습니다.",
+        "Skill_Polymorph_OrcWarriorS050_UIName": "변신",
+        "Skill_Polymorph_OrcWarriorS050_RankDescription_ValueIndex0": "소형 오크 전사",
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index0_Option": "소형 오크 전사",
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index1_Name": "지속 시간",
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index1_Option": "30분",
+        "Skill_Polymorph_OrcWarriorS200_UIName": "변신",
+        "Skill_Polymorph_OrcWarriorS200_RankDescription_ValueIndex0": "대형 오크 전사",
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index0_Option": "대형 오크 전사",
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index1_Name": "지속 시간",
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index1_Option": "30분",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_UIName": "폭주자의힘",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex0": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex1": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex2": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_UIName": "폭주자의힘",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex0": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex1": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex2": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_UIName": "폭주자의힘",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex0": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex1": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex2": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_UIName": "폭주자의힘",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex0": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex1": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex2": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_UIName": "폭주자의힘",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex0": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex1": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex2": "이동속도가 40% 증가하고 피격 경직 시간이 50% 감소하며 모든 상태 이상의 적중 및 내성이 13 증가합니다.",
+        "Skill_Polymorph_Sheep_RunBuff_UIName": "양빠름",
+        "Skill_Polymorph_Sheep_RunBuff_RankDescription_ValueIndex0": "누구보다 빠르게 다른 양들과는 다르게 달립니다.",
+        "Skill_Polymorph_SpiritTree_UIName": "변신",
+        "Skill_Polymorph_SpiritTree_RankDescription_ValueIndex0": "나무정령",
+        "Skill_Polymorph_SpiritTree_UIOptions_Index0_Name": "변신",
+        "Skill_Polymorph_SpiritTree_UIOptions_Index0_Option": "나무정령",
+        "Skill_Polymorph_SpiritTree_UIOptions_Index1_Name": "지속 시간",
+        "Skill_Polymorph_SpiritTree_UIOptions_Index1_Option": "30분",
+        "Skill_Polymorph_Stonetransport_PutdownStone_UIName": "잔해 내려놓기",
+        "Skill_Polymorph_Stonetransport_PutdownStone_RankDescription_ValueIndex0": "들고 있는 잔해를 땅에 내려놓습니다.",
+        "Skill_Polymorph_Wolf_SetOn_UIName": "탑승 대기",
+        "Skill_Polymorph_Wolf_SetOn_RankDescription_ValueIndex0": "PC의 탑승을 허가합니다.",
+        "Skill_Polymorph_Wyvern_Breath_UIName": "브레스",
+        "Skill_Polymorph_Wyvern_Breath_RankDescription_ValueIndex0": "전방에 화염 브레스를 내뿜습니다.",
+        "Skill_Polymorph_Wyvern_Breath_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[AS_Stealth_Duration.min,0.001,%.1F]",
+        "Skill_Polymorph_Wyvern_Breath_SkillTooltipOptionList_Index0_OptionParameter": "$[AS_Stealth_Duration.min,0.001,%.1F]",
+        "Skill_Polymorph_Wyvern_Float_Buff_UIName": "플롯",
+        "Skill_Polymorph_Wyvern_Float_Buff_RankDescription_ValueIndex0": "상승 모드로 전환합니다.",
+        "Skill_Polymorph_Wyvern_Float_Buff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[AS_Stealth_Duration.min,0.001,%.1F]",
+        "Skill_Polymorph_Wyvern_Float_Buff_SkillTooltipOptionList_Index0_OptionParameter": "$[AS_Stealth_Duration.min,0.001,%.1F]",
+        "Skill_RatNormalS250A_BurrowIn_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowIn_RankDescription_ValueIndex0": "땅 속으로 숨을 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowIn_CPD_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowIn_CPD_RankDescription_ValueIndex0": "땅 속으로 숨을 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowIn_CPD_Hard_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowIn_CPD_Hard_RankDescription_ValueIndex0": "땅 속으로 숨을 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowIn_CPD_Normal_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowIn_CPD_Normal_RankDescription_ValueIndex0": "땅 속으로 숨을 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowIn_PD2_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowIn_PD2_RankDescription_ValueIndex0": "땅 속으로 숨을 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowOut_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowOut_RankDescription_ValueIndex0": "땅 속에서 나올 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowOut_CPD_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowOut_CPD_RankDescription_ValueIndex0": "땅 속에서 나올 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowOut_CPD_Hard_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowOut_CPD_Hard_RankDescription_ValueIndex0": "땅 속에서 나올 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowOut_CPD_Normal_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowOut_CPD_Normal_RankDescription_ValueIndex0": "땅 속에서 나올 수 있습니다.",
+        "Skill_RatNormalS250A_BurrowOut_PD2_UIName": "땅속 숨기",
+        "Skill_RatNormalS250A_BurrowOut_PD2_RankDescription_ValueIndex0": "땅 속에서 나올 수 있습니다.",
+        "Skill_Archaeologist_Mining_UIName": "보물 탐색",
+        "Skill_Archaeologist_Mining_RankDescription_ValueIndex0": "마법의 삽으로 주변 3m의 보물을 즉시 채굴합니다. 또한, 주변 30m 내 모든 보물의 위치를 마법의 이정표가 일정 시간 동안 가리키며, 가까운 보물일수록 이정표가 붉게 표시됩니다.",
+        "Skill_Archaeologist_SetBomb_UIName": "채굴용 폭탄 설치",
+        "Skill_Archaeologist_SetBomb_RankDescription_ValueIndex0": "채굴용 폭탄을 설치해 잠시 후 넓은 범위를 폭파합니다. 폭발 범위 내의 모든 보물을 획득하고, 파괴 가능한 대상은 즉시 처치합니다. 미스틱 포탈 공간에서 얻은 채굴용 폭탄이 있어야만 스킬 사용이 가능합니다.",
+        "Skill_Siege_SW_Carrier_Down_Off_UIName": "성채 올리기",
+        "Skill_Siege_SW_Carrier_Down_Off_RankDescription_ValueIndex0": "내렸던 구조물을 들어올립니다.",
+        "Skill_Siege_SW_Carrier_Down_On_UIName": "성채 내리기",
+        "Skill_Siege_SW_Carrier_Down_On_RankDescription_ValueIndex0": "들고 있는 구조물을 내립니다.",
+        "Skill_Siege_SW_Carrier_UP_UIName": "진군의 자세",
+        "Skill_Siege_SW_Carrier_UP_RankDescription_ValueIndex0": "구조물을 잠시 동안 높이 들어올렸다가 내립니다.",
+        "Skill_Siege_SW_Carrier_UP_Off_UIName": "진군의 자세",
+        "Skill_Siege_SW_Carrier_UP_Off_RankDescription_ValueIndex0": "구조물을 다시 내립니다.",
+        "Skill_Siege_SW_Carrier_UP_On_UIName": "진군의 자세",
+        "Skill_Siege_SW_Carrier_UP_On_RankDescription_ValueIndex0": "구조물을 높이 들어올립니다.",
+        "Skill_Siege_SW_Crasher_BadBreath_UIName": "용암구 발포",
+        "Skill_Siege_SW_Crasher_BadBreath_RankDescription_ValueIndex0": "바라보는 방향을 향해 불덩어리를 발사합니다. 불덩어리가 폭발할 때, 주변 적군 및 성채에 피해를 줍니다.",
+        "Skill_Siege_SW_Crasher_CrashExplosion_A_UIName": "폭염의 망치",
+        "Skill_Siege_SW_Crasher_CrashExplosion_A_RankDescription_ValueIndex0": "바라보는 방향을 향해 돌진하여 큰 폭발을 일으킵니다. 주변 적군 및 성채에 피해를 준 후, 뒤로 점프하여 원래 자리로 돌아옵니다.",
+        "Skill_Siege_SW_Crasher_CrashExplosion_B_UIName": "폭염의 망치",
+        "Skill_Siege_SW_Crasher_CrashExplosion_B_RankDescription_ValueIndex0": "(체인스킬/노출없음)",
+        "Skill_Siege_SW_Crasher_InnerFire_UIName": "화염의 성역",
+        "Skill_Siege_SW_Crasher_InnerFire_RankDescription_ValueIndex0": "자신과 주변 아군이 받는 근거리, 원거리, 마법 피해가 10초 동안 크게 감소합니다.",
+        "Skill_Siege_SW_Destroyer_Disaster_UIName": "성난 밀치기",
+        "Skill_Siege_SW_Destroyer_Disaster_RankDescription_ValueIndex0": "바라보는 방향을 향해 강하게 어깨를 부딪힙니다. 성채에 큰 피해를 주고, 그 위의 적군을 공중으로 띄웁니다.",
+        "Skill_Siege_SW_Destroyer_Earthquake_UIName": "분쇄의 일격",
+        "Skill_Siege_SW_Destroyer_Earthquake_RankDescription_ValueIndex0": "바라보는 방향을 향해 주먹을 내질러, 성채에 피해를 줍니다.",
+        "Skill_Siege_SW_Destroyer_Gust_UIName": "공허의 숨결",
+        "Skill_Siege_SW_Destroyer_Gust_RankDescription_ValueIndex0": "바라보는 방향으로부터 크게 숨을 빨아들여, 성채 위에 있는 적군을 끌어당깁니다.",
+        "Skill_Siege_SW_Jumper_DoubleAttack_UIName": "광분의 주먹",
+        "Skill_Siege_SW_Jumper_DoubleAttack_RankDescription_ValueIndex0": "(노출없음/쌍수트리거)",
+        "Skill_Siege_SW_Jumper_EvadeMagic_UIName": "섬광의 성역",
+        "Skill_Siege_SW_Jumper_EvadeMagic_RankDescription_ValueIndex0": "자신과 주변 아군의 모든 회피가 10초 동안 크게 증가합니다.",
+        "Skill_Siege_SW_Jumper_LeapAttack_UIName": "육중한 비상",
+        "Skill_Siege_SW_Jumper_LeapAttack_RankDescription_ValueIndex0": "바라보는 방향을 향해 뛰어올라, 높은 곳으로 이동할 수 있습니다. 착지 지점 주변의 적군을 기절시키고 큰 피해를 줍니다.",
+        "Skill_Siege_SW_Jumper_LeapAttack_Lightning_UIName": "육중한 비상",
+        "Skill_Siege_SW_Jumper_LeapAttack_Lightning_RankDescription_ValueIndex0": "바라보는 방향을 향해 뛰어올라, 높은 곳으로 이동할 수 있습니다. 착지 지점 주변의 적군을 기절시키고 큰 피해를 줍니다.",
+        "Skill_Siege_SW_Jumper_Stamp_UIName": "광분의 주먹",
+        "Skill_Siege_SW_Jumper_Stamp_RankDescription_ValueIndex0": "주먹으로 자신이 서있는 지면을 내리쳐, 주변 적군 및 발 아래의 성채에 피해를 줍니다.",
+        "Skill_Siege_SW_Jumper_Stamp_Lightning_UIName": "광분의 주먹",
+        "Skill_Siege_SW_Jumper_Stamp_Lightning_RankDescription_ValueIndex0": "주먹으로 자신이 서있는 지면을 내리쳐, 주변 적군 및 발 아래의 성채에 피해를 줍니다.",
+        "Skill_Siege_SW_TitanCargoCodex_DoublePunch_UIName": "묵직한 난타",
+        "Skill_Siege_SW_TitanCargoCodex_DoublePunch_RankDescription_ValueIndex0": "바라보는 방향을 향해 방패를 두 번 휘두릅니다.",
+        "Skill_Siege_SW_TitanCargoCodex_ShieldStrike_UIName": "분노의 지진",
+        "Skill_Siege_SW_TitanCargoCodex_ShieldStrike_RankDescription_ValueIndex0": "바라보는 방향의 지면을 방패로 강하게 내리찍습니다.",
+        "Skill_Siege_SW_TitanCargoCodex_StoneShield_UIName": "대지의 성역",
+        "Skill_Siege_SW_TitanCargoCodex_StoneShield_RankDescription_ValueIndex0": "자신과 주변 아군이 받는 모든 피해가 5초동안 크게 감소합니다.",
+        "Skill_Siege_SW_TitanCargo_DoublePunch_UIName": "묵직한 난타",
+        "Skill_Siege_SW_TitanCargo_DoublePunch_RankDescription_ValueIndex0": "바라보는 방향을 향해 방패를 두 번 휘두릅니다.",
+        "Skill_Siege_SW_TitanCargo_ShieldStrike_UIName": "분노의 지진",
+        "Skill_Siege_SW_TitanCargo_ShieldStrike_RankDescription_ValueIndex0": "바라보는 방향의 지면을 방패로 강하게 내리찍습니다.",
+        "Skill_Siege_SW_TitanCargo_StoneShield_UIName": "대지의 성역",
+        "Skill_Siege_SW_TitanCargo_StoneShield_RankDescription_ValueIndex0": "자신과 주변 아군이 받는 모든 피해가 10초동안 크게 감소합니다.",
+        "Skill_Siege_T_Carrier_Attach_UIName": "ATTACH",
+        "Skill_Siege_T_Carrier_Attach_RankDescription_ValueIndex0": "캐리어 부착",
+        "Skill_Siege_T_Carrier_Detach_UIName": "DETACH",
+        "Skill_Siege_T_Carrier_Detach_RankDescription_ValueIndex0": "캐리어 분리",
+        "Skill_Siege_T_Carrier_Down_Off_UIName": "성채 올리기",
+        "Skill_Siege_T_Carrier_Down_Off_RankDescription_ValueIndex0": "캐리어 기본위치로",
+        "Skill_Siege_T_Carrier_Down_On_UIName": "성채 내리기",
+        "Skill_Siege_T_Carrier_Down_On_RankDescription_ValueIndex0": "캐리어 땅으로",
+        "Skill_Siege_T_Carrier_Summon_RankDescription_ValueIndex0": "캐리어 생성",
+        "Skill_Siege_T_Carrier_UP_UIName": "진군의 자세",
+        "Skill_Siege_T_Carrier_UP_RankDescription_ValueIndex0": "캐리어 들었다 내리기",
+        "Skill_SkeletonGiantWarrior_BoneEruptionFront_Temp_UIName": "공허의 숨결",
+        "Skill_SkeletonGiantWarrior_BoneEruptionFront_Temp_RankDescription_ValueIndex0": "바라보는 방향으로부터 크게 숨을 빨아들여, 성채 위에 있는 적군을 끌어당깁니다.",
+        "Skill_SkeletonGiantWarrior_Slash_Temp_UIName": "분쇄의 일격",
+        "Skill_SkeletonGiantWarrior_Slash_Temp_RankDescription_ValueIndex0": "주먹을 내질러 전방의 성채에 피해를 줍니다.",
+        "Skill_SkeletonGiantWarrior_Swing_Temp_UIName": "성난 밀치기",
+        "Skill_SkeletonGiantWarrior_Swing_Temp_RankDescription_ValueIndex0": "바라보는 방향을 향해 강하게 어깨를 부딪힙니다. 성채에 큰 피해를 주고, 그 위의 적군을 공중으로 띄웁니다.",
+        "ST_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_Dex.tooltip1]%",
+        "ST_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX.tooltip1]%",
+        "ST_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_Dex.tooltip1]",
+        "ST_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_DA_Vmp_001_Vow_Stat_STR.tooltip1]",
+        "ST_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]%",
+        "ST_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]%",
+        "ST_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_STR_Summon.tooltip1]",
+        "ST_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": "$[CP_SW2_Orc_001_Vow_Stat_DEX_Summon.tooltip1]",
+        "Test_CancelType_1_0_RankDescription_ValueIndex0": "히트 이전 캔슬 가능",
+        "Test_CancelType_1_1_UIName": "싱글 샷",
+        "Test_CancelType_1_1_RankDescription_ValueIndex0": "항상 캔슬 가능",
+        "Test_GetOff_UIName": "테스트 하차",
+        "Test_GetOff_Soar_UIName": "테스트 하차",
+        "Test_GetOff_Wolf_UIName": "테스트 늑대 하차",
+        "Test_Item_Passive_kLow_UIOptions_Index0_Name": "40도 이하일 때",
+        "Test_Item_Passive_kLow_UIOptions_Index0_Option": "생명력이 50% 이하로 떨어지면 회복",
+        "Test_Move_kBlink_UIName": "테스트 블링크",
+        "Test_Move_kDash_UIName": "테스트 대시",
+        "Test_Move_kJump_UIName": "테스트 점프",
+        "Test_Priority_Minor_RankDescription_ValueIndex0": "스킬 우선 순위 테스트용 minor",
+        "Test_Priority_Minor_copy_RankDescription_ValueIndex0": "마이너 펜딩 테스트",
+        "Test_Skill_Item_Scroll_Drop_01_UIName": "아이템 드랍율 증가",
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index0_Name": "아이템 드랍률",
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index0_Option": "+$[Common_Constant_100000.Min, 0.01]%",
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index1_Name": "지속 시간",
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index1_Option": "1시간",
+        "Test_Skill_Item_Scroll_Exp_01_UIName": "경험치 획득량 증가",
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index0_Name": "경험치 획득량",
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index0_Option": "+$[Common_Constant_100000.Min, 0.01]%",
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index1_Name": "지속 시간",
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index1_Option": "1시간",
+        "Test_Skill_Resurrection_M9_UIName": "테스트 광역 부활",
+        "Test_Skill_Resurrection_M9_RankDescription_ValueIndex0": "부활용",
+        "Test_Start_Fly_UIName": "테스트 도약",
+        "Test_StunAttack_0_RankDescription_ValueIndex0": "기절 확률 0% 인 기절입니다. 100의 DD를 줍니다.",
+        "Test_StunAttack_100_RankDescription_ValueIndex0": "기절 확률 100% 인 기절입니다. 100의 DD를 줍니다.",
+        "T_AOE_Eruption_Direct_UIName": "이럽션 다이렉트",
+        "T_AOE_Eruption_Direct_RankDescription_ValueIndex0": "전방의 대지에 균열을 일으켜 경로상의 적들에게 피해를 줍니다.",
+        "T_AOE_Eruption_OnNavi_UIName": "이럽션 온내비",
+        "T_AOE_Eruption_OnNavi_RankDescription_ValueIndex0": "전방의 대지에 균열을 일으켜 경로상의 적들에게 피해를 줍니다.",
+        "T_FO_Interaction_PlunderFlag_001_UIName": "사용하기",
+        "T_FO_Interaction_PlunderFlag_002_UIName": "사용하기",
+        "T_FO_Interaction_PlunderFlag_003_UIName": "사용하기",
+        "T_FO_Interaction_PlunderFlag_004_UIName": "사용하기",
+        "T_FO_Interaction_PlunderFlag_SCT_UIName": "사용하기",
+        "T_Position_01_UIName": "위치 테스트",
+        "T_Position_01_RankDescription_ValueIndex0": "위치 테스트",
+        "T_PvP_Friendly_Beneficial_RankDescription_ValueIndex0": "길드원에게 이로운 버프를 거는 테스트용 스킬입니다.",
+        "T_PvP_Party_Beneficial_UIName": "파티원 버프스킬",
+        "T_PvP_Party_Beneficial_RankDescription_ValueIndex0": "파티원에게 이로운 버프를 거는 테스트용 스킬입니다.",
+        "T_Skill_Carrier_Attach_RankDescription_ValueIndex0": "캐리어를 붙이기",
+        "T_Skill_Carrier_Buff_RankDescription_ValueIndex0": "탑승자 버프",
+        "T_Skill_Carrier_CallClan_RankDescription_ValueIndex0": "콜클랜",
+        "T_Skill_Carrier_Down_RankDescription_ValueIndex0": "내리기",
+        "T_Skill_Carrier_Down_Chain_RankDescription_ValueIndex0": "내리기 취소",
+        "T_Skill_Carrier_Summon_RankDescription_ValueIndex0": "캐리어 소환",
+        "T_Skill_Carrier_Up_RankDescription_ValueIndex0": "올리기",
+        "T_Skill_Carrier_Up_Chain_RankDescription_ValueIndex0": "올리기 취소",
+        "T_Skill_MoveCancel_NoSct_UIName": "이동스킬 취소 NoSct",
+        "T_Skill_MoveCancel_Sct_UIName": "이동스킬 취소",
+        "T_Skill_Summon_Sandbag_RankDescription_ValueIndex0": "샌드백 소환",
+        "WM_BO_0_CostRegenUp_UIOptions_Index0_Name": "인핸스 | 패시브",
+        "WM_BO_0_CostRegenUp_UIOptions_Index0_Option": "강화 지속시간이 $[WM_Bow_0_BuffDurationUp.tooltip1]% 증가합니다.",
+        "WM_BO_11_HpRegenUp_UIOptions_Index0_Name": "커맨드 | 패시브",
+        "WM_BO_11_HpRegenUp_UIOptions_Index0_Option": "메소드 효율이 $[WM_Bow_11_AuraEfficiencyUp.tooltip1]% 증가합니다",
+        "WM_BO_12_SkillResistanceUp_UIOptions_Index0_Name": "오라 | 패시브",
+        "WM_BO_12_SkillResistanceUp_UIOptions_Index0_Option": "메소드 범위가 $[WM_Bow_12_AuraRangeUp.tooltip1]% 증가합니다.",
+        "WM_BO_13_AllToleranceUp_UIOptions_Index0_Name": "그레이스 | 패시브",
+        "WM_BO_13_AllToleranceUp_UIOptions_Index0_Option": "쇠약을 제외한 모든 상태이상 내성이 $[WM_Bow_13_AllToleranceUp.tooltip1] 증가합니다.",
+        "WM_BO_21_BindAccuracyUp_UIOptions_Index0_Name": "인탱글 | 패시브",
+        "WM_BO_21_BindAccuracyUp_UIOptions_Index0_Option": "속박 적중이 $[WM_Bow_21_BindAccuracyUp.tooltip1] 증가합니다.",
+        "WM_BO_22_CooldownModifierUp_UIOptions_Index0_Name": "쏜즈 | 패시브",
+        "WM_BO_22_CooldownModifierUp_UIOptions_Index0_Option": "속박 치명이 $[WM_Bow_22_BindCriticalUp\r\n.tooltip1] 증가합니다.",
+        "WM_BO_23_BindDurationUp_UIOptions_Index0_Name": "클렌치 | 패시브",
+        "WM_BO_23_BindDurationUp_UIOptions_Index0_Option": "속박 지속시간이 $[WM_Bow_23_BindDurationUp.tooltip1]초 증가합니다.",
+        "WM_BO_31_MaxAttackUp_UIOptions_Index0_Name": "샤픈 | 패시브",
+        "WM_BO_31_MaxAttackUp_UIOptions_Index0_Option": "최대 공격력이 $[WM_Bow_31_MaxAttackUp.tooltip1] 증가합니다.",
+        "WM_BO_32_SkillAmplificationUp_UIOptions_Index0_Name": "모탈 | 패시브",
+        "WM_BO_32_SkillAmplificationUp_UIOptions_Index0_Option": "스킬피해증폭이 $[WM_Bow_32_SkillAmplificationUp.tooltip1] 증가합니다.",
+        "WM_BO_33_CriticalDamageUp_UIOptions_Index0_Name": "스나이퍼 | 패시브",
+        "WM_BO_33_CriticalDamageUp_UIOptions_Index0_Option": "치명피해가 $[WM_Bow_33_CriticalDamageUp.tooltip1]% 증가합니다.",
+        "WM_CR_0_CostRegenUp_UIOptions_Index0_Name": "리커버 마나 | 패시브",
+        "WM_CR_0_CostRegenUp_UIOptions_Index0_Option": "마나 재생이 $[WM_Crossbow_0_CostRegenUp.tooltip1] 증가합니다.",
+        "WM_CR_11_MagicDollRecoveryUp_UIOptions_Index0_Name": "어그리어블 | 패시브",
+        "WM_CR_11_MagicDollRecoveryUp_UIOptions_Index0_Option": "물약회복효율이 $[WM_Crossbow_11_PotionEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_CR_12_HpRegenUp_UIOptions_Index0_Name": "서마운트 | 패시브",
+        "WM_CR_12_HpRegenUp_UIOptions_Index0_Option": "생명력재생이 $[WM_Crossbow_12_HpRegenUp.tooltip1] 증가합니다.",
+        "WM_CR_13_CostEfficiencyUp_UIOptions_Index0_Name": "퓨리파이 | 패시브",
+        "WM_CR_13_CostEfficiencyUp_UIOptions_Index0_Option": "마나소모효율이 $[WM_Crossbow_13_CostEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_CR_21_AttackRangeUp_UIOptions_Index0_Name": "스코프 | 패시브",
+        "WM_CR_21_AttackRangeUp_UIOptions_Index0_Option": "무기사거리가 $[WM_Crossbow_21_AttackRangeUp.tooltip1]% 증가합니다.",
+        "WM_CR_21_RangeDoubleAttackUp_UIOptions_Index0_Name": "스코프 | 패시브",
+        "WM_CR_21_RangeDoubleAttackUp_UIOptions_Index0_Option": "무기사거리가 $[WM_Crossbow_21_AttackRangeUp.tooltip1]% 증가합니다.",
+        "WM_CR_22_RangeAccuracyUp_UIOptions_Index0_Name": "인사이트 | 패시브",
+        "WM_CR_22_RangeAccuracyUp_UIOptions_Index0_Option": "원거리명중이 $[WM_Crossbow_22_RangeAccuracyUp.tooltip1] 증가합니다.",
+        "WM_CR_23_MoveSpeedUp_UIOptions_Index0_Name": "래피드 | 패시브",
+        "WM_CR_23_MoveSpeedUp_UIOptions_Index0_Option": "이동속도가 $[WM_Crossbow_23_MoveSpeedUp.tooltip1]% 증가합니다.",
+        "WM_CR_31_OffhandAttackSpeedUp_UIOptions_Index0_Name": "레이징 | 패시브",
+        "WM_CR_31_OffhandAttackSpeedUp_UIOptions_Index0_Option": "부무기 발동확률이 $[WM_Crossbow_31_OffhandAttackSpeedUp.tooltip1]% 증가합니다.",
+        "WM_CR_32_AttackSpeedUp_UIOptions_Index0_Name": "게일 | 패시브",
+        "WM_CR_32_AttackSpeedUp_UIOptions_Index0_Option": "공격속도가 $[WM_Crossbow_32_AttackSpeedUp.tooltip1]% 증가합니다.",
+        "WM_CR_33_RangeAttackDamageUp_UIOptions_Index0_Name": "프렌지 | 패시브",
+        "WM_CR_33_RangeAttackDamageUp_UIOptions_Index0_Option": "가하는 원거리피해가 $[WM_Crossbow_33_RangeAttackDamageUp.tooltip1]% 증가합니다.",
+        "WM_DA_0_MoveSpeedUp_UIOptions_Index0_Name": "임프루브 스프린트 | 패시브",
+        "WM_DA_0_MoveSpeedUp_UIOptions_Index0_Option": "이동속도가 $[WM_Dagger_0_MoveSpeedUp.tooltip1]% 증가합니다.",
+        "WM_DA_11_DebuffDurationDown_UIOptions_Index0_Name": "어볼리쉬 | 패시브",
+        "WM_DA_11_DebuffDurationDown_UIOptions_Index0_Option": "받는 약화지속시간이 $[WM_Dagger_11_DebuffDurationDown.tooltip1]% 감소합니다.",
+        "WM_DA_12_EvasionUp_UIOptions_Index0_Name": "닷지 | 패시브",
+        "WM_DA_12_EvasionUp_UIOptions_Index0_Option": "모든 회피가 $[WM_Dagger_12_EvasionUp.tooltip1] 증가합니다.",
+        "WM_DA_13_WeakenToleranceUp_UIOptions_Index0_Name": "윌파워 | 패시브",
+        "WM_DA_13_WeakenToleranceUp_UIOptions_Index0_Option": "쇠약내성이 $[WM_Dagger_13_WeakenToleranceUp.tooltip1] 증가합니다.",
+        "WM_DA_21_WeakenAccuracyUp_UIOptions_Index0_Name": "피어 | 패시브",
+        "WM_DA_21_WeakenAccuracyUp_UIOptions_Index0_Option": "쇠약적중이 $[WM_Dagger_21_WeakenAccuracyUp.tooltip1] 증가합니다.",
+        "WM_DA_22_SilenceAccuracyUp_UIOptions_Index0_Name": "트랜퀼 | 패시브",
+        "WM_DA_22_SilenceAccuracyUp_UIOptions_Index0_Option": "침묵적중이 $[WM_Dagger_22_SilenceAccuracyUp.tooltip1] 증가합니다.",
+        "WM_DA_23_CooldownModifierUp_UIOptions_Index0_Name": "스위프트 | 패시브",
+        "WM_DA_23_CooldownModifierUp_UIOptions_Index0_Option": "스킬재사용속도가 $[WM_Dagger_23_CooldownModifierUp.tooltip1]% 증가합니다.",
+        "WM_DA_31_OffhandAttackSpeedUp_UIOptions_Index0_Name": "듀얼 | 패시브",
+        "WM_DA_31_OffhandAttackSpeedUp_UIOptions_Index0_Option": "부무기발동확률이 $[WM_Dagger_31_OffhandAttackSpeedUp.tooltip1]% 증가합니다.",
+        "WM_DA_32_CriticalDamageUp_UIOptions_Index0_Name": "벤전스 | 패시브",
+        "WM_DA_32_CriticalDamageUp_UIOptions_Index0_Option": "치명피해가 $[WM_Dagger_32_CriticalDamageUp.tooltip1]% 증가합니다.",
+        "WM_DA_33_AttackSpeedUp_UIOptions_Index0_Name": "아드레날린 | 패시브",
+        "WM_DA_33_AttackSpeedUp_UIOptions_Index0_Option": "공격속도가 $[WM_Dagger_33_AttackSpeedUp.tooltip1]% 증가합니다.",
+        "WM_ST_0_CostRegenUp_UIOptions_Index0_Name": "인크리스 마나 | 패시브",
+        "WM_ST_0_CostRegenUp_UIOptions_Index0_Option": "최대 마나가 $[WM_Staff_0_CostMaxUp.tooltip1] 증가합니다.",
+        "WM_ST_11_CostEfficiencyUp_UIOptions_Index0_Name": "리질리언스 | 패시브",
+        "WM_ST_11_CostEfficiencyUp_UIOptions_Index0_Option": "마나소모효율이 $[WM_Staff_11_CostEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_ST_12_CostRegenUp_UIOptions_Index0_Name": "글로리 | 패시브",
+        "WM_ST_12_CostRegenUp_UIOptions_Index0_Option": "최대마나가 $[WM_Staff_12_CostMaxUp.tooltip1] 증가합니다.",
+        "WM_ST_13_SilenceToleranceUp_UIOptions_Index0_Name": "에코 | 패시브",
+        "WM_ST_13_SilenceToleranceUp_UIOptions_Index0_Option": "침묵내성이 $[WM_Staff_13_SilenceToleranceUp.tooltip1] 증가합니다.",
+        "WM_ST_21_CriticalAttackUp_UIOptions_Index0_Name": "미스틱 | 패시브",
+        "WM_ST_21_CriticalAttackUp_UIOptions_Index0_Option": "치명이 $[WM_Staff_21_CriticalAttackUp.tooltip1] 증가합니다.",
+        "WM_ST_22_SkillAmplificationUp_UIOptions_Index0_Name": "임팩트 | 패시브",
+        "WM_ST_22_SkillAmplificationUp_UIOptions_Index0_Option": "스킬피해증폭이 $[WM_Staff_22_SkillAmplificationUp.tooltip1] 증가합니다.",
+        "WM_ST_23_CooldownModifierUp_UIOptions_Index0_Name": "아케인 | 패시브",
+        "WM_ST_23_CooldownModifierUp_UIOptions_Index0_Option": "글로벌쿨타임속도가 $[WM_Staff_23_GlobalCooldownModUp.tooltip1]% 증가합니다.",
+        "WM_ST_31_BurnDamageUp_UIOptions_Index0_Name": "익스플로전 | 패시브",
+        "WM_ST_31_BurnDamageUp_UIOptions_Index0_Option": "착화 피해가 $[WM_Staff_31_BurnDamageUp.tooltip1]% 증가합니다.",
+        "WM_ST_32_BurnChanceUp_UIOptions_Index0_Name": "프리징 | 패시브",
+        "WM_ST_32_BurnChanceUp_UIOptions_Index0_Option": "동상 대상의 이동속도가 $[WM_Staff_32_FrostbiteEfficiencyUp.tooltip1]% 만큼 추가로 감소합니다.",
+        "WM_ST_33_MagicAttackDamageUp_UIOptions_Index0_Name": "익스펜션 | 패시브",
+        "WM_ST_33_MagicAttackDamageUp_UIOptions_Index0_Option": "광역스킬의 범위가 $[WM_Staff_33_SkillAreaWiden.tooltip1]% 증가합니다.",
+        "WM_ST_33_SkillAreaWiden_UIOptions_Index0_Name": "익스펜션 | 패시브",
+        "WM_ST_33_SkillAreaWiden_UIOptions_Index0_Option": "광역스킬의 범위가 $[WM_Staff_33_SkillAreaWiden.tooltip1]% 증가합니다.",
+        "WM_SW2_0_HpRegenUp_UIOptions_Index0_Name": "인크리스 헬스 | 패시브",
+        "WM_SW2_0_HpRegenUp_UIOptions_Index0_Option": "최대생명력이 $[WM_Sword2h_0_MaxLifeUp.tooltip1] 증가합니다.",
+        "WM_SW2_11_MagicArmorUp_UIOptions_Index0_Name": "밸런스 | 패시브",
+        "WM_SW2_11_MagicArmorUp_UIOptions_Index0_Option": "물약회복량이 $[WM_Sword2h_11_PotionRecoveryUp.tooltip1]% 증가합니다.",
+        "WM_SW2_11_MagicDollRecoveryUp_UIOptions_Index0_Name": "밸런스 | 패시브",
+        "WM_SW2_11_MagicDollRecoveryUp_UIOptions_Index0_Option": "물약회복량이 $[WM_Sword2h_11_PotionRecoveryUp.tooltip1]% 증가합니다.",
+        "WM_SW2_12_BindToleranceUp_UIOptions_Index0_Name": "이스케이프 | 패시브",
+        "WM_SW2_12_BindToleranceUp_UIOptions_Index0_Option": "속박내성이 $[WM_Sword2h_12_BindToleranceUp.tooltip1] 증가합니다.",
+        "WM_SW2_13_MoveSpeedUp_UIOptions_Index0_Name": "스위프트니스 | 패시브",
+        "WM_SW2_13_MoveSpeedUp_UIOptions_Index0_Option": "이동속도가 $[WM_Sword2h_13_MoveSpeedUp.tooltip1]% 증가합니다.",
+        "WM_SW2_21_StunAccuracyUp_UIOptions_Index0_Name": "셰터 | 패시브",
+        "WM_SW2_21_StunAccuracyUp_UIOptions_Index0_Option": "기절적중이 $[WM_Sword2h_21_StunAccuracyUp.tooltip1] 증가합니다.",
+        "WM_SW2_22_StunDurationUp_UIOptions_Index0_Name": "그로기 | 패시브",
+        "WM_SW2_22_StunDurationUp_UIOptions_Index0_Option": "기절시간이 $[WM_Sword2h_22_StunDurationUp.tooltip1]초 증가합니다.",
+        "WM_SW2_Mastery_High_Tactics_UIOptions_Index0_Name": "그로기 | 패시브",
+        "WM_SW2_Mastery_High_Tactics_UIOptions_Index0_Option": "기절시간이 $[WM_Sword2h_22_StunDurationUp.tooltip1]초 증가합니다.",
+        "WM_SW2_23_CooldownModifierUp_UIOptions_Index0_Name": "리졸루트 | 패시브",
+        "WM_SW2_23_CooldownModifierUp_UIOptions_Index0_Option": "글로벌쿨타임속도가 $[WM_Sword2h_23_GlobalCooldownModUp.tooltip1]% 증가합니다.",
+        "WM_SW2_31_DamageUp_UIOptions_Index0_Name": "포스 | 패시브",
+        "WM_SW2_31_DamageUp_UIOptions_Index0_Option": "피해증가가 $[WM_Sword2h_31_DamageUp.tooltip1] 증가합니다.",
+        "WM_SW2_32_AttackSpeedUp_UIOptions_Index0_Name": "피어스 | 패시브",
+        "WM_SW2_32_AttackSpeedUp_UIOptions_Index0_Option": "공격속도가 $[WM_Sword2h_32_AttackSpeedUp.tooltip1]% 증가합니다.",
+        "WM_SW2_33_DoubleAttackUp_UIOptions_Index0_Name": "페로서티 | 패시브",
+        "WM_SW2_33_DoubleAttackUp_UIOptions_Index0_Option": "강타 적중이 $[WM_Sword2h_33_DoubleAttackUp.tooltip1] 증가합니다.",
+        "WM_SW_SH_0_BlockChanceUp_UIOptions_Index0_Name": "임프루브 블록 | 패시브",
+        "WM_SW_SH_0_BlockChanceUp_UIOptions_Index0_Option": "블록확률이 $[WM_SwordShield_0_BlockChanceUp.tooltip1]% 증가합니다.",
+        "WM_SW_SH_11_WeakenAccuracyUp_UIOptions_Index0_Name": "바리케이드 | 패시브",
+        "WM_SW_SH_11_WeakenAccuracyUp_UIOptions_Index0_Option": "블록효율이 $[WM_SwordShield_11_BlockEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_SW_SH_12_BlockChanceUp_UIOptions_Index0_Name": "리플렉션 | 패시브",
+        "WM_SW_SH_12_BlockChanceUp_UIOptions_Index0_Option": "블록확률이 $[WM_SwordShield_12_BlockChanceUp.tooltip1]% 증가합니다.",
+        "WM_SW_SH_13_StunToleranceUp_UIOptions_Index0_Name": "포티튜드 | 패시브",
+        "WM_SW_SH_13_StunToleranceUp_UIOptions_Index0_Option": "기절내성이 $[WM_SwordShield_13_StunToleranceUp.tooltip1] 증가합니다.",
+        "WM_SW_SH_21_BossCriticalDefense_UIOptions_Index0_Name": "디지즈 | 패시브",
+        "WM_SW_SH_21_BossCriticalDefense_UIOptions_Index0_Option": "쇠약적중이 $[WM_SwordShield_21_WeakenAccuracyUp.tooltip1] 증가합니다.",
+        "WM_SW_SH_22_BossDamageReduction_UIOptions_Index0_Name": "인듀어런스 | 패시브",
+        "WM_SW_SH_22_BossDamageReduction_UIOptions_Index0_Option": "최대생명력이 $[WM_SwordShield_22_MaxLifeUp.tooltip1]% 증가합니다.",
+        "WM_SW_SH_22_BossEvasion_UIOptions_Index0_Name": "인듀어런스 | 패시브",
+        "WM_SW_SH_22_BossEvasion_UIOptions_Index0_Option": "최대생명력이 $[WM_SwordShield_22_MaxLifeUp.tooltip1]% 증가합니다.",
+        "WM_SW_SH_23_BossBonusAttackPower_UIOptions_Index0_Name": "어보이던스 | 패시브",
+        "WM_SW_SH_23_BossBonusAttackPower_UIOptions_Index0_Option": "원거리, 근거리 피해가 $[WM_SwordShield_23_DamageReductionUp.tooltip1]% 감소합니다.",
+        "WM_SW_SH_31_CollideAmplificationUp_UIOptions_Index0_Name": "차지 | 패시브",
+        "WM_SW_SH_31_CollideAmplificationUp_UIOptions_Index0_Option": "충돌적중이 $[WM_SwordShield_31_CollideAmplificationUp.tooltip1] 증가합니다.",
+        "WM_SW_SH_32_CollideResistanceUp_UIOptions_Index0_Name": "아이언 | 패시브",
+        "WM_SW_SH_32_CollideResistanceUp_UIOptions_Index0_Option": "충돌내성이 $[WM_SwordShield_32_CollideResistanceUp.tooltip1] 증가합니다.",
+        "WM_SW_SH_33_CooldownModifierUp_UIOptions_Index0_Name": "퓨리 | 패시브",
+        "WM_SW_SH_33_CooldownModifierUp_UIOptions_Index0_Option": "스킬재사용속도가 $[WM_SwordShield_33_CooldownModifierUp.tooltip1]% 증가합니다.",
+        "WM_WA_GR_0_HealSkillEfficiencyUp_UIOptions_Index0_Name": "임프루브 힐 | 패시브",
+        "WM_WA_GR_0_HealSkillEfficiencyUp_UIOptions_Index0_Option": "사용하는 회복스킬의 효율이 $[WM_WandGrimoire_0_HealSkillEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_WA_GR_11_CurseDamageUp_UIOptions_Index0_Name": "콘센트레이션 | 패시브",
+        "WM_WA_GR_11_CurseDamageUp_UIOptions_Index0_Option": "마나소모효율이 $[WM_WandGrimoire_11_CostEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_WA_GR_12_CostRegenUp_UIOptions_Index0_Name": "메디테이션 | 패시브",
+        "WM_WA_GR_12_CostRegenUp_UIOptions_Index0_Option": "마나재생이 $[WM_WandGrimoire_12_CostRegenUp.tooltip1] 증가합니다.",
+        "WM_WA_GR_13_CooldownModifierUp_UIOptions_Index0_Name": "베네딕션 | 패시브",
+        "WM_WA_GR_13_CooldownModifierUp_UIOptions_Index0_Option": "강화 지속시간이 $[WM_WandGrimoire_13_BuffDurationUp.tooltip1]% 증가합니다.",
+        "WM_WA_GR_21_CriticalAttackUp_UIOptions_Index0_Name": "페인 | 패시브",
+        "WM_WA_GR_21_CriticalAttackUp_UIOptions_Index0_Option": "치명이 $[WM_WandGrimoire_21_CriticalAttackUp.tooltip1] 증가합니다.",
+        "WM_WA_GR_22_HealSkillEfficiencyUp_UIOptions_Index0_Name": "리뎀션 | 패시브",
+        "WM_WA_GR_22_HealSkillEfficiencyUp_UIOptions_Index0_Option": "회복스킬효율이 $[WM_WandGrimoire_22_HealSkillEfficiencyUp.tooltip1]% 증가합니다.",
+        "WM_WA_GR_23_DoubleAttackUp_UIOptions_Index0_Name": "노 머시 | 패시브",
+        "WM_WA_GR_23_DoubleAttackUp_UIOptions_Index0_Option": "강타 적중이 $[WM_WandGrimoire_23_DoubleAttackUp.tooltip1] 증가합니다.",
+        "WM_WA_GR_31_CostEfficiencyUp_UIOptions_Index0_Name": "페니턴스 | 패시브",
+        "WM_WA_GR_31_CostEfficiencyUp_UIOptions_Index0_Option": "불사류, 악마류, 영혼류 대상 추가공격력이 $[WM_WandGrimoire_31_UndeadDamageUp.tooltip1] 증가합니다.",
+        "WM_WA_GR_32_CurseDurationUp_UIOptions_Index0_Name": "커스 | 패시브",
+        "WM_WA_GR_32_CurseDurationUp_UIOptions_Index0_Option": "저주지속시간이 $[WM_WandGrimoire_32_CurseDurationUp.tooltip1]초 증가합니다.",
+        "WM_WA_GR_33_SkillAmplificationUp_UIOptions_Index0_Name": "리트리뷰션 | 패시브",
+        "WM_WA_GR_33_SkillAmplificationUp_UIOptions_Index0_Option": "스킬피해증폭이 $[WM_WandGrimoire_33_SkillAmplificationUp.tooltip1] 증가합니다.",
+        "WP_BA_BA_S_BasicAttack_1_UIName": "맨손 공격",
+        "WP_HensonPilartt_GaiaCrash_UIName": "대지 가르기",
+        "WP_Investigator_Lycanthrope_Arrest_UIName": "포박",
+        "Skill_FO_Absorption_BothHands": "양손 흡수",
+        "Skill_FO_Push": "밀기",
+        "Skill_PC_RelicLift_Normal_Putdown_UIName": "유물 내려놓기",
+        "Skill_PC_RelicLift_Normal_Putdown_RankDescription_ValueIndex0": "들고 있는 유물을 바닥에 내려놓습니다.",
+        "Skill_PC_RelicLift_Attack_Ice_UIName": "냉기의 염원",
+        "Skill_PC_RelicLift_Attack_Ice_RankDescription_ValueIndex0": "냉기의 힘으로 대상을 공격하고, 공격에 성공하면 일정 시간 대상의 이동 속도를 감소시킵니다.",
+        "Skill_PC_RelicLift_Attack_Fire_UIName": "화염의 염원",
+        "Skill_PC_RelicLift_Attack_Fire_RankDescription_ValueIndex0": "화염의 힘으로 대상을 공격하고, 공격에 성공하면 일정 시간 대상에게 지속 피해를 입힙니다.",
+        "Skill_Field_Item_BarrelRide_UIOptions_Index0_Name": "None",
+        "Skill_Field_Item_BarrelRide_Fake_UIOptions_Index0_Name": "None",
+        "Skill_Field_Event_Fishing_UIOptions_Index0_Name": "None",
+        "Skill_Field_Item_MaxHP50_Damage_UIName": "생명 징수의 무게추",
+        "Skill_Field_Item_MaxHP50_Damage_UIOptions_Index0_Option": "적의 최대 생명력을 기준으로 일정 비율의 피해를 입힌다.",
+        "Skill_Field_Item_Temptation_UIName": "어긋난 사랑의 묘약",
+        "Skill_Field_Item_Temptation_UIOptions_Index0_Option": "적이 행동 불가 상태가 되어 시전자를 따라 움직인다.",
+        "Skill_Field_Item_Blood_Sucking_ver4_UIName": "뱀파이어의 송곳니",
+        "Skill_Field_Item_Blood_Sucking_ver4_UIOptions_Index0_Option": "적에게 일정 시간 지속적인 피해를 입히고, 그 피해량만큼 시전자의 생명력을 회복한다.",
+        "Skill_Field_Item_ChainSickle_UIName": "추적의 사슬 낫",
+        "Skill_Field_Item_ChainSickle_UIOptions_Index0_Option": "일정 시간 동안 적대 대상을 쫓아다니며 피해를 주는 낫을 소환한다.",
+        "Skill_Field_Item_Extortion_UIName": "보이지 않는 손",
+        "Skill_Field_Item_Extortion_UIOptions_Index0_Option": "적이 보유한 쉐르미르 아이템을 강제로 바닥에 떨어트린다.",
+        "Skill_Field_Item_LaserBind_UIName": "뒤틀린 우정의 족쇄",
+        "Skill_Field_Item_LaserBind_UIOptions_Index0_Option": "일정시간동안 대상과 함께 위상 세계에 진입한다. 시전자와 일정거리 이상 멀어지면 기절과 함께 위상 세계에서 빠져나올 수 있다.",
+        "Skill_Field_Item_FlashBang_UIName": "지하 자경단의 섬광탄",
+        "Skill_Field_Item_FlashBang_UIOptions_Index0_Option": "적을 향해 강한 빛을 발사해 대상의 눈을 멀게 하고, 기절 상태로 만든다.",
+        "Skill_Field_Item_HealTotem_UIName": "고대 주술사의 수호상",
+        "Skill_Field_Item_HealTotem_UIOptions_Index0_Option": "일정 시간 동안 회복이 가능한 수호상을 소환한다. 소환된 수호상의 반경 내로 들어가면 생명력을 회복할 수 있다.",
+        "Skill_Field_Item_Sheep_Transformation_UIName": "양치기 소년의 팬플룻",
+        "Skill_Field_Item_Sheep_Transformation_UIOptions_Index0_Option": "대상을 일정 시간동안 양으로 변신시킨다.",
+        "Skill_Field_Item_MagicCircleBurrow_UIName": "마프리온의 인내",
+        "Skill_Field_Item_MagicCircleBurrow_UIOptions_Index0_Option": "바닥에 마법진이 펼쳐져, 그 아래 숨을 수 있다. 마법진 안에서 움직여 위로 올라오거나, 지속 시간이 완료되면 벗어날 수 있다.",
+        "Skill_Field_Item_Counterattack_UIName": "역전의 신호탄",
+        "Skill_Field_Item_Counterattack_UIOptions_Index0_Option": "스킬 시전 후 다음 공격에 피격되면 폭발이 발생한다. 이 폭발은 상대방에게 고정 데미지를 주고 밀어내며, 시전자는 피해를 받지 않고 뒤로 밀려난다.",
+        "Skill_Field_Item_RespiteArea_UIName": "아이나르의 가호",
+        "Skill_Field_Item_RespiteArea_UIOptions_Index0_Option": "해당 영역 안에 있을 경우, 생명력이 일정 수치 아래로 떨어지지 않는다.",
+        "Skill_Field_Item_AirBorne_UIName": "벤티우스의 숨결",
+        "Skill_Field_Item_AirBorne_UIOptions_Index0_Option": "시전자를 현재 위치에서 일정 높이 이상의 공중으로 떠오르게 한다.",
+        "Skill_Field_Item_Explorer_UIName": "잊혀진 정찰대 소환권",
+        "Skill_Field_Item_Explorer_UIOptions_Index0_Option": "주변의 적대 대상을 추적하는 탐색자를 소환한다. 발견한 대상의 위치를 알리고, 이동 속도를 감소시킨다.",
+        "Skill_Field_Item_PhaseEntry_UIName": "위상 포탈 이용권",
+        "Skill_Field_Item_PhaseEntry_UIOptions_Index0_Option": "스킬 시전 시, 위상 공간으로 진입할 수 있다.",
+        "Skill_Field_Item_Mining_Polymorph_UIName": "고블린의 수맥 탐지기",
+        "Skill_Field_Item_Mining_Polymorph_UIOptions_Index0_Option": "닉스의 숨겨진 보물 상자를 찾는 데 사용할 수 있다.",
+        "Skill_Field_Item_BarrelRide_Polymorph_UIName": "신입 곡예사의 나무통",
+        "Skill_Field_Item_BarrelRide_Polymorph_UIOptions_Index0_Option": "소환된 나무통 위에 올라선 뒤, 요구하는 버튼을 정확한 타이밍에 누르면 떨어지지 않고 버틸 수 있다.",
+        "Skill_Field_Item_RussianRouletteBox_Summon_UIName": "주의: 함부로 열지 마시오",
+        "Skill_Field_Item_RussianRouletteBox_Summon_UIOptions_Index0_Option": "시전자가 지정한 위치에 누구나 열어볼 수 있는 상자를 소환한다. 운이 나쁘면 열었을 때 상자가 폭발해 기절할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_Polymorph_UIName": "폰시네의 선율",
+        "Skill_Field_Item_Pipe_Play_Polymorph_UIOptions_Index0_Option": "피리를 꺼내 연주할 수 있다. 닉스의 수집 코덱스에 이 피리로 연주할 수 있는 노래에 대한 내용이 기록되어 있다.",
+        "Skill_Field_Item_TorchLight_Polymorph_UIName": "프라마칸의 손짓",
+        "Skill_Field_Item_TorchLight_Polymorph_UIOptions_Index0_Option": "횃불을 꺼내 사용할 수 있다.",
+        "Skill_Field_Item_Perceive_UIName": "암시장 감정사의 돋보기",
+        "Skill_Field_Item_Perceive_UIOptions_Index0_Option": "대상이 보유한 봉인된 붉은서리 아이템 중 가장 높은 등급을 보여준다.",
+        "Skill_Polymorph_Petrification_BreakStone_UIName": "암석 난타",
+        "Skill_Polymorph_Petrification_BreakStone_RankDescription_ValueIndex0": "빠르게 연타 시 돌더미에서 벗어날 수 있습니다.",
+        "Skill_Field_Item_Cleanse_Field_UIName": "휴대용 천구 소환서",
+        "Skill_Field_Item_Cleanse_Field_UIOptions_Index0_Name": "휴대용 천구",
+        "Skill_Field_Item_Cleanse_Field_RankDescription_ValueIndex0": "정화가 가능한 간이 천구를 꺼내 사용할 수 있다.",
+        "Skill_Field_Item_Mining_UIName": "땅 파기",
+        "Skill_Field_Item_Mining_RankDescription_ValueIndex0": "설원 만드라고라 주변처럼 무언가 묻혀 있는 수상한 자리를 파낼 수 있다.",
+        "Skill_Field_Item_Mining_Detection_UIName": "탐색",
+        "Skill_Field_Item_Mining_Detection_RankDescription_ValueIndex0": "땅 밑에 숨겨진 보물의 위치를 찾을 수 있다.",
+        "Skill_Field_Item_Mining_Dispel_UIName": "상태 해제",
+        "Skill_Field_Item_Mining_Dispel_RankDescription_ValueIndex0": "주문서 사용 전 상태로 돌아간다.",
+        "Skill_Field_Item_Pipe_Play_001_Do_UIName": "도",
+        "Skill_Field_Item_Pipe_Play_001_Do_Sharp_UIName": "도 샾",
+        "Skill_Field_Item_Pipe_Play_002_Re_UIName": "레",
+        "Skill_Field_Item_Pipe_Play_002_Re_Sharp_UIName": "레 샾",
+        "Skill_Field_Item_Pipe_Play_003_Mi_UIName": "미",
+        "Skill_Field_Item_Pipe_Play_004_Fa_UIName": "파",
+        "Skill_Field_Item_Pipe_Play_004_Fa_Sharp_UIName": "파 샾",
+        "Skill_Field_Item_Pipe_Play_005_Sol_UIName": "솔",
+        "Skill_Field_Item_Pipe_Play_005_Sol_Sharp_UIName": "솔 샾",
+        "Skill_Field_Item_Pipe_Play_006_La_UIName": "라",
+        "Skill_Field_Item_Pipe_Play_006_La_Sharp_UIName": "라 샾",
+        "Skill_Field_Item_Pipe_Play_007_Ti_UIName": "시",
+        "Skill_Field_Item_BarrelRide_UIName": "버티기",
+        "Skill_Field_Item_BarrelRide_RankDescription_ValueIndex0": "지금이야 !",
+        "Skill_Field_Item_BarrelRide_Fake_UIName": "버티기?",
+        "Skill_Field_Item_BarrelRide_Fake_RankDescription_ValueIndex0": "지금이야 ?",
+        "Skill_Field_Item_Pipe_Play_001_Do_RankDescription_ValueIndex0": "'도' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_001_Do_Sharp_RankDescription_ValueIndex0": "'도#' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_002_Re_RankDescription_ValueIndex0": "'레' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_002_Re_Sharp_RankDescription_ValueIndex0": "'레#' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_003_Mi_RankDescription_ValueIndex0": "'미' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_004_Fa_RankDescription_ValueIndex0": "'파' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_004_Fa_Sharp_RankDescription_ValueIndex0": "'파#' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_005_Sol_RankDescription_ValueIndex0": "'솔' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_005_Sol_Sharp_RankDescription_ValueIndex0": "'솔#' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_006_La_RankDescription_ValueIndex0": "'라' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_006_La_Sharp_RankDescription_ValueIndex0": "'라#' 음을 연주할 수 있다.",
+        "Skill_Field_Item_Pipe_Play_007_Ti_RankDescription_ValueIndex0": "'시' 음을 연주할 수 있다.",
+        "Skill_Field_Item_TorchLight_Swing_UIName": "횃불 휘두르기",
+        "Skill_Field_Item_TorchLight_Swing_RankDescription_ValueIndex0": "횃불을 손에 쥐고 휘두른다.",
+        "Skill_Field_Item_TorchLight_Down_UIName": "얼음 녹이기",
+        "Skill_Field_Item_TorchLight_Down_RankDescription_ValueIndex0": "횃불로 얼어 있는 것을 녹인다.",
+        "Skill_RO_Shovel_UIName": "삽질\t\t",
+        "T_Skill_RO_Mining_Looping_UIName": "채광하기\t\t",
+        "T_Skill_RO_Logging_Looping_UIName": "벌목하기\t\t",
+        "Skill_RO_Sit_Looping_UIName": "앉기\t\t",
+        "Skill_RO_Mining_UIName": "채광하기\t\t",
+        "Skill_RO_Logging_UIName": "벌목하기\t\t",
+        "Skill_Field_Event_Fishing_Dispel_UIName": "상태 해제",
+        "Skill_Field_Event_Fishing_Dispel_RankDescription_ValueIndex0": "이전 상태로 돌아간다."
+      },
+      "KeysToMetaData": {
+        "Skill_RO_Logging_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RO_Mining_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RO_Sit_Looping_UIName": {
+          "MetaInfo": ""
+        },
+        "T_Skill_RO_Logging_Looping_UIName": {
+          "MetaInfo": ""
+        },
+        "T_Skill_RO_Mining_Looping_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RO_Shovel_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Down_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Down_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Swing_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Swing_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_007_Ti_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_006_La_Sharp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_006_La_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_005_Sol_Sharp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_005_Sol_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_004_Fa_Sharp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_004_Fa_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_003_Mi_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_002_Re_Sharp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_002_Re_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_001_Do_Sharp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_001_Do_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_Fake_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_Fake_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_007_Ti_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_006_La_Sharp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_006_La_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_005_Sol_Sharp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_005_Sol_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_004_Fa_Sharp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_004_Fa_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_003_Mi_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_002_Re_Sharp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_002_Re_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_001_Do_Sharp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_001_Do_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Dispel_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Dispel_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Detection_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Detection_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Cleanse_Field_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Cleanse_Field_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Cleanse_Field_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Petrification_BreakStone_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Petrification_BreakStone_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Perceive_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Perceive_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Polymorph_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_TorchLight_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_Polymorph_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Pipe_Play_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_RussianRouletteBox_Summon_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_RussianRouletteBox_Summon_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_Polymorph_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Polymorph_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Mining_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_PhaseEntry_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_PhaseEntry_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Explorer_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Explorer_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_AirBorne_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_AirBorne_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_RespiteArea_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_RespiteArea_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Counterattack_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Counterattack_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_MagicCircleBurrow_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_MagicCircleBurrow_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Sheep_Transformation_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Sheep_Transformation_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_HealTotem_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_HealTotem_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_FlashBang_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_FlashBang_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_LaserBind_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_LaserBind_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Extortion_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Extortion_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_ChainSickle_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_ChainSickle_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Blood_Sucking_ver4_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Blood_Sucking_ver4_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Temptation_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_Temptation_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_MaxHP50_Damage_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_MaxHP50_Damage_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Event_Fishing_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_Fake_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Field_Item_BarrelRide_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Attack_Fire_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Attack_Fire_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Attack_Ice_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Attack_Ice_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Normal_Putdown_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_PC_RelicLift_Normal_Putdown_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Push": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Absorption_BothHands": {
+          "MetaInfo": ""
+        },
+        "WP_Investigator_Lycanthrope_Arrest_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_HensonPilartt_GaiaCrash_UIName": {
+          "MetaInfo": ""
+        },
+        "WP_BA_BA_S_BasicAttack_1_UIName": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_33_SkillAmplificationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_33_SkillAmplificationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_32_CurseDurationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_32_CurseDurationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_31_CostEfficiencyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_31_CostEfficiencyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_23_DoubleAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_23_DoubleAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_22_HealSkillEfficiencyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_22_HealSkillEfficiencyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_21_CriticalAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_21_CriticalAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_13_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_13_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_12_CostRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_12_CostRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_11_CurseDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_11_CurseDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_0_HealSkillEfficiencyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_WA_GR_0_HealSkillEfficiencyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_33_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_33_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_32_CollideResistanceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_32_CollideResistanceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_31_CollideAmplificationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_31_CollideAmplificationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_23_BossBonusAttackPower_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_23_BossBonusAttackPower_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_22_BossEvasion_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_22_BossEvasion_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_22_BossDamageReduction_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_22_BossDamageReduction_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_21_BossCriticalDefense_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_21_BossCriticalDefense_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_13_StunToleranceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_13_StunToleranceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_12_BlockChanceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_12_BlockChanceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_11_WeakenAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_11_WeakenAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_0_BlockChanceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW_SH_0_BlockChanceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_33_DoubleAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_33_DoubleAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_32_AttackSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_32_AttackSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_31_DamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_31_DamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_23_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_23_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_Mastery_High_Tactics_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_Mastery_High_Tactics_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_22_StunDurationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_22_StunDurationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_21_StunAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_21_StunAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_13_MoveSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_13_MoveSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_12_BindToleranceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_12_BindToleranceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_MagicDollRecoveryUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_MagicDollRecoveryUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_MagicArmorUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_11_MagicArmorUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_0_HpRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_SW2_0_HpRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_SkillAreaWiden_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_SkillAreaWiden_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_MagicAttackDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_33_MagicAttackDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_32_BurnChanceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_32_BurnChanceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_31_BurnDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_31_BurnDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_23_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_23_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_22_SkillAmplificationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_22_SkillAmplificationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_21_CriticalAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_21_CriticalAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_13_SilenceToleranceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_13_SilenceToleranceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_12_CostRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_12_CostRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_11_CostEfficiencyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_11_CostEfficiencyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_ST_0_CostRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_ST_0_CostRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_33_AttackSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_33_AttackSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_32_CriticalDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_32_CriticalDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_31_OffhandAttackSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_31_OffhandAttackSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_23_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_23_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_22_SilenceAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_22_SilenceAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_21_WeakenAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_21_WeakenAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_13_WeakenToleranceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_13_WeakenToleranceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_12_EvasionUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_12_EvasionUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_11_DebuffDurationDown_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_11_DebuffDurationDown_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_DA_0_MoveSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_DA_0_MoveSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_33_RangeAttackDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_33_RangeAttackDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_32_AttackSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_32_AttackSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_31_OffhandAttackSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_31_OffhandAttackSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_23_MoveSpeedUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_23_MoveSpeedUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_22_RangeAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_22_RangeAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_RangeDoubleAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_RangeDoubleAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_AttackRangeUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_21_AttackRangeUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_13_CostEfficiencyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_13_CostEfficiencyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_12_HpRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_12_HpRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_11_MagicDollRecoveryUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_11_MagicDollRecoveryUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_CR_0_CostRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_CR_0_CostRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_33_CriticalDamageUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_33_CriticalDamageUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_32_SkillAmplificationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_32_SkillAmplificationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_31_MaxAttackUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_31_MaxAttackUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_23_BindDurationUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_23_BindDurationUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_22_CooldownModifierUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_22_CooldownModifierUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_21_BindAccuracyUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_21_BindAccuracyUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_13_AllToleranceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_13_AllToleranceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_12_SkillResistanceUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_12_SkillResistanceUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_11_HpRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_11_HpRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "WM_BO_0_CostRegenUp_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "WM_BO_0_CostRegenUp_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Summon_Sandbag_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_MoveCancel_Sct_UIName": {
+          "MetaInfo": ""
+        },
+        "T_Skill_MoveCancel_NoSct_UIName": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Up_Chain_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Up_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Summon_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Down_Chain_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Down_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_CallClan_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Skill_Carrier_Attach_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_PvP_Party_Beneficial_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_PvP_Party_Beneficial_UIName": {
+          "MetaInfo": ""
+        },
+        "T_PvP_Friendly_Beneficial_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Position_01_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_Position_01_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FO_Interaction_PlunderFlag_SCT_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FO_Interaction_PlunderFlag_004_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FO_Interaction_PlunderFlag_003_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FO_Interaction_PlunderFlag_002_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FO_Interaction_PlunderFlag_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_AOE_Eruption_OnNavi_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_AOE_Eruption_OnNavi_UIName": {
+          "MetaInfo": ""
+        },
+        "T_AOE_Eruption_Direct_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "T_AOE_Eruption_Direct_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_StunAttack_100_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_StunAttack_0_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_Start_Fly_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Resurrection_M9_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Resurrection_M9_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Exp_01_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Exp_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Drop_01_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Test_Skill_Item_Scroll_Drop_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Priority_Minor_copy_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_Priority_Minor_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_Move_kJump_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Move_kDash_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Move_kBlink_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_Item_Passive_kLow_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Test_Item_Passive_kLow_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Test_GetOff_Wolf_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_GetOff_Soar_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_GetOff_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_CancelType_1_1_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Test_CancelType_1_1_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_CancelType_1_0_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "ST_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_Swing_Temp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_Swing_Temp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_Slash_Temp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_Slash_Temp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_BoneEruptionFront_Temp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_SkeletonGiantWarrior_BoneEruptionFront_Temp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_UP_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_UP_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Summon_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Down_On_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Down_On_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Down_Off_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Down_Off_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Detach_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Detach_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Attach_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_T_Carrier_Attach_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_StoneShield_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_StoneShield_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_ShieldStrike_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_ShieldStrike_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_DoublePunch_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargo_DoublePunch_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_StoneShield_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_StoneShield_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_ShieldStrike_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_ShieldStrike_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_DoublePunch_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_TitanCargoCodex_DoublePunch_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_Stamp_Lightning_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_Stamp_Lightning_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_Stamp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_Stamp_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_LeapAttack_Lightning_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_LeapAttack_Lightning_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_LeapAttack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_LeapAttack_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_EvadeMagic_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_EvadeMagic_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_DoubleAttack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Jumper_DoubleAttack_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Gust_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Gust_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Earthquake_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Earthquake_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Disaster_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Destroyer_Disaster_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_InnerFire_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_InnerFire_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_CrashExplosion_B_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_CrashExplosion_B_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_CrashExplosion_A_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_CrashExplosion_A_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_BadBreath_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Crasher_BadBreath_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_On_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_On_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_Off_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_Off_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_UP_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_Down_On_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_Down_On_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_Down_Off_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Siege_SW_Carrier_Down_Off_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Archaeologist_SetBomb_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Archaeologist_SetBomb_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Archaeologist_Mining_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Archaeologist_Mining_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowOut_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_RatNormalS250A_BurrowIn_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Float_Buff_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Float_Buff_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Float_Buff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Float_Buff_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Breath_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Breath_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Breath_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wyvern_Breath_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wolf_SetOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Wolf_SetOn_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Stonetransport_PutdownStone_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Stonetransport_PutdownStone_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_SpiritTree_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Sheep_RunBuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Sheep_RunBuff_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Scout_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Monarch_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Mage_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Knight_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Overlord_PowerOfOverlord_Assassin_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS200_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_OrcWarriorS050_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex7": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_SW2_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex7": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_BO_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex7": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex6": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex5": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex4": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex3": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex2": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Occupant_RiposteMethod_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dispel2_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dispel2_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dispel2_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_DeathKnight_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Up_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Up_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Right_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Right_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Left_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Left_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Fail_Shake_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Fail_Shake_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Down_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Dancer_Down_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_UIOptions_Index1_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Polymorph_Crow_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceD_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceC_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceC_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceB_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceB_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceA_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_MidgetDancer_DanceA_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_Test_AwakeningOptionList_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_Test_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_Test_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_Test_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_Test_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_101_AwakeningOptionList_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_101_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_101_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_101_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Throw_101_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_306_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_305_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_304_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_303_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_302_7day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_302_3day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_302_14day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_302_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_301_7day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_301_3day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_301_14day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_301_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_202_7day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_202_3day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_202_14day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_202_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_201_7day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_201_3day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_201_14day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_201_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_101_7day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_101_3day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_101_14day_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Toy_Firework_101_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Test_Tooltip_UIOptions_Index2_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Test_Tooltip_UIOptions_Index2_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Test_Tooltip_UIOptions_Index1_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Test_Tooltip_UIOptions_Index0_Option": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Soar_Test3_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Soar_Test3_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Soar_Test2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Soar_Test2_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Potion_Cancel_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "Skill_Item_Potion_Cancel_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Wish_WC_035_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Wish_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Use_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Talk_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Remove_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Open_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Kill_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Inject_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Get_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Digup_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Destroy_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Deliver_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Collect_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Check_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_To_Burn_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Play_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Feed_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Drink_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Interaction_Coin_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_InsectVampireFly_Landing_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_InsectVampireFly_Landing_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_InsectVampireFly_Flying_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_InsectVampireFly_Flying_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_IceArea_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_IceArea_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_Hide_Dispel_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_Hide_Dispel_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_Hide_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_Icegolem_Hide_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Write_4s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Write_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_WolfTail_UIName": {
+          "MetaInfo": ""
+        },
+        "SKill_FO_ViewPoint_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_Village_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_Star_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_Socks_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_SnowFlake_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_LightBall_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_TreeDeco_Bell_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Totem_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Throw_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Throw_1s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Throw_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Straw_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Magicportal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Magicportal_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Kimerking_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Kimerking_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_InAir_Arena_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_InAir_Arena_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_InAir_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_InAir_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Arena_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_Arena_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_Low_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_Rocket_InAir_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_Rocket_InAir_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_Rocket_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_Rocket_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_InAir_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_InAir_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Soar_High_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Silentpray_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_ResistantStaff_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_ResistantBox_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_ResistantBow_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Receive_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Read_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PickUp_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PickUp_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PassItem_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PassItem_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PassItem_1s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_PassItem_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Occupation_7s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Occupation_5s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Occupation_20s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_MapTable_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_LowB_9s_PD_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Inspection_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Injection_FireEE_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Injection_5s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Injection_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Injection_1s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_InjectionH_30s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_InjectionH_300s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_InjectionH_100s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_InjectionH_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Injection_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Horizon_Low_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Horizon_Low_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_EffectBox_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_CorruptedFruit_Interaction_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_07_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_06_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_05_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_scale_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_MusicPlay_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_Mid_10sec_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_Low_5sec_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_Low_3sec_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_Low_10sec_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_LowB_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_LowB_30s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_LowB_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_LowB_10s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_HighB_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_HighB_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Common_FeastDish_Eat_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_ChairSit_Looping_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_CCG_FlowOfRain_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_CCG_Eclipse_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Burn_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_BothHandsTouch_5s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_AntikingWarder_01_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_AdrianasBox_002_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Absorption_3s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Absorption_2s_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_AbsorptionH_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_FO_Absorption_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_Swipe_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_Swing_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_FuryAttackC_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_FuryAttackB_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_FuryAttackA_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_DeathB_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AntikingArmyWarder_DeathA_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AncientSandworm_DisAppear_copy_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_AncientSandworm_DisAppear_copy_UIName": {
+          "MetaInfo": ""
+        },
+        "Skill_AncientSandworm_Appear_copy_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "Skill_AncientSandworm_Appear_copy_UIName": {
+          "MetaInfo": ""
+        },
+        "PC_RK_Eclipse_UIOptions_Index0_Name": {
+          "MetaInfo": ""
+        },
+        "NPC_Interaction_Default_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_RegionStone_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Raise_Flag_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PlunderFlag_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_MagicPortal_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_MagicPocket_WC_003_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_MagicPocket_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Default_Dist10m_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Cornelus_DeathAura_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Contract_Task_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Contract_PurifiedStone_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Contract_MedicinalHerb_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_BossStone_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Bid_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Arena_Buff_03_DamageShield_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Arena_Buff_02_AttckPower_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_Arena_Buff_01_Stealth_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_C_DefaultUse_Swim_UIName": {
+          "MetaInfo": ""
+        },
+        "FO_C_DefaultUse_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_WA_Dem_001_Passive_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Polymorph_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_Polymorph_Passive2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_CooldownReduction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_Vmp_001_CooldownReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Passive2_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_Vmp_001_CooldownReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_SW_DEM_002_Passive1_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW_DEM_002_Passive1_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW2_Und_002_WidePull_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_SW2_Und_002_WidePull_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_ST_Vmp_001_CooldownReduction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_ST_Vmp_001_CooldownReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Ske_001_Polymorph_Passive2_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_WideBind_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_WideBind_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Passive_CoolDownReduction_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Passive_CoolDownReduction_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Passive_CoolDownReduction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_Plt_001_Passive_CoolDownReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_Summon_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_Summon_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_Summon_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_Vow_Stat_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_CooldownReduction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_Orc_001_CooldownReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_AwakeningOptionList_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillTooltipOptionList_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index1_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Polymorph_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_DA_Vmp_001_Passive_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Polymorph_AwakeningOptionList_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Polymorph_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Polymorph_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Polymorph_RankDescription_ValueIndex1": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Polymorph_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Normal_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Normal_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "CP_CR_Ske_001_Passive_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "CP_BO_ELF_002_WindArea_SkillTooltipOptionList_Index0_OptionParameter": {
+          "MetaInfo": ""
+        },
+        "CP_BO_ELF_002_WindArea_SkillLevelUpOptionList_ValueIndex0_LevelOptions_Index0_OptionParameter": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

@@ -1,3 +1,5 @@
+using System.Collections.Frozen;
+
 namespace LibertyCore.Shared.Persistence;
 
 /// <summary>
@@ -12,7 +14,43 @@ public sealed record SkillSetComboMetadata(
     IReadOnlyList<string> ComboSkillIds);
 
 /// <summary>
-/// Snapshot of all static reference tables loaded from PostgreSQL <c>libertycore</c> on World startup.
+/// Opening tutorial step metadata loaded from <c>TLTutorial.json</c> and linked to its
+/// <c>TLTutorialConditionObject</c> Blueprint in <c>Content/TutorialCondition/*.json</c>.
+/// </summary>
+public sealed record TutorialStepDefinition(
+    string RowName,
+    string ConditionBlueprintAsset,
+    string ConditionBlueprintName,
+    int DelayMs,
+    string WidgetKey,
+    string TutorialActiveType,
+    int ConditionEventCount);
+
+/// <summary>
+/// Single 3D patrol waypoint extracted from retail <c>0x12347A53</c> / <c>0x12347A78</c> / <c>0x12347A7B</c> captures.
+/// </summary>
+public readonly record struct NpcPatrolWaypoint(float X, float Y, float Z);
+
+/// <summary>
+/// Full retail NPC spawn &amp; patrol definition loaded from <c>data/server_data/spawns_20212.json</c>.
+/// </summary>
+public sealed record NpcSpawnDefinition(
+    ulong EntityId,
+    int NpcTemplateId,
+    int ZoneId,
+    float X,
+    float Y,
+    float Z,
+    uint Yaw,
+    int MaxHp,
+    int Level,
+    bool IsHostile,
+    float WalkSpeed,
+    float RunSpeed,
+    IReadOnlyList<NpcPatrolWaypoint> PatrolWaypoints);
+
+/// <summary>
+/// Snapshot of all static reference tables loaded from <c>data/</c> JSON/XML on World startup.
 /// </summary>
 public sealed record WorldTemplateCatalog(
     IReadOnlyDictionary<int, SkillTemplateEntity> Skills,
@@ -25,7 +63,10 @@ public sealed record WorldTemplateCatalog(
     bool LoadedFromPostgres,
     IReadOnlyDictionary<uint, SkillSetComboMetadata>? SkillSetCombos = null,
     IReadOnlyDictionary<int, SkillEffectEntity>? SkillEffects = null,
-    IReadOnlyList<SkillSetEntity>? SkillSets = null);
+    IReadOnlyList<SkillSetEntity>? SkillSets = null,
+    IReadOnlyDictionary<string, TutorialStepDefinition>? TutorialSteps = null,
+    IReadOnlyDictionary<string, IReadOnlyList<string>>? TutorialConditionBlueprints = null,
+    FrozenDictionary<ulong, NpcSpawnDefinition>? NpcSpawnsByEntity = null);
 
 /// <summary>
 /// Read-only static game-data lookup service backed by PostgreSQL template tables with verified fallback defaults.

@@ -1,0 +1,48 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringHousingFurnitureCategory",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringHousingFurnitureCategory",
+    "StringTable": {
+      "TableNamespace": "TLHousingFurnitureCategory",
+      "KeysToEntries": {
+        "HFC_Table_UIName_UIName": "테이블",
+        "HFC_Chair_UIName_UIName": "의자",
+        "HFC_Bed_UIName_UIName": "침대",
+        "HFC_Shelf_UIName_UIName": "수납",
+        "HFC_Deco_UIName_UIName": "장식",
+        "HFC_Etc_UIName_UIName": "기타",
+        "HFC_ALL_UIName": "전체",
+        "HFC_Etc_Bookmark_UIName_UIName": "즐겨찾기"
+      },
+      "KeysToMetaData": {
+        "HFC_Etc_Bookmark_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_ALL_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Etc_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Deco_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Shelf_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Bed_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Chair_UIName_UIName": {
+          "MetaInfo": ""
+        },
+        "HFC_Table_UIName_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

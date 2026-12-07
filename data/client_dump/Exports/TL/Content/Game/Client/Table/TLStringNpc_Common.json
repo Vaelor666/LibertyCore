@@ -1,0 +1,641 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringNpc_Common",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringNpc_Common",
+    "StringTable": {
+      "TableNamespace": "TLNpc_Common",
+      "KeysToEntries": {
+        "Event_WD_M_Centipede_AncientSandworm_001_UIName": "퀸 블렌디",
+        "Event_WD_M_Centipede_AncientSandworm_001_Subtitle": "사막의 지배자",
+        "FD_BD_Crow_White_UIName": "흰 까마귀",
+        "FD_BD_Dog_Normal_UIName": "강아지",
+        "FD_BD_Dog_Normal_001_UIName": "양치기 개",
+        "FD_BD_Dog_Retriever_UIName": "강아지",
+        "FD_BD_Dog_Shepard_UIName": "강아지",
+        "FD_BD_Dog_Welsh_UIName": "강아지",
+        "FD_BD_Marimo_Normal_UIName": "페르팡",
+        "FD_BD_Marimo_Normal_S150A_UIName": "엠페르팡",
+        "FD_BD_Rabbit_Normal_UIName": "토끼",
+        "FD_BD_Turtle_Normal_UIName": "거북이",
+        "FD_CT_Crow_Normal_001_UIName": "흰 까마귀",
+        "FD_CT_Rabbit_Normal_001_UIName": "토끼",
+        "FD_FN_Common_ArenaMerchantA_0001_001_UIName": "빅토리아",
+        "FD_FN_Common_ArenaMerchantA_0001_001_Subtitle": "투기장 잡화 상인",
+        "FD_FN_Common_ArenaMerchantA_0001_002_UIName": "올리비아",
+        "FD_FN_Common_ArenaMerchantA_0001_002_Subtitle": "투기장 잡화 상인",
+        "FD_FN_Common_RemoteContractA_0001_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0001_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0002_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0002_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0003_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0003_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0004_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0004_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0005_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0005_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0006_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0006_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0007_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0007_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0008_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0008_001_Subtitle": "모험 서포터",
+        "FD_FN_Common_RemoteContractA_0009_001_UIName": "솔리아",
+        "FD_FN_Common_RemoteContractA_0009_001_Subtitle": "모험 서포터",
+        "FD_FN_GD_ChangeMakerA_001_Test_Subtitle": "의뢰주화 상인",
+        "FD_FN_LA_WC_001_Shop_001_UIName": "보드릭",
+        "FD_FN_LA_WC_001_Shop_001_Subtitle": "축제 안내인",
+        "FD_FN_SG_WC_001_Shop_001_UIName": "티아고",
+        "FD_FN_SG_WC_001_Shop_001_Subtitle": "축제 안내인",
+        "FD_FN_SG_WC_001_Shop_002_UIName": "그라힐",
+        "FD_FN_SG_WC_001_Shop_002_Subtitle": "축제 안내인",
+        "FD_FN_WD_CorpsGuildAgitMerchantA_0001_001_UIName": "베론",
+        "FD_FN_WD_CorpsGuildAgitMerchantA_0001_001_Subtitle": "길드 용품 상인",
+        "FD_FN_WD_GoodsMerchantA_0014_001_UIName": "랜달",
+        "FD_FN_WD_GoodsMerchantB_0001_001_UIName": "아네트",
+        "FD_FN_WD_GuildAgitMerchantA_0001_001_UIName": "키틀린",
+        "FD_FN_WD_GuildAgitMerchantA_0001_001_Subtitle": "길드 용품 상인",
+        "FD_FN_WD_GuildMerchantA_0003_001_UIName": "브렌트",
+        "FD_FN_WD_GuildMerchantA_0003_001_Subtitle": "길드 상인",
+        "FD_FN_WD_GuildMerchantA_0004_001_UIName": "리타",
+        "FD_FN_WD_GuildMerchantA_0004_001_Subtitle": "길드 상인",
+        "FD_FN_WD_StorageManagerA_0003_001_UIName": "쿠론",
+        "FD_FN_WD_StorageManagerA_0003_001_Subtitle": "창고 관리인",
+        "FD_FN_WD_StorageManagerA_0003_002_UIName": "오즈",
+        "FD_FN_WD_StorageManagerA_0003_002_Subtitle": "창고 관리인",
+        "FD_M_GD_Ghost_ExtortedSoul_001_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_0010_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_0011_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_0012_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_0013_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_0014_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_002_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_003_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_004_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_005_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_006_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_007_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_008_UIName": "강탈당한 영혼",
+        "FD_M_GD_Ghost_ExtortedSoul_009_UIName": "강탈당한 영혼",
+        "FD_M_Scarecrow_Sandbag_0001_001_UIName": "연습용 허수아비",
+        "FD_M_Scarecrow_Sandbag_0002_001_UIName": "연습용 허수아비",
+        "FD_M_Scarecrow_Sandbag_0002_002_UIName": "연습용 허수아비",
+        "FD_M_Totem_Heal_001_UIName": "회복의 토템",
+        "FD_M_Totem_Heal_002_UIName": "회복의 토템",
+        "FD_M_Totem_Stun_001_UIName": "징벌의 토템",
+        "FD_M_Totem_Guard_001_UIName": "수호의 토템",
+        "FN_Common_EventMerchantA_0001_UIName": "공용 이벤트 상인A_0001",
+        "FN_Common_EventMerchantA_0005_UIName": "공용 이벤트 상인A_0005",
+        "FN_Common_EventMerchantC_0004_UIName": "공용 이벤트 상인 C_0004",
+        "FN_Common_RemoteContractA_0001_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0001_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0002_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0002_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0003_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0003_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0004_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0004_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0005_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0005_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0006_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0006_Subtitle": "모험 서포터",
+        "FN_Common_RemoteContractA_0007_UIName": "솔리아",
+        "FN_Common_RemoteContractA_0007_Subtitle": "모험 서포터",
+        "FN_Common_RemoteMakerA_0001_UIName": "솔리아",
+        "FN_Common_RemoteMakerA_0001_Subtitle": "모험 서포터",
+        "FN_Common_RemoteManagerA_0001_UIName": "솔리아",
+        "FN_Common_RemoteManagerA_0001_Subtitle": "모험 서포터",
+        "FN_Common_RemoteMerchantA_0001_UIName": "솔리아",
+        "FN_Common_RemoteMerchantA_0001_Subtitle": "모험 서포터",
+        "M_ExplosiveTrap_UIName": "폭발 함정",
+        "M_Scarecrow_Sandbag_UIName": "연습용 허수아비",
+        "System_BotKiller_001_UIName": "심안의 기사",
+        "System_BotKiller_Ref_UIName": "심안의 기사",
+        "System_SandbagAttacker_M_Orc_Archer_UIName": "[Developer] 샌드백 - 원거리",
+        "System_SandbagAttacker_M_Orc_Footman_UIName": "[Developer] 샌드백 - 근접",
+        "System_Sandbag_M_Orc_Footman_UIName": "[Developer] 샌드백",
+        "System_Sandbag_M_Orc_Footman_Big_UIName": "[Developer] 샌드백 - 큼",
+        "T_Cooking_001_UIName": "요리",
+        "T_Cooking_001_Subtitle": "요리 테스트",
+        "T_CT_ChainMailGuard_FootMan_004_UIName": "Subtype_테스트(일반)",
+        "T_CT_ChainMailGuard_FootMan_004_Subtitle": "테스트",
+        "T_CT_ChainMailGuard_FootMan_005_UIName": "Subtype_테스트(상인)",
+        "T_CT_ChainMailGuard_FootMan_005_Subtitle": "테스트",
+        "T_FD_M_DesertThief_Blunt_001_UIName": "변신테스트 변신전",
+        "T_FD_M_DesertThief_Blunt_001_Subtitle": "테스트",
+        "T_FD_M_DesertThief_TorchBlunt_001_UIName": "변신테스트 변신후",
+        "T_FD_M_DesertThief_TorchBlunt_001_Subtitle": "테스트",
+        "T_FN_GD_ChangeMakerA_001_Subtitle": "Conditional Dialogue",
+        "T_FN_GD_ChangeMakerA_002_Subtitle": "Dialogue",
+        "T_FN_WD_EinhasadPriestA_0003_001_UIName": "보스 도우미",
+        "T_GR_FB_M_Golem_KingMineBoom_UIName": "킹 마인붐-09",
+        "T_GR_FB_M_Golem_KingMineBoom_Subtitle": "유실된 실험체",
+        "T_GR_M_Basilisk_Darkness_Easy_UIName": "케르노보그",
+        "T_GR_M_Basilisk_Darkness_Easy_Subtitle": "원한의 마수",
+        "T_GR_M_Basilisk_Darkness_Hard_UIName": "케르노보그",
+        "T_GR_M_Basilisk_Darkness_Hard_Subtitle": "원한의 마수",
+        "T_M_AntiKingArmy_LowCommander_UIName": "반왕하급 지휘관",
+        "T_M_AntiKingArmy_LowCommander_Subtitle": "테스트",
+        "T_M_Skeleton_Warrior_001_Subtitle": "테스트",
+        "WD_JN_CT_DesertPeople_MaleC_009_UIName": "제이든",
+        "WD_JN_CT_DesertPeople_MaleC_009_Subtitle": "견습 대장장이",
+        "WD_JN_CT_Einhasad_PriestFemaleA_001_UIName": "유르티스",
+        "WP_DA_BlinkStike_NPC_UIName": "회색발톱 파수꾼",
+        "WP_DA_BlinkStike_NPC_Subtitle": "코완주키 부족",
+        "T_M_AntikingArmy_Kalligras_001_Subtitle": "비명 수집가",
+        "T_M_AntikingArmy_Kalligras_002_Subtitle": "비명 수집가",
+        "FD_CT_GD_Seller_MaleA_0002_003_UIName": "니콜라스",
+        "FD_CT_GD_Seller_MaleA_0002_003_Subtitle": "투기장 잡화 상인",
+        "FD_CT_GD_Seller_MaleA_0002_004_UIName": "니콜라스",
+        "FD_CT_GD_Seller_MaleA_0002_004_Subtitle": "투기장 잡화 상인",
+        "FD_CT_L02_HousingMerChantA_0001_001_UIName": "에르넬",
+        "FD_CT_L03_HousingMerChantA_0001_001_UIName": "사미라",
+        "FD_CT_L04_HousingMerChantA_0001_001_UIName": "루바르",
+        "FD_CT_Common_HousingMerChantA_0001_001_Subtitle": "공방 상인",
+        "FD_CT_L04_BattleGroundMerChantA_0001_001_UIName": "아놀드",
+        "FD_CT_L04_BattleGroundMerChantA_0001_001_Subtitle": "전장 주화 상인",
+        "FN_WD_CookingMerchantA_0001_001_UIName": "벨리사",
+        "FN_WD_CookingMerchantA_0001_001_Subtitle": "요리 재료 상인",
+        "FN_WD_CookingMerchantB_0001_001_UIName": "오셀롯",
+        "FN_WD_CookingMerchantB_0001_001_Subtitle": "요리 재료 상인",
+        "Test_M_Orc_Footman_01_UIName": "레벨 스케일링 테스트 1",
+        "Test_M_Orc_Footman_02_UIName": "레벨 스케일링 테스트 2",
+        "Test_M_Orc_Footman_03_UIName": "레벨 스케일링 테스트 3",
+        "Test_M_Orc_Footman_04_UIName": "레벨 스케일링 테스트 4",
+        "FD_CT_L04_BattleGroundMerChantA_0001_003_Subtitle": "명예 주화 상인"
+      },
+      "KeysToMetaData": {
+        "Test_M_Orc_Footman_04_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_M_Orc_Footman_03_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_M_Orc_Footman_02_UIName": {
+          "MetaInfo": ""
+        },
+        "Test_M_Orc_Footman_01_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_WD_CookingMerchantB_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_WD_CookingMerchantB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_WD_CookingMerchantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_WD_CookingMerchantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_L04_BattleGroundMerChantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_L04_BattleGroundMerChantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Common_HousingMerChantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_L04_HousingMerChantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_L03_HousingMerChantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_L02_HousingMerChantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_CT_GD_Seller_MaleA_0002_003_UIName": {
+          "MetaInfo": ""
+        },
+        "T_M_AntikingArmy_Kalligras_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_M_AntikingArmy_Kalligras_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "WP_DA_BlinkStike_NPC_Subtitle": {
+          "MetaInfo": ""
+        },
+        "WP_DA_BlinkStike_NPC_UIName": {
+          "MetaInfo": ""
+        },
+        "WD_JN_CT_Einhasad_PriestFemaleA_001_UIName": {
+          "MetaInfo": ""
+        },
+        "WD_JN_CT_DesertPeople_MaleC_009_Subtitle": {
+          "MetaInfo": ""
+        },
+        "WD_JN_CT_DesertPeople_MaleC_009_UIName": {
+          "MetaInfo": ""
+        },
+        "T_M_Skeleton_Warrior_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_M_AntiKingArmy_LowCommander_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_M_AntiKingArmy_LowCommander_UIName": {
+          "MetaInfo": ""
+        },
+        "T_GR_M_Basilisk_Darkness_Hard_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_GR_M_Basilisk_Darkness_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "T_GR_M_Basilisk_Darkness_Easy_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_GR_M_Basilisk_Darkness_Easy_UIName": {
+          "MetaInfo": ""
+        },
+        "T_GR_FB_M_Golem_KingMineBoom_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_GR_FB_M_Golem_KingMineBoom_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FN_WD_EinhasadPriestA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FN_GD_ChangeMakerA_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_FN_GD_ChangeMakerA_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_FD_M_DesertThief_TorchBlunt_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_FD_M_DesertThief_TorchBlunt_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_FD_M_DesertThief_Blunt_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_FD_M_DesertThief_Blunt_001_UIName": {
+          "MetaInfo": ""
+        },
+        "T_CT_ChainMailGuard_FootMan_005_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_CT_ChainMailGuard_FootMan_005_UIName": {
+          "MetaInfo": ""
+        },
+        "T_CT_ChainMailGuard_FootMan_004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_CT_ChainMailGuard_FootMan_004_UIName": {
+          "MetaInfo": ""
+        },
+        "T_Cooking_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "T_Cooking_001_UIName": {
+          "MetaInfo": ""
+        },
+        "System_Sandbag_M_Orc_Footman_Big_UIName": {
+          "MetaInfo": ""
+        },
+        "System_Sandbag_M_Orc_Footman_UIName": {
+          "MetaInfo": ""
+        },
+        "System_SandbagAttacker_M_Orc_Footman_UIName": {
+          "MetaInfo": ""
+        },
+        "System_SandbagAttacker_M_Orc_Archer_UIName": {
+          "MetaInfo": ""
+        },
+        "System_BotKiller_Ref_UIName": {
+          "MetaInfo": ""
+        },
+        "System_BotKiller_001_UIName": {
+          "MetaInfo": ""
+        },
+        "M_Scarecrow_Sandbag_UIName": {
+          "MetaInfo": ""
+        },
+        "M_ExplosiveTrap_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteMerchantA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteManagerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteManagerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteMakerA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteMakerA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0007_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0007_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0006_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0006_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0005_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0005_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0004_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0003_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0003_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0002_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FN_Common_RemoteContractA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_EventMerchantC_0004_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_EventMerchantA_0005_UIName": {
+          "MetaInfo": ""
+        },
+        "FN_Common_EventMerchantA_0001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Totem_Guard_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Totem_Stun_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Totem_Heal_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Totem_Heal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Scarecrow_Sandbag_0002_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Scarecrow_Sandbag_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_Scarecrow_Sandbag_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_009_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_008_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_007_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_006_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_005_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_004_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_003_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_0014_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_0013_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_0012_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_0011_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_0010_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_M_GD_Ghost_ExtortedSoul_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_StorageManagerA_0003_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_StorageManagerA_0003_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_StorageManagerA_0003_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_StorageManagerA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildMerchantA_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildMerchantA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildMerchantA_0003_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildMerchantA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildAgitMerchantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GuildAgitMerchantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GoodsMerchantB_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_GoodsMerchantA_0014_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_CorpsGuildAgitMerchantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_WD_CorpsGuildAgitMerchantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_SG_WC_001_Shop_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_SG_WC_001_Shop_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_SG_WC_001_Shop_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_SG_WC_001_Shop_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_LA_WC_001_Shop_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_LA_WC_001_Shop_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_GD_ChangeMakerA_001_Test_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0009_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0009_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0008_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0008_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0007_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0007_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0006_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0006_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0005_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0005_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0004_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0004_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0003_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0003_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0002_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0002_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_RemoteContractA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_ArenaMerchantA_0001_002_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_ArenaMerchantA_0001_002_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_ArenaMerchantA_0001_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "FD_FN_Common_ArenaMerchantA_0001_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Rabbit_Normal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_CT_Crow_Normal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Turtle_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Rabbit_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Marimo_Normal_S150A_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Marimo_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Dog_Welsh_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Dog_Shepard_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Dog_Retriever_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Dog_Normal_001_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Dog_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "FD_BD_Crow_White_UIName": {
+          "MetaInfo": ""
+        },
+        "Event_WD_M_Centipede_AncientSandworm_001_Subtitle": {
+          "MetaInfo": ""
+        },
+        "Event_WD_M_Centipede_AncientSandworm_001_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

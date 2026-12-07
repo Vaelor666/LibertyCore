@@ -1,0 +1,1833 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringSkillDesc_Weapon_Dagger",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringSkillDesc_Weapon_Dagger",
+    "StringTable": {
+      "TableNamespace": "TLStringSkillDesc",
+      "KeysToEntries": {
+        "TEXT_SKILL_DESC_WP_DA_BasicStrike": "기본 피해의 $[DA_PrimeAttack_DD.tooltip1]% 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 입힌 ^<c=@SkillTooltipAbnormal>저주, 착화, 중독 지속 피해^</c> 대상은 피해가 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_Tooltip2.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SlowStrike": "기본 피해의 $[DA_SlowStrike_DD.tooltip1]% 만큼 피해를 주고 $[DA_SlowStrike_Slow_Rate.tooltip1]% 확률로 $[DA_SlowStrike_Slow_Duration.tooltip1]초 동안 <쇠약: 이동 속도 감소> $[DA_SlowStrike_Slow.tooltip1]% 효과를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike": "대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_SleepPoison": "$[DA_SleepPoison_Sleep_Rate.tooltip1]% 확률로 $[DA_SleepPoison_Sleep_Duration.tooltip1] ~ $[DA_SleepPoison_Sleep_Duration.tooltip2]초 동안 <수면: 독> 효과를 줍니다. 수면에 걸린 대상에게 적중 되는 첫 번째 공격은 치명타로 적중합니다.",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD.tooltip1]% + $[DA_DeadlyStrike_DD.tooltip2]^</c> 만큼 피해를 줍니다. 대상의 남은 생명력이 50% 이하일 경우 치명타가 $[DA_DeadlyStrike_CriticalChance_by_TargetHP.tooltip2] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant": "^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Buff_Duration.tooltip1]초^</c> 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 줍니다. 독은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 기본 피해의 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]^</c> 만큼 초당 피해를 줍니다. 또한 1중첩 당 생명력 재생을 $[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]% 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip1]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_DualAttack": "$[DA_DualAttack_Buff_Duration.tooltip1]초 동안 부무기 공격 확률이 $[DA_DualAttack_DualChance_Increase.tooltip1]% 증가하고, 부무기의 기본 피해가 $[DA_DualAttack_SideWeaponDamage_minMax.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth": "^<c=@SkillTooltipChange>$[DA_Stealth_Duration.tooltip1]초^</c> 동안 은신해 나를 공격할 수 없게하며, 속박이나 이동 속도 감소 효과를 해제 합니다. 은신 중 첫 공격은 치명타로 적중합니다. 적을 공격 또는 변신하거나 충돌, 수면, 기절에 적중당하면 은신이 해제됩니다. ^<c=@SkillTooltipChange>시공 도약^</c>, ^<c=@SkillTooltipChange>불굴의 갑각^</c>, ^<c=@SkillTooltipChange>증발^</c>과 재사용 시간을 공유합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BuffAttackRating": "$[DA_BuffAttackRating_Duration.tooltip1]분 동안 적중도가 $[DA_BuffAttackRating_AttackRatingUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BuffRangeEvasion": "$[DA_BuffRangeEvasion_Duration.tooltip1]분 동안 원거리 회피가 $[DA_BuffRangeEvasion_RangeEvasionUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BuffMoveSpeed": "$[DA_BuffMoveSpeed_Duration.tooltip1]분 동안 이동 속도가 $[DA_BuffMoveSpeed_MoveSpeedUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed": "대상을 처치하면 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c> 증가합니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip1]초 동안 지속됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetCritical": "쇠약: 독 에 걸린 대상을 공격하면 치명타가 $[DA_PoisonTargetCritical_CriticalChanceUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_OffHandManaRegen": "부무기로 타격 시 마나를 $[DA_OffHandManaRegen_NormalState_ManaRecovery.tooltip1] 회복합니다.",
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 $[DA_MoveSkillEvasion_Duration.tooltip1]초 동안 원거리 회피와 마법 회피가 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_EvasionUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillFreeMana": "대상을 처치하면 $[DA_KillFreeMana_Duration.tooltip1]초 안에 사용하는 첫 번째 스킬은 마나를 소모하지 않습니다.",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Special": "기본 피해의 $[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2] 만큼 피해를 주고, 대상의 남은 생명력이 50% 이하일 때 치명타가 $[DA_CriticalStrike_CriticalChance_by_TargetHP.tooltip2] 증가합니다.\n치명타로 적중하면 사용한 마나의 $[DA_CriticalStrike_Special_CostRecovery_by_Critical.tooltip1]%를 회복합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SlowStrike_Special": "[특화: 새비지 스트라이크]\n기본 피해의 $[DA_SlowStrike_DD.tooltip1]% 만큼 피해를 주고 $[DA_SlowStrike_Slow_Rate.tooltip1]% 확률로 $[DA_SlowStrike_Slow_Duration.tooltip1]초 동안 <쇠약: 이동 속도 감소> $[DA_SlowStrike_Slow.tooltip1]% 효과를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Special": "$[DA_PoisonEnchant_Buff_Duration.tooltip1]초 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 추가합니다. 독은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 기본 피해의 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]^</c> 만큼 초당 피해를 줍니다. 또한 생명력 재생을 정지시키며 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_SleepPoison_Special": "[특화: 커스드 슬리핑]\n$[DA_SleepPoison_Sleep_Rate.tooltip1]% 확률로 $[DA_SleepPoison_Sleep_Duration.tooltip1] ~ $[DA_SleepPoison_Sleep_Duration.tooltip2]초 동안 <수면: 독> 효과를 줍니다. 수면에 걸린 대상에게 적중 되는 첫 번째 공격은 치명타로 적중합니다. 대상의 $[DA_TargetArea_Fixed_Range.tooltip1]m 범위 내 최대 2인에게 연쇄하여 효과를 줍니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalStrike": "$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SlowStrike": "$[DA_SlowStrike_Slow.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BlinkStrike": "$[DA_BlinkStrike_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SleepPoison": "$[DA_SleepPoison_Sleep_Rate.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DeadlyStrike": "$[DA_DeadlyStrike_DD.tooltip1]% + $[DA_DeadlyStrike_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DeadlyStrike": "$[DA_DeadlyStrike_DD_Poisoned.tooltip1]% + $[DA_DeadlyStrike_DD_Poisoned.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonEnchant": "$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DualAttack": "$[DA_DualAttack_SideWeaponDamage_minMax.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Stealth": "$[DA_Stealth_Duration.tooltip1]초",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffAttackRating": "$[DA_BuffAttackRating_AttackRatingUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffRangeEvasion": "$[DA_BuffRangeEvasion_RangeEvasionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffMoveSpeed": "$[DA_BuffMoveSpeed_MoveSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillMoveSpeed": "$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonTargetCritical": "$[DA_PoisonTargetCritical_CriticalChanceUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_OffHandManaRegen": "$[DA_OffHandManaRegen_NormalState_ManaRecovery.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_OffHandManaRegen": "$[DA_OffHandManaRegen_PoisonState_ManaRecovery.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_MoveSkillEvasion": "$[DA_MoveSkillEvasion_EvasionUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillFreeMana": "$[DA_KillFreeMana_Duration.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff": "낮에는 독의 지속 시간이 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Day_Duration.tooltip1]%^</c> 증폭합니다. 밤에 독의 피해가 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Night_Damage.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonBuff": "$[DA_PoisonBuff_Day_Duration.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonBuff": "$[DA_PoisonBuff_Night_Damage.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_CriticalOffHandAttack": "난도질 10회 적중 시 $[DA_CriticalOffhandAttack_Duration.tooltip1]초 동안 부무기 공격 확률이 ^<c=@SkillTooltipAbnormal>$[DA_CriticalOffhandAttack_OffhandUp_By_Critical.tooltip1]%^</c> 증폭하고, 부무기 최대 피해가 ^<c=@SkillTooltipAbnormal>$[DA_CriticalOffhandAttack_Special_OffhandDamage.tooltip1]^</c> 만큼 증가합니다. 빈틈 간파 효과가 적용 중일 때는 효과 지속 시간이 갱신되지 않습니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalOffHandAttack": "$[DA_CriticalOffhandAttack_OffhandUp_By_Critical.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_CriticalDamageUp": "치명타 피해가 ^<c=@SkillTooltipAbnormal>$[DA_CriticalDamageUp_CriticalDamageUp.tooltip1]%^</c>, 후방 명중이 ^<c=@SkillTooltipAbnormal>$[DA_CriticalDamageUp_BackAttack_AccuracyBonus.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalDamageUp": "$[DA_CriticalDamageUp_CriticalDamageUp.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_BuffOffHandSpeed": "$[DA_BuffOffhandSpeed_Duration.tooltip1]분 동안 부무기의 공격 확률이 $[DA_BuffOffhandSpeed_OffhandUp.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffOffHandSpeed": "$[DA_BuffOffhandSpeed_OffhandUp.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_BuffMeleeAccuracy": "$[DA_BuffMeleeAccuracy_Duration.tooltip1]분 동안 $[DA_BuffMeleeAccuracy_MeleeAccuracyUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffMeleeAccuracy": "$[DA_BuffMeleeAccuracy_MeleeAccuracyUp.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_BuffAllEvasion": "$[DA_BuffAllEvasion_Duration.tooltip1]분 동안 근거리, 원거리, 마법 회피가 $[DA_BuffAllEvasion_EvasionUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffAllEvasion": "$[DA_BuffAllEvasion_EvasionUp.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Special_02": "기본 피해의 $[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2] 만큼 피해를 주고, 대상의 남은 생명력이 50% 이하일 때 치명타가 $[DA_CriticalStrike_CriticalChance_by_TargetHP.tooltip2] 증가합니다.\n치명타로 적중하면 사용한 마나의 $[DA_CriticalStrike_Special_CostRecovery_by_Critical.tooltip1]%를 회복합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Special": "그림자의 잔상만 보일 정도로 빠르게 대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, $[DA_BlinkStrike_Special_Slow_Rate_PvP.tooltip1]% 확률로 $[DA_BlinkStrike_Special_Slow_Duration.tooltip1]초 동안 대상의 이동 속도를 $[DA_BlinkStrike_Special_Slow.tooltip1]% 감소시킵니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Special_02": "그림자의 잔상만 보일 정도로 빠르게 대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, $[DA_BlinkStrike_Special_Slow_Rate.tooltip1]% 확률로 $[DA_BlinkStrike_Special_Slow_Duration.tooltip1]초 동안 대상의 이동 속도를 $[DA_BlinkStrike_Special_Slow.tooltip1]% 감소시킵니다.\n또한, $[DA_BlinkStrike_Special_Silence_Rate.tooltip1]% 확률로 $[DA_BlinkStrike_Special_Silence_Duration.tooltip1] ~ $[DA_BlinkStrike_Special_Silence_Duration.tooltip2]초 동안 대상에게 침묵: 독 효과를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Special": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD.tooltip1]% + $[DA_DeadlyStrike_DD.tooltip2]^</c> 만큼 피해를 주고, 시전자의 쇠약: 독에 걸린 대상은 추가 효과를 더해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_Poisoned.tooltip1]% + $[DA_DeadlyStrike_DD_Poisoned.tooltip2]^</c> 만큼 피해를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Special": "^<c=@SkillTooltipChange>$[DA_Stealth_Duration.tooltip1]초^</c> 동안 은신해 나를 공격할 수 없게하며, 속박이나 이동 속도 감소 효과를 해제 합니다. 은신 중 첫 공격은 치명타로 적중합니다. 적을 공격 또는 변신하거나 충돌, 수면, 기절에 적중당하면 은신이 해제됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Special_02": "주변의 환경에 동화되어 $[DA_Stealth_Duration.tooltip1]초 동안 형체가 흐릿해지며 타깃에서 해방됩니다. 은신 중 첫 공격은 모든 강타 적중이 100증가하며, 공격 시 은신이 해제됩니다.\n자신의 속박 상태나 이동 속도 감소를 해제하고 이동할 수 있고, 은신을 유지하는 동안 자신의 반경 20m 내에서 생명력이 50% 이하인 적을 시각적으로 표시합니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Special": "공격한 대상이 10초 이내에 사망할 경우 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c> 증가합니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip2] 배 증가합니다.\n지속 시간 동안 마나 재생이 $[DA_KillMoveSpeed_ManaRegenUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_OffHandManaRegen_Special": "부무기로 타격 시 마나를 $[DA_OffHandManaRegen_NormalState_ManaRecovery.tooltip1] 회복합니다.\n독에 걸린 대상을 부무기로 타격하면 마나를 $[DA_OffHandManaRegen_PoisonState_ManaRecovery.tooltip1] 추가 회복합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Special": "낮에는 독의 지속 시간이 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Day_Duration.tooltip1]%^</c> 증폭하고 독의 피해가 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Day_Damage.tooltip1]%^</c> 증폭합니다. 밤에 독의 지속 시간이 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Night_Duration.tooltip1]%^</c> 증폭하고 독의 피해가 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Night_Damage.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_DA_CriticalOffHandAttack_Special": "백조의 기사단장 로엔의 직감을 이용한 스킬로, 스킬을 사용해 치명타를 적중시킨 뒤 $[DA_CriticalOffhandAttack_Duration.tooltip1]초 동안 부무기의 공격 확률을 ^<c=@SkillTooltipAbnormal>$[DA_CriticalOffhandAttack_OffhandUp_By_Critical.tooltip1]%^</c> 증가시키고, 부무기의 최대 피해가^<c=@SkillTooltipChange>$[DA_CriticalOffhandAttack_Special_OffhandDamage.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_CriticalStrike_Special": "치명타로 적중하면 사용한 마나의 $[DA_CriticalStrike_Special_CostRecovery_by_Critical.tooltip1]%를 회복합니다.",
+        "TEXT_SKILL_AWAKEN_2_WP_DA_CriticalStrike_Special": "치명타로 적중하면 사용한 마나의 $[DA_CriticalStrike_Special_CostRecovery_by_Critical.tooltip1]%를 회복합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonEnchant_Special": "독 1중첩 당 대상의 회복의 영석 회복량 $[DA_PoisonEnchant_Special_RecoveryDown.tooltip1]% 감소",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_BlinkStrike_Special": "$[DA_BlinkStrike_Special_Bind_Rate_PVE.tooltip1]% 확률로 $[DA_BlinkStrike_Special_Silence_Duration.tooltip2]초 동안 침묵 효과 추가",
+        "TEXT_SKILL_AWAKEN_2_WP_DA_BlinkStrike_Special": "속박과 침묵 효과의 적중 확률이 80%로 증가",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_DeadlyStrike_Special": "기본 피해의 300% 만큼 피해가 증가하고, 독에 걸린 대상에게는 기본 피해의 450% 만큼 피해가 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_Stealth_Special": "은신할 때 속박이나 이동 속도 감소 효과를 해제",
+        "TEXT_SKILL_AWAKEN_2_WP_DA_Stealth_Special": "은신을 유지하는 동안 자신의 반경 20m 내에서 생명력이 50% 이하인 적을 시각적으로 표시합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_KillMoveSpeed_Special": "지속 시간 동안 마나 재생 $[DA_KillMoveSpeed_ManaRegenUp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_OffHandManaRegen_Special": "독에 걸린 대상을 부무기로 타격하면 마나를 $[DA_OffHandManaRegen_PoisonState_ManaRecovery.tooltip1] 추가 회복합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonBuff_Special": "밤에 독 피해를 $[DA_PoisonBuff_Night_Damage.tooltip2]% 추가 증가시킵니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_CriticalOffHandAttack_Special": "지속 시간 동안 부무기의 최대 피해 $[DA_CriticalOffhandAttack_Special_OffhandDamage.tooltip1] 증가",
+        "TEXT_SKILL_DESC_WP_DA_PositionReturn": "나만 볼 수 있는 탈출 표식을 남긴 뒤 $[DA_PositionReturn_Duration.tooltip1]초 내에 다시 스킬을 사용하면 표식으로 순간 이동합니다. (M12 임시: 후방으로 12m 이동합니다.)",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PositionReturn": "$[DA_PositionReturn_CoolDown.tooltip1]초",
+        "TEXT_SKILL_DESC_WP_DA_PositionReturn_Special": "나만 볼 수 있는 탈출 표식을 남긴 뒤 $[DA_PositionReturn_Duration.tooltip1]초 내에 다시 스킬을 사용하면 표식으로 순간 이동합니다. 순간 이동 전 반경 5m 이내의 적들이 $[DA_PositionReturn_Special_Debuff_Rate.tooltip1]% 확률로 $[DA_PositionReturn_Special_Debuff_Duration.tooltip1]초 동안 자신의 생명력을 알 수 없도록 가립니다. (M12 임시: 후방으로 12m 이동합니다.)",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PositionReturn_Special": "$[DA_PositionReturn_CoolDown.tooltip1]초",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PositionReturn_Special": "순간 이동 전 반경 5m 이내의 적들이 $[DA_PositionReturn_Special_Debuff_Rate.tooltip1]% 확률로 $[DA_PositionReturn_Special_Debuff_Duration.tooltip1]초 동안 자신의 생명력을 알 수 없도록 가립니다.",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage": "대상에게 낙인을 남기고 $[DA_DelayDamage_DelayTime.tooltip1]초 동안 받는 회복 효과를 $[DA_DelayDamage_TakenHealDown.Tooltip1]% 감소시킵니다. 효과가 종료될 때 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD.tooltip1]% + $[DA_DelayDamage_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 중독시키거나, 뇌운, 출혈을 적용한 대상은 1중첩 당 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Poisoned.tooltip1]%^</c> 만큼 피해가 증폭됩니다. 대상의 막기 확률을 무시합니다.\r\n\r\n광역 피해 범위가 $[WP_Item_Gear_DA_05_RangeUp.tooltip1]m 증가하고, 낙인이 부여된 대상의 독 및 뇌운 중첩에 비례하여 동일한 피해를 줍니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DelayDamage": "$[DA_DelayDamage_DD.tooltip1]% + $[DA_DelayDamage_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_DelayDamage_Special": "대상의 잃은 생명력 1% 당 기본 피해의 $[DA_DelayDamage_DD_Tooltip.tooltip1]% 만큼 피해 증가",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DelayDamage": "$[DA_DelayDamage_DD_Poisoned.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_BladeRain": "$[DA_BladeRain_Duration.tooltip1]초 동안 그림자 암살자가 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[DA_BladeRain_DD.tooltip1]% + $[DA_BladeRain_DD.tooltip2]^</c> 만큼 피해를 줍니다. \n대상이 사망하면 ^<c=@SkillTooltipChange> 카모플라쥬^</c> 의 재사용 시간이 초기화됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BladeRain": "$[DA_BladeRain_DD.tooltip1]% + $[DA_BladeRain_DD.tooltip2]",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_BladeRain_Special": "피격 시 마다 $[DA_BladeRain_Special_Debuff_Duration.tooltip1]초 동안 모든 방어 $[DA_BladeRain_Special_Debuff.tooltip1] 감소",
+        "TEXT_SKILL_DESC_WP_DA_BladeRain_Special": "$[DA_BladeRain_Duration.tooltip1]초 동안 그림자 암살자가 돌진하여 기본 피해의 ^<c=@SkillTooltipChange>$[DA_BladeRain_DD.tooltip1]% + $[DA_BladeRain_DD.tooltip2]^</c> 만큼 피해를 줍니다.\n대상이 피격될 때마다^<c=@SkillTooltipChange> $[DA_BladeRain_Special_Debuff_Duration.tooltip1]초^</c> 동안 모든 방어가 ^<c=@SkillTooltipChange>$[DA_BladeRain_Special_Debuff.tooltip1]^</c>씩 감소하고, 사망 시 사망하면 ^<c=@SkillTooltipChange> 카모플라쥬^</c> 의 재사용 시간이 초기화 됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BladeRain_Special": "$[DA_BladeRain_DD.tooltip1]% + $[DA_BladeRain_DD.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy": "근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipAbnormal>$[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_MeleeAccuracy": "$[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip1]",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_MeleeAccuracy_Special": "모든 치명 적중이 $[DA_MeleeAccuracy_DamageUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy_Special": "근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipAbnormal>$[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_MoveSkillEvasion_Special": "피해량 경감이 $[DA_MoveSkillEvasion_DamageReductionUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Special": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 그림자 주변을 공명시켜 $[DA_MoveSkillEvasion_Duration.tooltip1]초 동안 원거리 회피와 마법 회피를 $[DA_MoveSkillEvasion_EvasionUp.tooltip1] 증가시키고, 피해량 경감을 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_EvasionUp.tooltip1]^</c> 증가시킵니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack": "내가 중독시키거나 뇌운을 적용한 대상을 공격할 때 $[DA_PoisonTargetOffHandAttack_Debuff_Rate.tooltip1]% 확률로 대상의 근거리, 원거리, 마법 방어를 $[DA_PoisonTargetOffHandAttack_Debuff_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>$[DA_PoisonTargetOffHandAttack_Debuff.tooltip1]^</c>만큼 감소합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonTargetOffHandAttack": "$[DA_PoisonTargetOffHandAttack_Debuff.tooltip1]",
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonTargetOffHandAttack_Special": "근거리, 원거리, 마법 치명타가 $[DA_PoisonTargetOffHandAttack_CriticalUp.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack_Special": "내가 중독시키거나 뇌운을 적용한 대상을 공격할 때 근거리, 원거리, 마법 치명타가 ^<c=@SkillTooltipChange>$[DA_PoisonTargetOffHandAttack_CriticalUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillStealth": "직접 공격으로 대상을 처치한 뒤 어둠의 야수처럼 $[DA_KillStealth_Duration.tooltip1]초 동안 자취를 감춰 타깃에서 해방됩니다. 은신 해제 후 첫 공격의 모든 강타 적중이 $[DA_KillStealth_DoubleUp.tooltip1] 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillStealth": "$[DA_KillStealth_DoubleUp.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Special02": "공격한 대상이 10초 이내에 사망할 경우 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c> 증가합니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip2] 배 증가합니다.\n지속 시간 동안 마나 재생이 $[DA_KillMoveSpeed_ManaRegenUp.tooltip1] 증가하고, 지속 시간 안에 사용하는 첫 번째 스킬은 마나를 소모하지 않습니다.",
+        "TEXT_SKILL_AWAKEN_2_WP_DA_KillMoveSpeed_Special": "지속 시간 안에 사용하는 첫 번째 스킬은 마나를 소모하지 않음",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Rare": "^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Buff_Duration.tooltip1]초^</c> 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 줍니다. 독은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 기본 피해의 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]^</c> 만큼 초당 피해를 줍니다. 또한 1중첩 당 생명력 재생을 $[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]% 감소 시키며,  최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Hero": "^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Buff_Duration.tooltip1]초^</c> 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 줍니다. 독은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 기본 피해의 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]^</c> 만큼 초당 피해를 줍니다. 독 피해는 대인 대상의 보호막 생명력을 무시합니다. 또한 1중첩 당 생명력 재생을 $[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]% 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.\r\n\r\n$[DA_PoisonEnchant_Buff_Duration.tooltip1]초 이내에 한 번 더 사용 시 양손으로 대상을 찔러 각각 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Context_DD.tooltip1]%+$[DA_PoisonEnchant_Context_DD.tooltip2]^</c>만큼 피해를 주고 회전하며 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Context_DD_additional.tooltip1]%+$[DA_PoisonEnchant_Context_DD_additional.tooltip2]^</c>만큼 한 번 더 피해를 줍니다. ^<c=@SkillTooltipChange>독 20중첩^</c>인 대상에게 공격 성공 시 독 10중첩을 소모하여 $[DA_PoisonEnchant_Context_ADS_Poison_Duration.tooltip1]초 동안 강타 피해가 $[DA_PoisonEnchant_Context_ADS_Poison_Buff.tooltip1]% 증가하고, ^<c=@SkillTooltipChange>뇌운 20중첩^</c>인 대상에게 공격 성공 시 뇌운 10중첩을 소모하여 $[DA_PoisonEnchant_Context_ADS_ThunderCloud_Duration.tooltip1]초 동안 치명타 피해가 $[DA_PoisonEnchant_Context_ADS_ThunderCloud_Buff.tooltip1]% 증가합니다. 회전 공격은 대상의 독 1중첩 당 $[DA_PoisonEnchant_PoisonStack_Add.tooltip1]%만큼 피해가 증폭됩니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Legend": "^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Buff_Duration.tooltip1]초^</c> 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 줍니다. 독은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 기본 피해의 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_DD.tooltip1]% + $[DA_PoisonEnchant_Poison_DD.tooltip2]^</c> 만큼 초당 피해를 주고 회복의 영석 회복량을 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Special_RecoveryDown.tooltip1]%^</c> 감소 시킵니다. 또한 생명력 재생을 정지시키며 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c> 중첩됩니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Rare": "독 최대 중첩 횟수가 $[DA_PoisonEnchant_Max_Stack.tooltip2]으로 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Hero": "모든 공격에 독 효과를 주는 지속 시간이 9초로 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Legend": "독 1중첩 당 대상의 회복의 영석 회복량 $[DA_PoisonEnchant_Special_RecoveryDown.tooltip2]% 감소",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Rare": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]^</c> 만큼 피해를 준뒤, 연속으로 피해량의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_additional.tooltip1]%^</c> 만큼 추가 피해를 줍니다. 내가 입힌 ^<c=@SkillTooltipAbnormal>저주, 착화, 중독 지속 피해^</c> 대상은 피해가 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_Tooltip2.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Hero": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]^</c> 만큼 피해를 준뒤, 연속으로 피해량의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_additional.tooltip1]%^</c> 만큼 추가 피해를 줍니다. 내가 입힌 ^<c=@SkillTooltipAbnormal>저주, 착화, 중독 지속 피해^</c> 대상은 피해가 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_Tooltip2.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Legend": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]^</c> 만큼 피해를 준뒤, 연속으로 피해량의 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_additional.tooltip1]%^</c> 만큼 추가 피해를 줍니다. 내가 입힌 ^<c=@SkillTooltipAbnormal>저주, 착화, 중독 지속 피해^</c> 대상은 피해가 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_Tooltip2.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Rare": "추가 공격을 가해 피해량의 $[DA_CriticalStrike_DD_additional.tooltip1]% 만큼 피해 적용",
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Hero": "피해가 기본 피해의 $[DA_CriticalStrike_DD_Tooltip.tooltip1]% 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Legend": "피해가 기본 피해의 $[DA_CriticalStrike_DD_Tooltip.tooltip2]% 만큼 추가 증가",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Hero": "대상의 뒤로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Silence_Rate_PvE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>2초^</c> 동안 대상을 ^<c=@SkillTooltipAbnormal>속박^</c>하고, 같은 확률로 ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Silence_Duration.tooltip2]초^</c> 동안 대상에게 ^<c=@SkillTooltipAbnormal>침묵: 독^</c> 효과를 줍니다. 이동 후 $[DA_BlinkStrike_After_BackAttack_Duration.tooltip1]초 동안 모든 공격이 후방 공격으로 판정됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Legend": "대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Slow_Rate_PvP.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>2초^</c> 동안 대상을 ^<c=@SkillTooltipAbnormal>속박^</c>하고, 같은 확률로 ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Silence_Duration.tooltip2]초^</c> 동안 대상에게 ^<c=@SkillTooltipAbnormal>침묵: 독^</c> 효과를 줍니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_DeadlyStrike_Hero": "치명타 피해 $[DA_DeadlyStrike_CriticalDamageBoost.tooltip1]% 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_DeadlyStrike_Legend": "대상을 처치하면 재사용 시간이 $[DA_DeadlyStrike_Legend_Cooldown_Reduction.tooltip1]% 감소",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Hero": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD.tooltip1]% + $[DA_DeadlyStrike_DD.tooltip2]^</c> 만큼 피해를 주고, 대상의 ^<c=@SkillTooltipChange>뇌운^</c>효과를 제거합니다. 대상의 남은 생명력이 50% 이하일 경우 치명타가 $[DA_DeadlyStrike_CriticalChance_by_TargetHP.tooltip2] 증가하고, 후방에서 공격 시 스킬의 명중이 $[DA_DeadlyStrike_BackAttack_AccuracyBonus.tooltip1] 증가합니다. 치명타 피해가 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_CriticalDamageBoost.tooltip1]%^</c> 증가합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_Boss.tooltip1]%^</c> 증폭됩니다. ",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Legend": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD.tooltip1]% + $[DA_DeadlyStrike_DD.tooltip2]^</c> 만큼 피해를 줍니다. 대상의 남은 생명력이 50% 이하일 경우 치명타가 $[DA_DeadlyStrike_CriticalChance_by_TargetHP.tooltip2] 증가합니다. 치명타 피해가 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_CriticalDamageBoost.tooltip1]%^</c> 증가합니다. 대상을 처치하면 재사용 시간이 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_Legend_Cooldown_Reduction.tooltip1]%^</c> 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Rare": "공격한 대상이 10초 이내에 사망할 경우 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c> 증가하고, 마나 재생이 ^<c=@SkillTooltipChange>$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]^</c> 증가합니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip1]초 동안 지속됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Hero": "공격한 대상이 10초 이내에 사망할 경우 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c> 증가하고, 마나 재생이 ^<c=@SkillTooltipChange>$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]^</c> 증가합니다. 지속 시간 안에 사용하는 첫 스킬은 후방 공격으로 판정됩니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip1]초 동안 지속됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Legend": "공격한 대상이 10초 이내에 사망할 경우 $[DA_KillMoveSpeed_Duration_Day.tooltip1]초 동안 이동 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%^</c>, 공격 속도가 ^<c=@SkillTooltipAbnormal>$[DA_KillMoveSpeed_AttackSpeedUp.tooltip2]%^</c> 증가하며 마나 재생이 ^<c=@SkillTooltipChange>$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]^</c> 증가합니다. 지속 시간 안에 사용하는 첫 스킬은 마나를 소모하지 않습니다. 밤에는 효과가 $[DA_KillMoveSpeed_Duration_Night.tooltip1]초 동안 지속됩니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Rare": "지속 시간 동안 마나 재생 $[DA_KillMoveSpeed_ManaRegenUp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Hero": "지속 시간 중 첫 스킬은 마나 소모하지 않음",
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Legend": "지속 시간 동안 공격 속도가 $[DA_KillMoveSpeed_AttackSpeedUp.tooltip2]% 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Rare": "근거리, 원거리, 마법 치명타가 $[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Hero": "근거리, 원거리, 마법 치명타가 $[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Legend": "근거리, 원거리, 마법 치명타가 $[DA_MeleeAccuracy_MeleeAccuracyUp.tooltip2] 만큼 추가 증가",
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Hero": "낮에는 독과 뇌운 지속 시간이 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Day_Duration.tooltip1]%^</c> 증폭하고 독의 피해가 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Day_Damage.tooltip1]%^</c> 증폭합니다. 밤에 독의 피해가 ^<c=@SkillTooltipAbnormal>$[DA_PoisonBuff_Night_Damage.tooltip1]%^</c> 증폭합니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonBuff_Hero": "낮에도 독 피해가 $[DA_PoisonBuff_Day_Damage.tooltip1]% 증폭",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonBuff_Legend": "밤에도 독의 지속 시간이 $[DA_PoisonBuff_Night_Duration.tooltip1]% 증폭",
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Hero": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 $[DA_MoveSkillEvasion_Duration.tooltip1]초 동안 원거리 회피와 마법 회피가 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_EvasionUp.tooltip1]^</c> 증가하고, 피해량 경감이 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Legend": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 $[DA_MoveSkillEvasion_Duration.tooltip1]초 동안 원거리 회피와 마법 회피가 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_EvasionUp.tooltip1]^</c> 증가하고, 피해량 경감이 ^<c=@SkillTooltipAbnormal>$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]^</c> 증가합니다. 또한 침묵 적중이 ^<c=@SkillTooltipChange>$[DA_MoveSkillEvasion_SilenceAccuracyUp.tooltip1]^</c> 증가합니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_MoveSkillEvasion_Hero": "지속 시간 동안 피해량 경감 $[DA_MoveSkillEvasion_DamageReductionUp.tooltip1] 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_MoveSkillEvasion_Legend": "지속 시간 동안 침묵 적중 $[DA_MoveSkillEvasion_SilenceAccuracyUp.tooltip1] 증가",
+        "TEXT_SKILL_DESC_WP_DA_CounterMove": "적의 공격을 굴러서 무력화시킵니다. 특별한 공격을 무력화 시켰을 경우 ^<c=@SkillTooltipChange>3 초^</c>동안 은신합니다. 은신 중에 첫 공격은 강타 적중이 ^<c=@SkillTooltipChange>100^</c>증가하며, 공격 시 은신이 해제됩니다.",
+        "TEXT_SKILL_AWAKEN_OPTION_1_WP_DA_CriticalDamageUp": "치명타 피해가 $[DA_CriticalDamageUp_CriticalDamageUp.tooltip2]% 만큼 추가 증가",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant": "맹독 주입",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_BD": "맹독 주입",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_High": "맹독 주입",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Rare": "맹독 주입",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Hero": "맹독 주입",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Legend": "맹독 주입",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Item": "일정 시간 동안 모든 공격에 쇠약: 독 효과를 추가합니다. 독은 6초 동안 지속되며 1중첩 당 기본 피해에 비례한 만큼 초당 피해를 줍니다. 또한 생명력 재생을 정지시키며 최대 10회까지 중첩됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike": "포식자 발톱",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_BD": "포식자 발톱",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_High": "포식자 발톱",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Rare": "포식자 발톱",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Hero": "포식자 발톱",
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Legend": "포식자 발톱",
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Item": "기본 피해에 비례한 피해를 줍니다. 내가 입힌 저주, 착화, 중독 지속 피해 대상은 피해가 증폭합니다.",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike": "그림자 습격",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_BD": "그림자 습격",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Rare": "그림자 습격",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Hero": "그림자 습격",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Legend": "그림자 습격",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Item": "대상의 반대편으로 이동해 기본 피해에 비례한 피해를 줍니다.",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike": "잔혹한 절개",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_BD": "잔혹한 절개",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Rare": "잔혹한 절개",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Hero": "잔혹한 절개",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Legend": "잔혹한 절개",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Item": "기본 피해에 비례한 피해를 줍니다. 대상의 남은 생명력이 50% 이하일 경우 근거리 치명타가 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_Stealth": "은신의 망토",
+        "TEXT_SKILL_NAME_WP_DA_Stealth_BD": "은신의 망토",
+        "TEXT_SKILL_NAME_WP_DA_Stealth_Hero": "은신의 망토",
+        "TEXT_SKILL_NAME_WP_DA_Stealth_Legend": "은신의 망토",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Item": "일정 시간 은신해 나를 공격할 수 없게 합니다. 은신 중 첫 공격은 치명타로 적중합니다. 적을 공격하거나 변신하면 은신이 해제됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage": "죽음의 낙인",
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_BD": "죽음의 낙인",
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_Hero": "죽음의 낙인",
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_Legend": "죽음의 낙인",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Item": "대상에게 낙인을 남기고 3초 동안 받는 회복 효과를 감소시킵니다. 효과가 종료될 때 기본 피해에 비례한 피해를 줍니다. 내가 중독시킨 대상은 독 효과 1중첩 당 피해량이 증폭됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_BladeRain": "광기의 원령",
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_BD": "광기의 원령",
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_Hero": "광기의 원령",
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_Legend": "광기의 원령",
+        "TEXT_SKILL_DESC_WP_DA_BladeRain_Item": "일정 시간 동안 그림자 암살자가 돌진하여 기본 피해에 비례한 만큼 피해를 줍니다. 칼날비의 수량은 공격 속도와 부무기 공격 확률에 비례하며, 대상이 사망하면 카모플라쥬의 재사용 시간이 초기화됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed": "살수 보법",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_BD": "살수 보법",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_High": "살수 보법",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Rare": "살수 보법",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Hero": "살수 보법",
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Legend": "살수 보법",
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Item": "공격한 대상이 10초 이내에 사망할 경우 일정 시간 동안 이동 속도가 증가합니다. 밤에는 지속 시간이 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy": "암살 본능",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_BD": "암살 본능",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_High": "암살 본능",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Rare": "암살 본능",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Hero": "암살 본능",
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Legend": "암살 본능",
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy_Item": "근거리, 원거리, 마법 치명타가 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff": "충만한 살기",
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_BD": "충만한 살기",
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Rare": "충만한 살기",
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Legend": "충만한 살기",
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Hero": "충만한 살기",
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Item": "낮에는 독의 지속 시간이 증폭합니다. 밤에 독의 피해가 증폭합니다.",
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion": "그림자 잔상",
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_BD": "그림자 잔상",
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Rare": "그림자 잔상",
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Hero": "그림자 잔상",
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Legend": "그림자 잔상",
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Item": "^<c=@SkillTooltipChange>기동^</c> 스킬 또는 내 위치를 이동하는 스킬 사용 후 일정 시간 동안 원거리 회피와 마법 회피가 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack": "필멸 송곳니",
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_BD": "필멸 송곳니",
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_Hero": "필멸 송곳니",
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_Legend": "필멸 송곳니",
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack_Item": "내가 중독시키거나 뇌운을 적용한 대상을 공격할 때 근거리, 원거리, 마법 치명타가 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack": "빈틈 간파",
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_BD": "승부사 로엔",
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Hero": "빈틈 간파",
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Legend": "승부사 로엔",
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Item": "백조의 기사단장 로엔의 직감을 이용한 스킬로, 스킬을 사용해 치명타를 적중시킨 뒤 일정 시간 동안 부무기의 공격 확률이 증가합니다.",
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp": "격분의 서슬",
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_BD": "격분의 서슬",
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_Hero": "격분의 서슬",
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_Legend": "격분의 서슬",
+        "TEXT_SKILL_DESC_WP_DA_CriticalDamageUp_Item": "치명타 피해가 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Legend": "대상에게 낙인을 남기고 $[DA_DelayDamage_DelayTime.tooltip1]초 동안 받는 회복 효과를 $[DA_DelayDamage_TakenHealDown.Tooltip1]% 감소시킵니다. 효과가 종료될 때 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD.tooltip1]% + $[DA_DelayDamage_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 중독시키거나, 뇌운을 적용한 대상은 1중첩 당 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Poisoned.tooltip1]%^</c> 만큼 피해가 증폭되고, 대상의 잃은 생명력 ^<c=@SkillTooltipChange>1%^</c> 당 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Tooltip.tooltip1]%^</c> 만큼 피해가 증폭됩니다. 몬스터에게는 피해량이 $[DA_DelayDamage_DD_Boss_Tooltip.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Item": "공격을 방어합니다. ^<c=@SkillTooltipChange>칼날 막기^</c>를 제자리에서 사용하여 격노 공격을 방어하면 마나가 회복됩니다. 0.5초 이내에 격노 공격을 방어하면 잠시 동안 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다.\n방향키를 입력하며 사용하면 지정한 방향으로 이동하며 공격을 방어합니다. 격노 공격을 방어하면 잠시 동안 은신해 나를 공격할 수 없게 하고 마나 재생이 증가합니다. 또한 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. 은신 중 첫 공격은 치명타로 적중하고 적을 공격하거나 변신하면 은신이 해제됩니다. \n\n^<c=@SkillTooltipChange>독비수^</c>\n주변 5m 범위 내의 적에게 최대 5개의 비수를 던져 기본 피해에 비례한 피해를 주고, ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 줍니다. 범위 내의 적이 여러명일 경우 공격을 분산합니다.",
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 방어하면 마나가 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_RecoveryCost.tooltip1]^</c>만큼 회복됩니다. 0.5초 이내에 격노 공격을 방어하면 $[CM_DA_CounterMove_Context_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_Duration.tooltip1]초^</c> 동안 은신해 나를 공격할 수 없게 하고 마나 재생이 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_ManaRegenUp.tooltip1]^</c> 만큼 증가합니다. 또한 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. 은신 중 첫 공격은 치명타로 적중하고 적을 공격하거나 변신하면 은신이 해제됩니다. \n\n^<c=@SkillTooltipChange>노련한 대처^</c>\n몬스터의 공격으로 충돌: 넘어짐 상태가 되었을 때 사용하면, 충돌: 넘어짐 상태를 즉시 해제하고 구르기를 사용합니다.\n재사용 대기 시간 30초",
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Legend": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 방어하면 마나가 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_RecoveryCost.tooltip1]^</c>만큼 회복됩니다. 0.5초 이내에 격노 공격을 방어하면 $[CM_DA_CounterMove_Context_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_Duration.tooltip1]초^</c> 동안 은신해 나를 공격할 수 없게 하고 마나 재생이 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_ManaRegenUp.tooltip1]^</c> 만큼 증가합니다. 또한 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. 은신 중 첫 공격은 치명타로 적중하고 적을 공격하거나 변신하면 은신이 해제됩니다. \n\n^<c=@SkillTooltipChange>독비수^</c>\n주변 5m 범위 내의 적에게 최대 5개의 비수를 던져 ^<c=@SkillTooltipChange>$[DA_ContextSkill_DD.tooltip1]%^</c> 만큼 피해를 주고, ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 주고, 받는 회복 효과를 $[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]% 감소시킵니다.범위 내의 적이 여러명일 경우 공격을 분산합니다.",
+        "TEXT_SKILL_LEVEL_DA_CM_levelup": "$[CM_DA_CounterMove_ManaRegenUp.tooltip1]",
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken1": "강공격 방어 성공 시 마나 재생 $[CM_DA_CounterMove_ManaRegenUp.tooltip2] 추가 증가, 마나 회복량 328 추가 증가",
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken2": "강공격 방어 성공 시 이동 속도 $[CM_DA_CounterMove_MoveSpeedUp.tooltip1]% 증가",
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken3": "격노 공격을 방어하면 그림자 습격의 재사용 시간 초기화",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant": "독 지속 피해\n생명력 재생 정지",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Rare": "독 지속 피해\n생명력 재생 정지\n1중첩 당 회복의 영석 회복량 -$[DA_PoisonEnchant_Special_RecoveryDown.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed": "이동 속도 +$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Rare": "이동 속도 +$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%\n마나 재생 +$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Hero": "이동 속도 +$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%\n마나 재생 +$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]\n지속 시간 안에 사용하는 첫 번째 스킬이 후방 공격으로 판정됨",
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion_Hero": "원거리 회피와 마법 회피 +$[DA_MoveSkillEvasion_EvasionUp.tooltip1]\n피해량 경감 +$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion": "원거리 회피와 마법 회피 +$[DA_MoveSkillEvasion_EvasionUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Legend": "이동 속도 +$[DA_KillMoveSpeed_MoveSpeedUp.tooltip1]%\n공격 속도 +$[DA_KillMoveSpeed_AttackSpeedUp.tooltip1]%\n마나 재생 +$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]\n지속 시간 안에 사용하는 첫 번째 스킬이 후방 공격으로 판정됨",
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion_Legend": "원거리 회피와 마법 회피 +$[DA_MoveSkillEvasion_EvasionUp.tooltip1]\n피해량 경감 +$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]\n침묵 적중 +$[DA_MoveSkillEvasion_SilenceAccuracyUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_CriticalOffHandAttack": "부무기의 공격 확률 +$[DA_CriticalOffhandAttack_OffhandUp_By_Critical.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_CriticalOffHandAttack_Legend": "부무기 공격 확률 $[DA_CriticalOffhandAttack_OffhandUp_By_Critical.tooltip1]% 증폭\r\n부무기 최대 공격력 +$[DA_CriticalOffhandAttack_Special_OffhandDamage.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_BlinkStrike_Slow": "이동 속도 -$[DA_BlinkStrike_Special_Slow.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_BlinkStrike_Silence": "마법 및 오라 사용 불가",
+        "TEXT_ABNORMAL_DESC_WP_DA_BladeRain": "중첩 당 모든 방어 -$[DA_BladeRain_Special_Debuff.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_BladeRain_Slow": "이동 속도 -$[DA_SlowStrike_Slow.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict_Rare": "독 지속 피해\n1중첩 당 생명력 재생 -$[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]%\n1중첩 당 회복의 영석 회복량 -$[DA_PoisonEnchant_Special_RecoveryDown.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict": "독 지속 피해\n1중첩 당 생명력 재생 -$[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_CounterMove": "마법 및 오라 사용 불가",
+        "TEXT_ABNORMAL_DESC_WP_DA_CounterMove_Legend": "마법 및 오라 사용 불가\n방어 -$[CM_DA_CounterMove_ArmorClass_Debuff.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_DA_CM": "칼날 막기",
+        "TEXT_RES_SKILL_NAME_DA_CM_Rare": "칼날 막기",
+        "TEXT_RES_SKILL_NAME_DA_CM_Hero": "칼날 막기",
+        "TEXT_RES_SKILL_NAME_DA_CM_Legend": "칼날 막기",
+        "TEXT_RES_SKILL_NAME_WP_DA_S_BasicStrike": "난도질",
+        "TEXT_SKILL_NAME_WP_DA_KillSteath": "흑야수",
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger": "비수 날리기",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger": "지정한 방향으로 단검 ^<c=@SkillTooltipChange>5개^</c>를 공격 거리의 3.43배까지 투척합니다. 각각의 단검은 기본 피해의 $[DA_PoisonDagger_DD.tooltip1]% 만큼의 피해를 주고 $[DA_PoisonDagger_Slow_Rate_PVP.tooltip1]% 확률로 $[DA_PoisonDagger_Slow_Duration.tooltip1]초 동안 이동 속도를 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용하고, $[DA_PoisonDagger_HealTakenDown_Duration.tooltip1]초 동안 받는 회복 효과를 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%^</c> 감소시킵니다.",
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger_BD": "비수 날리기",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Item": "전방으로 단검을 투척하여 피해를 주고, 일정 확률로 이동 속도를 감소 시키는 쇠약:독 효과를 줍니다.",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonDagger_Hero": "투척하는 단검이 5개로 증가",
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonDagger_Legend": "이동 속도 감소 효과에 근거리, 원거리, 마법 방어 $[DA_PoisonDagger_ArmorClass_Debuff.tooltip1] 감소 추가",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonDagger": "$[DA_PoisonDagger_Slow.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Hero": "지정한 방향으로 단검 ^<c=@SkillTooltipChange>5개^</c>를 공격 거리의 3.43배까지 투척합니다. 각각의 단검은 기본 피해의 $[DA_PoisonDagger_DD.tooltip1]% 만큼의 피해를 주고 $[DA_PoisonDagger_Slow_Rate_PVP.tooltip1]% 확률로 $[DA_PoisonDagger_Slow_Duration.tooltip1]초 동안 이동 속도를 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_Slow.tooltip1]%^</c> 감소시키는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용하고, $[DA_PoisonDagger_HealTakenDown_Duration.tooltip1]초 동안 받는 회복 효과를 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%^</c> 감소시킵니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Legend": "지정한 방향으로 단검 ^<c=@SkillTooltipChange>5개^</c>를 공격 거리의 3.43배까지 투척합니다. 각각의 단검은 기본 피해의 $[DA_PoisonDagger_DD.tooltip1]% 만큼의 피해를 주고 $[DA_PoisonDagger_Slow_Rate_PVP.tooltip1]% 확률로 $[DA_PoisonDagger_Slow_Duration.tooltip1]초 동안 이동 속도를 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_Slow.tooltip1]%^</c>, 받는 회복 효과를 $[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]% 감소시킵니다. 이동 속도가 감소한 대상은 근거리, 원거리, 마법 방어도 ^<c=@SkillTooltipChange>$[DA_PoisonDagger_ArmorClass_Debuff.tooltip1]^</c> 감소합니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger": "받는 회복 효과 -$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Rare": "대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Bind_Rate_PVE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>2초^</c> 동안 대상을 ^<c=@SkillTooltipAbnormal>속박^</c>합니다.",
+        "TEXT_SKILL_AWAKEN_0_WP_DA_BlinkStrike": "$[DA_BlinkStrike_Special_Bind_Rate_PVE.tooltip1]% 확률로 2초 동안 대상 속박 효과 추가",
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Hero": "공격을 방어합니다. 제자리에서 사용하여 ^<c=@SkillTooltipChange>격노^</c> 방어하면 마나가 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_RecoveryCost.tooltip1]^</c>만큼 회복됩니다. 0.5초 이내에 격노 공격을 방어하면 $[CM_DA_CounterMove_Context_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. ^<c=@SkillTooltipChange>진노^</c> 공격은 방어할 수 없습니다.\n방향키를 입력하며 사용하면 지정한 방향으로 0.5초 동안 4m 이동하며 공격을 방어합니다. ^<c=@SkillTooltipChange>격노^</c> 또는 ^<c=@SkillTooltipChange>진노^</c> 공격을 방어하면 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_Duration.tooltip1]초^</c> 동안 은신해 나를 공격할 수 없게 하고 마나 재생이 ^<c=@SkillTooltipChange>$[CM_DA_CounterMove_ManaRegenUp.tooltip1]^</c> 만큼 증가합니다. 또한 ^<c=@SkillTooltipChange>칼날 막기^</c>가 ^<c=@SkillTooltipChange>독비수^</c>로 변환됩니다. 은신 중 첫 공격은 치명타로 적중하고 적을 공격하거나 변신하면 은신이 해제됩니다. ",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_ArmorDebuff": "이동 속도 -$[DA_PoisonDagger_Slow.tooltip1]%\n받는 회복 효과 -$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%\n모든 방어력 -$[DA_PoisonDagger_ArmorClass_Debuff.tooltip1]",
+        "TEXT_SKILL_NAME_WP_DA_evasionBuff": "암살의 자세",
+        "TEXT_SKILL_NAME_WP_DA_evasionBuff_Legend": "암살의 자세",
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff": "공격을 회피하면 ^<c=@SkillTooltipChange>$[DA_EvasionBuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>은신의 망토^</c>의 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[DA_EvasionBuff.tooltip1]%^</c> 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff_Legend": "공격을 회피하면 ^<c=@SkillTooltipChange>$[DA_EvasionBuff_Rate.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>은신의 망토^</c>의 남은 재사용 시간이 ^<c=@SkillTooltipChange>$[DA_EvasionBuff.tooltip1]%^</c> 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff_Item": "공격을 회피하면 일정 확률로 그림자 망토의 남은 재사용 시간이 일부 감소합니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_Stealth": "은신 상태\n[스킬, 변신, 은신 사용 시 효과 해제]\n\n첫 공격 시 치명타 피해",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_evasionBuff": "$[DA_EvasionBuff.tooltip1]%",
+        "TEXT_SKILL_AWAKEN_WP_DA_EvasionBuff_Legend": "효과가 발동될 확률이 15%로 증가",
+        "TEXT_RES_SKILL_NAME_DA_LegAttack": "발목 타격",
+        "TEXT_RES_SKILL_NAME_DA_SonicAttack": "광란의 칼춤",
+        "TEXT_RES_SKILL_NAME_DA_ShadowChaser": "흑풍령",
+        "TEXT_RES_SKILL_NAME_DA_Ecstasy": "난폭한 희열",
+        "TEXT_SKILL_DESC_WP_DA_LegAttack": "^<c=@SkillTooltipChange>진노 공격^</c>\n\n대상을 공격해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_LegAttack_DD.tooltip1]% + $[DA_LegAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. ^<c=@SkillTooltipChange>기절, 속박, 수면^</c> 상태 또는 ^<c=@SkillTooltipChange>제자리 방어^</c>를 사용 중인 대상에게 사용하면 ^<c=@SkillTooltipChange>$[DA_LegAttack_KonckDown_Rate_PvE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>충돌: 넘어짐^</c>을 유발합니다. 이동하며 사용할 수 없습니다. ^<c=@SkillTooltipAbnormal>충돌^</c> 상태에서는 가장 불리한 방향 판정을 받게 됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 접근해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 7회 공격하고, 공격 시 마다 6m 범위 내에 다른 대상이 있을 경우 공격을 분산합니다. 이동 후 $[DA_BlinkStrike_After_BackAttack_Duration.tooltip1]초 동안 모든 공격이 후방 공격으로 판정됩니다. \r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser": "$[DA_ShadowChaser_Duration.tooltip1]초 동안 근거리 치명타 적중 시 기본 피해의 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD.tooltip1]% + $[DA_ShadowChaser_DD.tooltip2]^</c> 만큼 추가 피해를 줍니다. 내가 중독시킨 대상은 2번 추가 공격하고 각각 기본 피해의 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD_Poisoned.tooltip1]% + $[DA_ShadowChaser_DD_Poisoned.tooltip2]^</c> 만큼 피해를 줍니다. 한번의 공격에 한번만 발동합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD_NPC.tooltip1]%^</c> 증폭됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_LegAttack": "$[DA_LegAttack_KonckDown_Rate_PvE.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_ShaodwChaser": "$[DA_ShadowChaser_DD.tooltip1]% + $[DA_ShadowChaser_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_ShaodwChaser": "$[DA_ShadowChaser_DD_Poisoned.tooltip1]% + $[DA_ShadowChaser_DD_Poisoned.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SonicAttack": "$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_Ecstasy": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\n\n새로운 상태 이상 적중 시 ^<c=@SkillTooltipChange>공격^</c> 스킬의 재사용 시간이 ^<c=@SkillTooltipChange>$[DA_Ecstasy_CooldwonReductionRate.tooltip1]초^</c> 만큼 감소합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Ecstasy": "$[DA_Ecstasy_CooldwonReductionRate.tooltip1] 초",
+        "TEXT_SKILL_DESC_CM_DA_ContextSkill_tooltip": "주변 5m 범위 내의 적에게 최대 5개의 비수를 던져 ^<c=@SkillTooltipChange>$[DA_ContextSkill_DD.tooltip1]%^</c> 만큼 피해를 주고, ^<c=@SkillTooltipAbnormal>쇠약: 독^</c> 효과를 주고, 받는 회복 효과를 $[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]% 감소시킵니다. 범위 내의 적이 여러명일 경우 공격을 분산합니다.",
+        "TEXT_SKILL_DESC_CM_DA_ContextSkill_Name": "독비수",
+        "TEXT_ABNORMAL_NAME_WP_DA_Stealth": "은신",
+        "TEXT_SKILL_DESC_WP_DA_Ecstasy_Item": "새로운 상태 이상 적중 시 공격 스킬의 재사용 시간이 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Item": "대상에게 접근해 기본 피해에 비례한 피해를 줍니다. 연속으로 7회 공격하고, 공격 시 마다 6m 범위 내에 다른 대상이 있을 경우 공격을 분산합니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_Poison": "독",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_subeffect": "받는 회복 효과 -$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%",
+        "TEXT_SKILL_NAME_WP_DA_Smoke": "환영의 연막",
+        "TEXT_SKILL_DESC_DA_S_Smoke": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬 \n\n$[DA_Smoke_Duration.tooltip1]초 동안 주변 3m 영역에 환영의 연막을 전개합니다. 영역 내에 존재하는 파티원은 원거리, 마법 투사체를 무조건 회피합니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_Smoke": "원거리, 마법 투사체 회피",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Smoke": "$[DA_Smoke_CoolDown.tooltip1]초",
+        "TEXT_SKILL_LEVEL_DA_CM_levelup2": "$[CM_DA_CounterMove_RecoveryCost.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_SP": "^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Buff_Duration.tooltip1]초^</c> 동안 모든 공격에 ^<c=@SkillTooltipAbnormal>쇠약: 뇌운^</c> 효과를 줍니다. 뇌운은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 근거리, 원거리, 마법 인내를 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]^</c>만큼 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다. 다수의 대상이 한 대상에게 뇌운을 적용 시 인내력은 최대 800까지만 감소합니다.\r\n\r\n$[DA_PoisonEnchant_Buff_Duration.tooltip1]초 이내에 한번 더 사용 시 양손으로 대상을 찔러 각각 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Context_DD.tooltip1]%+$[DA_PoisonEnchant_Context_DD.tooltip2]^</c> 만큼 피해를 주고 회전하며 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Context_DD_additional.tooltip1]%+$[DA_PoisonEnchant_Context_DD_additional.tooltip2]^</c> 만큼 한번 더 피해를 줍니다. 대상 주위 3m 영역 내의 모든 대상에게 ^<c=@SkillTooltipAbnormal>쇠약: 뇌운^</c> 효과를 줍니다. ^<c=@SkillTooltipChange>독 20중첩^</c>인 대상에게 공격 성공 시 독 10중첩을 소모하여 $[DA_PoisonEnchant_Context_ADS_Poison_Duration.tooltip1]초 동안 강타 피해가 $[DA_PoisonEnchant_Context_ADS_Poison_Buff.tooltip1]% 증가하고, ^<c=@SkillTooltipChange>뇌운 20중첩^</c>인 대상에게 공격 성공 시 뇌운 10중첩을 소모하여 $[DA_PoisonEnchant_Context_ADS_ThunderCloud_Duration.tooltip1]초 동안 치명타 피해가 $[DA_PoisonEnchant_Context_ADS_ThunderCloud_Buff.tooltip1]% 증가합니다. ",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict_SP": "1중첩 당 근거리, 원거리, 마법 인내 -$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack": "지정한 대상에게 최대 4m 돌진하며 반경 1.5m 이내의 모든 대상을 3회 공격합니다. 공격마다 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]^</c>만큼 피해를 주고, 부무기 발동 시 4회 피해를 줍니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_CriticalStrike_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_SpinAttack": "달빛 가르기",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_SP": "지정한 방향으로 단검 ^<c=@SkillTooltipChange>5개^</c>를 공격 거리의 3.43배까지 투척합니다. 각각의 단검은 대상을 관통하며 기본 피해의 $[DA_PoisonDagger_DD.tooltip1]% 만큼의 피해를 주고 근거리, 원거리, 마법 인내를 $[DA_PoisonDagger_Slow_Duration.tooltip1]초 동안 $[DA_PoisonDagger_Trait_1_CriticalDefense_Debuff.tooltip1] 만큼 감소 시키는 ^<c=@SkillTooltipChange>쇠약^</c> 효과를 적용합니다. 대상이 젖음 상태이거나, 뇌운 상태일 경우 5m 이내의 임의의 적에게 동일한 피해를 줍니다.",
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger_SP": "전격참 날리기",
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_SP": "$[DA_ShadowChaser_Duration.tooltip1]초 동안 근거리 치명타 적중 시 대상에게 기본 피해의 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD_SP.tooltip1]% + $[DA_ShadowChaser_DD_SP.tooltip2]^</c> 만큼 추가 피해를 줍니다. 젖음 상태나, 뇌운 상태의 대상을 공격했을 경우 대상 5m 주위의 임의의 2명에게 각각 기본 피해의 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD_SP_Chain.tooltip1]% + $[DA_ShadowChaser_DD_SP_Chain.tooltip2]^</c> 만큼 피해를 줍니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_ShadowChaser_DD_NPC.tooltip1]%^</c> 증폭됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_RES_SKILL_NAME_DA_ShadowChaser_SP": "천둥령",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_SP": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_SP.tooltip1]% + $[DA_DeadlyStrike_DD_SP.tooltip2]^</c> 만큼 피해를 주고, 대상의 ^<c=@SkillTooltipChange>뇌운^</c>효과를 제거합니다. 대상의 남은 생명력이 50% 이하일 경우 치명타가 $[DA_DeadlyStrike_CriticalChance_by_TargetHP.tooltip2] 증가하고, 후방에서 공격 시 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_SP_BackAttack.tooltip1]% + $[DA_DeadlyStrike_DD_SP_BackAttack.tooltip2]^</c> 만큼 추가 피해를 줍니다. 대상이 ^<c=@SkillTooltipChange>쇠약: 뇌운^</c>상태일 경우 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_SP_STACK.tooltip1]% + $[DA_DeadlyStrike_DD_SP_STACK.tooltip2]^</c> 의 추가 피해가 발생하고 중첩 당 피해가 $[DA_DeadlyStrike_DD_SP_STACK_RATE.tooltip1]% 증폭합니다. 대상이 ^<c=@SkillTooltipChange>젖음^</c>, 자신이 건 ^<c=@SkillTooltipChange>서리^</c> 상태면 반경 3m 내의 다른 적들에게 ^<c=@SkillTooltipChange>쇠약: 뇌운^</c> 중첩에 비례하여 추가 피해를 줍니다. 치명타 피해가 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_CriticalDamageBoost.tooltip1]%^</c> 증가합니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_DeadlyStrike_DD_Boss.tooltip1]%^</c> 증폭됩니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>쇠약: 뇌운의 추가 피해로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_SP": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 접근해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 3회 공격하며, 3초 이내에 한번 더 사용할 수 있습니다. 이동 후 $[DA_BlinkStrike_After_BackAttack_Duration.tooltip1]초 동안 모든 공격이 후방 공격으로 판정됩니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_SP": "번개 주입",
+        "TEXT_TRAIT_NAME_COST_REDUCTION": "소모 자원 감소",
+        "TEXT_TRAIT_NAME_COOLDOWN_REDUCTION": "재사용 시간 감소",
+        "TEXT_TRAIT_NAME_EFFECT_DURATION": "효과 시간 증가",
+        "TEXT_TRAIT_NAME_RANGE_BUFF": "거리 증가",
+        "TEXT_TRAIT_NAME_ADD_EFFECT": "효과 누적",
+        "TEXT_TRAIT_NAME_ATTACKSPEED_BUFF": "공격 속도 증가",
+        "TEXT_TRAIT_NAME_ADD_HIT": "추가 타격",
+        "TEXT_TRAIT_NAME_ADD_DD": "추가 피해",
+        "TEXT_TRAIT_NAME_RESET_COOLDOWN": "재사용 시간 초기화",
+        "TEXT_TRAIT_NAME_RATE_DD_AMPLIFICATION": "피해 증가",
+        "TEXT_TRAIT_NAME_ADD_BOTH_RATE": "부무기 발동",
+        "TEXT_TRAIT_NAME_WIDE_AREA_DD": "광역 피해",
+        "TEXT_TRAIT_NAME_CONDITIONAL_EXPANSION": "조건 확장",
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_SP": "그림자 탈주",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Rerturn": "그림자 습격을 사용한 위치로 되돌아갑니다. ",
+        "TEXT_TRAIT_NAME_CONTEXT": "연속 사용",
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_SP": "뇌운 폭뢰",
+        "TEXT_TRAIT_NAME_ABNORMAL_IMMUNE": "상태 이상 면역",
+        "TEXT_TRAIT_NAME_EFFECT_DURATION2": "지속 시간 증가",
+        "TEXT_RES_SKILL_NAME_DA_SonicAttack_SP": "맹폭의 칼춤",
+        "TEXT_TRAIT_NAME_EVASION_BUFF": "회피 증가",
+        "TEXT_TRAIT_NAME_EFFECT_EXPANSION": "효과 증폭",
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_DD.tooltip1]% + $[DA_BloodStrike_DD.tooltip2]^</c> 만큼 피해를 줍니다. 입힌 피해의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_Rate.tooltip1]%^</c> 만큼 체력을 회복합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_SP": "기본 피해의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_DD.tooltip1]% + $[DA_BloodStrike_DD.tooltip2]^</c> 만큼 피해를 준뒤, 연속으로 피해량의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_DD_Additional.tooltip1]% + $[DA_BloodStrike_DD_Additional.tooltip2]^</c> 만큼 추가 피해를 줍니다. 입힌 피해의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_Rate.tooltip1]%^</c> 만큼 체력을 회복합니다.",
+        "TEXT_SKILL_NAME_WP_DA_BloodStrike": "흡혈의 일격",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_BlinkStrike": "$[DA_BlinkStrike_Special_Silence_Rate_PvE.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonEnchant": "$[DA_PoisonEnchant_Context_DD.tooltip1]% + $[DA_PoisonEnchant_Context_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant": "$[DA_PoisonEnchant_Context_DD_additional.tooltip1]% + $[DA_PoisonEnchant_Context_DD_additional.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonEnchant_SP": "-$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_2": "재사용 시간이 $[DA_PoisonDagger_Trait_2.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_3": "효과 유지 시간이 $[DA_PoisonDagger_Trait_3.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_4": "던지는 비수 개수가 1개 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_1": "6초 이내에 사용 시 시전 위치로 이동합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_2": "공격 거리가 $[DA_BlinkStrike_Trait_2_Distance.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_3": "속박 지속 시간이 $[DA_BlinkStrike_Trait_3_Bind_Duration.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_4": "^<c=@SkillTooltipAbnormal>쇠약: 뇌운^</c> 효과 적용 \n\n뇌운은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 근거리, 원거리, 마법 인내를 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]^</c>만큼 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SpinAttack": "$[DA_CriticalStrike_DD.tooltip1]% + $[DA_CriticalStrike_DD.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_1": "3초 이내에 사용 시 한번 더 사용 가능합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_2": "^<c=@SkillTooltipAbnormal>쇠약: 뇌운^</c> 효과 적용 \n\n뇌운은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 근거리, 원거리, 마법 인내를 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]^</c>만큼 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_3": "연속 사용이 활성화된 동안 공격 속도가 $[DA_CriticalStrike_Trait_3_AttackSpeed.tooltip1]% 증가 합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_4": "중독 대상에게 $[DA_CriticalStrike_DD_Poison_additional.tooltip1]% + $[DA_CriticalStrike_DD_Poison_additional.tooltip2] 만큼 추가 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_2": "마나 소모량이 $[DA_PoisonEnchant_Trait_2_DynamicStat_CostRate.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_3": "재사용 시간이 $[DA_PoisonEnchant_Trait_3_DynamicStat_CooldownReduction.tooltip1]초 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_4": "독 또는 뇌운 지속 시간이 $[DA_PoisonEnchant_Trait_4_DynamicStat_Duration.tooltip1] 초 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonDagger": "$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonDagger_SP": "$[DA_PoisonDagger_Trait_1_CriticalDefense_Debuff.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DeadlyStrike_SP": "$[DA_DeadlyStrike_DD_SP.tooltip1]% + $[DA_DeadlyStrike_DD_SP.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DeadlyStrike_SP": "$[DA_DeadlyStrike_DD_SP_STACK.tooltip1]% + $[DA_DeadlyStrike_DD_SP_STACK.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_trait_2": "독 대상에게 피해량이 15% 증폭 됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_trait_3": "뇌운 20중첩 대상 공격 시 재사용 시간이 $[DA_DeadlyStrike_Trait_3.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_trait_1": "이동 속도가 느려진 대상에게도 넘어짐 효과가 적용됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_trait_2": "적중 시 $[DA_LegAttack_Trait_2_Duration.tooltip1]초 동안 부무기 발동확률이 $[DA_LegAttack_Trait_2.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_1": "스킬 사용 시 $[DA_Stealth_Immune_Duration.tooltip1]초 동안 ^<c=@SkillTooltipChange>쇠약^</c>, ^<c=@SkillTooltipChange>기절^</c>, ^<c=@SkillTooltipChange>석화^</c>, ^<c=@SkillTooltipChange>수면^</c>, ^<c=@SkillTooltipChange>침묵^</c>, ^<c=@SkillTooltipChange>공포^</c>, ^<c=@SkillTooltipChange>속박^</c>, ^<c=@SkillTooltipChange>충돌^</c> 면역 효과가 추가됩니다. 은신 해제 시 효과는 사라집니다. 이미 적용된 상태이상이 해제되지 않습니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_2": "재사용 시간이 $[DA_Stealth_Trait_2.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_3": "지속 시간이 $[DA_Stealth_Trait_3.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_ShaodwChaser_SP": "$[DA_ShadowChaser_DD_SP.tooltip1]% + $[DA_ShadowChaser_DD_SP.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_ShaodwChaser_SP": "$[DA_ShadowChaser_DD_SP_Chain.tooltip1]% + $[DA_ShadowChaser_DD_SP_Chain.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_1": "주위 3m 이내의 대상에게 동일한 피해를 줍니다. 대상의 막기 확률을 무시합니다.",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_2": "낙인이 있는 상태에서 대상 사망 시 스킬 재사용 시간이 초기화됩니다. 죽음의 낙인으로 대상이 사망해도 재사용 시간이 초기화 됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_3": "스킬 시전 거리가 3.43배 증폭합니다.",
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_4": "대상의 잃은 생명력에 비례하여 피해량이 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_2": "설치 영역의 지속 시간이 $[DA_Smoke_Trait_2.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_1": "근거리 투사체도 무조건 회피합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_2": "^<c=@SkillTooltipAbnormal>쇠약: 뇌운^</c> 효과 적용 \n\n뇌운은 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Poison_Duration.tooltip1]초^</c> 동안 지속되며 ^<c=@SkillTooltipChange>1중첩^</c> 당 근거리, 원거리, 마법 인내를 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_ThunderCloud_Debuff.tooltip1]^</c>만큼 감소 시키며, 최대 ^<c=@SkillTooltipChange>$[DA_PoisonEnchant_Max_Stack.tooltip2]^</c>회까지 중첩됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_3": "스킬 재사용 시간이 $[DA_SonicAttack_Trait_3.tooltip1]% 감소합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BloodStrike": "$[DA_BloodStrike_DD.tooltip1]% + $[DA_BloodStrike_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_BloodStrike": "$[DA_BloodStrike_DD_Additional.tooltip1]% + $[DA_BloodStrike_DD_Additional.tooltip2]",
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_1": "피해량의 ^<c=@SkillTooltipChange>$[DA_BloodStrike_DD_Additional.tooltip1]% + $[DA_BloodStrike_DD_Additional.tooltip2]^</c> 만큼 추가 피해를 줍니다.",
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_2": "흡혈량이 $[DA_BloodStrike_Trait_2.tooltip1]% 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_Trait_2": "독 공격 시 추가되는 피해량이 $[DA_ShadowChaser_Trait_2.tooltip1]% 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_Trait_3": "지속 시간이 $[DA_ShadowChaser_Trait_3.tooltip1]초 증가합니다.",
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_SP": "대상의 반대편으로 이동해 기본 피해의 $[DA_BlinkStrike_DD.tooltip1]% 만큼 피해를 주고, ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Bind_Rate_PVE.tooltip1]%^</c> 확률로 ^<c=@SkillTooltipChange>2초^</c> 동안 대상을 ^<c=@SkillTooltipAbnormal>속박^</c>하고, 같은 확률로 ^<c=@SkillTooltipChange>$[DA_BlinkStrike_Special_Silence_Duration.tooltip2]초^</c> 동안 대상에게 ^<c=@SkillTooltipAbnormal>침묵: 독^</c> 효과를 줍니다. 이동 후 $[DA_BlinkStrike_After_BackAttack_Duration.tooltip1]초 동안 모든 공격이 후방 공격으로 판정됩니다. \r\n\r\n6초 이내에 다시 사용하면 처음 사용한 위치로 되돌아갑니다. ^<c=@SkillTooltipChange>잔영^</c> 스킬과 같이 사용할 경우 하나의 위치로만 되돌아갈 수 있습니다.",
+        "TEXT_SKILL_DESC_DA_S_Smoke_SP": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬 \n\n$[DA_Smoke_Duration.tooltip1]초 동안 주변 3m 영역에 환영의 연막을 전개합니다. 영역 내에 존재하는 파티원은 모든 투사체를 무조건 회피합니다.",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_LegAttack": "$[DA_LegAttack_DD.tooltip1]% + $[DA_LegAttack_DD.tooltip2]",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_KillMoveSpeed": "$[DA_KillMoveSpeed_ManaRegenUp.tooltip1]",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_SP": "근거리, 원거리, 마법 인내 -$[DA_PoisonDagger_Trait_1_CriticalDefense_Debuff.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_BloodStrike": "$[DA_BloodStrike_Rate.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_Smoke_SP": "근거리, 원거리, 마법 투사체 회피",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_1": "대상에게 접근해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]^</c> 만큼 피해를 줍니다. 연속으로 3회 공격하며, 3초 이내에 한번 더 사용할 수 있습니다. 이동 후 $[DA_BlinkStrike_After_BackAttack_Duration.tooltip1]초 동안 모든 공격이 후방 공격으로 판정됩니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD_NPC.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonTargetOffHandAttack": "근거리, 원거리, 마법 방어 -$[DA_PoisonTargetOffHandAttack_Debuff.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_4": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 접근해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]^</c> 만큼 피해를 주고, 도착 지점에 반경 3m 내의 모든 적에게 기본 피해의 $[WP_Item_Boss_T2_DA_01.tooltip1]% 만큼 피해를 줍니다. 연속으로 7회 공격하고, 공격 시 마다 6m 범위 내에 다른 대상이 있을 경우 공격을 분산합니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_SP_Trait_4": "^<c=@SkillTooltipChange>진귀한 단련서: 전능^</c>으로만 성장 시킬 수 있는 특수 성장 스킬\r\n\r\n대상에게 접근해 기본 피해의 ^<c=@SkillTooltipChange>$[DA_SonicAttack_DD.tooltip1]% + $[DA_SonicAttack_DD.tooltip2]^</c> 만큼 피해를 주고, 도착 지점에 반경 3m 내의 모든 적에게 기본 피해의 $[WP_Item_Boss_T2_DA_01.tooltip1]% 만큼 피해를 줍니다. 연속으로 3회 공격합니다. 3초 이내에 한번 더 사용할 수 있습니다.",
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_4_short": "도착 지점에 반경 3m 내의 모든 적에게 기본 피해의 $[WP_Item_Boss_T2_DA_01.tooltip1]% 만큼 피해",
+        "TEXT_ABNORMAL_DESC_WP_DA_CM_Context_Poison": "독 지속 피해\n1중첩 당 생명력 재생 -$[DA_PoisonEnchant_Poison_RecoveryDown.tooltip1]%\n받는 회복 효과 -$[DA_PoisonDagger_SkillHealTakenModifier.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_DA_S_Smoke_T2": "환영의 연막 스킬 재사용 시간이 30% 감소하고 영역 내 모든 적에게 매초 $[WP_Item_T2_ArchBoss_Freezing_Rate.tooltip1]% 확률로 석화: 빙결 효과를 $[WP_Item_T2_ArchBoss_Freezing_Duration.tooltip1]초 동안 부여. 1회 피격 시 해제",
+        "TEXT_SKILL_DA_MASTERY_NORMAL_ATTACK": "절개 송곳니",
+        "TEXT_SKILL_DA_MASTERY_NORMAL_ASSIST": "흡혈 본능",
+        "TEXT_SKILL_DA_MASTERY_NORMAL_DEFENCE": "그림자 갑옷",
+        "TEXT_SKILL_DA_MASTERY_NORMAL_TACTICS": "극도의 살기",
+        "TEXT_SKILL_DA_MASTERY_HIGH_ATTACK": "맹독의 서슬",
+        "TEXT_SKILL_DA_MASTERY_HIGH_ASSIST": "부패의 살기",
+        "TEXT_SKILL_DA_MASTERY_HIGH_DEFENCE": "암살의 대가",
+        "TEXT_SKILL_DA_MASTERY_HIGH_TACTICS": "학살 보법",
+        "TEXT_SKILL_DA_MASTERY_RARE_ATTACK": "원한",
+        "TEXT_SKILL_DA_MASTERY_RARE_ASSIST": "그림자 숨기",
+        "TEXT_SKILL_DA_MASTERY_RARE_DEFENCE": "칼날 흘리기",
+        "TEXT_SKILL_DA_MASTERY_RARE_TACTICS": "사멸의 시간",
+        "TEXT_SKILL_DA_MASTERY_HERO_ATTACK": "칼날 비틀기",
+        "TEXT_SKILL_DA_MASTERY_HERO_ASSIST": "광기날",
+        "TEXT_SKILL_DA_MASTERY_HERO_DEFENCE": "은둔자",
+        "TEXT_SKILL_DA_MASTERY_HERO_TACTICS": "대살수",
+        "TEXT_DES_DA_MASTERY_NORMAL_ATTACK": "필멸 송곳니를 활성화한 경우 효과 대상의 피해량 경감이 $[DA_Mastery_Normal_Attack.tooltip1]만큼 감소합니다.",
+        "TEXT_DES_DA_MASTERY_NORMAL_ASSIST": "암살 본능을 활성화한 경우 명중이 -$[DA_Mastery_Normal_Assist_Debuff.tooltip1] 감소하지만, 근거리 치명타 시 피해량의 $[DA_Mastery_Normal_Assist_Buff.tooltip1]% 만큼 생명력을 회복합니다.",
+        "TEXT_DES_DA_MASTERY_NORMAL_DEFENCE": "그림자 잔상 효과 발동 시 원거리, 마법 회피 대신 원거리, 마법 인내력이 증가합니다.",
+        "TEXT_DES_DA_MASTERY_NORMAL_TACTICS": "충만한 살기를 활성화한 경우 단검으로 적용한 독, 뇌운의 지속 시간이 $[DA_Mastery_Normal_Tactics_DynamicStat_Debuff.tooltip1]초 감소하고, 효과가 $[DA_Mastery_Normal_Tactics_DynamicStat_Buff.tooltip1]% 증가합니다.",
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK": "격분의 서슬을 활성화한 경우 근거리 강타 적중 시 맹독 주입 대상과 대상 주위 3m 이내의 맹독 주입 대상에게 기본 피해의 $[DA_Mastery_High_Attack_DD.tooltip1]% + $[DA_Mastery_High_Attack_DD.tooltip2]만큼 피해를 줍니다. 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증가합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_DES_DA_MASTERY_HIGH_ASSIST": "충만한 살기를 활성화한 경우 맹독 주입 효과 대상에게 마법 강타 -$[DA_Mastery_High_Assist.tooltip1]효과를 줍니다.",
+        "TEXT_DES_DA_MASTERY_HIGH_DEFENCE": "암살의 자세를 활성화한 경우 환영의 연막 재사용 시간도 같이 감소합니다.",
+        "TEXT_DES_DA_MASTERY_HIGH_TACTICS": "살수 보법을 활성화한 경우 효과가 발동했을 때 공격 속도 $[DA_Mastery_High_Tactics.tooltip1]% 증가 효과가 추가됩니다.",
+        "TEXT_DES_DA_MASTERY_RARE_ATTACK": "단검 기본 공격의 피해량이 $[DA_Mastery_Rare_Attact_DD_DynamicStat.tooltip1]% 증가하며, 공격 시 마다 마나가 $[DA_Mastery_Rare_Attact_Cost_DynamicStat.tooltip1] 소모됩니다. 공격 대상이 보호막 상태일 때, $[DA_PrimeAttack_Shield_DD.tooltip1]%의 추가 피해를 줍니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>추가 피해로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_DES_DA_MASTERY_RARE_ASSIST": "은신의 망토 또는 환영의 연막 상태일 때 모든 회피가 $[DA_Mastery_Rare_Assist.tooltip1] 증가하지만 지속 시간이 $[DA_Mastery_Rare_Assist_DynamicStat.tooltip1]초 감소합니다.",
+        "TEXT_DES_DA_MASTERY_RARE_DEFENCE": "칼날 막기의 스태미나 소모량이 $[DA_Mastery_Rare_Defence_DynamicStat.tooltip1] 감소합니다. 칼날 막기의 최소 사용 가능 스태미나의 경우 감소하지 않습니다.",
+        "TEXT_DES_DA_MASTERY_RARE_TACTICS": "맹독 주입 연계 스킬, 죽음의 낙인, 뇌운 폭뢰의 기본 피해가 $[DA_Mastery_Rare_Tactics_DynamicStat_DeBuff.tooltip1]% 감소하지만 독, 뇌운 중첩에 따른 피해량이 $[DA_Mastery_Rare_Tactics_DynamicStat_Buff.tooltip1]% 증가합니다.",
+        "TEXT_DES_DA_MASTERY_HERO_ATTACK": "단검 공격 스킬의 피해량이 ^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Attack_DynamicStat.tooltip1]%^</c> 증가합니다.",
+        "TEXT_DES_DA_MASTERY_HERO_ASSIST": "기동 스킬 사용 후 $[DA_Mastery_Hero_Assist_Duration.tooltip1]초 동안 주 무기의 기본 피해가 ^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Assist_DeBuff.tooltip1]^</c> 감소하지만, 부무기의 기본 피해가 ^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Assist_Buff2.tooltip1]^</c> 증가하고 부무기 발동 확률이 $[DA_Mastery_Hero_Assist_Buff.tooltip1]% 증폭됩니다.",
+        "TEXT_DES_DA_MASTERY_HERO_DEFENCE": "마법 공격 피격 시 ^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Defence_Duration.tooltip1]초^</c> 동안 대부분의 마법 공격을 회피하는 보호막이 생성됩니다. 30초의 재사용 대기 시간을 가집니다.",
+        "TEXT_DES_DA_MASTERY_HERO_TACTICS": "기량이 80 이상인 경우 치명타 피해가 ^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Tactics_Buff1.tooltip1]%^</c> 증가합니다.\r\n투지가 80 이상인 경우 모든 회피가 ^<c=@SkillTooltipChange>^<c=@SkillTooltipChange>$[DA_Mastery_Hero_Tactics_Buff2.tooltip1]^</c> 증가합니다.",
+        "TEXT_ABN_DA_MASTERY_NORMAL_ATTACK": "피해량 경감 -$[DA_Mastery_Normal_Attack.tooltip1]",
+        "TEXT_ABN_DA_MASTERY_NORMAL_DEFENCE": "원거리, 마법 인내 +$[DA_MoveSkillEvasion_EvasionUp.tooltip1]\n피해량 경감 +$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]",
+        "TEXT_ABN_DA_MASTERY_HIGH_TACTICS": "공격 속도 +$[DA_Mastery_High_Tactics.tooltip1]%",
+        "TEXT_TRAIT_NAME_BACKATTACK": "후방 공격",
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_3": "영역 내 시전자의 모든 공격이 모두 후방 공격으로 판정되며, 모든 명중이 $[DA_Smoke_Trait_3_accuracy.tooltip1]만큼 증가합니다.",
+        "TEXT_TRAIT_NAME_GIVEN_SHIELD_DEBUFF": "보호막 생명력 감소",
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_3": "9초 동안 보호막 생명력이 $[DA_BloodStrike_Trait_3.tooltip1]% 감소합니다. 공격 대상이 이미 보호막 상태일 경우 기본 피해의 $[DA_BloodStrike_Trait_3_DD.tooltip1]%만큼의 고정 피해를 입힙니다.",
+        "TEXT_ABNORMAL_DESC_WP_DA_BloodStrike_Trat_3": "보호막 생명력 -$[DA_BloodStrike_Trait_3.tooltip1]%",
+        "TEXT_RES_SKILL_NAME_WP_DA_S_Smoke_T2_2": "환영의 연막 스킬 재사용 시간이 30% 감소하고 영역의 반지름 2m 증가. 영역 내 모든 적에게 매초 $[WP_Item_T2_ArchBoss_Freezing_Rate.tooltip1]% 확률로 석화: 빙결 효과를 $[WP_Item_T2_ArchBoss_Freezing_Duration.tooltip1]초 동안 부여. 1회 피격 시 해제",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_CriticalStrike": "$[DA_CriticalStrike_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_DA_PoisonEnchant": "$[DA_PoisonEnchant_Poison_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_DeadlyStrike": "$[DA_DeadlyStrike_DD_Boss.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_ShaodwChaser": "$[DA_ShadowChaser_DD_NPC.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_DelayDamage": "$[DA_DelayDamage_DD_Boss.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_SonicAttack": "$[DA_SonicAttack_DD_NPC.tooltip1]%",
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_Slow": "이동 속도 -$[DA_PoisonDagger_Slow.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalOffHandAttack_Special": "$[DA_CriticalOffhandAttack_Special_OffhandDamage.tooltip1]",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant_Buff_Poison": "$[DA_PoisonEnchant_Context_ADS_Poison_Buff.tooltip1]%",
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant_Buff_ThunderCloud": "$[DA_PoisonEnchant_Context_ADS_ThunderCloud_Buff.tooltip1]%",
+        "WP_DA_DA_S_DelayDamage_SkillPcLooksByAbnormalState_Index0_UIName": "abn_Gear_DA_DD_Transition",
+        "TEXT_SKILL_DESC_WP_DA_Gear_04_DelayDamage_Transition": "대상에게 낙인을 남기고 $[DA_DelayDamage_DelayTime.tooltip1]초 동안 받는 회복 효과를 $[DA_DelayDamage_TakenHealDown.Tooltip1]% 감소시킵니다. 효과가 종료될 때 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD.tooltip1]% + $[DA_DelayDamage_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 중독시키거나, 뇌운, 출혈을 적용한 대상은 1중첩 당 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Poisoned.tooltip1]%^</c> 만큼 피해가 증폭됩니다. 대상의 막기 확률을 무시합니다.\r\n\r\n죽음의 낙인이 종료될 때 $[DA_Gear_TransitionRange.tooltip1]m 내 최대 4명의 대상에게 $[WP_Item_Gear_DA_04_Duration.tooltip1]초 동안 죽음의 낙인 효과 부여합니다. 전염된 죽음의 낙인은 $[WP_Item_Gear_DA_04_Duration.tooltip1]초 뒤 $[WP_Item_DA_DelayDamage_Gear4_DD_Tooltip.tooltip1]% 만큼 감소된 피해를 입힙니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_DESC_WP_DA_Gear_06_DelayDamage_Kill": "대상에게 낙인을 남기고 $[DA_DelayDamage_DelayTime.tooltip1]초 동안 받는 회복 효과를 $[DA_DelayDamage_TakenHealDown.Tooltip1]% 감소시킵니다. 효과가 종료될 때 기본 피해의 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD.tooltip1]% + $[DA_DelayDamage_DD.tooltip2]^</c> 만큼 피해를 줍니다. 내가 중독시키거나, 뇌운, 출혈을 적용한 대상은 1중첩 당 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Poisoned.tooltip1]%^</c> 만큼 피해가 증폭됩니다. 대상의 막기 확률을 무시합니다. 죽음의 낙인으로 피해를 입힐 때, 대인 대상의 체력이 10% 이하라면 피해 대상을 반드시 처치하는 강력한 피해를 입힙니다.\r\n\r\n몬스터에게는 피해량이 ^<c=@SkillTooltipChange>$[DA_DelayDamage_DD_Boss.tooltip1]%^</c> 증폭됩니다.",
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DamageReductionUp": "$[DA_MoveSkillEvasion_DamageReductionUp.tooltip1]",
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_Buff": "부무기 확률 $[DA_LegAttack_Trait_2.tooltip1]% 증폭",
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear1": "격분의 서슬을 활성화한 경우 근거리 강타 적중 시 맹독 주입 대상과 대상 주위 3m 이내의 맹독 주입 대상에게 기본 피해의 $[DA_Mastery_High_Attack_DD.tooltip1]% + $[DA_Mastery_High_Attack_DD.tooltip2]만큼 피해를 줍니다. 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증가합니다.\r\n\r\n맹독의 서슬 발동 시, $[WP_Item_Gear_DA_Poison_Rate.tooltip1]% 확률로 공격 대상을 따라 이동하는 지름 3m 크기의 독구름을 생성합니다. 독구름은 $[WP_Item_Gear_DA_Poison_Duration.tooltip1]초 동안 범위 내 대상에게 매 초 기본 피해의 $[WP_Item_Gear_DA_01_PoisonDamage_DD.tooltip1]%+$[WP_Item_Gear_DA_01_PoisonDamage_DD.tooltip2] 만큼 피해를 주고, 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증가합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear2": "격분의 서슬을 활성화한 경우 근거리 강타 적중 시 맹독 주입 대상과 대상 주위 3m 이내의 맹독 주입 대상에게 기본 피해의 $[DA_Mastery_High_Attack_DD.tooltip1]% + $[DA_Mastery_High_Attack_DD.tooltip2]만큼 피해를 줍니다. 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증가합니다.\r\n\r\n맹독의 서슬이 치명타 적중 시에도 발동되도록 변경되고, $[WP_Item_Gear_DA_Poison_Rate2.tooltip1]% 확률로 $[WP_Item_Gear_DA_Poison_Duration.tooltip1]초 동안 발동 위치에 잔류하는 지름 6m 크기의 독구름을 생성합니다. 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증폭되며 독구름의 대인 피해량이 $[WP_Item_Gear_PVP_DamageDown.tooltip1]% 감소, 몬스터 피해량이 $[WP_Item_Gear_DA_02_DamageUp.tooltip1]% 추가 증폭합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>",
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear3": "격분의 서슬을 활성화한 경우 근거리 강타 적중 시 맹독 주입 대상과 대상 주위 3m 이내의 맹독 주입 대상에게 기본 피해의 $[DA_Mastery_High_Attack_DD.tooltip1]% + $[DA_Mastery_High_Attack_DD.tooltip2]만큼 피해를 줍니다. 독 1중첩 마다 피해량이 $[DA_Mastery_High_Attack_DD_Poisoned.tooltip1]% 증가합니다.\r\n\r\n맹독의 서슬 피해가 회피와 저항을 무시하며, 기어오는 죽음 혹은 맹독의 늪이 활성화 되어 있을 시 독구름 피해 또한 회피와 저항 무시합니다.\r\n\r\n^<c=@UI_TXT_Red_Disable>해당 효과로 인한 추가 효과가 적용되지 않습니다.^</c>"
+      },
+      "KeysToMetaData": {
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_DeadlyStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_DeadlyStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_KillMoveSpeed_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_MeleeAccuracy_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_MoveSkillEvasion_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_MoveSkillEvasion_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CounterMove": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_OPTION_1_WP_DA_CriticalDamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_Stealth_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_Stealth_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_Stealth_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DelayDamage_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BladeRain": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BladeRain_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BladeRain_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillMoveSpeed_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PositionReturn": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_High": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MeleeAccuracy_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonBuff_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_MoveSkillEvasion_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonTargetOffHandAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalOffHandAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_CriticalDamageUp_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalDamageUp_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_DA_CM_levelup": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_DA_CM_Awaken3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Killmovespeed_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_MoveSkillEvasion_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_CriticalOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_CriticalOffHandAttack_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_BlinkStrike_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_BlinkStrike_Silence": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_BladeRain": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_BladeRain_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_CounterMove": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_CounterMove_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_CM": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_CM_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_CM_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_CM_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_DA_S_BasicStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_KillSteath": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger_BD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonDagger_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonDagger_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonDagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_0_WP_DA_BlinkStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_CounterMove_ActionSkill_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_ArmorDebuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_evasionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_evasionBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_EvasionBuff_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_evasionBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_EvasionBuff_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_LegAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_SonicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_ShadowChaser": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_Ecstasy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_LegAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_LegAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_ShaodwChaser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_ShaodwChaser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SonicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Ecstasy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Ecstasy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_ContextSkill_tooltip": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_CM_DA_ContextSkill_Name": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_NAME_WP_DA_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Ecstasy_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Item": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Poison": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_subeffect": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_Smoke": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_DA_S_Smoke": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Smoke": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Smoke": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_DA_CM_levelup2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonEnchant_Addict_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonDagger_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_ShadowChaser_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_PoisonEnchant_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_COST_REDUCTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_COOLDOWN_REDUCTION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_EFFECT_DURATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_RANGE_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_EFFECT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ATTACKSPEED_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_HIT": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_DD": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_RESET_COOLDOWN": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_RATE_DD_AMPLIFICATION": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ADD_BOTH_RATE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_WIDE_AREA_DD": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PositionReturn_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_CONDITIONAL_EXPANSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BlinkStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Rerturn": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_CONTEXT": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_DeadlyStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_ABNORMAL_IMMUNE": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_EFFECT_DURATION2": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_DA_SonicAttack_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_EVASION_BUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_EFFECT_EXPANSION": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_NAME_WP_DA_BloodStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_BlinkStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonEnchant_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonDagger_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PositionReturn_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PositionReturn_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SpinAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillStealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SpinAttack_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_PoisonDagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonDagger_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DeadlyStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DeadlyStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_ShaodwChaser_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_ShaodwChaser_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DelayDamage_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BloodStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_BloodStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_Trait_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_ShadowChaser_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_DA_S_Smoke_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_LegAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_KillMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_BloodStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_Smoke_SP": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_1": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonTargetOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_SP_Trait_4": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillStealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SonicAttack_Trait_4_short": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_CM_Context_Poison": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_DA_S_Smoke_T2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_NORMAL_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_NORMAL_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_NORMAL_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_NORMAL_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HIGH_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HIGH_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HIGH_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HIGH_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_RARE_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_RARE_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_RARE_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_RARE_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HERO_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HERO_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HERO_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DA_MASTERY_HERO_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_NORMAL_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_NORMAL_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_NORMAL_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_NORMAL_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_RARE_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_RARE_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_RARE_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_RARE_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HERO_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HERO_ASSIST": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HERO_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HERO_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABN_DA_MASTERY_NORMAL_ATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABN_DA_MASTERY_NORMAL_DEFENCE": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABN_DA_MASTERY_HIGH_TACTICS": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_BACKATTACK": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Smoke_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_TRAIT_NAME_GIVEN_SHIELD_DEBUFF": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BloodStrike_Trait_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_BloodStrike_Trat_3": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_SKILL_NAME_WP_DA_S_Smoke_T2_2": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_CriticalStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_4_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_DeadlyStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_ShaodwChaser": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_DelayDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_SonicAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_ABNORMAL_DESC_WP_DA_PoisonDagger_Slow": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalOffHandAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant_Buff_Poison": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_3_WP_DA_PoisonEnchant_Buff_ThunderCloud": {
+          "MetaInfo": ""
+        },
+        "WP_DA_DA_S_DelayDamage_SkillPcLooksByAbnormalState_Index0_UIName": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Special02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Gear_06_DelayDamage_Kill": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffAllEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DamageReductionUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_LegAttack_Buff": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear1": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear2": {
+          "MetaInfo": ""
+        },
+        "TEXT_DES_DA_MASTERY_HIGH_ATTACK_Gear3": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonBuff": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_CriticalStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_WP_DA_PoisonEnchant_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Legend": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Hero": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Rare": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_WP_DA_KillMoveSpeed_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonTargetOffHandAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonTargetOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_MoveSkillEvasion_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_MeleeAccuracy_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_MeleeAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MeleeAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BladeRain_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BladeRain_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_BladeRain_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BladeRain": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BladeRain": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DelayDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_DelayDamage_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DelayDamage": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PositionReturn": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_CriticalOffHandAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_OffHandManaRegen_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_KillMoveSpeed_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_WP_DA_Stealth_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_Stealth_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_DeadlyStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_WP_DA_BlinkStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_BlinkStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_PoisonEnchant_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_2_WP_DA_CriticalStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_AWAKEN_1_WP_DA_CriticalStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalOffHandAttack_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonBuff_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_OffHandManaRegen_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Special_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Special_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Special_02": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffAllEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffMeleeAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffMeleeAccuracy": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffOffHandSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffOffHandSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalDamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalDamageUp": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalOffHandAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillFreeMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_MoveSkillEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_OffHandManaRegen": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_OffHandManaRegen": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_KillMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffRangeEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BuffAttackRating": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DualAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_2_WP_DA_DeadlyStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_DeadlyStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SleepPoison": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_BlinkStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_SlowStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_LEVEL_OPTION_1_WP_DA_CriticalStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SleepPoison_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SlowStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike_Special": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillFreeMana": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_MoveSkillEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_OffHandManaRegen": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonTargetCritical": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_KillMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffMoveSpeed": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffRangeEvasion": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BuffAttackRating": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_Stealth": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DualAttack": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_PoisonEnchant": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_DeadlyStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SleepPoison": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BlinkStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_SlowStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_CriticalStrike": {
+          "MetaInfo": ""
+        },
+        "TEXT_SKILL_DESC_WP_DA_BasicStrike": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

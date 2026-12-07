@@ -1,0 +1,36 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDialogue_L16",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDialogue_L16",
+    "StringTable": {
+      "TableNamespace": "TLDialogue_L12",
+      "KeysToEntries": {
+        "D_L16_BattleGround_ElfRuin_WaterUp_Red_Speaker": "전장의 메아리",
+        "D_L16_BattleGround_ElfRuin_WaterUp_All_DialogueStr": "전장의 ^<c=@Notification_Highlight>모든 수로^</c>에 ^<c=@Notification_Highlight>물^</c>이 차오릅니다.",
+        "D_L16_BattleGround_ElfRuin_WaterUp_Blue_DialogueStr": "잠시 후 블루팀 ^<c=@BattleGrounds_TeamColorText>남쪽 수로, 동쪽 수로^</c>의 ^<c=@Notification_Highlight>물^</c>이 차오릅니다.",
+        "D_L16_Dummy_Dialog_01_DialogueStr": "전장 더미 다이얼로그 텍스트",
+        "D_L16_BattleGround_ElfRuin_WaterUp_Red_DialogueStr": "잠시 후 레드팀 ^<c=@BattleGrounds_TeamColorText>북쪽 수로, 서쪽 수로^</c>의 ^<c=@Notification_Highlight>물^</c>이 차오릅니다."
+      },
+      "KeysToMetaData": {
+        "D_L16_BattleGround_ElfRuin_WaterUp_Red_Speaker": {
+          "MetaInfo": ""
+        },
+        "D_L16_BattleGround_ElfRuin_WaterUp_All_DialogueStr": {
+          "MetaInfo": "Name: D_L16_BattleGround_ElfRuin_WaterUp_All"
+        },
+        "D_L16_BattleGround_ElfRuin_WaterUp_Blue_DialogueStr": {
+          "MetaInfo": "Name: D_L16_BattleGround_ElfRuin_WaterUp_Blue"
+        },
+        "D_L16_BattleGround_ElfRuin_WaterUp_Red_DialogueStr": {
+          "MetaInfo": "Name: D_L16_BattleGround_ElfRuin_WaterUp_Red"
+        },
+        "D_L16_Dummy_Dialog_01_DialogueStr": {
+          "MetaInfo": "Name: D_L16_Dummy_Dialog_01"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="972371539" id="Polymorph_Skill_EP_Sn_Skill_set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="Sniper 겨울" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="972437075" id="Skill_EP_Sn_SnowCharge" skill_slot_affinity="kButton03" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972502611">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_Sn_SnowCharge" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_SE_SnipeMode" min_count="0">
+                    <if_abnormal_state min_count="100" abnormal_state_id="abn_Xmas_EventEffect_ForGun">
+                      <set_skill skill_id="Skill_EP_Sn_SnowBomb" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972043859" id="Skill_EP_Sn_SnipeMode_Snow" skill_slot_affinity="kButton02" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972109395">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_Sn_SnipeMode_Snow" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_SE_SnipeMode" min_count="0">
+                    <set_skill skill_id="Skill_EP_Sn_SnipeMode_Off_Snow" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="0" abnormal_state_id="abn_SE_SnipeMode_Enable">
+                    <if_abnormal_state min_count="1" abnormal_state_id="abn_Xmas_EventEffect_ForGun">
+                      <set_skill skill_id="Skill_EP_Sn_SnipeMode_Snow" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972174931" id="Skill_EP_Sn_Burrow_Snow" skill_slot_affinity="kButton04" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972240467">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_Sn_Burrow_Snow" default_skill_id_disable="true">
+                  <if_abnormal_state abnormal_state_id="abn_SE_Sniper_Burrow_IN" min_count="0">
+                    <set_skill skill_id="Skill_EP_Sn_Burrow_Out_Snow" skill_id_disable="false" show_transition_notify="true" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="10" abnormal_state_id="abn_Xmas_EventEffect_ForGun">
+                    <if_abnormal_state min_count="0" abnormal_state_id="abn_SE_Sniper_Burrow_Enable">
+                      <set_skill skill_id="Skill_EP_Sn_Burrow_Snow" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972830291" id="Skill_EP_Sn_SnowShot" skill_slot_affinity="kButton01" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="972895827">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_EP_Sn_SnowShot" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_SE_SnipeMode" min_count="0">
+                    <if_abnormal_state min_count="0" abnormal_state_id="abn_SE_Sniper_Charged_Full">
+                      <set_skill skill_id="Skill_EP_Sn_SnowShot_SuperCharge" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                  </if_abnormal_state>
+                  <if_abnormal_state abnormal_state_id="abn_SE_SnipeMode" min_count="0">
+                    <if_abnormal_state min_count="1" abnormal_state_id="abn_Xmas_EventEffect_ForGun">
+                      <set_skill skill_id="Skill_EP_Sn_SnowShot_Charge" skill_id_disable="false" show_transition_notify="true" />
+                    </if_abnormal_state>
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

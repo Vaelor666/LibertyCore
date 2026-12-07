@@ -1,0 +1,324 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringDynamicEventPhase",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringDynamicEventPhase",
+    "StringTable": {
+      "TableNamespace": "TLDynamicEventPhase",
+      "KeysToEntries": {
+        "LA_A02_DE_01_001_Phase_PhaseGoalText": "^<c=@MK_UI_DE>창조의 빛 학회 수호탑^</c>으로 ^<c=@MK_UI_DE>아키움 투석기^</c>를 파괴해야 합니다.",
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "2",
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>창조의 빛 학회 수호탑^</c>에 ^<c=@MK_UI_DE>빛의 파편^</c> 넣기",
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "30",
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>아키움 투석기^</c> 파괴하기",
+        "LA_A02_DE_01_002_Phase_PhaseGoalText": "^<c=@MK_UI_DE>오염된 잔해^</c>를 제거해야 합니다.",
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "50",
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>오염된 잔해^</c>를 ^<c=@MK_UI_DE>빛의 마법진^</c>으로 운반하기",
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "1",
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>진혼비^</c>에 ^<c=@MK_UI_DE>빛의 파편^</c> 넣기",
+        "LA_A02_DE_01_003_Phase_PhaseGoalText": "^<c=@MK_UI_DE>어둠의 핵^</c>을 전부 제거해야 합니다.",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "10",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>정화의 빛^</c>으로 ^<c=@MK_UI_DE>어둠의 균열^</c> 제거하기",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "50",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>어둠의 핵^</c> 제거하기",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": "1",
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index2_EventScoreText": "^<c=@MK_UI_DE>진혼비^</c>에 ^<c=@MK_UI_DE>빛의 파편^</c> 넣기",
+        "LA_A02_DE_01_004_Phase_PhaseGoalText": "^<c=@MK_UI_DE>혼돈의 망령^</c>을 처치해야 합니다.",
+        "LA_A02_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "LA_A02_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>진혼비^</c>에 ^<c=@MK_UI_DE>빛의 파편^</c> 넣기",
+        "LA_A05_DE_01_001_Phase_PhaseGoalText": "^<c=@MK_UI_DE>프라마칸의 돌^</c>을 전부 회수해야 합니다.",
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "50",
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>프라마칸의 돌^</c> 회수하기",
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "1",
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>빙결 마법진^</c>에 ^<c=@MK_UI_DE>불의 기운^</c> 넣기",
+        "LA_A05_DE_01_002_Phase_PhaseGoalText": "^<c=@MK_UI_DE>제사장의 화로^</c>에서 번진 화재를 진압해야 합니다.",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "50",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>제사장의 화로^</c> 불 끄기",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "2",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>빙결 마법사^</c>를 통해 ^<c=@MK_UI_DE>얼음 골렘^</c>으로 변신하여 ^<c=@MK_UI_DE>화재^</c> 진압하기",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": "1",
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index2_EventScoreText": "^<c=@MK_UI_DE>빙결 마법진^</c>에 ^<c=@MK_UI_DE>불의 기운^</c> 넣기",
+        "LA_A05_DE_01_003_Phase_PhaseGoalText": "^<c=@MK_UI_DE>의식 영역^</c>의 ^<c=@MK_UI_DE>불의 오크^</c> 처치로 ^<c=@MK_UI_DE>불의 오크 제사장^</c> 방어 깨기",
+        "LA_A05_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "LA_A05_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>빙결 마법진^</c>에 ^<c=@MK_UI_DE>불의 기운^</c> 넣기",
+        "LA_A05_DE_01_004_Phase_PhaseGoalText": "^<c=@MK_UI_DE>맹렬한 오크 치프틴^</c>을 처치해야 합니다.",
+        "LA_A05_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "LA_A05_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>빙결 마법진^</c>에 ^<c=@MK_UI_DE>불의 기운^</c> 넣기",
+        "LA_A11_DE_01_001_Phase_PhaseGoalText": "부서진 ^<c=@MK_UI_DE>봇짐 수레^</c>에서 ^<c=@MK_UI_DE>초롱 씨앗^</c>을 회수해야 합니다.",
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "30",
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "부서진 ^<c=@MK_UI_DE>봇짐 수레^</c>를 회수해 ^<c=@MK_UI_DE>전표^</c> 획득",
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "1",
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>반납 상자^</c>에 ^<c=@MK_UI_DE>초롱 씨앗^</c> 반납",
+        "LA_A11_DE_01_002_Phase_PhaseGoalText": "^<c=@MK_UI_DE>왓슨 형제^</c>를 반납 상자까지 ^<c=@MK_UI_DE>호위^</c>해야 합니다.",
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "50",
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>왓슨 형제^</c>를 반납 상자까지 ^<c=@MK_UI_DE>호위^</c>",
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "1",
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>반납 상자^</c>에 ^<c=@MK_UI_DE>초롱 씨앗^</c> 반납",
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_ProgressText": "진행",
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_CompleteText": "완료",
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_FailText": "실패",
+        "LA_A11_DE_01_003_Phase_PhaseGoalText": "^<c=@MK_UI_DE>풍선^</c>에 ^<c=@MK_UI_DE>초롱 씨앗^</c>을 넣어 하늘로 띄워 보내야 합니다.",
+        "LA_A11_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "LA_A11_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>풍선^</c>에 ^<c=@MK_UI_DE>초롱 씨앗^</c> 반납",
+        "LA_A11_DE_01_004_Phase_PhaseGoalText": "^<c=@MK_UI_DE>신명난 거대 고블린^</c>을 처치해야 합니다.",
+        "LA_A11_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "LA_A11_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>반납 상자^</c>에 ^<c=@MK_UI_DE>초롱 씨앗^</c> 반납",
+        "L04_A03_DE_01_1_Phase_PhaseGoalText": "^<c=@MK_UI_DE>맑은 체액^</c>을 전달하여 치유를 도와야 합니다.",
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "3",
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>치유제 합성기^</c>에 ^<c=@MK_UI_DE>맑은 체액^</c> 주입",
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "3",
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>수급 담당 마법사^</c>에게 ^<c=@MK_UI_DE>맑은 체액^</c> 전달",
+        "L04_A03_DE_01_2_Phase_PhaseGoalText": "^<c=@MK_UI_DE> 붉은 기운 토템^</c>을 무력화 하고 치유를 재게 해야 합니다.",
+        "L04_A03_DE_01_2_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "50",
+        "L04_A03_DE_01_2_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>붉은 안개 토템^</c> 무력화",
+        "L04_A03_DE_01_3_Phase_PhaseGoalText": "^<c=@MK_UI_DE>맑은 체액^</c>을 전달 혹은 ^<c=@MK_UI_DE>치유의 마법진^</c>를 통해 직접 치유해야 합니다.",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "15",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>치유의 마법진^</c>으로 ^<c=@MK_UI_DE>미뉴트리테^</c> 치유",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "2",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>치유제 합성기^</c>에 ^<c=@MK_UI_DE>맑은 체액^</c> 주입",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": "2",
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index2_EventScoreText": "^<c=@MK_UI_DE>수급 담당 마법사^</c>에게 ^<c=@MK_UI_DE>맑은 체액^</c> 전달",
+        "L04_A03_DE_01_4_Phase_PhaseGoalText": "^<c=@MK_UI_DE>맑은 체액^</c>을 전달 혹은 ^<c=@MK_UI_DE>카르카스^</c>를 처치해야 합니다.",
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": "1",
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index0_EventScoreText": "^<c=@MK_UI_DE>치유제 합성기^</c>에 ^<c=@MK_UI_DE>맑은 체액^</c> 주입",
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": "1",
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index1_EventScoreText": "^<c=@MK_UI_DE>수급 담당 마법사^</c>에게 ^<c=@MK_UI_DE>맑은 체액^</c> 전달"
+      },
+      "KeysToMetaData": {
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_4_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_4_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index2_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_3_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_2_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_2_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_2_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_1_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "L04_A03_DE_01_1_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_004_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_003_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_FailText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_CompleteText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_EscortInfos_Index0_ProgressText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_002_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A11_DE_01_001_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_004_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_003_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index2_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_002_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A05_DE_01_001_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_004_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_004_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index2_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index2_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_003_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_002_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_002_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index1_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreText": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_001_Phase_PhaseDescriptionInfos_Index0_EventScoreCount": {
+          "MetaInfo": ""
+        },
+        "LA_A02_DE_01_001_Phase_PhaseGoalText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

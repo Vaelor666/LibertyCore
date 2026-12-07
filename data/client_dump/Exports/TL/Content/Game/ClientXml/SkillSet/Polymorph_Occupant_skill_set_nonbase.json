@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="948087535" id="Polymorph_Occupant_skill_set_nonbase" revision="0" description="점령자 변신 전용 스킬 테스트 스킬셋_nonbase" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="948021999" is_basic_attack="false" is_for_polymorphed_only="true" unlock_level="1" id="SkillSet_Skill_Polymorph_Occupant_RiposteMethod" skill_enchant_category="kAttack" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kPolymorph">
+      <context uid="0" unlock_level="1" description="기본 단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="947956463" description="활-군주">
+            <default description="활-군주" uid="0" is_toggle_slot="true">
+              <combo_state_default>
+                <simple skill_id="Skill_Polymorph_Occupant_RiposteMethod" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_Polymorph_Occupant_RiposteMethod" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <simple skill_id="Skill_Polymorph_Occupant_RiposteMethod" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_Polymorph_Occupant_RiposteMethod" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <simple skill_id="Skill_Polymorph_Occupant_RiposteMethod" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="Skill_Polymorph_Occupant_RiposteMethod" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_02>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

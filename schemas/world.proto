@@ -503,6 +503,8 @@ message ZoneActiveSkillEntry {
 }
 
 // [S2C] Wire opcode 0x12346878 (port 11000) — Active skill bar / equipped skills sync.
+// Entries are ordered by SlotIndex: index 0 = active weapon kPrimeSkill (LMB basic attack, unknown_field_3 = 1),
+// indices 1..4 = primary active skills (kButton01..04), followed by secondary actives and kDefenseAction (Q block).
 message ZoneActiveSkillBarNotify {
   int32 preset_id = 1; // Verified: 1
   repeated ZoneActiveSkillEntry entries = 2;
@@ -783,6 +785,8 @@ message ZoneTargetRelationNotify {
 }
 
 // [S2C] Wire opcode 0x12347A53 (port 11000) — NPC target position / facing notify.
+// [S2C] Wire opcode 0x12347A53 (port 11000) — NPC patrol / chase waypoint movement notification.
+// Verified in 231357.pcapng across 39 tutorial/Kastleton spawns (data/server_data/spawns_20212.json).
 message ZoneNpcMoveToNotify {
   uint64 entity_id = 1;
   WorldTransform transform = 2;

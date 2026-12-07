@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="940523078" id="Polymorph_Field_Event_Fishing_Skill_Set" revision="0" feature_tag="BASE_LH" publisher_tag="ALL" description="침묵의 동토 필드 이벤트 - 얼음 호수의 포식자 낚시 스킬셋" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="940326595" id="SkillSet_Field_Event_Fishing_Dispel" skill_slot_affinity="kDefenseAction" skill_type="kActiveSkill" is_basic_attack="false" skill_enchant_category="kNone" feature_tag="BASE_LH" publisher_tag="ALL" is_for_polymorphed_only="false" unlock_level="1" description="낚시 해제">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" description="기본 단계" unlock_level="1">
+        <presets>
+          <preset guid="940531066" description="낚시 해제">
+            <default is_toggle_slot="false" uid="0">
+              <combo_state_default>
+                <complex default_skill_id="Skill_Field_Event_Fishing_Dispel" default_skill_id_disable="false" description="낚시 해제">
+                  <if_abnormal_state min_count="0" contents_tag="kContents_Event" description="낚시">
+                    <set_skill skill_id="Skill_Field_Event_Fishing" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

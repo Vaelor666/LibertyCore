@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="972408707" id="HensonPilartt_Skill_set_copied" revision="0" description="핸슨 필라트 스킬셋" feature_tag="BASE_LH" publisher_tag="ALL" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="972474243" is_basic_attack="true" is_for_polymorphed_only="false" unlock_level="1" description="기본 공격 //임시로 일반 공격 처리 " id="SkillSet_HensonPilartt_BasicAttack_copied" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kPrimeSkill">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="972539779">
+            <default uid="0" is_toggle_slot="true">
+              <combo_state_default description="양손검 기본 공격">
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_1_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_1_copy" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_2_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_2_copy" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_3_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_3_copy" next_combo_state="kComboState03" />
+                </transition>
+              </combo_state_02>
+              <combo_state_03>
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_4_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_4_copy" next_combo_state="kComboState05" />
+                </transition>
+              </combo_state_03>
+              <combo_state_04>
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_5_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_5_copy" next_combo_state="kComboState05" />
+                </transition>
+              </combo_state_04>
+              <combo_state_05>
+                <complex default_skill_id="WP_HensonPilartt_BasicAttack_1_copy" default_skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_1_copy" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_05>
+            </default>
+            <custom custom_id="Custom_CP_SW2_BasicAttack_Default_copied_copied" uid="1" is_toggle_slot="true">
+              <combo_state_default>
+                <simple skill_id="WP_HensonPilartt_BasicAttack_1_copy" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_1_copy" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_default>
+              <combo_state_01>
+                <simple skill_id="WP_HensonPilartt_BasicAttack_2_copy" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_2_copy" next_combo_state="kComboState02" />
+                </transition>
+              </combo_state_01>
+              <combo_state_02>
+                <simple skill_id="WP_HensonPilartt_BasicAttack_3_copy" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_3_copy" next_combo_state="kComboState03" />
+                </transition>
+              </combo_state_02>
+              <combo_state_03>
+                <simple skill_id="WP_HensonPilartt_BasicAttack_4_copy" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_4_copy" next_combo_state="kComboState04" />
+                </transition>
+              </combo_state_03>
+              <combo_state_04>
+                <simple skill_id="WP_HensonPilartt_BasicAttack_5_copy" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WP_HensonPilartt_BasicAttack_5_copy" next_combo_state="kComboState01" />
+                </transition>
+              </combo_state_04>
+            </custom>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="972736387" id="SkillSet_HensonPilartt_CounterMove_copied" is_basic_attack="false" is_for_polymorphed_only="false" description="[D] [고급] 무쇠날 반격 // 임시로 낫어사인, 디펙스액션" unlock_level="1" skill_enchant_category="kNone" skill_grade="kB" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction">
+      <context uid="0" unlock_level="1" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="6" max_skill_level="6">
+        <presets>
+          <preset guid="972801923">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="CM_HensonPilartt_CounterMove_ActionSkill_Slot_Rare_copy" default_skill_id_disable="false">
+                  <if_abnormal_state abnormal_state_id="abn_WP_SW2_S_CounterMove_Context" min_count="0">
+                    <set_skill skill_id="CM_HensonPilartt_CounterMove_ContextSkill_Rare_copy" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="CM_HensonPilartt_CounterMove_ActionSkill_Slot_Rare_copy" next_combo_state="kComboStateDefault" />
+                  <use_skill skill_id="CM_HensonPilartt_CounterMove_ContextSkill_Rare_copy" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list>
+    <custom custom_id="Custom_WP_SW2_S_StunAttack_Special_copied_copied" database_uid="0" description="특화: 스턴 슬래시" />
+    <custom custom_id="Custom_WP_SW2_S_AttackSpeedUpBuff_Special_copied_copied" database_uid="1" description="특화: 버서커 슬래시" />
+    <custom custom_id="Custom_WP_SW2_S_SpinAttack_Special_copied_copied" database_uid="2" description="특화: 드레드 스핀" />
+    <custom custom_id="Custom_WP_SW2_S_ShieldBuff_Special_copied_copied" database_uid="3" description="특화: 마샬 가드" />
+    <custom custom_id="Custom_CP_SW2_BasicAttack_Default_copied_copied" database_uid="4" />
+  </custom_list>
+</hero_skill_set>

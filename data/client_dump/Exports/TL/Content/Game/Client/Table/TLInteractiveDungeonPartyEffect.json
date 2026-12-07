@@ -1,0 +1,107 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLInteractiveDungeonPartyEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLInteractiveDungeonPartyEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLSchemeInteractiveDungeonPartyEffect'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "ID_TOG_1P": {
+        "UID": 1,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_1P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>1명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>1명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      },
+      "ID_TOG_2P": {
+        "UID": 2,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_2P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>2명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>2명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      },
+      "ID_TOG_3P": {
+        "UID": 3,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_3P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>3명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>3명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      },
+      "ID_TOG_4P": {
+        "UID": 4,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_4P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>4명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>4명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      },
+      "ID_TOG_5P": {
+        "UID": 5,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_5P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>5명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>5명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      },
+      "ID_TOG_6P": {
+        "UID": 6,
+        "UIIconPath": {
+          "AssetPathName": "/Game/Image/Skill/Abnormal/S_B_TimeAttackDungeon.S_B_TimeAttackDungeon",
+          "SubPathString": ""
+        },
+        "UIIconTooltipDescription": {
+          "TableId": "/Game/Game/Client/Table/TLStringInteractiveDungeonPartyEffect.TLStringInteractiveDungeonPartyEffect",
+          "Key": "ID_TOG_6P_UIIconTooltipDescription",
+          "SourceString": "[돌파 인원] ^<c=@Notification_Highlight>6명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다.",
+          "LocalizedString": "[돌파 인원] ^<c=@Notification_Highlight>6명^</c>\r\n현재 돌파 인원에 맞게 난이도가 조정됩니다."
+        },
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": "ETLFeatureTag::BASE_LH"
+      }
+    }
+  }
+]

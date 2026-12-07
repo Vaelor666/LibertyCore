@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="962093214" id="WDP_SM_Shark_001" revision="0" description="수영 변신체 차르카 전용 스킬" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="962551966" id="SkillSet_WDP_SM_Shark_001_Passive" is_basic_attack="false" is_for_polymorphed_only="true" unlock_condition="kPolymorphLevel" unlock_level="1" skill_enchant_category="kAttack" skill_type="kPassiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kPolymorph">
+      <context uid="0" unlock_level="1" description="차르카 1단계" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1">
+        <presets>
+          <preset guid="962486430">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WDP_SM_SwampNoSlow" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WDP_SM_SwampNoSlow" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="1" unlock_level="1" description="2" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="2" max_skill_level="2">
+        <presets>
+          <preset guid="962420894">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WDP_SM_SwampNoSlow" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WDP_SM_SwampNoSlow" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <context uid="2" unlock_level="1" description="3" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="3" max_skill_level="3">
+        <presets>
+          <preset guid="962355358">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <simple skill_id="WDP_SM_SwampNoSlow" skill_id_disable="false" />
+                <transition>
+                  <use_skill skill_id="WDP_SM_SwampNoSlow" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

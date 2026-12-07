@@ -1,0 +1,857 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringAbnormalLooks_L07_01",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringAbnormalLooks_L07_01",
+    "StringTable": {
+      "TableNamespace": "TLAbnormalLooks_L07_01",
+      "KeysToEntries": {
+        "abn_Event_LizardEgg_UIName": "굵은 랩틸리언 꼬리",
+        "abn_Event_LizardEgg_UIDescription": "랩틸리언의 굵은 꼬리입니다. 부활의 화로에서 어떤 생명체를 소생시킬 수 있습니다.",
+        "abn_Event_LizardTail_DND_UIName": "가는 랩틸리언 꼬리",
+        "abn_Event_LizardTail_DND_UIDescription": "랩틸리언의 가는 꼬리입니다. 20개를 모으면 굵은 꼬리가 됩니다.",
+        "abn_FO_OilAera_Oil_DND_UIName": "기름 흡착",
+        "abn_FO_OilAera_Oil_DND_RankDescription_ValueIndex0": "기름에 흠뻑 젖었습니다. 쉽게 불이 붙을 수 있습니다.",
+        "abn_NPC_BlackKnightShield_A_UIName": "차단막",
+        "abn_NPC_BlackKnightShield_A_RankDescription_ValueIndex0": "모든 공격을 방어합니다. 상태 이상에 걸리면 해제됩니다.",
+        "abn_NPC_BlackKnightShield_A_CCG_UIName": "차단막",
+        "abn_NPC_BlackKnightShield_A_CCG_RankDescription_ValueIndex0": "모든 공격을 방어합니다. 상태 이상에 걸리면 해제됩니다.",
+        "abn_NPC_BlackKnightShield_B_UIName": "강화 차단막",
+        "abn_NPC_BlackKnightShield_B_RankDescription_ValueIndex0": "모든 공격을 방어합니다. 상태 이상에 여러 번 걸리면 해제됩니다.",
+        "abn_NPC_BlackKnightShield_Break_UIName": "보호막",
+        "abn_NPC_BlackKnightShield_Break_RankDescription_ValueIndex0": "피해 흡수",
+        "abn_NPC_BlackKnightShield_Break_2_UIName": "보호막",
+        "abn_NPC_BlackKnightShield_Break_2_RankDescription_ValueIndex0": "피해 흡수",
+        "abn_NPC_BlackKnightShield_B_CCG_UIName": "강화 차단막",
+        "abn_NPC_BlackKnightShield_B_CCG_RankDescription_ValueIndex0": "모든 공격을 방어합니다. 상태 이상에 여러 번 걸리면 해제됩니다.",
+        "abn_NPC_BloodCurse_UIName": "수혈 부작용",
+        "abn_NPC_BloodCurse_RankDescription_ValueIndex0": "칼리그라스의 수혈을 방해 한 대가 입니다. 한번 더 수혈을 방해하여 해당 효과를 받을 시 사망합니다.",
+        "abn_NPC_BloodEye_UIName": "피에 젖은 눈",
+        "abn_NPC_BloodEye_RankDescription_ValueIndex0": "저주 받은 피의 영향으로 30초 동안 평소에 보지 못하던 것을 볼 수 있습니다. 이후 2분간 핏빗 원혼이 깃들 수 없습니다.",
+        "abn_NPC_BloodEye_PassiveOn_UIName": "피에 젖은 눈",
+        "abn_NPC_BloodEye_PassiveOn_RankDescription_ValueIndex0": "저주 받은 피의 영향으로 30초 동안 평소에 보지 못하던 것을 볼 수 있습니다. 이후 2분간 핏빗 원혼이 깃들 수 없습니다.",
+        "abn_NPC_BloodPrice_UIName": "피의 대가",
+        "abn_NPC_BloodPrice_RankDescription_ValueIndex0": "저주 받은 피에 영향을 받아 최대 체력이 3분간 30% 감소합니다.",
+        "abn_NPC_BloodPrice_Normal_UIName": "피의 대가",
+        "abn_NPC_BloodPrice_Normal_RankDescription_ValueIndex0": "저주 받은 피에 영향을 받았습니다.",
+        "abn_NPC_Blood_Number_0_False_UIName": "첫 번째 고문 대상",
+        "abn_NPC_Blood_Number_0_False_RankDescription_ValueIndex0": "칼리그라스의 고문을 첫 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_0_True_UIName": "첫 번째 고문 대상",
+        "abn_NPC_Blood_Number_0_True_RankDescription_ValueIndex0": "칼리그라스의 고문을 첫 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_1_False_UIName": "두 번째 고문 대상",
+        "abn_NPC_Blood_Number_1_False_RankDescription_ValueIndex0": "칼리그라스의 고문을 두 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_1_True_UIName": "두 번째 고문 대상",
+        "abn_NPC_Blood_Number_1_True_RankDescription_ValueIndex0": "칼리그라스의 고문을 두 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_2_False_UIName": "세 번째 고문 대상",
+        "abn_NPC_Blood_Number_2_False_RankDescription_ValueIndex0": "칼리그라스의 고문을 세 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_2_True_UIName": "세 번째 고문 대상",
+        "abn_NPC_Blood_Number_2_True_RankDescription_ValueIndex0": "칼리그라스의 고문을 세 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_3_False_UIName": "네 번째 고문 대상",
+        "abn_NPC_Blood_Number_3_False_RankDescription_ValueIndex0": "칼리그라스의 고문을 네 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_3_True_UIName": "네 번째 고문 대상",
+        "abn_NPC_Blood_Number_3_True_RankDescription_ValueIndex0": "칼리그라스의 고문을 네 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_4_False_UIName": "다섯 번째 고문 대상",
+        "abn_NPC_Blood_Number_4_False_RankDescription_ValueIndex0": "칼리그라스의 고문을 다섯 번째로 감당할 대상입니다.",
+        "abn_NPC_Blood_Number_4_True_UIName": "다섯 번째 고문 대상",
+        "abn_NPC_Blood_Number_4_True_RankDescription_ValueIndex0": "칼리그라스의 고문을 다섯 번째로 감당할 대상입니다.",
+        "abn_NPC_Explosion_Area_TargetMarker_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다. 다른 대상에게 효과를 전이할 수 있습니다.",
+        "abn_NPC_EyeSlash_UIName": "안구 파열",
+        "abn_NPC_EyeSlash_RankDescription_ValueIndex0": "시야가 감소합니다.",
+        "abn_NPC_FlameMark_UIName": "붉은 낙인",
+        "abn_NPC_FlameMark_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다. 다른 대상에게 효과를 전이할 수 있습니다.",
+        "abn_NPC_FlameMark2_UIName": "푸른 낙인",
+        "abn_NPC_FlameMark2_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다. 다른 대상에게 효과를 전이할 수 있습니다.",
+        "abn_NPC_FlameMark_CPD_Hard_UIName": "낙인의 불길",
+        "abn_NPC_FlameMark_CPD_Hard_RankDescription_ValueIndex0": "10초 마다 피해량이 증가하며, 3중첩이 될 경우 화염 지대를 생성합니다. 다른 대상에게 효과를 전이할 수 있습니다.",
+        "abn_NPC_Ghost_Kalligras_UIName": "비명의 그림자",
+        "abn_NPC_Ghost_Kalligras_UIDescription": "칼리그라스가 끄집어낸 모험가의 그림자 입니다. 세 번의 고문 끝에 죽음이 예고되어 있습니다.",
+        "abn_NPC_Ghost_Kalligras_PC_Check_UIName": "피에 젖은 눈",
+        "abn_NPC_Ghost_Kalligras_PC_Check_RankDescription_ValueIndex0": "저주 받은 피의 영향으로 60초 동안 평소에 보지 못하던 것을 볼 수 있습니다.",
+        "abn_NPC_GiantAntErzabe_Larva_UIName": "개미 유충",
+        "abn_NPC_GiantAntErzabe_Larva_RankDescription_ValueIndex0": "안착하기 전의 개미 유충으로, 가까운 대상에게 1회 옮겨갑니다. 일정 시간 후 폭발합니다.",
+        "abn_NPC_GiantAntErzabe_Larva_Settled_UIName": "안착한 개미 유충",
+        "abn_NPC_GiantAntErzabe_Larva_Settled_RankDescription_ValueIndex0": "안착한 개미 유충입니다. 옮겨가지 않습니다. 일정 시간 후 폭발하며 피해를 줍니다",
+        "abn_NPC_GiantAntErzabe_Rage_RankDescription_ValueIndex0": "동족을 잃은 분노로 주는 피해가 증가합니다.",
+        "abn_NPC_GiantAntPoisonPocket_Addict_UIName": "산성 개미 독",
+        "abn_NPC_GiantAntPoisonPocket_Addict_RankDescription_ValueIndex0": "산성 개미 독에 중독되어 지속 피해를 입습니다.",
+        "abn_NPC_GiantAntPrincess_Paralysis_UIName": "마비 맹독",
+        "abn_NPC_GiantAntPrincess_Paralysis_RankDescription_ValueIndex0": "강력한 맹독으로 일정 시간 동안 몸이 마비되었습니다.",
+        "abn_NPC_GrankainPriestDarkPriestS100B_Bind_UIName": "속박",
+        "abn_NPC_GrankainPriestDarkPriestS100B_Bind_RankDescription_ValueIndex0": "일정 시간 동안 이동할 수 없습니다.",
+        "abn_NPC_GrankainPriestDarkPriest_Sleep_UIName": "수면",
+        "abn_NPC_GrankainPriestDarkPriest_Sleep_RankDescription_ValueIndex0": "일정 시간 수면 상태에 빠지지만 공격 받으면 깨어납니다.",
+        "abn_NPC_IronMaiden_UIName": "고문 감옥",
+        "abn_NPC_IronMaiden_RankDescription_ValueIndex0": "고문 감옥에 갇혔습니다. 지속적으로 피해를 입으며 일정시간 뒤 사망합니다.",
+        "abn_NPC_Kalligras_Bloodsphere_PowerUp_UIName": "수혈",
+        "abn_NPC_Kalligras_Bloodsphere_PowerUp_RankDescription_ValueIndex0": "수혈을 통해서 칼리그라스의 공격력이 증가하였습니다.",
+        "abn_NPC_Kimerking_Addict_UIName": "지독한 중독",
+        "abn_NPC_Kimerking_Addict_RankDescription_ValueIndex0": "독에 중독되어 일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_Kimerking_Furious_UIName": "폭주",
+        "abn_NPC_Kimerking_Furious_UIDescription": "폭주 효과를 얻어 주는 피해가 증가합니다.",
+        "abn_NPC_KimerKing_NoTarget_ParalysisPoison_UIName": "마비독",
+        "abn_NPC_KimerKing_NoTarget_ParalysisPoison_UIDescription": "마비독에 걸려 이동불가 상태가 됩니다.마비독으로 인해 충격에 약해진 상태가 됩니다. 피해를 입을 시 추가 피해를 획득합니다.",
+        "abn_NPC_KimerKing_ParalysisPoison_UIName": "마비독",
+        "abn_NPC_KimerKing_ParalysisPoison_UIDescription": "마비독에 걸려 3초 후에 이동불가 상태가 됩니다.마비독으로 인해 충격에 약해진 상태가 됩니다. 피해를 입을 시 추가 피해를 획득합니다.",
+        "abn_Npc_KimerKing_Sedatives_UIName": "진정제",
+        "abn_Npc_KimerKing_Sedatives_UIDescription": "진정제 효과를 얻어 긴장이 완화됩니다. 폭주할 때 해당 효과 획득 시 심신이 안정되어 폭주가 종료됩니다.",
+        "abn_NPC_KnockBack_BarrelBomb_UIName": "밀려남",
+        "abn_NPC_KnockBack_BarrelBomb_RankDescription_ValueIndex0": "밀려납니다.",
+        "abn_NPC_LizardManDaggerman_Stealth_UIName": "은신",
+        "abn_NPC_LizardManDaggerman_Stealth_RankDescription_ValueIndex0": "모습을 숨겨 식별하기 어렵습니다.",
+        "abn_NPC_LizardmanDoubleKey_AirBind_UIName": "물방울 감옥",
+        "abn_NPC_LizardmanDoubleKey_AirBind_RankDescription_ValueIndex0": "물방울에 갇혀 행동불능이 됩니다. 누군가 방울을 터뜨려주지 않으면 일정시간 경과 후 사망합니다.",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Hard_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Hard_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Normal_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Normal_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_PD2_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_PD2_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_FogMission_CPD_Hard_UIName": "지독한 습기",
+        "abn_NPC_LizardmanDoubleKey_FogMission_CPD_Hard_RankDescription_ValueIndex0": "습기가 몸에 달라붙어 있습니다. 제거하지 않으면 번개에 맞은 후 물방울 감옥에 갇히게 됩니다.",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_UIName": "탈진",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_RankDescription_ValueIndex0": "매우 굶주려 탈진하였습니다.",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Hard_UIName": "탈진",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Hard_RankDescription_ValueIndex0": "매우 굶주려 탈진하였습니다.",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Normal_UIName": "탈진",
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Normal_RankDescription_ValueIndex0": "매우 굶주려 탈진하였습니다.",
+        "abn_NPC_LizardmanDoubleKey_Groggy_PD2_UIName": "탈진",
+        "abn_NPC_LizardmanDoubleKey_Groggy_PD2_RankDescription_ValueIndex0": "매우 굶주려 탈진하였습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Hard_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Hard_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Normal_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Normal_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_PD2_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_PD2_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_PD2_UIName": "착화",
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_PD2_RankDescription_ValueIndex0": "일정 시간 동안 피해를 받습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Hard_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Hard_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Normal_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Normal_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_PD2_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_PD2_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Hard_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Hard_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Normal_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Normal_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Predation_PD2_UIName": "포만",
+        "abn_NPC_LizardmanDoubleKey_Predation_PD2_RankDescription_ValueIndex0": "포만감이 들어 기력을 회복하고 강해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_UIName": "공포",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_RankDescription_ValueIndex0": "행동이 불가능합니다.",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Hard_UIName": "공포",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Hard_RankDescription_ValueIndex0": "행동이 불가능합니다.",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Normal_UIName": "공포",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Normal_RankDescription_ValueIndex0": "행동이 불가능합니다.",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_PD2_UIName": "공포",
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_PD2_RankDescription_ValueIndex0": "행동이 불가능합니다.",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_UIName": "굶주림",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_RankDescription_ValueIndex0": "굶주려 광폭해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Hard_UIName": "굶주림",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Hard_RankDescription_ValueIndex0": "굶주려 광폭해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Normal_UIName": "굶주림",
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Normal_RankDescription_ValueIndex0": "굶주려 광폭해졌습니다.",
+        "abn_NPC_LizardmanDoubleKey_SubStance_Paralysis_CPD_Hard_UIName": "마비",
+        "abn_NPC_LizardmanDoubleKey_SubStance_Paralysis_CPD_Hard_RankDescription_ValueIndex0": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_LizardmanDoubleKey_SubStance_PD2_UIName": "굶주림",
+        "abn_NPC_LizardmanDoubleKey_SubStance_PD2_RankDescription_ValueIndex0": "굶주려 광폭해졌습니다.",
+        "abn_NPC_Magnaduk_KnockBack_UIName": "밀려남",
+        "abn_NPC_Magnaduk_KnockBack_RankDescription_ValueIndex0": "밀려납니다.",
+        "abn_NPC_Number_Fail_UIName": "그림자 저주",
+        "abn_NPC_Number_Fail_RankDescription_ValueIndex0": "저주 받은 그림자가 달라붙어 영원히 움직일 수 없습니다. ",
+        "abn_NPC_Number_Success_UIName": "그림자 결박",
+        "abn_NPC_Number_Success_RankDescription_ValueIndex0": "그림자가 달라붙어 일정 시간동안 움직일 수 없습니다.",
+        "abn_NPC_Number_True_UIName": "그림자 결박",
+        "abn_NPC_Number_True_RankDescription_ValueIndex0": "그림자가 달라붙어 일정 시간동안 움직일 수 없습니다.",
+        "abn_NPC_RedmidgetShaman_Stealth_UIName": "은신",
+        "abn_NPC_RedmidgetShaman_Stealth_RankDescription_ValueIndex0": "모습을 숨겨 식별하기 어렵습니다.",
+        "abn_NPC_Revenant_UIName": "원혼",
+        "abn_NPC_Revenant_RankDescription_ValueIndex0": "칼리그라스의 가위에 서린 원혼이, 강력한 공격을 방어한 여파로 모험가의 몸에 깃듭니다.",
+        "abn_NPC_Revenant_Interaction_UIName": "핏빛 원혼",
+        "abn_NPC_Revenant_Interaction_RankDescription_ValueIndex0": "셀 수 없이 많은 원혼이 달라 붙어 피에 이끌리기 시작합니다.",
+        "abn_NPC_Sacrifice_Target1_UIName": "제물의 낙인",
+        "abn_NPC_Sacrifice_Target1_RankDescription_ValueIndex0": "처형의 기둥이 구속하여 당겨옵니다.",
+        "abn_NPC_Sacrifice_Target2_UIName": "제물의 낙인",
+        "abn_NPC_Sacrifice_Target2_RankDescription_ValueIndex0": "처형의 기둥이 구속하여 당겨옵니다.",
+        "abn_NPC_Sacrifice_Target3_UIName": "제물의 낙인",
+        "abn_NPC_Sacrifice_Target3_RankDescription_ValueIndex0": "처형의 기둥이 구속하여 당겨옵니다.",
+        "abn_NPC_Sacrifice_Target4_UIName": "제물의 낙인",
+        "abn_NPC_Sacrifice_Target4_RankDescription_ValueIndex0": "처형의 기둥이 구속하여 당겨옵니다.",
+        "abn_NPC_ScreamlCollect_NPC_UIName": "비명의 제물",
+        "abn_NPC_ScreamlCollect_NPC_RankDescription_ValueIndex0": "사망 시 가까운 비명 수집 장치에 비명이 흡수됩니다.",
+        "abn_NPC_TheEnd_Stun_UIName": "처형 대상",
+        "abn_NPC_TheEnd_Stun_RankDescription_ValueIndex0": "고문실에 떠도는 원혼이 셋 달라붙어 아무런 행동도 할 수 없는 상태입니다. 속박하는 원혼은 일정 거리 이내의 다른 원혼에 영향을 받아 흩어질 수 있습니다.",
+        "abn_NPC_ZombieDog_Paralysis_UIName": "마비",
+        "abn_NPC_ZombieDog_Paralysis_RankDescription_ValueIndex0": "일정 시간 동안 행동 불능 상태가 됩니다.",
+        "abn_NPC_ZombieDog_Rabies_UIName": "광견병",
+        "abn_NPC_ZombieDog_Rabies_RankDescription_ValueIndex0": "광견병에 감염되었습니다.",
+        "abn_OrcMagnaduk_Knockdown_Backward_UIName": "넘어짐",
+        "abn_OrcMagnaduk_Knockdown_Backward_RankDescription_ValueIndex0": "일정 시간 동안 행동할 수 없습니다.",
+        "abn_PC_MatchPuzzle_Debuff_UIName": "최대 생명력 감소",
+        "abn_PC_MatchPuzzle_Debuff_RankDescription_ValueIndex0": "일정 시간 동안 최대 생명력이 감소합니다.",
+        "abn_PC_SubScroll_PD_AreaTaunt_UIName": "위협 확산",
+        "abn_PC_SubScroll_PD_AreaTaunt_UIDescription": "50m 안에 있는 모든 몬스터에게 도발 효과를 줍니다.",
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_RankDescription_ValueIndex0": "영역 안에 있는 모든 몬스터의 방어력을 감소시킵니다.",
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_DND_RankDescription_ValueIndex0": "방어력 감소",
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_UIName": "무장 해제",
+        "abn_PC_SubScroll_CPD_Rampage_Polymorph_UIName": "폭주",
+        "abn_PC_SubScroll_CPD_Rampage_Polymorph_RankDescription_ValueIndex0": "일정 시간 동안 폭주하여 공격 속도와 이동 속도가 증가하며, 공격을 적중시킬 때마다 치명타가 증가하는 효과를 부여받습니다. (최대 10중첩)",
+        "abn_PC_SubScroll_CPD_ChainLightning_Passive_UIName": "천둥의 고리",
+        "abn_PC_SubScroll_CPD_ChainLightning_Passive_RankDescription_ValueIndex0": "기절, 충격, 공포, 속박 등의 상태 이상을 적중시키면 적중시킨 대상을 기준으로 전기를 발산하여 연속적인 피해를 줍니다.",
+        "abn_NPC_SubScroll_CPD_AreaTaunt_UIName": "도발",
+        "abn_PC_SubScroll_CPD_RampageBuff_Adjust_Stat_UIName": "예리한 공격",
+        "abn_PC_SubScroll_CPD_RampageBuff_Adjust_Stat_RankDescription_ValueIndex0": "치명타가 증가합니다.",
+        "abn_NPC_Possession_PassiveB_RankDescription_ValueIndex0": "금방이라도 터져 나올 듯한 분노가 안개의 마력으로 인해 억눌려 있습니다.",
+        "abn_NPC_Possession_PassiveB_UIName": "억제된 분노",
+        "abn_NPC_Possession_PassiveA_Die_UIName": "핏빛 분노",
+        "abn_NPC_Possession_PassiveA_Die_RankDescription_ValueIndex0": "죽음이 찾아오면 핏빛 분노가 모든 것을 집어삼킵니다.",
+        "abn_NPC_GiantAntLequineasse_Web_Precheck": "잠시 후 저주 대상을 마력 핵이 구속하며 일정 시간 동안 움직일 수 없게 됩니다. 구속 시간 동안 보스의 주공격 대상이 됩니다."
+      },
+      "KeysToMetaData": {
+        "abn_NPC_Possession_PassiveA_Die_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Possession_PassiveA_Die_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Possession_PassiveB_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Possession_PassiveB_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_RampageBuff_Adjust_Stat_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_RampageBuff_Adjust_Stat_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_SubScroll_CPD_AreaTaunt_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_ChainLightning_Passive_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_ChainLightning_Passive_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_Rampage_Polymorph_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_Rampage_Polymorph_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_DND_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_CPD_AreaArmorReduction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_PD_AreaTaunt_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_PC_SubScroll_PD_AreaTaunt_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_PC_MatchPuzzle_Debuff_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_PC_MatchPuzzle_Debuff_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_OrcMagnaduk_Knockdown_Backward_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_OrcMagnaduk_Knockdown_Backward_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ZombieDog_Rabies_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ZombieDog_Rabies_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ZombieDog_Paralysis_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ZombieDog_Paralysis_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_TheEnd_Stun_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_TheEnd_Stun_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ScreamlCollect_NPC_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_ScreamlCollect_NPC_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target4_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target4_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target3_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target3_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target1_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Sacrifice_Target1_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Revenant_Interaction_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Revenant_Interaction_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Revenant_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Revenant_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_RedmidgetShaman_Stealth_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_RedmidgetShaman_Stealth_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_Success_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_Success_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_Fail_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Number_Fail_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Magnaduk_KnockBack_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Magnaduk_KnockBack_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_Paralysis_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_Paralysis_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_SubStance_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Rat_Fear_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Predation_Check_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_Weak_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Meteor_CD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_Groggy_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FogMission_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FogMission_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_PD2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_PD2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_FireBurn_CD_CPD_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_AirBind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardmanDoubleKey_AirBind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardManDaggerman_Stealth_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_LizardManDaggerman_Stealth_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KnockBack_BarrelBomb_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KnockBack_BarrelBomb_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Npc_KimerKing_Sedatives_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Npc_KimerKing_Sedatives_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KimerKing_ParalysisPoison_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KimerKing_ParalysisPoison_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KimerKing_NoTarget_ParalysisPoison_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_KimerKing_NoTarget_ParalysisPoison_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kimerking_Furious_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kimerking_Furious_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kimerking_Addict_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kimerking_Addict_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kalligras_Bloodsphere_PowerUp_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Kalligras_Bloodsphere_PowerUp_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_IronMaiden_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_IronMaiden_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GrankainPriestDarkPriest_Sleep_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GrankainPriestDarkPriest_Sleep_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GrankainPriestDarkPriestS100B_Bind_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GrankainPriestDarkPriestS100B_Bind_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntPrincess_Paralysis_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntPrincess_Paralysis_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntPoisonPocket_Addict_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntPoisonPocket_Addict_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntErzabe_Rage_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntErzabe_Larva_Settled_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntErzabe_Larva_Settled_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntErzabe_Larva_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_GiantAntErzabe_Larva_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Ghost_Kalligras_PC_Check_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Ghost_Kalligras_PC_Check_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Ghost_Kalligras_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Ghost_Kalligras_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark_CPD_Hard_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark_CPD_Hard_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_FlameMark_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EyeSlash_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_EyeSlash_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Explosion_Area_TargetMarker_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_4_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_4_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_4_False_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_4_False_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_3_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_3_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_3_False_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_3_False_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_2_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_2_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_2_False_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_2_False_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_1_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_1_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_1_False_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_1_False_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_0_True_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_0_True_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_0_False_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_Blood_Number_0_False_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodPrice_Normal_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodPrice_Normal_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodPrice_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodPrice_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodEye_PassiveOn_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodEye_PassiveOn_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodEye_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodEye_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodCurse_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BloodCurse_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_B_CCG_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_B_CCG_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_Break_2_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_Break_2_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_Break_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_Break_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_B_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_B_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_A_CCG_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_A_CCG_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_A_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_NPC_BlackKnightShield_A_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_FO_OilAera_Oil_DND_RankDescription_ValueIndex0": {
+          "MetaInfo": ""
+        },
+        "abn_FO_OilAera_Oil_DND_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Event_LizardTail_DND_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Event_LizardTail_DND_UIName": {
+          "MetaInfo": ""
+        },
+        "abn_Event_LizardEgg_UIDescription": {
+          "MetaInfo": ""
+        },
+        "abn_Event_LizardEgg_UIName": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

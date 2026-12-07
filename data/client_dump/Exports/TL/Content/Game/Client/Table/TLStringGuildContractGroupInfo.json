@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringGuildContractGroupInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringGuildContractGroupInfo",
+    "StringTable": {
+      "TableNamespace": "TLGuildContractGroupInfo",
+      "KeysToEntries": {
+        "Party_MemorialFormatText": "연대기 {0} 완료",
+        "Event_MemorialFormatText": "연대기 {0} 완료"
+      },
+      "KeysToMetaData": {
+        "Event_MemorialFormatText": {
+          "MetaInfo": ""
+        },
+        "Party_MemorialFormatText": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

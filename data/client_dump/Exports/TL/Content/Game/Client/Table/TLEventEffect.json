@@ -1,0 +1,2553 @@
+[
+  {
+    "Type": "TLJsonDataTable",
+    "Name": "TLEventEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'TLJsonDataTable'",
+    "Package": "/Game/Game/Client/Table/TLEventEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'TLEventEffect'",
+        "ObjectPath": "/Script/TLScheme"
+      }
+    },
+    "Rows": {
+      "EE_Dummy": {
+        "UId": 18000000,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_FireOrb_001_Sprite.EENameplate_Icon_FireOrb_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Dummy_UIName",
+          "SourceString": "#더미 EE",
+          "LocalizedString": "#더미 EE"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Dummy_Description",
+          "SourceString": "#더미용 EE입니다. (테스트용)",
+          "LocalizedString": "#더미용 EE입니다. (테스트용)"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_FireOrb_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_FireOrb_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_AntPheromone": {
+        "UId": 18000001,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_AntPheromone_001_Sprite.EENameplate_Icon_AntPheromone_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_AntPheromone_UIName",
+          "SourceString": "버섯 채취 타액",
+          "LocalizedString": "버섯 채취 타액"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_AntPheromone_Description",
+          "SourceString": "#핏빛 버섯에 사용하면 버섯 조각을 얻을 수 있습니다.",
+          "LocalizedString": "#핏빛 버섯에 사용하면 버섯 조각을 얻을 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_AntPheromone_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_AntPheromone_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Liquid_A_UFX.Play_On_ItemDrop_Liquid_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_OrcFireOrb": {
+        "UId": 18000002,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_FireOrb_001_Sprite.EENameplate_Icon_FireOrb_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_OrcFireOrb_UIName",
+          "SourceString": "불의 기운",
+          "LocalizedString": "불의 기운"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_OrcFireOrb_Description",
+          "SourceString": "#프라마칸의 힘으로 화염에 대한 저항력을 얻었습니다.",
+          "LocalizedString": "#프라마칸의 힘으로 화염에 대한 저항력을 얻었습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_FireOrb_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_FireOrb_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Fire_A",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_WolfTail": {
+        "UId": 18000003,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_WolfTail_001_Sprite.EENameplate_Icon_WolfTail_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_WolfTail_UIName",
+          "SourceString": "늑대 꼬리",
+          "LocalizedString": "늑대 꼬리"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_WolfTail_Description",
+          "SourceString": "#납품 상자에 납품한 수에 따라 늑대 사냥 대회의 승자가 결정됩니다.",
+          "LocalizedString": "#납품 상자에 납품한 수에 따라 늑대 사냥 대회의 승자가 결정됩니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_WolfTail_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_WolfTail_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_B",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_System_Sensor": {
+        "UId": 18000006,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_System_Sensor_UIName",
+          "SourceString": "#시스템 디폴트",
+          "LocalizedString": "#시스템 디폴트"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_System_Sensor_Description",
+          "SourceString": "#이펙트 획득 체크용 시스템 디폴트용 EE",
+          "LocalizedString": "#이펙트 획득 체크용 시스템 디폴트용 EE"
+        },
+        "SortPriority": 0,
+        "HiveEntity": null,
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_WolfRune": {
+        "UId": 18000007,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_WolfRune_001_Sprite.EENameplate_Icon_WolfRune_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_WolfRune_UIName",
+          "SourceString": "늑대의 룬",
+          "LocalizedString": "늑대의 룬"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_WolfRune_Description",
+          "SourceString": "#늑대의 기운이 서려있는 작은 돌 조각",
+          "LocalizedString": "#늑대의 기운이 서려있는 작은 돌 조각"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_I_DE_Rune_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_I_DE_Rune_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Common",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Soulstone": {
+        "UId": 18000009,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_OverLoad_001_Sprite.EENameplate_Icon_OverLoad_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Soulstone_UIName",
+          "SourceString": "혼돈수",
+          "LocalizedString": "혼돈수"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Soulstone_Description",
+          "SourceString": "#억울하게 죽은 영혼이 결정으로 변형된 보석",
+          "LocalizedString": "#억울하게 죽은 영혼이 결정으로 변형된 보석"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_OverLoad_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_OverLoad_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Stardust": {
+        "UId": 18000010,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Stardust_001_Sprite.EENameplate_Icon_Stardust_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Stardust_UIName",
+          "SourceString": "별의 가루",
+          "LocalizedString": "별의 가루"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Stardust_Description",
+          "SourceString": "#별의 힘을 지닌 신비한 가루",
+          "LocalizedString": "#별의 힘을 지닌 신비한 가루"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_Stardust_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_Stardust_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicPowder_A_UFX.Play_On_ItemDrop_MagicPowder_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_ScaleSkin": {
+        "UId": 18000011,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_ScaleSkin_001_Sprite.EENameplate_Icon_ScaleSkin_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_ScaleSkin_UIName",
+          "SourceString": "달빛 비늘",
+          "LocalizedString": "달빛 비늘"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_ScaleSkin_Description",
+          "SourceString": "#재봉 조합이 상단들을 통해 납품 받는 달빛 사막 동물의 달빛 비늘.",
+          "LocalizedString": "#재봉 조합이 상단들을 통해 납품 받는 달빛 사막 동물의 달빛 비늘."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_ScaleSkin_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_ScaleSkin_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Skin_A_UFX.Play_On_ItemDrop_Skin_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "T_EE_TaxCarrier": {
+        "UId": 18000012,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "Namespace": "TLEventEffect",
+          "Key": "T_EE_TaxCarrier_UIName",
+          "SourceString": "#세금 수송 택스 캐리어 EE",
+          "LocalizedString": "#세금 수송 택스 캐리어 EE"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "T_EE_TaxCarrier_Description",
+          "SourceString": "#세금 수송 택스 캐리어 EE 테스트용",
+          "LocalizedString": "#세금 수송 택스 캐리어 EE 테스트용"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_FireOrb_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_FireOrb_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Manastone": {
+        "UId": 18000013,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Manastone_001_Sprite.EENameplate_Icon_Manastone_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Manastone_UIName",
+          "SourceString": "마정석",
+          "LocalizedString": "마정석"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Manastone_Description",
+          "SourceString": "#의문의 마력이 마물에 깃들어 생겨난 마석",
+          "LocalizedString": "#의문의 마력이 마물에 깃들어 생겨난 마석"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_Manastone_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_Manastone_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicStone_A_UFX.Play_On_ItemDrop_MagicStone_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Phlogopite": {
+        "UId": 18000014,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Souvenir_001_Sprite.EENameplate_Icon_Souvenir_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Phlogopite_UIName",
+          "SourceString": "금운모",
+          "LocalizedString": "금운모"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Phlogopite_Description",
+          "SourceString": "#돌에 금 조각이 일부 섞인 형태의 모래알처럼 작은 암석",
+          "LocalizedString": "#돌에 금 조각이 일부 섞인 형태의 모래알처럼 작은 암석"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_Phlogopite_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_Phlogopite_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Stone_A_UFX.Play_On_ItemDrop_Stone_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_RedStone": {
+        "UId": 18000015,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_RedPowder_001_Sprite.EENameplate_Icon_RedPowder_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_RedStone_UIName",
+          "SourceString": "불꽃 가루",
+          "LocalizedString": "불꽃 가루"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_RedStone_Description",
+          "SourceString": "#투아렌 휘하 오크들이 가지고 있던 타오르는 가루",
+          "LocalizedString": "#투아렌 휘하 오크들이 가지고 있던 타오르는 가루"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_RedPowder_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_RedPowder_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicPowder_A_UFX.Play_On_ItemDrop_MagicPowder_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_SoulFragment": {
+        "UId": 18000016,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_SoulFragment_001_Sprite.EENameplate_Icon_SoulFragment_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_SoulFragment_UIName",
+          "SourceString": "빛의 파편",
+          "LocalizedString": "빛의 파편"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_SoulFragment_Description",
+          "SourceString": "#성스러운 빛의 결계를 강화하기 위한 재료",
+          "LocalizedString": "#성스러운 빛의 결계를 강화하기 위한 재료"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_SoulFragment_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_SoulFragment_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicStone_B_UFX.Play_On_ItemDrop_MagicStone_B_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Talisman": {
+        "UId": 18000017,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Talisman_001_Sprite.EENameplate_Icon_Talisman_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Talisman_UIName",
+          "SourceString": "탈리스만",
+          "LocalizedString": "탈리스만"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_Talisman_Description",
+          "SourceString": "#아키두 오크의 마력이 담긴 장신구",
+          "LocalizedString": "#아키두 오크의 마력이 담긴 장신구"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_Talisman_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_Talisman_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Common",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_BellFlowerSeed": {
+        "UId": 18000018,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_BellFlowerSeed_001_Sprite.EENameplate_Icon_BellFlowerSeed_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_BellFlowerSeed_UIName",
+          "SourceString": "초롱씨앗",
+          "LocalizedString": "초롱씨앗"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_BellFlowerSeed_Description",
+          "SourceString": "#왓슨 형제에게 납품한 수에 따라 보상이 결정됩니다.",
+          "LocalizedString": "#왓슨 형제에게 납품한 수에 따라 보상이 결정됩니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_BellFlowerSeed_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_BellFlowerSeed_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_B",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Oort": {
+        "UId": 18000019,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Oort_001_Sprite.EENameplate_Icon_Oort_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Oort_UIName",
+          "SourceString": "오르트",
+          "LocalizedString": "오르트"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Oort_Description",
+          "SourceString": "페이포르 꽃에 사용하면 페이포르 꽃잎을 얻을 수 있습니다.",
+          "LocalizedString": "페이포르 꽃에 사용하면 페이포르 꽃잎을 얻을 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_Oort_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_Oort_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicGlass_A_UFX.Play_On_ItemDrop_MagicGlass_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_ObsidianShard": {
+        "UId": 18000020,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_ObsidianShard_001_Sprite.EENameplate_Icon_ObsidianShard_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_ObsidianShard_UIName",
+          "SourceString": "흑요석 파편",
+          "LocalizedString": "흑요석 파편"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_ObsidianShard_Description",
+          "SourceString": "#코이 가문의 드워프들이 납품받는 검은모루 주둔지의 광물.",
+          "LocalizedString": "#코이 가문의 드워프들이 납품받는 검은모루 주둔지의 광물."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'EE_Mesh_ObsidianShard_001'",
+          "ObjectPath": "/Game/Hive/Item/EE_Mesh_ObsidianShard_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicStone_B_UFX.Play_On_ItemDrop_MagicStone_B_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_ElfSpirit": {
+        "UId": 18000021,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_ElfSpirit_Sprite.EENameplate_Icon_ElfSpirit_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_ElfSpirit_UIName",
+          "SourceString": "엘프의 영혼",
+          "LocalizedString": "엘프의 영혼"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_ElfSpirit_Description",
+          "SourceString": "#과거 희생당한 엘프들의 영혼",
+          "LocalizedString": "#과거 희생당한 엘프들의 영혼"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_ElfSpirit_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_ElfSpirit_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Soul_A_UFX.Play_On_ItemDrop_Soul_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_MutantEnergy": {
+        "UId": 18000022,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_MutantNucleus_Sprite.EENameplate_Icon_MutantNucleus_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_MutantEnergy_UIName",
+          "SourceString": "변종핵",
+          "LocalizedString": "변종핵"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_MutantEnergy_Description",
+          "SourceString": "모든 변이의 원인이자 마력의 핵심 세포덩어리",
+          "LocalizedString": "모든 변이의 원인이자 마력의 핵심 세포덩어리"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_MutantNucleus_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_MutantNucleus_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_B",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Organism_B_UFX.Play_On_ItemDrop_Organism_B_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_AbyssalWaste": {
+        "UId": 18000023,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_BellFlowerSeed_001_Sprite.EENameplate_Icon_BellFlowerSeed_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_AbyssalWaste_UIName",
+          "SourceString": "붉은 역청",
+          "LocalizedString": "붉은 역청"
+        },
+        "Description": {
+          "Namespace": "TLEventEffect",
+          "Key": "EE_AbyssalWaste_Description",
+          "SourceString": "#역청 정화 장치에 납품한 수에 따라 보상이 결정됩니다.",
+          "LocalizedString": "#역청 정화 장치에 납품한 수에 따라 보상이 결정됩니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_AbyssalWaste_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_AbyssalWaste_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Liquid_A_UFX.Play_On_ItemDrop_Liquid_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_ManaNucleus": {
+        "UId": 18000024,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_ManaNucleus_001_Sprite.EENameplate_Icon_ManaNucleus_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_ManaNucleus_UIName",
+          "SourceString": "마력핵",
+          "LocalizedString": "마력핵"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_ManaNucleus_Description",
+          "SourceString": "얼음 골렘들을 이루고 있는 마력의 정수",
+          "LocalizedString": "얼음 골렘들을 이루고 있는 마력의 정수"
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_ManaNucleus_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_ManaNucleus_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_MagicStone_B_UFX.Play_On_ItemDrop_MagicStone_B_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_BodyFluid": {
+        "UId": 18000025,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_bodyfluid_Sprite.EENameplate_Icon_bodyfluid_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_BodyFluid_UIName",
+          "SourceString": "맑은 체액",
+          "LocalizedString": "맑은 체액"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_bodyfluid_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_bodyfluid_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Organism_B",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SpecialSound/On_ItemDrop_Exceptions/Play_On_ItemDrop_Liquid_A_UFX.Play_On_ItemDrop_Liquid_A_UFX",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Arena_BattlePoint": {
+        "UId": 18000026,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/Image/Icon/EE/EENameplate_Icon_Arena_Sprite.EENameplate_Icon_Arena_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/Arena/Tex_Arena_EE_Icon_Arena_Sprite.Tex_Arena_EE_Icon_Arena_Sprite",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Arena_BattlePoint_UIName",
+          "SourceString": "전장의 증표",
+          "LocalizedString": "전장의 증표"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Arena_BattlePoint_Description",
+          "SourceString": "상대를 처치하면 증표를 획득할 수 있습니다.",
+          "LocalizedString": "상대를 처치하면 증표를 획득할 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": null,
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_EventMod_DemonicPower": {
+        "UId": 18000027,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_RedStone_001_Sprite.EENameplate_Icon_RedStone_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_RedStone_001_Sprite.EENameplate_Icon_RedStone_001_Sprite",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_EventMod_DemonicPower_UIName",
+          "SourceString": "마계의 힘",
+          "LocalizedString": "마계의 힘"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_EventMod_DemonicPower_Description",
+          "SourceString": "상대를 처치하면 마계의 힘을 뺏을 수 있습니다.",
+          "LocalizedString": "상대를 처치하면 마계의 힘을 뺏을 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_I_Flame_HighPressure_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_I_Flame_HighPressure_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_Xmas_EventEffect": {
+        "UId": 18000028,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_Snowball_001_Sprite.EENameplate_Icon_Snowball_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Xmas_EventEffect_UIName",
+          "SourceString": "눈덩이",
+          "LocalizedString": "눈덩이"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_Xmas_EventEffect_Description",
+          "SourceString": "상대를 처치하면 눈덩이를 획득할 수 있습니다.",
+          "LocalizedString": "상대를 처치하면 눈덩이를 획득할 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_SnowBall_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_SnowBall_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": true,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Event/SnowBattle/AT_PC_Interaction_SnowBalloon_Projectile.AT_PC_Interaction_SnowBalloon_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_SE_EventEffect_Water_1": {
+        "UId": 18000029,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/Image/Icon/EE/EENameplate_Icon_WaterBall_001_Sprite.EENameplate_Icon_WaterBall_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringContents.TLStringContents",
+          "Key": "TEXT_WATERBATTLE_FO_NAME_001",
+          "SourceString": "물풍선",
+          "LocalizedString": "물풍선"
+        },
+        "Description": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_WaterBattle_EventEffect_Description",
+          "SourceString": "상대를 처치하면 물풍선을 획득할 수 있습니다.",
+          "LocalizedString": "상대를 처치하면 물풍선을 획득할 수 있습니다."
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_WaterBalloon_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_WaterBalloon_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "None",
+        "OverrideDropSound": {
+          "AssetPathName": "/Game/Sound/SoundAsset/Event/SFX/FO/OS/FO_OneState_WaterBalloon/Play_FO_OneState_WaterBalloon_Enter.Play_FO_OneState_WaterBalloon_Enter",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": true,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Event/WaterBattle/AT_PC_Interaction_WaterBalloon_Projectile.AT_PC_Interaction_WaterBalloon_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      },
+      "EE_FE_Spirit": {
+        "UId": 18000030,
+        "AutoPick": "EBool::T",
+        "ItemGrade": "EItemGrade::kMisc",
+        "ItemCategory": "EItemCategory::kEventMisc",
+        "NameplateIconPath": {
+          "AssetPathName": "/Game/UI/Texture/UI_Texture/NamePlate_Opt2x/EE/EENameplate_Icon_OverLoad_001_Sprite.EENameplate_Icon_OverLoad_001_Sprite",
+          "SubPathString": ""
+        },
+        "EventEffectIcon": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "IconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "UIName": {
+          "TableId": "/Game/Game/Client/Table/TLStringEventEffect.TLStringEventEffect",
+          "Key": "EE_FE_Spirit_UIName",
+          "SourceString": "영력",
+          "LocalizedString": "영력"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "SortPriority": 0,
+        "HiveEntity": {
+          "ObjectName": "HiveEntityData'HV_EE_Mesh_OverLoad_001'",
+          "ObjectPath": "/Game/Hive/Item/HV_EE_Mesh_OverLoad_001.0"
+        },
+        "OffHandHiveEntity": null,
+        "EffectIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "SoundType": "Magic_A",
+        "OverrideDropSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "OverrideUseSound": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "Material": "EItemMaterial::None",
+        "EquipSct": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "EquipSctAbnormalIds": [],
+        "ForceAutoPickup": false,
+        "ShowUseSystemMessage": true,
+        "SpecialShopOpenUIKey": {
+          "RowName": "None"
+        },
+        "AmmoLevel": 0,
+        "ItemSctOverride": {
+          "SctDropStay": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemAbsorb": {
+            "AssetPathName": "None",
+            "SubPathString": ""
+          },
+          "SctItemLeave": {
+            "AssetPathName": "/Game/ActionTree/Item/Drop_effect/AT_Drop_EventEffect_Absorb_Projectile.AT_Drop_EventEffect_Absorb_Projectile",
+            "SubPathString": ""
+          }
+        },
+        "ItemTooltipViewItemId": "None",
+        "HighResIconPath": {
+          "AssetPathName": "None",
+          "SubPathString": ""
+        },
+        "ItemCategoryOverride": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageFormat": {
+          "CultureInvariantString": null
+        },
+        "ItemTooltipProhibitedMessageArgus": [],
+        "PublisherTag": "ETLPublisherTag::ALL",
+        "FeatureTag": {
+          "FeatureTag": "ETLFeatureTag::BASE_LH"
+        }
+      }
+    }
+  }
+]

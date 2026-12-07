@@ -1,0 +1,376 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringCharacterJumpingWeaponData",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringCharacterJumpingWeaponData",
+    "StringTable": {
+      "TableNamespace": "TLStringCharacterJumpingWeaponData",
+      "KeysToEntries": {
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Sword": "강력한 돌진과 생존력으로 전장을 휘젓는 근접 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Dagger": "폭발적인 순간 화력으로 적을 처형하는 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Crossbow": "빠른 기동력과 원거리 화력을 동시에 갖춘 공격형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Bow": "긴 사거리로 적을 견제하면서 아군을 보조하는 지원형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Staff": "광역 공격과 강력한 마법 피해를 퍼붓는 공격형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Wand": "높은 생존력으로 꾸준히 싸우는 공격형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Spear": "압도적인 파괴력으로 전선을 돌파하는 방어형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Orb": "강력한 범위 공격으로 적을 제압하는 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Gauntlet": "강력한 한방으로 적을 제압하는 근접 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Sword2h": "강력한 돌진과 생존력으로 전장을 휘젓는 근접 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Dagger": "끈질긴 추격과 연계 공격으로 적을 마무리하는 공격형 검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Crossbow": "폭발적인 원거리 화력과 돌진 능력을 겸비한 공격형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Bow": "전선 유지력과 원거리 견제를 모두 갖춘 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Staff": "방어 기술과 마법을 조합해 다재다능하게 싸우는 방어형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Wand": "생존력과 마법 지원 능력을 겸비한 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Spear": "강력한 돌파력으로 적진을 무너뜨리는 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Orb": "마법으로 강화된 생존술로 아군을 보호하는 지원형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Gauntlet": "빠른 접근과 난전 능력에 특화된 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Sword2h": "폭발적인 순간 화력으로 적을 처형하는 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Sword": "끈질긴 추격과 연계 공격으로 적을 마무리하는 공격형 검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Crossbow": "기습과 추격에 특화된 원거리 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Bow": "은신과 순간의 저격으로 적을 노리는 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Staff": "교란과 마법 피해를 활용하는 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Wand": "생존 능력을 갖춘 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Spear": "빠른 연계와 기동력으로 적을 압박하는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Orb": "환영과 마법으로 적을 혼란시키는 공격형 암살 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Gauntlet": "빠른 공격과 연속 콤보를 구사하는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Sword2h": "빠른 기동력과 원거리 화력을 동시에 갖춘 공격형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Sword": "폭발적인 원거리 화력과 돌진 능력을 겸비한 공격형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Dagger": "기습과 추격에 특화된 원거리 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Bow": "강력한 원거리 화력으로 적을 제압하는 공격형 정통 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Staff": "마법과 사격을 조합해 폭넓게 활약하는 공격형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Wand": "지속적으로 적을 꾸준히 괴롭히는 원거리 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Spear": "거리 조절과 기동전에 강한 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Orb": "강력한 마법을 연속으로 퍼붓는 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Gauntlet": "원거리와 근접을 자유롭게 넘나드는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Sword2h": "긴 사거리로 적을 견제하면서 아군을 보조하는 지원형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Sword": "전선 유지력과 원거리 견제를 모두 갖춘 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Dagger": "은신과 순간의 저격으로 적을 노리는 공격형 암살자",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Crossbow": "강력한 원거리 화력으로 적을 제압하는 공격형 정통 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Staff": "광역 마법과 장거리 공격에 특화된 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Wand": "아군을 지원하며 가장 안정적으로 보조하는 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Spear": "높은 기동력으로 전장을 누비는 원거리 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Orb": "지원과 공격을 모두 수행하는 다재다능한 지원형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Gauntlet": "적과 거리를 자유롭게 조절하는 방어형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Sword2h": "광역 공격과 강력한 마법 피해를 퍼붓는 공격형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Sword": "방어 기술과 마법을 조합해 다재다능하게 싸우는 방어형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Dagger": "교란과 마법 피해를 활용하는 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Crossbow": "마법과 사격을 조합해 폭넓게 활약하는 공격형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Bow": "광역 마법과 장거리 공격에 특화된 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Wand": "강력한 마법과 지원 능력을 모두 갖춘 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Spear": "강력한 마법을 쏟고 창으로 압박을 이어가는 지원형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Orb": "폭발적인 광역 피해를 주는 정통 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Gauntlet": "근접 전투에 능한 공격형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Sword2h": "높은 생존력으로 꾸준히 싸우는 공격형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Sword": "생존력과 마법 지원 능력을 겸비한 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Dagger": "생존 능력을 갖춘 지원형 마도사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Crossbow": "지속적으로 적을 꾸준히 괴롭히는 원거리 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Bow": "아군을 지원하며 가장 안정적으로 보조하는 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Staff": "강력한 마법과 지원 능력을 모두 갖춘 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Spear": "자신을 보호하며 끊임없이 공격을 이어가는 방어형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Orb": "강력한 쉴드로 피해를 예방하며 아군을 돕는 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Gauntlet": "치유와 난전 능력을 겸비한 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Sword2h": "압도적인 파괴력으로 전선을 돌파하는 방어형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Sword": "강력한 돌파력으로 적진을 무너뜨리는 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Dagger": "빠른 연계와 기동력으로 적을 압박하는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Crossbow": "거리 조절과 기동전에 강한 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Bow": "높은 기동력으로 전장을 누비는 원거리 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Staff": "강력한 마법을 쏟고 창으로 압박을 이어가는 지원형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Wand": "자신을 보호하며 끊임없이 공격을 이어가는 방어형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Orb": "강력한 돌격과 마법 공격을 함께 사용하는 공격형 마창사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Gauntlet": "압도적인 돌파력으로 적진을 흔드는 방어형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Sword2h": "강력한 범위 공격으로 적을 제압하는 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Sword": "마법으로 강화된 생존술로 아군을 보호하는 지원형 마검사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Dagger": "환영과 마법으로 적을 혼란시키는 공격형 암살 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Crossbow": "강력한 마법을 연속으로 퍼붓는 지원형 마궁사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Bow": "지원과 공격을 모두 수행하는 다재다능한 지원형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Staff": "폭발적인 광역 피해를 주는 정통 공격형 마법사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Wand": "강력한 쉴드로 피해를 예방하며 아군을 돕는 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Spear": "강력한 돌격과 마법 공격을 함께 사용하는 공격형 마창사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Gauntlet": "마법과 격투를 결합한 공격형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Sword2h": "강력한 한방으로 적을 제압하는 근접 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Sword": "빠른 접근과 난전 능력에 특화된 공격형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Dagger": "빠른 공격과 연속 콤보를 구사하는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Crossbow": "원거리와 근접을 자유롭게 넘나드는 공격형 투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Bow": "적과 거리를 자유롭게 조절하는 방어형 궁수",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Staff": "근접 전투에 능한 공격형 마투사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Wand": "치유와 난전 능력을 겸비한 지원형 치유사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Spear": "압도적인 돌파력으로 적진을 흔드는 방어형 전사",
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Orb": "마법과 격투를 결합한 공격형 마투사"
+      },
+      "KeysToMetaData": {
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword2h_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Sword_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Dagger_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Crossbow_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Bow_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Staff_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Wand_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Orb": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Spear_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Orb_SUB_Gauntlet": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Sword2h": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Sword": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Dagger": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Crossbow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Bow": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Staff": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Wand": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Spear": {
+          "MetaInfo": ""
+        },
+        "TEXT_RES_JUMPING_WEAPON_COM_Gauntlet_SUB_Orb": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

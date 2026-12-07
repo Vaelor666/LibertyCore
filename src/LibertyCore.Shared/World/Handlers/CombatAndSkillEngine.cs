@@ -111,6 +111,13 @@ public sealed class CombatAndSkillEngine(
                 HitTimeMs = impact.HitTimeMs,
                 Flag21 = 1
             };
+            logger.LogDebug(
+                "[SkillTiming] HitFrame Skill=0x{SkillHash:X8} Target={TargetEntityId} HitTimeMs={HitTimeMs} AppliedDamage={AppliedDamage} RemainingHp={RemainingHp}",
+                impact.SkillHash,
+                targetNpc.EntityId,
+                impact.HitTimeMs,
+                appliedDamage,
+                targetNpc.CurrentHp);
             if (impact.RawDamage >= 300)
             {
                 hitEffect.IsCritical = 1;
@@ -259,6 +266,12 @@ public sealed class CombatAndSkillEngine(
                         OwnerEntityId = 1UL
                     }.ToByteArray()));
 
+                // Immediately clear active cast montage (1881241310), pending hits, action lock, and input lock
+                // matching retail 231357.pcapng [350..351] (0x1234443B + 0x1234444A) so WASD unlocks immediately on kill.
+                session.CurrentTargetEntityId = 0;
+                session.PendingPlayerHits.Clear();
+                EmitCastCompletePackets(session, outboundWriter);
+
                 if (session.ZoneId == WorldPacketRouter.TutorialZoneId)
                 {
                     tutorialDirector.AdvanceOnNpcDefeated(session, targetNpc, now, outboundWriter);
@@ -303,14 +316,16 @@ public sealed class CombatAndSkillEngine(
         if (session.ActiveCastMontageSeq > 0)
         {
             int montageSeq = session.ActiveCastMontageSeq;
+            uint montageSlotType = session.ActiveCastMontageSlotType > 0 ? session.ActiveCastMontageSlotType : 44u;
             session.ActiveCastMontageSeq = 0;
+            session.ActiveCastMontageSlotType = 0;
             outboundWriter.TryWrite(new RawPacketFrame(
                 WorldOpcodes.ZoneActorStateRemoveNotifyS2C,
                 new ZoneActorStateRemoveNotify
                 {
                     StateHash = 1881241310u,
                     EntityId = session.EntityId,
-                    SlotType = 44u,
+                    SlotType = montageSlotType,
                     TargetEntityId = session.EntityId,
                     Sequence = montageSeq,
                     Flag6 = 1

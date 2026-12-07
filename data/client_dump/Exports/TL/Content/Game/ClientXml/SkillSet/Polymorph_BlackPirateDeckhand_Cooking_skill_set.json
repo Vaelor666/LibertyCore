@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hero_skill_set guid="971482719" id="Polymorph_BlackPirateDeckhand_Cooking_skill_set" revision="0" description="검은 칼 해적단 심부름꾼 요리 스킬셋" feature_tag="BASE_LH" publisher_tag="ALL" defense_complex_guid="0" _fsg_copyable="true" _fsg_movable="true">
+  <skill_complex_list>
+    <skill_complex guid="972026402" description="부침개 요리" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BlackPirateDeckhand_Cooking1" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971829794" description="요리">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking1_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking1" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking2_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking2" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking3_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking3" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="971895346" description="생선 요리" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BlackPirateDeckhand_Cooking2" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971698738" description="요리">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking1_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking1" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking2_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking2" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking3_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking3" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+    <skill_complex guid="971764284" description="탕 요리" is_basic_attack="false" is_for_polymorphed_only="false" id="SkillSet_BlackPirateDeckhand_Cooking3" skill_enchant_category="kNone" skill_type="kActiveSkill" feature_tag="BASE_LH" publisher_tag="ALL" skill_slot_affinity="kDefenseAction" unlock_level="1">
+      <context uid="0" feature_tag="BASE_LH" publisher_tag="ALL" min_skill_level="1" max_skill_level="1" unlock_level="1">
+        <presets>
+          <preset guid="971567676" description="요리">
+            <default uid="0" is_toggle_slot="false">
+              <combo_state_default>
+                <complex default_skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" default_skill_id_disable="false">
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking1_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking1" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking2_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking2" skill_id_disable="false" />
+                  </if_abnormal_state>
+                  <if_abnormal_state min_count="1" description="타이밍 On" abnormal_state_id="abn_NPC_BlackPirateDeckhand_Cooking3_QTE" contents_tag="kContents_Event">
+                    <set_skill skill_id="Skill_BlackPirateDeckhand_Cooking3" skill_id_disable="false" />
+                  </if_abnormal_state>
+                </complex>
+                <transition>
+                  <use_skill skill_id="Skill_BlackPirateDeckhand_Cooking_Fail" next_combo_state="kComboStateDefault" />
+                </transition>
+              </combo_state_default>
+            </default>
+          </preset>
+        </presets>
+      </context>
+      <trait_list />
+    </skill_complex>
+  </skill_complex_list>
+  <custom_list />
+</hero_skill_set>

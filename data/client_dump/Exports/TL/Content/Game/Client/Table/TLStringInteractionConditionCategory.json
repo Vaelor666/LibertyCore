@@ -1,0 +1,524 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringInteractionConditionCategory",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringInteractionConditionCategory",
+    "StringTable": {
+      "TableNamespace": "TLInteractionConditionCategory",
+      "KeysToEntries": {
+        "TowerOfGreed_Effect_Stellar_ErrorMsgForOppositCondition": "^<c=@Codex_AD_HN>{0}^</c> 상태에서 사용 불가",
+        "TowerOfGreed_Effect_Stellar_ErrorMsg": "^<imgf=IMG_DetectionRangeOut>^<c=@Codex_AD_HN>{0}^</c> 상태 필요",
+        "Item_ErrorMsg": "{0} 필요",
+        "Item_ConsumeAll_ErrorMsg": "{0} 필요",
+        "Effect_ErrorMsg": "{0} 상태 필요",
+        "Effect_ErrorMsgForOppositCondition": "{0} 상태에서 사용 불가",
+        "EventEffect_ErrorMsg": "{0} 필요",
+        "EventEffect_ConsumeAll_ErrorMsg": "{0} 필요",
+        "Effect_Xmas_ErrorMsg": "변신 후 사용 가능",
+        "Effect_Xmas_ErrorMsgForOppositCondition": "변신 후 사용 가능",
+        "GuildMaster_ErrorMsg": "길드장만 사용",
+        "GuildLevel_ErrorMsg": "길드 {0}레벨 이상",
+        "CastleOwner_ErrorMsg": "군단장만 사용",
+        "CastleGuildMember_ErrorMsg": "군단만 사용",
+        "CastleGuildMember_ErrorMsgForOppositCondition": "군단 사용 불가",
+        "CastleGuildMember_WithUnion_ErrorMsg": "군단 및 군단의 연합만 사용",
+        "CastleGuildMember_WithUnion_ErrorMsgForOppositCondition": "군단 및 군단의 연합 사용 불가",
+        "CastleAllyGuild_ErrorMsg": "군단의 우호 길드만 사용",
+        "CastleAllyGuild_ErrorMsgForOppositCondition": "군단의 우호 길드 사용 불가",
+        "EnableOwnerGuild_ErrorMsg": "점령한 길드만 사용",
+        "EnableOwnerGuild_ErrorMsgForOppositCondition": "이미 점령 중인 길드",
+        "EnableOwnerGuild_WithUnion_ErrorMsg": "점령한 길드와 연합만 사용",
+        "EnableOwnerGuild_WithUnion_ErrorMsgForOppositCondition": "이미 점령 중인 길드와 연합",
+        "EnableAllyGuild_ErrorMsg": "점령 길드의 우호 길드만 사용",
+        "EnableAllyGuild_ErrorMsgForOppositCondition": "점령 길드의 우호 길드는 사용 불가",
+        "Tribe_ErrorMsg": "{0} 소속 사용",
+        "Tribe_ErrorMsgForOppositCondition": "{0} 소속 사용 불가",
+        "Level_ErrorMsg": "{0}레벨 이상",
+        "Level_ErrorMsgForOppositCondition": "{0}레벨 이하",
+        "Level_Contract_ErrorMsg": "{0}레벨 이상",
+        "Level_Contract_ErrorMsgForOppositCondition": "{0}레벨 이하",
+        "Plunder_Completed_ErrorMsg": "추가 약탈 불가",
+        "GuildManager_ErrorMsg": "길드장, 참모관, 수호대만 사용",
+        "GuildManager_ErrorMsgForOppositCondition": "길드장, 참모관, 수호대는 사용 불가",
+        "ClosedTerritoryFog_ErrorMsg": "지역 개방 시 사용 불가",
+        "ClosedTerritoryFog_ErrorMsgForOppositCondition": "지역 개방 필요",
+        "CodexObjective_ErrorMsg": "코덱스 완료 필요",
+        "CodexObjective_ErrorMsgForOppositCondition": "코덱스 완료 시 사용 불가",
+        "CodexObjective_MembershopContractManager_ErrorMsg": "^<c=@Codex_Highlight>[3막. 노병은 죽지 않는다 - 저항군 의뢰]^</c> 코덱스 완료 필요",
+        "CodexObjective_MembershopContractManager_ErrorMsgForOppositCondition": "^<c=@Codex_Highlight>[3막. 노병은 죽지 않는다 - 저항군 의뢰]^</c> 코덱스 완료 시 사용 불가",
+        "EnableTempOwnerGuild_ErrorMsg": "쟁탈 중 길드만 가능",
+        "EnableTempOwnerGuild_ErrorMsgForOppositCondition": "이미 쟁탈 중인 길드",
+        "RegionStonePossesionMaxCount_ErrorMsg": "기원석 점령 가능 개수 초과 (점령:{0} 쟁탈: {1})",
+        "RegionStonePossesionMaxCount_ErrorMsgForOppositCondition": "기원석 추가 점령 필요",
+        "BossStonePossesionMaxCount_ErrorMsg": "차원석 점령 가능 개수 초과 (점령:{0} 쟁탈: {1})",
+        "BossStonePossesionMaxCount_ErrorMsgForOppositCondition": "차원석 추가 점령 필요",
+        "CastlePossesionMaxCount_ErrorMsg": "추가 점령 불가",
+        "CastlePossesionMaxCount_ErrorMsgForOppositCondition": "성 추가 점령 필요",
+        "EnableOwnerUnion_ErrorMsg": "점령 연합만 사용",
+        "EnableOwnerUnion_ErrorMsgForOppositCondition": "점령 연합 사용 불가",
+        "CastleUnion_ErrorMsg": "군단의 연합만 사용",
+        "CastleUnion_ErrorMsgForOppositCondition": "군단의 연합 사용 불가",
+        "DynamicEventSide_ErrorMsg": "현재 소속만 사용",
+        "DynamicEventSide_ErrorMsgForOppositCondition": "현재 소속 사용 불가",
+        "Contribution_ErrorMsg": "권한 없음",
+        "Key_ErrorMsg": "{0} 필요",
+        "Achievement_ErrorMsg": "업적 완료 필요",
+        "Achievement_ErrorMsgForOppositCondition": "업적 완료시 사용 불가",
+        "Memoral_ErrorMsg": "연대기 {0} 달성 필요",
+        "Memoral_ErrorMsgForOppositCondition": "연대기 {0} 달성 시 사용 불가",
+        "ClosedDungeonWaypoint_ErrorMsg": "{0} 던전 순간이동석 개방시 사용 불가",
+        "ClosedDungeonWaypoint_ErrorMsgForOppositCondition": "{0} 던전 순간이동석 개방 필요",
+        "Polymorph_ErrorMsg": "현재 모습으로는 채집 불가",
+        "Polymorph_ErrorMsgForOppositCondition": "현재 모습으로는 채집 불가",
+        "Polymorph_Talk_ErrorMsg": "현재 모습으로는 대화 불가",
+        "Polymorph_Talk_ErrorMsgForOppositCondition": "현재 모습으로는 대화 불가",
+        "Polymorph_Use_ErrorMsg": "현재 모습으로는 사용 불가",
+        "Polymorph_Use_ErrorMsgForOppositCondition": "현재 모습으로는 사용 불가",
+        "MaxUserCount_ErrorMsg": "채집 장소 부족",
+        "MaxUserCount_ErrorMsgForOppositCondition": "채집 장소 부족",
+        "GuildAdmin_ErrorMsg": "길드장, 참모관만 사용",
+        "GuildAdmin_ErrorMsgForOppositCondition": "길드장, 참모관은 사용 불가",
+        "GuildItem_ErrorMsg": "길드 물품 {0} 필요",
+        "FO_Interaction_PartyDungeon_RewardBox_Contribution_ErrorMsg": "기여도가 없어 사용 불가",
+        "FO_Interaction_PartyDungeon_RewardBox_AcquiredReward_ErrorMsg": "보상을 이미 획득하여 사용 불가",
+        "EmptyTemporaryInventory_ErrorMsg": "임시 보관함 비움 필요",
+        "GuildMaxUserCount_ErrorMsg": "입장 인원 초과",
+        "GuildMaxUserCount_ErrorMsgForOppositCondition": "입장 인원 초과",
+        "MagicDollHouse_Locked_ErrorMsg": "지금은 문이 잠겨 있습니다.",
+        "MagicDollHouse_Locked_ErrorMsgForOppositCondition": "지금은 문이 잠겨 있습니다.",
+        "Dungeon_Locked_ErrorMsg": "열쇠 필요",
+        "Dungeon_Locked_ErrorMsgForOppositCondition": "열쇠 필요",
+        "Mobility_Swim_ErrorMsg": "수영 상태에서 가능",
+        "Mobility_Swim_ErrorMsgForOppositCondition": "수영 상태에서는 불가",
+        "SpeciesGroup_ErrorMsg": "{0} 가능",
+        "SpeciesGroup_ErrorMsgForOppositCondition": "{0} 불가",
+        "FailRecipe_ErrorMsg": "요리 레벨 {0} 필요",
+        "Raid_Codex_Condition": "^<c=@Codex_Highlight>[외전 - 실라베스의 두 날개(하) - 칼란시아 저지 명령]^</c>\r\n코덱스 진행 필요",
+        "Gather_Disable": "양털 부족",
+        "LevelGatheringWood_ErrorMsg": "벌목 레벨 {0} 필요",
+        "LevelGatheringOre_ErrorMsg": "채광 레벨 {0} 필요",
+        "LevelGatheringPelt_ErrorMsg": "모피 채집 레벨 {0} 필요",
+        "LevelGatheringHandi_ErrorMsg": "손재주 레벨 {0} 필요",
+        "Effect_ErrorMsgForWaterBattleSniperCondition": "^<c=@Notification_Highlight>물 보급^</c> 스킬로 획득 가능",
+        "DungeonStonePossesionMaxCount_ErrorMsg": "심연석 점령 가능 개수 초과 (점령:{0} 쟁탈: {1})",
+        "DungeonStonePossesionMaxCount_ErrorMsgForOppositCondition": "심연석 추가 점령 필요",
+        "Polymorph_Usurper_ErrorMsg": "찬탈자만 사용 가능",
+        "Effect_Disable_DungeonStone_ErrorMsg": "심연석의 저주 상태에서는 각인할 수 없습니다.",
+        "Effect_Disable_DungeonStone_ErrorMsgForOppositCondition": "심연석의 저주 상태에서는 각인할 수 없습니다.",
+        "EnableTempOwnerAllyGuild_ErrorMsg": "쟁탈 길드의 우호 길드만 가능",
+        "EnableTempOwnerAllyGuild_ErrorMsgForOppositCondition": "쟁탈 길드의 우호 길드는 불가",
+        "CodexObjective_Craft_ErrorMsg": "^<c=@Codex_Highlight>[모험 코덱스 2막.회색 송곳니의 최후 - 부록 ▶ 방어구 제작자 레이첼]^</c> 코덱스 완료 필요",
+        "CodexObjective_Craft_ErrorMsgForOppositCondition": "^<c=@Codex_Highlight>[모험 코덱스 2막.회색 송곳니의 최후 - 부록 ▶ 방어구 제작자 레이첼]^</c> 코덱스 완료 시 사용 불가",
+        "CodexObjective_HousingBuyMove_ErrorMsg": "^<c=@Codex_Highlight>[외전. 즐거운 나의 집 - '자산' 450 달성]^</c> 코덱스 완료 필요",
+        "CodexObjective_HousingBuyMove_ErrorMsgForOppositCondition": "^<c=@Codex_Highlight>[외전. 즐거운 나의 집 - '자산' 450 달성]^</c> 코덱스 완료 시 사용 불가",
+        "BattleGround_ShadowStatue_ErrorMsg": "어둠의 기운 조각 3개를 모아 어둠의 기운을 획득해야 합니다.",
+        "BattleGround_SolarStatue_ErrorMsg": "빛의 기운 조각 3개를 모아 빛의 기운을 획득해야 합니다.",
+        "BattleGround_ShadowStatue_ErrorMsgOpposite": "어둠의 기운을 소모해 섀도우로 변신합니다.",
+        "BattleGround_SolarStatue_ErrorMsgOpposite": "빛의 기운을 소모해 솔라로 변신합니다.",
+        "CombatStatus_ErrorMsg": "전투 중에만 이용 가능",
+        "CombatStatus_ErrorMsgForOppositCondition": "전투 중 이용 불가",
+        "CodexObjective_Cooking_ErrorMsg": "^<c=@Codex_Highlight>[5막. 신성한 피의 서약 - 부록 ▶ 요리의 세계]^</c> 코덱스 진행 필요",
+        "CodexObjective_Cooking_ErrorMsgForOppositCondition": "^<c=@Codex_Highlight>[5막. 신성한 피의 서약 - 부록 ▶ 요리의 세계]^</c> 코덱스 진행 시 사용 불가",
+        "TowerOfGreed_RelicLift_ErrorMsg": "유물 필요",
+        "L09_SnowBattle_Bank_Sniper_Interaction_ErrorMsgForOppositCondition": "^<c=@Notification_Highlight>눈 보급^</c> 스킬로 획득 가능",
+        "RGE_TreasureChest_Effect_ErrorMsg": "별에 물든 열쇠 필요",
+        "Polymorph_Talk_Xmas_ErrorMsg": "눈사람 요정으로 변신 필요",
+        "TowerOfGreed_RelicLift_Unknown_ErrorMsg": "??? 필요",
+        "MonstersMind_Cooltime_ErrorMsg": "지금은 대화가 불가합니다.",
+        "DisableInMultiParty": "공격대 상태에서는 이용할 수 없습니다.",
+        "EnableInMultiParty": "공격대 상태에서 이용할 수 있습니다.",
+        "L13_Quiz_3True_ErrorMsg": "정답을 모두 맞춘 사람이 획득할 수 있습니다.",
+        "Polymorph_L13_P_SPC_HuntFire_PossibleMsgFormat": "횃불 필요",
+        "TowerMoving_ErrorMsg": "영체 이전 중에는 새로운 영체를 부를 수 없습니다.",
+        "FloatingIsland_DailyReward_ErrorMsg": "3시간 뒤에 보상을 획득할 수 있습니다.",
+        "MagicDollMoving_ErrorMsg": "관측 결과를 이미 제출하였습니다.",
+        "TreasureDig_ErrorMsg": "보물을 찾은 사람이 획득할 수 있습니다."
+      },
+      "KeysToMetaData": {
+        "CodexObjective_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_MembershopContractManager_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_MembershopContractManager_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableTempOwnerGuild_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableTempOwnerGuild_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "RegionStonePossesionMaxCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "RegionStonePossesionMaxCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "BossStonePossesionMaxCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "BossStonePossesionMaxCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CastlePossesionMaxCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastlePossesionMaxCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerUnion_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerUnion_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CastleUnion_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastleUnion_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "DynamicEventSide_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "DynamicEventSide_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Contribution_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Key_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Achievement_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Achievement_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Memoral_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Memoral_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "ClosedDungeonWaypoint_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "ClosedDungeonWaypoint_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Polymorph_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Polymorph_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Talk_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Talk_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Use_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Use_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "MaxUserCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "MaxUserCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "GuildAdmin_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildAdmin_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "GuildItem_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PartyDungeon_RewardBox_Contribution_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "FO_Interaction_PartyDungeon_RewardBox_AcquiredReward_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EmptyTemporaryInventory_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildMaxUserCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildMaxUserCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "MagicDollHouse_Locked_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "MagicDollHouse_Locked_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Dungeon_Locked_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Dungeon_Locked_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Mobility_Swim_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Mobility_Swim_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "SpeciesGroup_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "SpeciesGroup_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "FailRecipe_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Raid_Codex_Condition": {
+          "MetaInfo": ""
+        },
+        "Gather_Disable": {
+          "MetaInfo": ""
+        },
+        "LevelGatheringWood_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "LevelGatheringOre_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "LevelGatheringPelt_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "LevelGatheringHandi_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Effect_ErrorMsgForWaterBattleSniperCondition": {
+          "MetaInfo": ""
+        },
+        "DungeonStonePossesionMaxCount_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "DungeonStonePossesionMaxCount_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Usurper_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Effect_Disable_DungeonStone_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Effect_Disable_DungeonStone_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableTempOwnerAllyGuild_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableTempOwnerAllyGuild_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_Craft_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_Craft_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_HousingBuyMove_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_HousingBuyMove_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "BattleGround_ShadowStatue_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "BattleGround_SolarStatue_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "BattleGround_ShadowStatue_ErrorMsgOpposite": {
+          "MetaInfo": ""
+        },
+        "BattleGround_SolarStatue_ErrorMsgOpposite": {
+          "MetaInfo": ""
+        },
+        "CombatStatus_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CombatStatus_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_Cooking_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_Cooking_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "TowerOfGreed_RelicLift_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "L09_SnowBattle_Bank_Sniper_Interaction_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "RGE_TreasureChest_Effect_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Polymorph_Talk_Xmas_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "TowerOfGreed_RelicLift_Unknown_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "MonstersMind_Cooltime_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "DisableInMultiParty": {
+          "MetaInfo": ""
+        },
+        "EnableInMultiParty": {
+          "MetaInfo": ""
+        },
+        "L13_Quiz_3True_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Polymorph_L13_P_SPC_HuntFire_PossibleMsgFormat": {
+          "MetaInfo": ""
+        },
+        "TowerMoving_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CodexObjective_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "ClosedTerritoryFog_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "ClosedTerritoryFog_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildManager_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "GuildManager_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Plunder_Completed_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Level_Contract_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Level_Contract_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Level_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Level_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Tribe_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Tribe_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableAllyGuild_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableAllyGuild_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerGuild_WithUnion_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerGuild_WithUnion_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerGuild_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "EnableOwnerGuild_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastleAllyGuild_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CastleAllyGuild_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastleGuildMember_WithUnion_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CastleGuildMember_WithUnion_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastleGuildMember_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "CastleGuildMember_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "FloatingIsland_DailyReward_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "MagicDollMoving_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "CastleOwner_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildLevel_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "GuildMaster_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Effect_Xmas_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Effect_Xmas_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EventEffect_ConsumeAll_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "EventEffect_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Effect_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "Effect_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Item_ConsumeAll_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "Item_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "TowerOfGreed_Effect_Stellar_ErrorMsg": {
+          "MetaInfo": ""
+        },
+        "TowerOfGreed_Effect_Stellar_ErrorMsgForOppositCondition": {
+          "MetaInfo": ""
+        },
+        "TreasureDig_ErrorMsg": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]

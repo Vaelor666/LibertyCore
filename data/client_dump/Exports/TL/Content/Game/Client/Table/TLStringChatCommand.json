@@ -1,0 +1,712 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "TLStringChatCommand",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Game/Client/Table/TLStringChatCommand",
+    "StringTable": {
+      "TableNamespace": "TLChatCommand",
+      "KeysToEntries": {
+        "soc_politegreeting_Commands_Index0": "정중한인사",
+        "soc_dance01_Commands_Index0": "댄스",
+        "soc_dance_ballet_Commands_Index0": "발레",
+        "soc_thumbdance_Commands_Index0": "엄지댄스",
+        "PartyFind_Commands_Index0": "파티찾기",
+        "ChatInstant_Commands_Index2": "지역이벤트팀",
+        "ChatInstant_Commands_Index3": "지역",
+        "ChatInstant_Commands_Index6": "지역이벤트",
+        "ChatInstant_Commands_Index7": "팀",
+        "GuildNotice_Commands_Index0": "길드알림",
+        "UnionChat_Commands_Index0": "연합",
+        "UnionNotice_Commands_Index0": "연합알림",
+        "AllianceChat_Commands_Index0": "우호길드",
+        "AllianceNotice_Commands_Index0": "우호알림",
+        "SageChat_Commands_Index4": "sage",
+        "WarGameChat_Commands_Index4": "cg",
+        "WhisperChat_Commands_Index0": "귓속말",
+        "ReplyChat_Commands_Index0": "답장",
+        "GroupChat1_Commands_Index0": "그룹1",
+        "GroupChat2_Commands_Index0": "그룹2",
+        "GroupChat3_Commands_Index0": "그룹3",
+        "GroupChat4_Commands_Index0": "그룹4",
+        "GroupChat5_Commands_Index0": "그룹5",
+        "GroupNotice1_Commands_Index0": "그룹알림1",
+        "GroupNotice2_Commands_Index0": "그룹알림2",
+        "GroupNotice3_Commands_Index0": "그룹알림3",
+        "GroupNotice4_Commands_Index0": "그룹알림4",
+        "GroupNotice5_Commands_Index0": "그룹알림5",
+        "PartyInvite_Commands_Index0": "초대",
+        "PartyInvite_Commands_Index1": "파티초대",
+        "PartyRecruit_Commands_Index0": "파티모집",
+        "PartyRecruit_Commands_Index1": "파티링크",
+        "PartyRecruit_Commands_Index2": "초대링크",
+        "PartyWithdraw_Commands_Index0": "파티탈퇴",
+        "PartyWithdraw_Commands_Index2": "탈퇴",
+        "PartyMemberKick_Commands_Index0": "추방",
+        "PartyMemberKick_Commands_Index1": "파티추방",
+        "PartyMemberKick_Commands_Index2": "내쫓기",
+        "PartyMemberKick_Commands_Index3": "파티강퇴",
+        "PartyChangeLeader_Commands_Index0": "위임",
+        "PartyChangeLeader_Commands_Index1": "파티위임",
+        "PartyChangeLeader_Commands_Index2": "파티장위임",
+        "PartyKickVote_Commands_Index0": "파티추방제안",
+        "PartyKickVote_Commands_Index1": "추방제안",
+        "PartyKickVote_Commands_Index2": "추방투표",
+        "GuildInvite_Commands_Index0": "길드초대",
+        "UnionInvite_Commands_Index0": "연합초대",
+        "DiceRequest_Commands_Index0": "주사위",
+        "HelpChat_Commands_Index0": "?",
+        "HelpChat_Commands_Index2": "도움말",
+        "SpellPolymorph_Commands_Index0": "변신",
+        "SpellPolymorph_Commands_Index1": "morph",
+        "EmergencyExit_Commands_Index0": "탈출",
+        "soc_greeting_Commands_Index0": "인사",
+        "soc_greeting_Commands_Index3": "안녕",
+        "soc_greeting_HelpText": "/{0}",
+        "soc_laugh_Commands_Index0": "웃기",
+        "soc_laugh_Commands_Index4": "웃음",
+        "soc_laugh_HelpText": "/{0}",
+        "soc_angry_Commands_Index0": "화내기",
+        "soc_angry_Commands_Index1": "분노",
+        "soc_angry_Commands_Index3": "화남",
+        "soc_angry_HelpText": "/{0}",
+        "soc_taunt_Commands_Index0": "도발",
+        "soc_taunt_HelpText": "/{0}",
+        "soc_sad_Commands_Index0": "슬픔",
+        "soc_yes_Commands_Index0": "긍정",
+        "soc_yes_Commands_Index1": "그래",
+        "soc_yes_Commands_Index3": "응",
+        "soc_no_Commands_Index0": "부정",
+        "soc_no_Commands_Index1": "아니",
+        "soc_cheer_Commands_Index0": "응원",
+        "soc_thank_Commands_Index0": "감사",
+        "soc_thank_Commands_Index3": "고마움",
+        "soc_bored_Commands_Index0": "따분함",
+        "soc_bored_Commands_Index1": "따분",
+        "soc_bored_Commands_Index2": "기지개",
+        "soc_heart_Commands_Index0": "하트",
+        "soc_resolve_Commands_Index0": "주먹",
+        "soc_resolve_Commands_Index1": "불끈",
+        "soc_resolve_Commands_Index2": "화이팅",
+        "soc_sit_Commands_Index0": "앉기",
+        "soc_surprised_Commands_Index0": "놀람",
+        "soc_greatsurprised_Commands_Index0": "매우놀람",
+        "soc_swear_Commands_Index0": "맹세",
+        "soc_swear_Commands_Index1": "무릎",
+        "soc_armfold_Commands_Index0": "팔짱",
+        "soc_squat_Commands_Index0": "스쿼트",
+        "soc_salt_Commands_Index0": "소금뿌리기",
+        "soc_salt_Commands_Index1": "소금",
+        "soc_widesquat_Commands_Index0": "와이드스쿼트",
+        "soc_dignity_Commands_Index0": "위엄",
+        "soc_dignity_Commands_Index1": "당당",
+        "soc_hurray_Commands_Index0": "만세",
+        "soc_hurray_Commands_Index1": "야호",
+        "soc_thumbup_Commands_Index0": "좋아",
+        "soc_thumbup_Commands_Index1": "엄지척",
+        "soc_thumbup_Commands_Index2": "엄지",
+        "soc_thumbup_Commands_Index3": "따봉",
+        "soc_point_Commands_Index0": "삿대질",
+        "soc_sitchair_Commands_Index0": "왕좌앉기",
+        "soc_sitchair_Commands_Index1": "왕좌",
+        "soc_sitstool_Commands_Index0": "의자앉기",
+        "soc_sitstool_Commands_Index1": "의자",
+        "soc_fingerheart_Commands_Index0": "손가락하트",
+        "soc_fingerheart_Commands_Index1": "손가락",
+        "soc_comeon_Commands_Index0": "드루와",
+        "soc_musicaldance_Commands_Index0": "뮤지컬춤",
+        "soc_musicaldance_Commands_Index1": "뮤지컬",
+        "soc_musicaldance_Commands_Index2": "춤",
+        "soc_victory01_Commands_Index0": "승리",
+        "soc_photo01_Commands_Index0": "으흠",
+        "soc_photo02_Commands_Index0": "브이",
+        "soc_photo03_Commands_Index0": "쁘이",
+        "soc_photo04_Commands_Index0": "흐음",
+        "soc_photo05_Commands_Index0": "앉아요",
+        "soc_photo06_Commands_Index0": "좋아요",
+        "soc_tease01_Commands_Index0": "놀리기",
+        "soc_call01_Commands_Index0": "여기야",
+        "soc_iloveyou01_Commands_Index0": "사랑해",
+        "soc_victory02_Commands_Index0": "환호",
+        "soc_cameracelebration_Commands_Index0": "찰칵",
+        "soc_playdead_Commands_Index0": "죽은척",
+        "soc_tedius_Commands_Index0": "지루함",
+        "soc_crying_Commands_Index0": "울기",
+        "soc_verythank_Commands_Index0": "매우감사",
+        "soc_scissors_Commands_Index0": "가위",
+        "soc_scissors_Commands_Index1": "찌",
+        "soc_rock_Commands_Index0": "바위",
+        "soc_rock_Commands_Index1": "묵",
+        "soc_paper_Commands_Index0": "보",
+        "soc_paper_Commands_Index1": "빠",
+        "soc_worry_Commands_Index0": "고민",
+        "soc_spreadout_Commands_Index0": "포기",
+        "soc_o_Commands_Index0": "오",
+        "soc_o_Commands_Index1": "동그라미",
+        "soc_onecheekheart_Commands_Index0": "볼하트",
+        "soc_x_Commands_Index0": "엑스",
+        "soc_bothcheekheart_Commands_Index0": "두손볼하트",
+        "soc_pray_Commands_Index0": "기도",
+        "soc_deepbow_Commands_Index0": "큰절",
+        "soc_awesome_Commands_Index0": "신난다",
+        "soc_goaway_Commands_Index0": "가봐",
+        "soc_handgreeting_Commands_Index0": "손인사",
+        "soc_yawn_Commands_Index0": "하품",
+        "soc_pester_Commands_Index0": "떼쟁이",
+        "soc_manyheart_Commands_Index0": "하트많이",
+        "soc_scare_Commands_Index0": "무서워",
+        "soc_politebow_Commands_Index0": "공손한인사",
+        "soc_shakehead_Commands_Index0": "절레절레",
+        "soc_irritation_Commands_Index0": "짜증",
+        "soc_clap_Commands_Index0": "축하해",
+        "soc_youdie_Commands_Index0": "사망선고",
+        "soc_spreadoutcircle_Commands_Index0": "파닥파닥",
+        "soc_heartarrow_Commands_Index0": "하트화살",
+        "soc_heartgift_Commands_Index0": "하트선물",
+        "soc_drum_Commands_Index0": "북치기",
+        "soc_drum_Commands_Index1": "북",
+        "soc_maskdance_Commands_Index0": "검무",
+        "soc_sleepy_Commands_Index0": "졸림",
+        "soc_layside_Commands_Index0": "옆으로눕기",
+        "soc_warmup_Commands_Index0": "몸풀기",
+        "soc_boastfishB_Commands_Index0": "큰자랑",
+        "soc_boastfishN_Commands_Index0": "자랑",
+        "soc_bonedance_Commands_Index0": "뼈다귀춤",
+        "soc_catears_Commands_Index0": "고양이귀",
+        "soc_galpeace_Commands_Index0": "갸루피스",
+        "soc_salute_Commands_Index0": "경례",
+        "soc_trickortreat_Commands_Index0": "사탕주세요",
+        "soc_full_Commands_Index0": "배부름",
+        "soc_cheerleading_Commands_Index0": "치어리딩",
+        "soc_anniversary1_Commands_Index0": "1주년축하",
+        "WarGameChat_Commands_Index0": "모의전장",
+        "MultiPartyNotice_Commands_Index9": "rhdeodkffla"
+      },
+      "KeysToMetaData": {
+        "WarGameChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_anniversary1_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_cheerleading_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_full_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_trickortreat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_salute_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_galpeace_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_catears_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_bonedance_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_boastfishN_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_boastfishB_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_warmup_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_layside_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_sleepy_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_maskdance_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_drum_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_drum_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_heartgift_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_heartarrow_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_spreadoutcircle_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_youdie_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_clap_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_irritation_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_shakehead_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_politebow_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_scare_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_manyheart_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_pester_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_yawn_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_handgreeting_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_goaway_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_awesome_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_deepbow_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_pray_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_bothcheekheart_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_x_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_onecheekheart_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_o_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_o_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_spreadout_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_worry_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_paper_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_paper_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_rock_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_rock_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_scissors_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_scissors_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_verythank_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_crying_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_tedius_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_playdead_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_cameracelebration_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_victory02_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_iloveyou01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_call01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_tease01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo06_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo05_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo04_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo03_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo02_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_photo01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_victory01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_musicaldance_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "soc_musicaldance_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_musicaldance_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_comeon_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_fingerheart_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_fingerheart_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_sitstool_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_sitstool_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_sitchair_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_sitchair_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_point_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_thumbup_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "soc_thumbup_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "soc_thumbup_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_thumbup_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_hurray_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_hurray_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_dignity_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_dignity_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_widesquat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_salt_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_salt_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_squat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_armfold_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_swear_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_swear_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_greatsurprised_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_surprised_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_sit_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_resolve_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "soc_resolve_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_resolve_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_heart_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_bored_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "soc_bored_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_bored_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_thank_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "soc_thank_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_cheer_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_no_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_no_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_yes_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "soc_yes_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_yes_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_sad_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_taunt_HelpText": {
+          "MetaInfo": ""
+        },
+        "soc_taunt_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_angry_HelpText": {
+          "MetaInfo": ""
+        },
+        "soc_angry_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "soc_angry_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "soc_angry_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_laugh_HelpText": {
+          "MetaInfo": ""
+        },
+        "soc_laugh_Commands_Index4": {
+          "MetaInfo": ""
+        },
+        "soc_laugh_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_greeting_HelpText": {
+          "MetaInfo": ""
+        },
+        "soc_greeting_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "soc_greeting_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "EmergencyExit_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "SpellPolymorph_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "SpellPolymorph_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "HelpChat_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "HelpChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "DiceRequest_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "UnionInvite_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GuildInvite_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyKickVote_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyKickVote_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "PartyKickVote_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyChangeLeader_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyChangeLeader_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "PartyChangeLeader_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyMemberKick_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "PartyMemberKick_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyMemberKick_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "PartyMemberKick_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyWithdraw_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyWithdraw_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyRecruit_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyRecruit_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "PartyRecruit_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "PartyInvite_Commands_Index1": {
+          "MetaInfo": ""
+        },
+        "PartyInvite_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupNotice5_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupNotice4_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupNotice3_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupNotice2_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupNotice1_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupChat5_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupChat4_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupChat3_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupChat2_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GroupChat1_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "ReplyChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "WhisperChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "WarGameChat_Commands_Index4": {
+          "MetaInfo": ""
+        },
+        "SageChat_Commands_Index4": {
+          "MetaInfo": ""
+        },
+        "AllianceNotice_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "AllianceChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "UnionNotice_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "UnionChat_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "GuildNotice_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "ChatInstant_Commands_Index7": {
+          "MetaInfo": ""
+        },
+        "ChatInstant_Commands_Index6": {
+          "MetaInfo": ""
+        },
+        "ChatInstant_Commands_Index3": {
+          "MetaInfo": ""
+        },
+        "ChatInstant_Commands_Index2": {
+          "MetaInfo": ""
+        },
+        "PartyFind_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_thumbdance_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_dance_ballet_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_dance01_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "soc_politegreeting_Commands_Index0": {
+          "MetaInfo": ""
+        },
+        "MultiPartyNotice_Commands_Index9": {
+          "MetaInfo": ""
+        }
+      }
+    }
+  }
+]
