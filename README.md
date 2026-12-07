@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="liberty-core-logo.png" alt="LibertyCore Logo" width="500">
+  <img src="liberty-core-logo.png" alt="LibertyCore Logo" width="600">
 </p>
 
 # LibertyCore
