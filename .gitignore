@@ -31,6 +31,13 @@ captures/storage/
 # Third-party tools (excluded from LibertyCore.sln)
 tools/FModel/
 
+# Python caches
+__pycache__/
+*.py[cod]
+
 # Exported Unreal DataTable JSON dumps, backups & mapping files (copyrighted game assets)
 data/backups/
-data/client_dump/Mappings/
+data/client_dump/
+data/probe_out/
+research/local/tooling/mappings/
+tools/mappings/

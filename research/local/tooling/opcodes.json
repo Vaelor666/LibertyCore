@@ -1,0 +1,1577 @@
+{
+  "table": "opcodes",
+  "schema_version": 1,
+  "framing_xor_mask": "0xB06C4A01",
+  "opcode_xor_mask": "0x12345678",
+  "count": 196,
+  "records": [
+    {
+      "name": "OpcodeXorMask",
+      "direction": "BIDI",
+      "wire_opcode": 305419896,
+      "wire_opcode_hex": "0x12345678",
+      "internal_opcode": 0,
+      "internal_opcode_hex": "0x0000"
+    },
+    {
+      "name": "ZoneEnterRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430392,
+      "wire_opcode_hex": "0x12347F78",
+      "internal_opcode": 10496,
+      "internal_opcode_hex": "0x2900"
+    },
+    {
+      "name": "ZoneEnterKeyExchangeS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430383,
+      "wire_opcode_hex": "0x12347F6F",
+      "internal_opcode": 10519,
+      "internal_opcode_hex": "0x2917"
+    },
+    {
+      "name": "Lz4BatchS2C",
+      "direction": "S2C",
+      "wire_opcode": 305412487,
+      "wire_opcode_hex": "0x12343987",
+      "internal_opcode": 28671,
+      "internal_opcode_hex": "0x6FFF"
+    },
+    {
+      "name": "ZoneQuickslotBarPresetsNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305405547,
+      "wire_opcode_hex": "0x12341E6B",
+      "internal_opcode": 18451,
+      "internal_opcode_hex": "0x4813"
+    },
+    {
+      "name": "ZoneActiveQuickslotPresetNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305405561,
+      "wire_opcode_hex": "0x12341E79",
+      "internal_opcode": 18433,
+      "internal_opcode_hex": "0x4801"
+    },
+    {
+      "name": "ZoneEntityIndexNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424496,
+      "wire_opcode_hex": "0x12346870",
+      "internal_opcode": 15880,
+      "internal_opcode_hex": "0x3E08"
+    },
+    {
+      "name": "ZoneTickMarkerNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426353,
+      "wire_opcode_hex": "0x12346FB1",
+      "internal_opcode": 14793,
+      "internal_opcode_hex": "0x39C9"
+    },
+    {
+      "name": "ZoneHudFlagsNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426382,
+      "wire_opcode_hex": "0x12346FCE",
+      "internal_opcode": 14774,
+      "internal_opcode_hex": "0x39B6"
+    },
+    {
+      "name": "ZoneActorStateNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305416827,
+      "wire_opcode_hex": "0x12344A7B",
+      "internal_opcode": 7171,
+      "internal_opcode_hex": "0x1C03"
+    },
+    {
+      "name": "ZoneActorStateRemoveNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305416828,
+      "wire_opcode_hex": "0x12344A7C",
+      "internal_opcode": 7172,
+      "internal_opcode_hex": "0x1C04"
+    },
+    {
+      "name": "ZoneActorAttrTimerNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305416829,
+      "wire_opcode_hex": "0x12344A7D",
+      "internal_opcode": 7173,
+      "internal_opcode_hex": "0x1C05"
+    },
+    {
+      "name": "ZoneActorStateLinkNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305416826,
+      "wire_opcode_hex": "0x12344A7A",
+      "internal_opcode": 7170,
+      "internal_opcode_hex": "0x1C02"
+    },
+    {
+      "name": "ZoneInputControlNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426278,
+      "wire_opcode_hex": "0x12346F66",
+      "internal_opcode": 14622,
+      "internal_opcode_hex": "0x391E"
+    },
+    {
+      "name": "ZonePlayerLoadResponseS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430393,
+      "wire_opcode_hex": "0x12347F79",
+      "internal_opcode": 10497,
+      "internal_opcode_hex": "0x2901"
+    },
+    {
+      "name": "ZoneMorphUnlockListNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426229,
+      "wire_opcode_hex": "0x12346F35",
+      "internal_opcode": 14669,
+      "internal_opcode_hex": "0x394D"
+    },
+    {
+      "name": "ZoneServerTimeStringNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430398,
+      "wire_opcode_hex": "0x12347F7E",
+      "internal_opcode": 10502,
+      "internal_opcode_hex": "0x2906"
+    },
+    {
+      "name": "ZoneGameplaySettingsNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426270,
+      "wire_opcode_hex": "0x12346F5E",
+      "internal_opcode": 14630,
+      "internal_opcode_hex": "0x3926"
+    },
+    {
+      "name": "ZoneEquipmentLoadoutNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424442,
+      "wire_opcode_hex": "0x1234683A",
+      "internal_opcode": 15938,
+      "internal_opcode_hex": "0x3E42"
+    },
+    {
+      "name": "ZoneActiveSkillGroupNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424507,
+      "wire_opcode_hex": "0x1234687B",
+      "internal_opcode": 15875,
+      "internal_opcode_hex": "0x3E03"
+    },
+    {
+      "name": "ZoneSkillListNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424506,
+      "wire_opcode_hex": "0x1234687A",
+      "internal_opcode": 15874,
+      "internal_opcode_hex": "0x3E02"
+    },
+    {
+      "name": "ZoneSkillSummaryListNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424505,
+      "wire_opcode_hex": "0x12346879",
+      "internal_opcode": 15873,
+      "internal_opcode_hex": "0x3E01"
+    },
+    {
+      "name": "ZoneActiveSkillBarNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305424504,
+      "wire_opcode_hex": "0x12346878",
+      "internal_opcode": 15872,
+      "internal_opcode_hex": "0x3E00"
+    },
+    {
+      "name": "ZoneMovementParamsNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426294,
+      "wire_opcode_hex": "0x12346F76",
+      "internal_opcode": 14606,
+      "internal_opcode_hex": "0x390E"
+    },
+    {
+      "name": "ZoneWeaponVisualSync1S2C",
+      "direction": "S2C",
+      "wire_opcode": 305403484,
+      "wire_opcode_hex": "0x1234165C",
+      "internal_opcode": 16420,
+      "internal_opcode_hex": "0x4024"
+    },
+    {
+      "name": "ZoneWeaponVisualSync2S2C",
+      "direction": "S2C",
+      "wire_opcode": 305403483,
+      "wire_opcode_hex": "0x1234165B",
+      "internal_opcode": 16419,
+      "internal_opcode_hex": "0x4023"
+    },
+    {
+      "name": "ZoneEquipmentPresetTimersS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403481,
+      "wire_opcode_hex": "0x12341659",
+      "internal_opcode": 16417,
+      "internal_opcode_hex": "0x4021"
+    },
+    {
+      "name": "ZonePlayerAppearanceNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426296,
+      "wire_opcode_hex": "0x12346F78",
+      "internal_opcode": 14592,
+      "internal_opcode_hex": "0x3900"
+    },
+    {
+      "name": "ZonePlayerStatsUpdateS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426039,
+      "wire_opcode_hex": "0x12346E77",
+      "internal_opcode": 14351,
+      "internal_opcode_hex": "0x380F"
+    },
+    {
+      "name": "ZoneFeatureUnlockNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426290,
+      "wire_opcode_hex": "0x12346F72",
+      "internal_opcode": 14602,
+      "internal_opcode_hex": "0x390A"
+    },
+    {
+      "name": "ZoneEntityCombatStateNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415284,
+      "wire_opcode_hex": "0x12344474",
+      "internal_opcode": 4620,
+      "internal_opcode_hex": "0x120C"
+    },
+    {
+      "name": "ZonePlayerUnlockPosNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429051,
+      "wire_opcode_hex": "0x12347A3B",
+      "internal_opcode": 11331,
+      "internal_opcode_hex": "0x2C43"
+    },
+    {
+      "name": "ZoneCutsceneStopNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426291,
+      "wire_opcode_hex": "0x12346F73",
+      "internal_opcode": 14603,
+      "internal_opcode_hex": "0x390B"
+    },
+    {
+      "name": "ZoneCutsceneStartNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426334,
+      "wire_opcode_hex": "0x12346F9E",
+      "internal_opcode": 14822,
+      "internal_opcode_hex": "0x39E6"
+    },
+    {
+      "name": "ZoneTutorialStepNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305423480,
+      "wire_opcode_hex": "0x12346478",
+      "internal_opcode": 12800,
+      "internal_opcode_hex": "0x3200"
+    },
+    {
+      "name": "ZoneCutsceneFinishC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426282,
+      "wire_opcode_hex": "0x12346F6A",
+      "internal_opcode": 14610,
+      "internal_opcode_hex": "0x3912"
+    },
+    {
+      "name": "ZoneWorldTimeScheduleNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305425784,
+      "wire_opcode_hex": "0x12346D78",
+      "internal_opcode": 15104,
+      "internal_opcode_hex": "0x3B00"
+    },
+    {
+      "name": "ZoneNpcSpawnNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426280,
+      "wire_opcode_hex": "0x12346F68",
+      "internal_opcode": 14608,
+      "internal_opcode_hex": "0x3910"
+    },
+    {
+      "name": "ZoneTargetSelectC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426211,
+      "wire_opcode_hex": "0x12346F23",
+      "internal_opcode": 14683,
+      "internal_opcode_hex": "0x395B"
+    },
+    {
+      "name": "ZoneTargetSelectNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426222,
+      "wire_opcode_hex": "0x12346F2E",
+      "internal_opcode": 14678,
+      "internal_opcode_hex": "0x3956"
+    },
+    {
+      "name": "ZoneTargetRelationNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415276,
+      "wire_opcode_hex": "0x1234446C",
+      "internal_opcode": 4628,
+      "internal_opcode_hex": "0x1214"
+    },
+    {
+      "name": "ZoneNpcMoveToNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429075,
+      "wire_opcode_hex": "0x12347A53",
+      "internal_opcode": 11307,
+      "internal_opcode_hex": "0x2C2B"
+    },
+    {
+      "name": "ZoneActionOrSkillCastC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415283,
+      "wire_opcode_hex": "0x12344473",
+      "internal_opcode": 4619,
+      "internal_opcode_hex": "0x120B"
+    },
+    {
+      "name": "ZoneSkillTriggerC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415255,
+      "wire_opcode_hex": "0x12344457",
+      "internal_opcode": 4655,
+      "internal_opcode_hex": "0x122F"
+    },
+    {
+      "name": "ZoneCombatStateToggleC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415240,
+      "wire_opcode_hex": "0x12344448",
+      "internal_opcode": 4656,
+      "internal_opcode_hex": "0x1230"
+    },
+    {
+      "name": "ZoneSkillExecSyncNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415278,
+      "wire_opcode_hex": "0x1234446E",
+      "internal_opcode": 4630,
+      "internal_opcode_hex": "0x1216"
+    },
+    {
+      "name": "ZoneSkillHitEffectNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305416831,
+      "wire_opcode_hex": "0x12344A7F",
+      "internal_opcode": 7175,
+      "internal_opcode_hex": "0x1C07"
+    },
+    {
+      "name": "ZoneSkillCooldownNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415289,
+      "wire_opcode_hex": "0x12344479",
+      "internal_opcode": 4609,
+      "internal_opcode_hex": "0x1201"
+    },
+    {
+      "name": "ZoneSkillInstanceEndNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415227,
+      "wire_opcode_hex": "0x1234443B",
+      "internal_opcode": 4675,
+      "internal_opcode_hex": "0x1243"
+    },
+    {
+      "name": "ZoneSkillCastEndNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415242,
+      "wire_opcode_hex": "0x1234444A",
+      "internal_opcode": 4658,
+      "internal_opcode_hex": "0x1232"
+    },
+    {
+      "name": "ZoneNpcDeathStateNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426285,
+      "wire_opcode_hex": "0x12346F6D",
+      "internal_opcode": 14613,
+      "internal_opcode_hex": "0x3915"
+    },
+    {
+      "name": "ZoneEntityRemoveNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426200,
+      "wire_opcode_hex": "0x12346F18",
+      "internal_opcode": 14688,
+      "internal_opcode_hex": "0x3960"
+    },
+    {
+      "name": "ZoneNpcKillCreditNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426261,
+      "wire_opcode_hex": "0x12346F55",
+      "internal_opcode": 14637,
+      "internal_opcode_hex": "0x392D"
+    },
+    {
+      "name": "ZoneMapEnterNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429117,
+      "wire_opcode_hex": "0x12347A7D",
+      "internal_opcode": 11269,
+      "internal_opcode_hex": "0x2C05"
+    },
+    {
+      "name": "ZoneMapEnterAckC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429118,
+      "wire_opcode_hex": "0x12347A7E",
+      "internal_opcode": 11270,
+      "internal_opcode_hex": "0x2C06"
+    },
+    {
+      "name": "ZoneMapLoadedAckC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429119,
+      "wire_opcode_hex": "0x12347A7F",
+      "internal_opcode": 11271,
+      "internal_opcode_hex": "0x2C07"
+    },
+    {
+      "name": "ZoneCurrentZoneNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429104,
+      "wire_opcode_hex": "0x12347A70",
+      "internal_opcode": 11272,
+      "internal_opcode_hex": "0x2C08"
+    },
+    {
+      "name": "ZoneMapPreloadNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429107,
+      "wire_opcode_hex": "0x12347A73",
+      "internal_opcode": 11275,
+      "internal_opcode_hex": "0x2C0B"
+    },
+    {
+      "name": "ZoneSyncPingC2S",
+      "direction": "C2S",
+      "wire_opcode": 305417336,
+      "wire_opcode_hex": "0x12344C78",
+      "internal_opcode": 6656,
+      "internal_opcode_hex": "0x1A00"
+    },
+    {
+      "name": "ZoneSyncPingS2C",
+      "direction": "S2C",
+      "wire_opcode": 305417337,
+      "wire_opcode_hex": "0x12344C79",
+      "internal_opcode": 6657,
+      "internal_opcode_hex": "0x1A01"
+    },
+    {
+      "name": "ZoneFileTimePingS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430387,
+      "wire_opcode_hex": "0x12347F73",
+      "internal_opcode": 10507,
+      "internal_opcode_hex": "0x290B"
+    },
+    {
+      "name": "ZoneFileTimePongC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430388,
+      "wire_opcode_hex": "0x12347F74",
+      "internal_opcode": 10508,
+      "internal_opcode_hex": "0x290C"
+    },
+    {
+      "name": "ZoneLeaveRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430368,
+      "wire_opcode_hex": "0x12347F60",
+      "internal_opcode": 10520,
+      "internal_opcode_hex": "0x2918"
+    },
+    {
+      "name": "ZoneDisconnectNotifyC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430389,
+      "wire_opcode_hex": "0x12347F75",
+      "internal_opcode": 10509,
+      "internal_opcode_hex": "0x290D"
+    },
+    {
+      "name": "ZoneNameCheckRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430390,
+      "wire_opcode_hex": "0x12347F76",
+      "internal_opcode": 10510,
+      "internal_opcode_hex": "0x290E"
+    },
+    {
+      "name": "ZoneNameCheckResponseS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430391,
+      "wire_opcode_hex": "0x12347F77",
+      "internal_opcode": 10511,
+      "internal_opcode_hex": "0x290F"
+    },
+    {
+      "name": "ZoneNameConfirmRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305430376,
+      "wire_opcode_hex": "0x12347F68",
+      "internal_opcode": 10512,
+      "internal_opcode_hex": "0x2910"
+    },
+    {
+      "name": "ZoneNameConfirmResponseS2C",
+      "direction": "S2C",
+      "wire_opcode": 305430377,
+      "wire_opcode_hex": "0x12347F69",
+      "internal_opcode": 10513,
+      "internal_opcode_hex": "0x2911"
+    },
+    {
+      "name": "ZoneMoveSyncC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429090,
+      "wire_opcode_hex": "0x12347A62",
+      "internal_opcode": 11290,
+      "internal_opcode_hex": "0x2C1A"
+    },
+    {
+      "name": "ZoneMoveSyncS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429112,
+      "wire_opcode_hex": "0x12347A78",
+      "internal_opcode": 11264,
+      "internal_opcode_hex": "0x2C00"
+    },
+    {
+      "name": "ZoneSplineMoveC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429096,
+      "wire_opcode_hex": "0x12347A68",
+      "internal_opcode": 11280,
+      "internal_opcode_hex": "0x2C10"
+    },
+    {
+      "name": "ZoneSplineMoveS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429097,
+      "wire_opcode_hex": "0x12347A69",
+      "internal_opcode": 11281,
+      "internal_opcode_hex": "0x2C11"
+    },
+    {
+      "name": "ZoneEntityStopC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429114,
+      "wire_opcode_hex": "0x12347A7A",
+      "internal_opcode": 11266,
+      "internal_opcode_hex": "0x2C02"
+    },
+    {
+      "name": "ZoneEntityStopS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429115,
+      "wire_opcode_hex": "0x12347A7B",
+      "internal_opcode": 11267,
+      "internal_opcode_hex": "0x2C03"
+    },
+    {
+      "name": "ZoneReadyAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426288,
+      "wire_opcode_hex": "0x12346F70",
+      "internal_opcode": 14600,
+      "internal_opcode_hex": "0x3908"
+    },
+    {
+      "name": "ZoneReadyQuery1C2S",
+      "direction": "C2S",
+      "wire_opcode": 305415196,
+      "wire_opcode_hex": "0x1234441C",
+      "internal_opcode": 4708,
+      "internal_opcode_hex": "0x1264"
+    },
+    {
+      "name": "ZoneReadyAck1S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415197,
+      "wire_opcode_hex": "0x1234441D",
+      "internal_opcode": 4709,
+      "internal_opcode_hex": "0x1265"
+    },
+    {
+      "name": "ZoneReadyQuery2C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426374,
+      "wire_opcode_hex": "0x12346FC6",
+      "internal_opcode": 14782,
+      "internal_opcode_hex": "0x39BE"
+    },
+    {
+      "name": "ZoneReadyAck2S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426373,
+      "wire_opcode_hex": "0x12346FC5",
+      "internal_opcode": 14781,
+      "internal_opcode_hex": "0x39BD"
+    },
+    {
+      "name": "ZoneReadyQuery3C2S",
+      "direction": "C2S",
+      "wire_opcode": 305403480,
+      "wire_opcode_hex": "0x12341658",
+      "internal_opcode": 16416,
+      "internal_opcode_hex": "0x4020"
+    },
+    {
+      "name": "ZoneReadyQuery4C2S",
+      "direction": "C2S",
+      "wire_opcode": 305427635,
+      "wire_opcode_hex": "0x123474B3",
+      "internal_opcode": 8907,
+      "internal_opcode_hex": "0x22CB"
+    },
+    {
+      "name": "ZoneReadyAck4S2C",
+      "direction": "S2C",
+      "wire_opcode": 305427636,
+      "wire_opcode_hex": "0x123474B4",
+      "internal_opcode": 8908,
+      "internal_opcode_hex": "0x22CC"
+    },
+    {
+      "name": "ZoneReadyQuery5C2S",
+      "direction": "C2S",
+      "wire_opcode": 305398374,
+      "wire_opcode_hex": "0x12340266",
+      "internal_opcode": 21534,
+      "internal_opcode_hex": "0x541E"
+    },
+    {
+      "name": "ZoneReadyAck5S2C",
+      "direction": "S2C",
+      "wire_opcode": 305398375,
+      "wire_opcode_hex": "0x12340267",
+      "internal_opcode": 21535,
+      "internal_opcode_hex": "0x541F"
+    },
+    {
+      "name": "ZoneReadyQuery6C2S",
+      "direction": "C2S",
+      "wire_opcode": 305398322,
+      "wire_opcode_hex": "0x12340232",
+      "internal_opcode": 21578,
+      "internal_opcode_hex": "0x544A"
+    },
+    {
+      "name": "ZoneReadyAck6S2C",
+      "direction": "S2C",
+      "wire_opcode": 305398323,
+      "wire_opcode_hex": "0x12340233",
+      "internal_opcode": 21579,
+      "internal_opcode_hex": "0x544B"
+    },
+    {
+      "name": "ZoneReadyQuery7C2S",
+      "direction": "C2S",
+      "wire_opcode": 305428636,
+      "wire_opcode_hex": "0x1234789C",
+      "internal_opcode": 12004,
+      "internal_opcode_hex": "0x2EE4"
+    },
+    {
+      "name": "ZoneReadyAck7S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428637,
+      "wire_opcode_hex": "0x1234789D",
+      "internal_opcode": 12005,
+      "internal_opcode_hex": "0x2EE5"
+    },
+    {
+      "name": "ZoneReadyQuery8C2S",
+      "direction": "C2S",
+      "wire_opcode": 305416041,
+      "wire_opcode_hex": "0x12344769",
+      "internal_opcode": 4369,
+      "internal_opcode_hex": "0x1111"
+    },
+    {
+      "name": "ZoneReadyAck8S2C",
+      "direction": "S2C",
+      "wire_opcode": 305416042,
+      "wire_opcode_hex": "0x1234476A",
+      "internal_opcode": 4370,
+      "internal_opcode_hex": "0x1112"
+    },
+    {
+      "name": "ZoneReadyQuery9C2S",
+      "direction": "C2S",
+      "wire_opcode": 305428734,
+      "wire_opcode_hex": "0x123478FE",
+      "internal_opcode": 11910,
+      "internal_opcode_hex": "0x2E86"
+    },
+    {
+      "name": "ZoneReadyAck9S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428735,
+      "wire_opcode_hex": "0x123478FF",
+      "internal_opcode": 11911,
+      "internal_opcode_hex": "0x2E87"
+    },
+    {
+      "name": "ZoneReadyQuery10C2S",
+      "direction": "C2S",
+      "wire_opcode": 305427817,
+      "wire_opcode_hex": "0x12347569",
+      "internal_opcode": 8977,
+      "internal_opcode_hex": "0x2311"
+    },
+    {
+      "name": "ZoneReadyAck10S2C",
+      "direction": "S2C",
+      "wire_opcode": 305427818,
+      "wire_opcode_hex": "0x1234756A",
+      "internal_opcode": 8978,
+      "internal_opcode_hex": "0x2312"
+    },
+    {
+      "name": "ZoneReadyQuery11C2S",
+      "direction": "C2S",
+      "wire_opcode": 305427830,
+      "wire_opcode_hex": "0x12347576",
+      "internal_opcode": 8974,
+      "internal_opcode_hex": "0x230E"
+    },
+    {
+      "name": "ZoneReadyAck11S2C",
+      "direction": "S2C",
+      "wire_opcode": 305427831,
+      "wire_opcode_hex": "0x12347577",
+      "internal_opcode": 8975,
+      "internal_opcode_hex": "0x230F"
+    },
+    {
+      "name": "ZoneReadyQuery12C2S",
+      "direction": "C2S",
+      "wire_opcode": 305415222,
+      "wire_opcode_hex": "0x12344436",
+      "internal_opcode": 4686,
+      "internal_opcode_hex": "0x124E"
+    },
+    {
+      "name": "ZoneReadyAck12S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415223,
+      "wire_opcode_hex": "0x12344437",
+      "internal_opcode": 4687,
+      "internal_opcode_hex": "0x124F"
+    },
+    {
+      "name": "ZoneWeaponSwapRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415222,
+      "wire_opcode_hex": "0x12344436",
+      "internal_opcode": 4686,
+      "internal_opcode_hex": "0x124E"
+    },
+    {
+      "name": "ZoneWeaponSwapStatsS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415223,
+      "wire_opcode_hex": "0x12344437",
+      "internal_opcode": 4687,
+      "internal_opcode_hex": "0x124F"
+    },
+    {
+      "name": "ZoneReadyQuery13C2S",
+      "direction": "C2S",
+      "wire_opcode": 305429016,
+      "wire_opcode_hex": "0x12347A18",
+      "internal_opcode": 11360,
+      "internal_opcode_hex": "0x2C60"
+    },
+    {
+      "name": "ZoneReadyAck13S2C",
+      "direction": "S2C",
+      "wire_opcode": 305429017,
+      "wire_opcode_hex": "0x12347A19",
+      "internal_opcode": 11361,
+      "internal_opcode_hex": "0x2C61"
+    },
+    {
+      "name": "ZoneReadyQuery14C2S",
+      "direction": "C2S",
+      "wire_opcode": 305424493,
+      "wire_opcode_hex": "0x1234686D",
+      "internal_opcode": 15893,
+      "internal_opcode_hex": "0x3E15"
+    },
+    {
+      "name": "ZoneReadyAck14S2C",
+      "direction": "S2C",
+      "wire_opcode": 305424494,
+      "wire_opcode_hex": "0x1234686E",
+      "internal_opcode": 15894,
+      "internal_opcode_hex": "0x3E16"
+    },
+    {
+      "name": "ZoneReadyQuery15C2S",
+      "direction": "C2S",
+      "wire_opcode": 305427507,
+      "wire_opcode_hex": "0x12347433",
+      "internal_opcode": 8779,
+      "internal_opcode_hex": "0x224B"
+    },
+    {
+      "name": "ZoneReadyAck15S2C",
+      "direction": "S2C",
+      "wire_opcode": 305427509,
+      "wire_opcode_hex": "0x12347435",
+      "internal_opcode": 8781,
+      "internal_opcode_hex": "0x224D"
+    },
+    {
+      "name": "ZoneReadyQuery16C2S",
+      "direction": "C2S",
+      "wire_opcode": 305415183,
+      "wire_opcode_hex": "0x1234440F",
+      "internal_opcode": 4727,
+      "internal_opcode_hex": "0x1277"
+    },
+    {
+      "name": "ZoneReadyAck16S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415168,
+      "wire_opcode_hex": "0x12344400",
+      "internal_opcode": 4728,
+      "internal_opcode_hex": "0x1278"
+    },
+    {
+      "name": "ZoneReadyQuery17C2S",
+      "direction": "C2S",
+      "wire_opcode": 305415029,
+      "wire_opcode_hex": "0x12344375",
+      "internal_opcode": 5389,
+      "internal_opcode_hex": "0x150D"
+    },
+    {
+      "name": "ZoneReadyAck17S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415030,
+      "wire_opcode_hex": "0x12344376",
+      "internal_opcode": 5390,
+      "internal_opcode_hex": "0x150E"
+    },
+    {
+      "name": "ZoneReadyQuery18C2S",
+      "direction": "C2S",
+      "wire_opcode": 305428521,
+      "wire_opcode_hex": "0x12347829",
+      "internal_opcode": 11857,
+      "internal_opcode_hex": "0x2E51"
+    },
+    {
+      "name": "ZoneReadyAck18S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428522,
+      "wire_opcode_hex": "0x1234782A",
+      "internal_opcode": 11858,
+      "internal_opcode_hex": "0x2E52"
+    },
+    {
+      "name": "ZoneReadyQuery19C2S",
+      "direction": "C2S",
+      "wire_opcode": 305424425,
+      "wire_opcode_hex": "0x12346829",
+      "internal_opcode": 15953,
+      "internal_opcode_hex": "0x3E51"
+    },
+    {
+      "name": "ZoneReadyAck19S2C",
+      "direction": "S2C",
+      "wire_opcode": 305424426,
+      "wire_opcode_hex": "0x1234682A",
+      "internal_opcode": 15954,
+      "internal_opcode_hex": "0x3E52"
+    },
+    {
+      "name": "ZoneReadyQuery20C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426192,
+      "wire_opcode_hex": "0x12346F10",
+      "internal_opcode": 14696,
+      "internal_opcode_hex": "0x3968"
+    },
+    {
+      "name": "ZoneReadyAck20S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426304,
+      "wire_opcode_hex": "0x12346F80",
+      "internal_opcode": 14840,
+      "internal_opcode_hex": "0x39F8"
+    },
+    {
+      "name": "ZoneReadySubAck1S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426190,
+      "wire_opcode_hex": "0x12346F0E",
+      "internal_opcode": 14710,
+      "internal_opcode_hex": "0x3976"
+    },
+    {
+      "name": "ZoneReadySubAck2S2C",
+      "direction": "S2C",
+      "wire_opcode": 305430095,
+      "wire_opcode_hex": "0x12347E4F",
+      "internal_opcode": 10295,
+      "internal_opcode_hex": "0x2837"
+    },
+    {
+      "name": "ZoneReadySubAck3S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415720,
+      "wire_opcode_hex": "0x12344628",
+      "internal_opcode": 4176,
+      "internal_opcode_hex": "0x1050"
+    },
+    {
+      "name": "ZoneReadySubAck4S2C",
+      "direction": "S2C",
+      "wire_opcode": 305424680,
+      "wire_opcode_hex": "0x12346928",
+      "internal_opcode": 16208,
+      "internal_opcode_hex": "0x3F50"
+    },
+    {
+      "name": "ZoneReadySubAck5S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428351,
+      "wire_opcode_hex": "0x1234777F",
+      "internal_opcode": 8455,
+      "internal_opcode_hex": "0x2107"
+    },
+    {
+      "name": "ZoneReadySubAck6S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426552,
+      "wire_opcode_hex": "0x12347078",
+      "internal_opcode": 9728,
+      "internal_opcode_hex": "0x2600"
+    },
+    {
+      "name": "ZoneReadySubAck7S2C",
+      "direction": "S2C",
+      "wire_opcode": 305402745,
+      "wire_opcode_hex": "0x12341379",
+      "internal_opcode": 17665,
+      "internal_opcode_hex": "0x4501"
+    },
+    {
+      "name": "ZoneReadySubAck8S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426417,
+      "wire_opcode_hex": "0x12346FF1",
+      "internal_opcode": 14729,
+      "internal_opcode_hex": "0x3989"
+    },
+    {
+      "name": "ZoneReadySubAck9S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428781,
+      "wire_opcode_hex": "0x1234792D",
+      "internal_opcode": 12117,
+      "internal_opcode_hex": "0x2F55"
+    },
+    {
+      "name": "ZoneReadySubAck10S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426411,
+      "wire_opcode_hex": "0x12346FEB",
+      "internal_opcode": 14739,
+      "internal_opcode_hex": "0x3993"
+    },
+    {
+      "name": "ZoneReadySubAck11S2C",
+      "direction": "S2C",
+      "wire_opcode": 305397881,
+      "wire_opcode_hex": "0x12340079",
+      "internal_opcode": 22017,
+      "internal_opcode_hex": "0x5601"
+    },
+    {
+      "name": "ZoneReadySubAck12S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426737,
+      "wire_opcode_hex": "0x12347131",
+      "internal_opcode": 10057,
+      "internal_opcode_hex": "0x2749"
+    },
+    {
+      "name": "ZoneReadySubAck13S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426316,
+      "wire_opcode_hex": "0x12346F8C",
+      "internal_opcode": 14836,
+      "internal_opcode_hex": "0x39F4"
+    },
+    {
+      "name": "ZoneReadySubAck14S2C",
+      "direction": "S2C",
+      "wire_opcode": 305430258,
+      "wire_opcode_hex": "0x12347EF2",
+      "internal_opcode": 10378,
+      "internal_opcode_hex": "0x288A"
+    },
+    {
+      "name": "ZoneReadySubAck15S2C",
+      "direction": "S2C",
+      "wire_opcode": 305415192,
+      "wire_opcode_hex": "0x12344418",
+      "internal_opcode": 4704,
+      "internal_opcode_hex": "0x1260"
+    },
+    {
+      "name": "ZoneReadySubAck16S2C",
+      "direction": "S2C",
+      "wire_opcode": 305428737,
+      "wire_opcode_hex": "0x12347901",
+      "internal_opcode": 12153,
+      "internal_opcode_hex": "0x2F79"
+    },
+    {
+      "name": "ZoneReadySubAck17S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426340,
+      "wire_opcode_hex": "0x12346FA4",
+      "internal_opcode": 14812,
+      "internal_opcode_hex": "0x39DC"
+    },
+    {
+      "name": "ZoneReadySubAck18S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426199,
+      "wire_opcode_hex": "0x12346F17",
+      "internal_opcode": 14703,
+      "internal_opcode_hex": "0x396F"
+    },
+    {
+      "name": "ZoneReadySubAck19S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426219,
+      "wire_opcode_hex": "0x12346F2B",
+      "internal_opcode": 14675,
+      "internal_opcode_hex": "0x3953"
+    },
+    {
+      "name": "ZoneReadySubAck20S2C",
+      "direction": "S2C",
+      "wire_opcode": 305416564,
+      "wire_opcode_hex": "0x12344974",
+      "internal_opcode": 7948,
+      "internal_opcode_hex": "0x1F0C"
+    },
+    {
+      "name": "ZoneStatusFlagNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305423968,
+      "wire_opcode_hex": "0x12346660",
+      "internal_opcode": 12312,
+      "internal_opcode_hex": "0x3018"
+    },
+    {
+      "name": "ZonePlayerEntityReadyNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426209,
+      "wire_opcode_hex": "0x12346F21",
+      "internal_opcode": 14681,
+      "internal_opcode_hex": "0x3959"
+    },
+    {
+      "name": "ZoneSecurityTelemetryC2S",
+      "direction": "C2S",
+      "wire_opcode": 305417320,
+      "wire_opcode_hex": "0x12344C68",
+      "internal_opcode": 6672,
+      "internal_opcode_hex": "0x1A10"
+    },
+    {
+      "name": "ZoneSecurityChallengeS2C",
+      "direction": "S2C",
+      "wire_opcode": 305417320,
+      "wire_opcode_hex": "0x12344C68",
+      "internal_opcode": 6672,
+      "internal_opcode_hex": "0x1A10"
+    },
+    {
+      "name": "ZoneClientSetupBlobC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426384,
+      "wire_opcode_hex": "0x12346FD0",
+      "internal_opcode": 14760,
+      "internal_opcode_hex": "0x39A8"
+    },
+    {
+      "name": "ZoneClientReady1C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426394,
+      "wire_opcode_hex": "0x12346FDA",
+      "internal_opcode": 14754,
+      "internal_opcode_hex": "0x39A2"
+    },
+    {
+      "name": "ZoneClientReady2C2S",
+      "direction": "C2S",
+      "wire_opcode": 305415391,
+      "wire_opcode_hex": "0x123444DF",
+      "internal_opcode": 4775,
+      "internal_opcode_hex": "0x12A7"
+    },
+    {
+      "name": "ZoneClientReady3C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426385,
+      "wire_opcode_hex": "0x12346FD1",
+      "internal_opcode": 14761,
+      "internal_opcode_hex": "0x39A9"
+    },
+    {
+      "name": "ZoneClientStateNotifyC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429889,
+      "wire_opcode_hex": "0x12347D81",
+      "internal_opcode": 11257,
+      "internal_opcode_hex": "0x2BF9"
+    },
+    {
+      "name": "ZoneClientRuntimeSyncC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429893,
+      "wire_opcode_hex": "0x12347D85",
+      "internal_opcode": 11261,
+      "internal_opcode_hex": "0x2BFD"
+    },
+    {
+      "name": "ZoneClientActionExtraC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415220,
+      "wire_opcode_hex": "0x12344434",
+      "internal_opcode": 4684,
+      "internal_opcode_hex": "0x124C"
+    },
+    {
+      "name": "ZoneClientPresetC2S",
+      "direction": "C2S",
+      "wire_opcode": 305423736,
+      "wire_opcode_hex": "0x12346578",
+      "internal_opcode": 13056,
+      "internal_opcode_hex": "0x3300"
+    },
+    {
+      "name": "ZoneClientPresetS2C",
+      "direction": "S2C",
+      "wire_opcode": 305423737,
+      "wire_opcode_hex": "0x12346579",
+      "internal_opcode": 13057,
+      "internal_opcode_hex": "0x3301"
+    },
+    {
+      "name": "ZoneClientPreset2C2S",
+      "direction": "C2S",
+      "wire_opcode": 305423697,
+      "wire_opcode_hex": "0x12346551",
+      "internal_opcode": 13097,
+      "internal_opcode_hex": "0x3329"
+    },
+    {
+      "name": "ZoneClientPreset2S2C",
+      "direction": "S2C",
+      "wire_opcode": 305423698,
+      "wire_opcode_hex": "0x12346552",
+      "internal_opcode": 13098,
+      "internal_opcode_hex": "0x332A"
+    },
+    {
+      "name": "ZoneClientPreset3C2S",
+      "direction": "C2S",
+      "wire_opcode": 305423742,
+      "wire_opcode_hex": "0x1234657E",
+      "internal_opcode": 13062,
+      "internal_opcode_hex": "0x3306"
+    },
+    {
+      "name": "ZoneClientPreset3S2C",
+      "direction": "S2C",
+      "wire_opcode": 305423743,
+      "wire_opcode_hex": "0x1234657F",
+      "internal_opcode": 13063,
+      "internal_opcode_hex": "0x3307"
+    },
+    {
+      "name": "ZoneClientMapMarkerC2S",
+      "direction": "C2S",
+      "wire_opcode": 305414779,
+      "wire_opcode_hex": "0x1234427B",
+      "internal_opcode": 5123,
+      "internal_opcode_hex": "0x1403"
+    },
+    {
+      "name": "ZoneMorphActivateC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415247,
+      "wire_opcode_hex": "0x1234444F",
+      "internal_opcode": 4663,
+      "internal_opcode_hex": "0x1237"
+    },
+    {
+      "name": "ZoneMorphActivateAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415232,
+      "wire_opcode_hex": "0x12344440",
+      "internal_opcode": 4664,
+      "internal_opcode_hex": "0x1238"
+    },
+    {
+      "name": "ZoneMorphCancelC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415233,
+      "wire_opcode_hex": "0x12344441",
+      "internal_opcode": 4665,
+      "internal_opcode_hex": "0x1239"
+    },
+    {
+      "name": "ZoneMorphCancelAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415234,
+      "wire_opcode_hex": "0x12344442",
+      "internal_opcode": 4666,
+      "internal_opcode_hex": "0x123A"
+    },
+    {
+      "name": "ZoneMorphPhysicsNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426391,
+      "wire_opcode_hex": "0x12346FD7",
+      "internal_opcode": 14767,
+      "internal_opcode_hex": "0x39AF"
+    },
+    {
+      "name": "ZoneMorphTransformNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426230,
+      "wire_opcode_hex": "0x12346F36",
+      "internal_opcode": 14670,
+      "internal_opcode_hex": "0x394E"
+    },
+    {
+      "name": "ZoneDashMorphEquipC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426346,
+      "wire_opcode_hex": "0x12346FAA",
+      "internal_opcode": 14802,
+      "internal_opcode_hex": "0x39D2"
+    },
+    {
+      "name": "ZoneDashMorphEquipAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426347,
+      "wire_opcode_hex": "0x12346FAB",
+      "internal_opcode": 14803,
+      "internal_opcode_hex": "0x39D3"
+    },
+    {
+      "name": "ZoneGlideMorphEquipC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426348,
+      "wire_opcode_hex": "0x12346FAC",
+      "internal_opcode": 14804,
+      "internal_opcode_hex": "0x39D4"
+    },
+    {
+      "name": "ZoneGlideMorphEquipAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426349,
+      "wire_opcode_hex": "0x12346FAD",
+      "internal_opcode": 14805,
+      "internal_opcode_hex": "0x39D5"
+    },
+    {
+      "name": "ZoneGrappleCastC2S",
+      "direction": "C2S",
+      "wire_opcode": 305415235,
+      "wire_opcode_hex": "0x12344443",
+      "internal_opcode": 4667,
+      "internal_opcode_hex": "0x123B"
+    },
+    {
+      "name": "ZoneGrappleCastAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415236,
+      "wire_opcode_hex": "0x12344444",
+      "internal_opcode": 4668,
+      "internal_opcode_hex": "0x123C"
+    },
+    {
+      "name": "ZoneTutorialPromptOpenC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426214,
+      "wire_opcode_hex": "0x12346F26",
+      "internal_opcode": 14686,
+      "internal_opcode_hex": "0x395E"
+    },
+    {
+      "name": "ZoneTutorialPromptCloseC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426215,
+      "wire_opcode_hex": "0x12346F27",
+      "internal_opcode": 14687,
+      "internal_opcode_hex": "0x395F"
+    },
+    {
+      "name": "ZoneCutsceneSyncC2S",
+      "direction": "C2S",
+      "wire_opcode": 305426321,
+      "wire_opcode_hex": "0x12346F91",
+      "internal_opcode": 14825,
+      "internal_opcode_hex": "0x39E9"
+    },
+    {
+      "name": "ZoneCutsceneSyncAckS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426322,
+      "wire_opcode_hex": "0x12346F92",
+      "internal_opcode": 14826,
+      "internal_opcode_hex": "0x39EA"
+    },
+    {
+      "name": "ZonePropInteract1C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426808,
+      "wire_opcode_hex": "0x12347178",
+      "internal_opcode": 9984,
+      "internal_opcode_hex": "0x2700"
+    },
+    {
+      "name": "ZonePropInteract1S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426809,
+      "wire_opcode_hex": "0x12347179",
+      "internal_opcode": 9985,
+      "internal_opcode_hex": "0x2701"
+    },
+    {
+      "name": "ZonePropInteract2C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426810,
+      "wire_opcode_hex": "0x1234717A",
+      "internal_opcode": 9986,
+      "internal_opcode_hex": "0x2702"
+    },
+    {
+      "name": "ZonePropInteract2S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426811,
+      "wire_opcode_hex": "0x1234717B",
+      "internal_opcode": 9987,
+      "internal_opcode_hex": "0x2703"
+    },
+    {
+      "name": "ZonePropInteract3C2S",
+      "direction": "C2S",
+      "wire_opcode": 305426812,
+      "wire_opcode_hex": "0x1234717C",
+      "internal_opcode": 9988,
+      "internal_opcode_hex": "0x2704"
+    },
+    {
+      "name": "ZonePropInteract3S2C",
+      "direction": "S2C",
+      "wire_opcode": 305426813,
+      "wire_opcode_hex": "0x1234717D",
+      "internal_opcode": 9989,
+      "internal_opcode_hex": "0x2705"
+    },
+    {
+      "name": "ZoneEntityWarpRequestC2S",
+      "direction": "C2S",
+      "wire_opcode": 305429040,
+      "wire_opcode_hex": "0x12347A30",
+      "internal_opcode": 11336,
+      "internal_opcode_hex": "0x2C48"
+    },
+    {
+      "name": "ZoneEntityWarpNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305429041,
+      "wire_opcode_hex": "0x12347A31",
+      "internal_opcode": 11337,
+      "internal_opcode_hex": "0x2C49"
+    },
+    {
+      "name": "ZonePropStateNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426300,
+      "wire_opcode_hex": "0x12346F7C",
+      "internal_opcode": 14596,
+      "internal_opcode_hex": "0x3904"
+    },
+    {
+      "name": "ZonePropDespawnPrepareS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426243,
+      "wire_opcode_hex": "0x12346F43",
+      "internal_opcode": 14651,
+      "internal_opcode_hex": "0x393B"
+    },
+    {
+      "name": "ZonePropDespawnNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426301,
+      "wire_opcode_hex": "0x12346F7D",
+      "internal_opcode": 14597,
+      "internal_opcode_hex": "0x3905"
+    },
+    {
+      "name": "ZoneEntityDespawnNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426299,
+      "wire_opcode_hex": "0x12346F7B",
+      "internal_opcode": 14595,
+      "internal_opcode_hex": "0x3903"
+    },
+    {
+      "name": "ZoneCodexDialogNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426157,
+      "wire_opcode_hex": "0x12346EED",
+      "internal_opcode": 14485,
+      "internal_opcode_hex": "0x3895"
+    },
+    {
+      "name": "ZoneCodexPromptTriggerS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426213,
+      "wire_opcode_hex": "0x12346F25",
+      "internal_opcode": 14685,
+      "internal_opcode_hex": "0x395D"
+    },
+    {
+      "name": "ZoneCameraTriggerNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305426256,
+      "wire_opcode_hex": "0x12346F50",
+      "internal_opcode": 14632,
+      "internal_opcode_hex": "0x3928"
+    },
+    {
+      "name": "ZoneAudioCueNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415252,
+      "wire_opcode_hex": "0x12344454",
+      "internal_opcode": 4652,
+      "internal_opcode_hex": "0x122C"
+    },
+    {
+      "name": "ZoneDialogScriptNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415261,
+      "wire_opcode_hex": "0x1234445D",
+      "internal_opcode": 4645,
+      "internal_opcode_hex": "0x1225"
+    },
+    {
+      "name": "ZoneQuestAcceptNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403770,
+      "wire_opcode_hex": "0x1234177A",
+      "internal_opcode": 16642,
+      "internal_opcode_hex": "0x4102"
+    },
+    {
+      "name": "ZoneQuestCompleteNotifyS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403761,
+      "wire_opcode_hex": "0x12341771",
+      "internal_opcode": 16649,
+      "internal_opcode_hex": "0x4109"
+    },
+    {
+      "name": "ZoneQuestObjectiveProgressS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403775,
+      "wire_opcode_hex": "0x1234177F",
+      "internal_opcode": 16647,
+      "internal_opcode_hex": "0x4107"
+    },
+    {
+      "name": "ZoneQuestObjectiveDoneS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403760,
+      "wire_opcode_hex": "0x12341770",
+      "internal_opcode": 16648,
+      "internal_opcode_hex": "0x4108"
+    },
+    {
+      "name": "ZoneQuestStageClearS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403773,
+      "wire_opcode_hex": "0x1234177D",
+      "internal_opcode": 16645,
+      "internal_opcode_hex": "0x4105"
+    },
+    {
+      "name": "ZoneQuestStageStartS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403772,
+      "wire_opcode_hex": "0x1234177C",
+      "internal_opcode": 16644,
+      "internal_opcode_hex": "0x4104"
+    },
+    {
+      "name": "ZoneQuestObjectiveStartS2C",
+      "direction": "S2C",
+      "wire_opcode": 305403774,
+      "wire_opcode_hex": "0x1234177E",
+      "internal_opcode": 16646,
+      "internal_opcode_hex": "0x4106"
+    },
+    {
+      "name": "ZoneQuestTimerDoneS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415725,
+      "wire_opcode_hex": "0x1234462D",
+      "internal_opcode": 4181,
+      "internal_opcode_hex": "0x1055"
+    },
+    {
+      "name": "ZoneQuestTimerStartS2C",
+      "direction": "S2C",
+      "wire_opcode": 305415721,
+      "wire_opcode_hex": "0x12344629",
+      "internal_opcode": 4177,
+      "internal_opcode_hex": "0x1051"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+using System.Threading.Channels;
+using Google.Protobuf;
+using LibertyCore.Shared.Ipc;
+using LibertyCore.Shared.Packets;
+using LibertyCore.Shared.Persistence;
+using LibertyCore.Shared.Protocol;
+using LibertyCore.Shared.World;
+using LibertyCore.World.Configuration;
+using LibertyCore.World.Handlers;
+using LibertyCore.World.Networking;
+using LibertyCore.World.Spatial;
+using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.Extensions.Options;
+
+namespace LibertyCore.World.Simulation;
+
+/// <summary>
+/// Stateful fixed-timestep (20Hz) world/zone simulation orchestrator shared by World and modular-monolith Gateway hosts.
+/// Delegates combat impact scheduling, 5-state NPC AI &amp; floor Z-clamping, and tutorial progression to
+/// <see cref="CombatAndSkillEngine"/>, <see cref="NpcAiAndPhysicsEngine"/>, and <see cref="TutorialDirector"/>.
+/// </summary>
+public sealed class WorldSimulationEngine(
+    ILogger<WorldSimulationEngine> logger,
+    IOptions<WorldOptions> options,
+    WorldCommandChannel commandChannel,
+    AoiGrid aoiGrid,
+    WorldSessionRegistry? sessionRegistry = null,
+    IGameDataRepository? gameDataRepository = null,
+    CombatAndSkillEngine? combatAndSkillEngine = null,
+    NpcAiAndPhysicsEngine? npcAiAndPhysicsEngine = null,
+    TutorialDirector? tutorialDirector = null)
+{
+    private readonly WorldOptions _options = options.Value;
+    private readonly HashSet<Guid> _activeSessions = new();
+    private readonly CombatAndSkillEngine _combatAndSkillEngine = combatAndSkillEngine ??
+        new CombatAndSkillEngine(NullLogger<CombatAndSkillEngine>.Instance, tutorialDirector ?? new TutorialDirector(NullLogger<TutorialDirector>.Instance, gameDataRepository), gameDataRepository);
+    private readonly NpcAiAndPhysicsEngine _npcAiAndPhysicsEngine = npcAiAndPhysicsEngine ?? new NpcAiAndPhysicsEngine(gameDataRepository);
+    private FloorElevationGrid _floorGrid = new();
+    private ZoneLifecycleState _state = new ZoneIdleState();
+    private long _tickCount;
+
+    public async Task ExecuteAsync(CancellationToken stoppingToken)
+    {
+        int tickRateHz = _options.TickRateHz > 0 ? _options.TickRateHz : 20;
+        double fixedDeltaTime = 1.0 / tickRateHz;
+        using var timer = new PeriodicTimer(TimeSpan.FromSeconds(fixedDeltaTime));
+
+        _state = new ZoneRunningState(0);
+        _floorGrid = FloorElevationGrid.LoadFromCatalogOrDisk(gameDataRepository);
+        logger.LogInformation(
+            "Loaded walkable floor elevation grid (nav_zone_20212.json): {CellCount} floor cells.",
+            _floorGrid.TotalCellCount);
+        if (gameDataRepository is not null)
+        {
+            WorldTemplateCatalog catalog = await gameDataRepository.LoadWorldCatalogAsync(stoppingToken).ConfigureAwait(false);
+            logger.LogInformation(
+                "World catalog ready (Source={Source}): skills={SkillCount}, skill_effects={EffectCount}, skill_sets={SetCount}, skillset_combos={ComboCount}, items={ItemCount}, npcs={NpcCount}, quests={QuestCount}, shops={ShopCount}, loot={LootCount}, morphs={MorphCount}, zones={ZoneCount}, world_objects={WorldObjectCount}, static_npc_spawns={SpawnCount}, zone_safe_points={SafePointCount}.",
+                catalog.LoadedFromPostgres ? "PostgreSQL:libertycore" : "EmbeddedJson",
+                catalog.Skills.Count,
+                catalog.SkillEffects?.Count ?? 0,
+                catalog.SkillSets?.Count ?? 0,
+                catalog.SkillSetCombos?.Count ?? 0,
+                catalog.Items.Count,
+                catalog.Npcs.Count,
+                catalog.Quests.Count,
+                catalog.Shops?.Count ?? 0,
+                catalog.Loot?.Count ?? 0,
+                catalog.Morphs?.Count ?? 0,
+                catalog.Zones?.Count ?? 0,
+                catalog.WorldObjects?.Count ?? 0,
+                catalog.StaticNpcSpawns.Count,
+                catalog.SafePoints.Count);
+        }
+
+        logger.LogInformation(
+            "LibertyCore.World started at {TickRateHz}Hz ({State}).",
+            tickRateHz,
+            DescribeState(_state));
+
+        try
+        {
+            while (await timer.WaitForNextTickAsync(stoppingToken).ConfigureAwait(false))
+            {
+                try
+                {
+                    StepTick(fixedDeltaTime);
+                }
+                catch (Exception ex) when (ex is not OperationCanceledException || !stoppingToken.IsCancellationRequested)
+                {
+                    logger.LogError(ex, "Unhandled exception on world tick {TickNumber}.", _tickCount);
+                }
+            }
+        }
+        catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
+        {
+            // Clean shutdown.
+        }
+        finally
+        {
+            _state = new ZoneStoppingState(_tickCount);
+            logger.LogInformation("LibertyCore.World stopped ({State}).", DescribeState(_state));
+        }
+    }
+
+    private void StepTick(double deltaTimeSeconds)
+    {
+        DrainInboundCommands();
+
+        _tickCount++;
+        _state = new ZoneRunningState(_tickCount);
+        _ = deltaTimeSeconds;
+
+        if (sessionRegistry is null)
+        {
+            return;
+        }
+
+        DateTimeOffset now = DateTimeOffset.UtcNow;
+        bool regenTick = (_tickCount % 20) == 0;
+
+        foreach (WorldSessionRegistry.ActiveWorldSession active in sessionRegistry.GetActiveSessions())
+        {
+            StepActiveSession(active.Session, active.OutboundWriter, now, regenTick);
+        }
+    }
+
+    private void StepActiveSession(
+        WorldSessionState session,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now,
+        bool regenTick)
+    {
+        if (!session.KeyExchangeCompleted || !session.CutsceneCompleted)
+        {
+            return;
+        }
+
+        lock (session.SyncRoot)
+        {
+            StepPendingPlayerHits(session, outboundWriter, now);
+            StepSessionRespawns(session, outboundWriter, now);
+
+            if (regenTick)
+            {
+                StepSessionVitalsRegen(session, outboundWriter, now);
+            }
+
+            StepTutorialNpcAi(session, outboundWriter, now);
+        }
+    }
+
+    internal void StepPendingPlayerHits(
+        WorldSessionState session,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now) =>
+        _combatAndSkillEngine.StepPendingPlayerHits(session, outboundWriter, now);
+
+    internal void StepTutorialNpcAi(
+        WorldSessionState session,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now) =>
+        _npcAiAndPhysicsEngine.StepTutorialNpcAi(session, _floorGrid, outboundWriter, now);
+
+    private void StepSessionRespawns(
+        WorldSessionState session,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now)
+    {
+        if (session.RespawningNpcs.Count == 0)
+        {
+            return;
+        }
+
+        for (int i = session.RespawningNpcs.Count - 1; i >= 0; i--)
+        {
+            NpcRuntimeState npc = session.RespawningNpcs[i];
+            if (npc.RespawnAtUtc is not { } respawnAt || now < respawnAt)
+            {
+                continue;
+            }
+
+            npc.RespawnAtUtc = null;
+            if (gameDataRepository?.CachedCatalog is { LoadedFromPostgres: true } catalog &&
+                catalog.Npcs.TryGetValue(npc.NpcTemplateId, out NpcTemplateEntity? tmpl))
+            {
+                if (tmpl.MaxHp > 0)
+                {
+                    npc.MaxHp = tmpl.MaxHp;
+                }
+
+                if (tmpl.MoveSpeed > 0)
+                {
+                    npc.MoveSpeed = tmpl.MoveSpeed;
+                }
+            }
+
+            npc.CurrentHp = npc.MaxHp;
+            npc.X = npc.HomeX;
+            npc.Y = npc.HomeY;
+            npc.Z = npc.HomeZ;
+            npc.Heading = npc.HomeHeading;
+            npc.IsAggroed = false;
+            npc.PendingHitAtUtc = null;
+            npc.NextMoveUtc = now.AddMilliseconds(500);
+            npc.NextAttackUtc = now.AddSeconds(2);
+
+            session.RespawningNpcs.RemoveAt(i);
+            session.SpawnedNpcs[npc.EntityId] = npc;
+
+            outboundWriter.TryWrite(new RawPacketFrame(
+                WorldOpcodes.ZoneNpcSpawnNotifyS2C,
+                WorldPacketRouter.BuildNpcSpawnNotify(npc).ToByteArray()));
+
+            logger.LogDebug(
+                "Tutorial NPC {EntityId} (Template={TemplateId}) respawned at home ({X}, {Y}, {Z}) on session {SessionId}.",
+                npc.EntityId,
+                npc.NpcTemplateId,
+                npc.X,
+                npc.Y,
+                npc.Z,
+                session.SessionId);
+        }
+    }
+
+    private static void StepSessionVitalsRegen(
+        WorldSessionState session,
+        ChannelWriter<RawPacketFrame> outboundWriter,
+        DateTimeOffset now)
+    {
+        bool outOfCombat = (now - session.LastDamageTakenUtc) >= TimeSpan.FromSeconds(4);
+        bool activelyBlocking = now <= session.BlockActiveUntilUtc;
+
+        int hpGain = outOfCombat && session.CurrentHp < session.MaxHp
+            ? Math.Min(180, session.MaxHp - session.CurrentHp)
+            : 0;
+        int mpStep = session.MaxMp <= 500 ? (outOfCombat ? 25 : 12) : (outOfCombat ? 120 : 45);
+        int mpGain = session.CurrentMp < session.MaxMp
+            ? Math.Min(mpStep, session.MaxMp - session.CurrentMp)
+            : 0;
+        int staminaDelta = session.IsMorphed
+            ? -Math.Min(10, session.CurrentStamina)
+            : (!activelyBlocking && session.CurrentStamina < session.MaxStamina
+                ? Math.Min(20, session.MaxStamina - session.CurrentStamina)
+                : 0);
+
+        if (hpGain <= 0 && mpGain <= 0 && staminaDelta == 0)
+        {
+            return;
+        }
+
+        session.CurrentHp += hpGain;
+        session.CurrentMp += mpGain;
+        session.CurrentStamina = Math.Clamp(session.CurrentStamina + staminaDelta, 0, session.MaxStamina);
+
+        if (session.IsMorphed && session.CurrentStamina <= 0)
+        {
+            session.IsMorphed = false;
+            session.MoveSpeed = 600.0f;
+            outboundWriter.TryWrite(new RawPacketFrame(WorldOpcodes.ZoneMorphPhysicsNotifyS2C, ReadOnlyMemory<byte>.Empty));
+            outboundWriter.TryWrite(new RawPacketFrame(
+                WorldOpcodes.ZoneMorphTransformNotifyS2C,
+                new ZoneMorphTransformNotify { EntityId = session.EntityId, MorphId = 2u, Flag6 = 1 }.ToByteArray()));
+        }
+
+        var delta = new ZonePlayerStatsDelta
+        {
+            HpStateOrCurrent = new ZoneStatIntValue { Value = session.CurrentHp },
+            CurrentHp = new ZoneStatIntValue { Value = session.CurrentHp },
+            CurrentMp = new ZoneStatIntValue { Value = session.CurrentMp },
+            LevelSummary = new ZonePlayerLevelSummary
+            {
+                Summary = new ZonePlayerLevelValue { Id = 12, Value = session.ActiveWeaponSlot == 1 ? 804 : 3344 },
+                Tier = session.ActiveWeaponSlot == 1 ? 3 : 5
+            },
+            Entries =
+            {
+                new ZoneStatEntry { StatId = 28, BaseValue = session.MaxMp, TotalValue = session.MaxMp }
+            }
+        };
+        if (staminaDelta != 0 || session.CurrentStamina < session.MaxStamina)
+        {
+            delta.CurrentStamina = new ZoneStatIntValue { Value = session.CurrentStamina };
+        }
+
+        var regenDelta = new ZonePlayerStatsUpdate
+        {
+            Delta = delta,
+            UnknownField2 = ByteString.Empty
+        };
+        outboundWriter.TryWrite(new RawPacketFrame(WorldOpcodes.ZonePlayerStatsUpdateS2C, regenDelta.ToByteArray()));
+    }
+
+    private void DrainInboundCommands()
+    {
+        while (commandChannel.Reader.TryRead(out WorldCommand command))
+        {
+            HandleCommand(command);
+        }
+    }
+
+    private void HandleCommand(WorldCommand command)
+    {
+        switch (command)
+        {
+            case ClientConnectedCommand connected:
+                _activeSessions.Add(connected.SessionId);
+                logger.LogDebug("Session {SessionId} registered in world.", connected.SessionId);
+                break;
+
+            case ClientDisconnectedCommand disconnected:
+                _activeSessions.Remove(disconnected.SessionId);
+                aoiGrid.RemoveEntity(disconnected.SessionId);
+                logger.LogDebug("Session {SessionId} removed from world.", disconnected.SessionId);
+                break;
+
+            case InboundPacketCommand inbound:
+                HandleInboundPacket(inbound.SessionId, inbound.Envelope);
+                break;
+
+            case ReviveCharacterCommand revive:
+                logger.LogInformation(
+                    "Queued safe-place revive for CharacterId={CharacterId} on session {SessionId}.",
+                    revive.CharacterId,
+                    revive.SessionId);
+                break;
+        }
+    }
+
+    private void HandleInboundPacket(Guid sessionId, PacketEnvelope envelope)
+    {
+        switch (envelope)
+        {
+            case GateEnterWorldRequestPacket enterWorld:
+                aoiGrid.UpdateEntity(sessionId, -856133.625f, 630478.1875f);
+                logger.LogInformation(
+                    "World placed CharacterId={CharacterId} for session {SessionId} into tutorial zone 20202 AoI grid.",
+                    enterWorld.Payload.CharacterId,
+                    sessionId);
+                break;
+
+            case GateCreateCharacterRequestPacket createChar:
+                logger.LogInformation(
+                    "World registered created character '{Name}' (WorldCode={WorldCode}) for session {SessionId}.",
+                    createChar.Payload.Character?.CharacterName ?? "<unknown>",
+                    createChar.Payload.WorldCode,
+                    sessionId);
+                break;
+
+            case UnknownPacket unknown:
+                logger.LogDebug(
+                    "World received unverified opcode 0x{Opcode:X8} from session {SessionId} ({Length} bytes).",
+                    unknown.Opcode,
+                    sessionId,
+                    unknown.Payload.Length);
+                break;
+
+            case MalformedPacket malformed:
+                logger.LogDebug(
+                    "World ignored malformed packet notice from session {SessionId}: {Reason}",
+                    sessionId,
+                    malformed.Reason);
+                break;
+
+            default:
+                logger.LogDebug("World observed {EnvelopeType} for session {SessionId}.", envelope.GetType().Name, sessionId);
+                break;
+        }
+    }
+
+    private static string DescribeState(ZoneLifecycleState state) => state switch
+    {
+        ZoneIdleState => "Idle",
+        ZoneRunningState running => $"Running@Tick:{running.TickNumber}",
+        ZoneStoppingState stopping => $"Stopping@Tick:{stopping.FinalTickNumber}"
+    };
+}

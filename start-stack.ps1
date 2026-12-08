@@ -56,9 +56,9 @@ dotnet build LibertyCore.sln --nologo
 New-Item -ItemType Directory -Force -Path "logs" | Out-Null
 
 $services = @(
-    @{ Name = "ControlApi";   Project = "src/LibertyCore.ControlApi";     Args = "";               Log = "logs/controlapi.log" },
-    @{ Name = "Gateway";      Project = "src/LibertyCore.Gateway";        Args = "";               Log = "logs/gateway.log" },
-    @{ Name = "World";        Project = "src/LibertyCore.World";          Args = "";               Log = "logs/world.log" },
+    @{ Name = "ControlApi";   Project = "server/LibertyCore.ControlApi";  Args = "";               Log = "logs/controlapi.log" },
+    @{ Name = "Gateway";      Project = "server/LibertyCore.Gateway";     Args = "";               Log = "logs/gateway.log" },
+    @{ Name = "World";        Project = "server/LibertyCore.World";       Args = "";               Log = "logs/world.log" },
     @{ Name = "PacketLogger"; Project = "tools/LibertyCore.PacketLogger"; Args = "-- --mode local"; Log = "logs/packetlogger.log" }
 )
 
@@ -94,7 +94,7 @@ try {
     }
 
     if ($LaunchGmTool) {
-        $gmExe = Join-Path $repoRoot "tools\LibertyCore.GmTool\bin\Debug\net11.0-windows\LibertyCore.GmTool.exe"
+        $gmExe = Join-Path $repoRoot "editor\bin\Debug\net11.0-windows\LibertyCore.GmTool.exe"
         if (Test-Path $gmExe) {
             Write-Host "Launching Solisium GM Console (LibertyCore.GmTool)..." -ForegroundColor Cyan
             $gmProc = Start-Process -FilePath $gmExe -PassThru

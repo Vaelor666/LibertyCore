@@ -10,7 +10,7 @@ Get-Process -Name "LibertyCore*" -ErrorAction SilentlyContinue | Stop-Process -F
 
 # 2. Sweep any stray dotnet.exe processes running LibertyCore projects
 Get-CimInstance Win32_Process -Filter "Name = 'dotnet.exe'" -ErrorAction SilentlyContinue |
-    Where-Object { $_.CommandLine -match "LibertyCore\.(ControlApi|Gateway|World|PacketLogger|Launcher)" } |
+    Where-Object { $_.CommandLine -match "LibertyCore\.(ControlApi|Gateway|World|PacketLogger|Launcher|GmTool)" } |
     ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
 
 # 3. Wait briefly for exited processes to release file handles

@@ -8,42 +8,42 @@ Local modular-monolith server emulator and packet-capture tooling for *Throne an
 
 ## Repository Layout
 
-- `src/LibertyCore.Shared/` — Compiled Google.Protobuf (`proto3`) contracts (`schemas/*.proto`), session stores, and IPC models.
-- `src/LibertyCore.ControlApi/` — Local HTTPS/HTTP bootstrap, launcher config, auth, and cloud storage API (`127.0.0.1:5000` / `5001`).
-- `src/LibertyCore.Gateway/` — TCP edge proxy using `System.IO.Pipelines` (`127.0.0.1:7000`).
-- `src/LibertyCore.World/` — Fixed-timestep (20Hz) world/zone simulation service.
-- `tools/LibertyCore.PacketLogger/` — Dual-mode capture tool (`LocalEmulator` MITM proxy vs `LivePassive` Windows `pktmon` capture).
-- `tools/LibertyCore.Launcher/` — Dual-mode game launcher with reversible `hosts` redirection, `/32` loopback alias management, CA bundle prep, and Steam account verification.
-- `tools/LibertyCore.DataImporter/` — Imports exported Unreal `DataTable` JSON dumps from `data/raw/` into PostgreSQL (`item_templates`, `skill_templates`, `quest_templates`, `zone_safe_points`, etc.).
+- `server/LibertyCore.Shared/` â€” Compiled Google.Protobuf (`proto3`) contracts (`schemas/*.proto`), assembly-embedded `tools/data/*.json` resources (`LibertyCore.Data.*.json`), `EmbeddedJsonCatalogLoader`, session stores, and IPC models.
+- `server/LibertyCore.ControlApi/` â€” Local HTTPS/HTTP bootstrap, launcher config, auth, and cloud storage API (`127.0.0.1:5000` / `5001`).
+- `server/LibertyCore.Gateway/` â€” TCP edge proxy using `System.IO.Pipelines` (`127.0.0.1:7000`).
+- `server/LibertyCore.World/` â€” Fixed-timestep (20Hz) world/zone simulation service (`127.0.0.1:11100` / `11103`).
+- `launcher/` â€” `LibertyCore.Launcher.csproj`: dual-mode game launcher with reversible `hosts` redirection, `/32` loopback alias management, CA bundle prep, and Steam account verification.
+- `editor/` â€” `LibertyCore.GmTool.csproj`: Solisium WinForms GM Console talking to `http://127.0.0.1:11099/dev/...`.
+- `tools/LibertyCore.PacketLogger/` â€” Dual-mode capture tool (`LocalEmulator` MITM proxy vs `LivePassive` Windows `pktmon` capture).
+- `tools/TLClientProbe/`, `tools/AssetProbe/`, `tools/WorldProbe/`, `tools/TerrainProbe/`, `tools/NavProbe/` â€” Focused `.NET 11` C# probes (sharing `tools/LibertyCore.ProbeCore`) extracting client metadata, DataTables, level spawners, heightmaps, and collision shapes into `data/probe_out/`.
+- `tools/build_all.py` (+ `skills.py`, `skill_combos.py`, `npcs.py`, `world_npcs.py`, `world_objects.py`, `map_events.py`, `items.py`, `quests.py`, `nav.py`) â€” Python 3 table builders emitting normalized `tools/data/*.json` files embedded into `server/LibertyCore.Shared`.
 
 ## Dual-Mode Workflow (`LocalEmulator` vs `LivePassive`)
 
-Both `LibertyCore.PacketLogger` and `LibertyCore.Launcher` support `--mode local` (`LocalEmulator`) and `--mode live` (`LivePassive`), configured in `tools/LibertyCore.Launcher/launcher.json` and `tools/LibertyCore.PacketLogger/`.
+Both `LibertyCore.PacketLogger` and `LibertyCore.Launcher` support `--mode local` (`LocalEmulator`) and `--mode live` (`LivePassive`), configured in `launcher/launcher.json` and `tools/LibertyCore.PacketLogger/`.
 
 ### 1. Local Emulator Mode (`--mode local`)
 
-Redirects client HTTPS (`hosts`) and Gate TCP (`193.203.4.8:10000` loopback `/32` alias) traffic to `PacketLogger` → `ControlApi` & `Gateway`:
+Redirects client HTTPS (`hosts`) and Gate TCP (`193.203.4.8:10000` loopback `/32` alias) traffic to `PacketLogger` â†’ `ControlApi` & `Gateway`:
 
 ```powershell
-# Terminal 1 & 2: Start local backend services (Gateway embeds World on 11100/11103 automatically)
-dotnet run --project src/LibertyCore.ControlApi
-dotnet run --project src/LibertyCore.Gateway
-
-# Optional: Standalone World host (only needed if disabling Gateway's embedded World)
-# dotnet run --project src/LibertyCore.World
+# Terminal 1 & 2: Start local backend services (or run .\start-stack.ps1)
+dotnet run --project server/LibertyCore.ControlApi
+dotnet run --project server/LibertyCore.Gateway
+dotnet run --project server/LibertyCore.World
 
 # Terminal 3 (Elevated): Start PacketLogger in LocalEmulator MITM mode (proxies 80/443/10000/11000/11003)
 dotnet run --project tools/LibertyCore.PacketLogger -- --mode local
 
 # Terminal 4 (Elevated): Redirect hosts/loopback/CA and launch via Steam
-dotnet run --project tools/LibertyCore.Launcher -- --mode local
+dotnet run --project launcher -- --mode local
 ```
 
 ### 2. Live Passive Capture Mode (`--mode live`)
 
 Captures untruncated traffic (`--pkt-size 0`) from live servers cleanly without modifying `hosts`, binding loopback aliases, injecting custom CAs, or running MITM listeners:
 
-1. Optionally set `"liveSteamAccountName"` in `tools/LibertyCore.Launcher/launcher.json` to your secondary Steam test account so `LibertyCore.Launcher` verifies `HKCU\Software\Valve\Steam\AutoLoginUser`.
+1. Optionally set `"liveSteamAccountName"` in `launcher/launcher.json` to your secondary Steam test account so `LibertyCore.Launcher` verifies `HKCU\Software\Valve\Steam\AutoLoginUser`.
 2. Start `PacketLogger` and `Launcher` in `LivePassive` mode from elevated PowerShell terminals:
 
 ```powershell
@@ -53,35 +53,33 @@ Captures untruncated traffic (`--pkt-size 0`) from live servers cleanly without 
 dotnet run --project tools/LibertyCore.PacketLogger -- --mode live
 
 # Terminal 2 (Elevated): Cleans any leftover hosts/loopback/CA overrides, checks Steam AutoLoginUser, and launches TL
-dotnet run --project tools/LibertyCore.Launcher -- --mode live
+dotnet run --project launcher -- --mode live
 ```
 
 > [!NOTE]
-> Use `dotnet run --project tools/LibertyCore.Launcher -- --cleanup` at any time to strip leftover `hosts` entries, `193.203.4.8` / `206.127.147.8` loopback `/32` aliases, and patched game `.pem` files.
+> Use `dotnet run --project launcher -- --cleanup` at any time to strip leftover `hosts` entries, `193.203.4.8` / `206.127.147.8` loopback `/32` aliases, and patched game `.pem` files.
 
-## Seeding Static Game Data (`LibertyCore.DataImporter`)
+## Compiling Embedded Static Game Data (`AssetProbe` + `tools/build_all.py`)
 
-`LibertyCore.DataImporter` populates PostgreSQL client reference tables including `item_templates`, `skill_templates`, `quest_templates`, `npc_templates`, `zone_safe_points`, `static_npc_spawns`, and localization strings.
+Run `.\tools\import-fmodel.ps1` (or `dotnet run --project tools/AssetProbe` + `python tools/build_all.py`) to compile exported Unreal DataTables (`data/client_dump/Exports/TL/Content/Game/Client/`) using `.usmap` mappings (`research/local/tooling/mappings/*.usmap`) into normalized `tools/data/*.json` files embedded directly inside `server/LibertyCore.Shared`. See `docs/SERVER_CONFIGURATION.md` and `tools/README.md` for details.
 
-1. Configure `tools/LibertyCore.DataImporter/appsettings.json` (`ClientPaksPath`, optional `AesKey`, and `UsmapPath` pointing to `data/mappings/mappings.usmap`).
-2. Export Unreal `DataTable` / `StringTable` / world actor JSON files (via FModel / CUE4Parse / UE4SS) into the gitignored `data/client_dump/` directory (baseline fallback files in `data/raw/` are available).
+1. Place your `.usmap` mapping file in `research/local/tooling/mappings/` (or `tools/mappings/`).
+2. Export Unreal `DataTable` / `GuidTable` / `ClientXml` JSON files into `data/client_dump/Exports/`.
 
 ```powershell
-# Preview CUE4Parse Pak/usmap discovery and parsed row summary without database writes
-dotnet run --project tools/LibertyCore.DataImporter -- --inspect
+# Inspect TL.exe metadata & verified wire/internal opcodes -> research/local/tooling/opcodes.json
+dotnet run --project tools/TLClientProbe
 
-# Mount TL\Content\Paks via CUE4Parse, dump Locres/StringTables/DataTables to data/client_dump/, and import into PostgreSQL
-dotnet run --project tools/LibertyCore.DataImporter -- --dump-json
+# Index exported DataTables, GuidTables, SkillSet XMLs, and Nav collision bounds -> data/probe_out/
+dotnet run --project tools/AssetProbe
+dotnet run --project tools/NavProbe
 
-# Apply EF Core migrations only
-dotnet run --project tools/LibertyCore.DataImporter -- --migrate-only
+# Build all 11 normalized tools/data/*.json tables (and disk-only data/probe_out/localization.json)
+python tools/build_all.py
 
-# Apply migrations and batch-upsert all discovered JSON tables into PostgreSQL
-dotnet run --project tools/LibertyCore.DataImporter
+# Validate normalized JSON table envelopes, snake_case keys, sorting, and millisecond timings
+python -m unittest discover -s tests -v
 ```
-
-> [!NOTE]
-> If restoring on a host with NuGet access, pass `-p:UseCUE4Parse=true` (`dotnet restore -p:UseCUE4Parse=true`) to enable optional native CUE4Parse container mounting alongside JSON dumps.
 
 ## Build Verification
 

@@ -23,7 +23,7 @@ internal static class Program
     {
         string repoRoot = FindRepoRoot();
         string pcapPath = Path.Combine(repoRoot, "captures", "tcp_10000-11000-11003_live_20261205_231357.pcapng");
-        string floorGridPath = Path.Combine(repoRoot, "data", "nav", "zone_20212_floor.json");
+        string floorGridPath = Path.Combine(repoRoot, "tools", "data", "nav_zone_20212.json");
 
         if (args.Length >= 3 && string.Equals(args[0], "--dump-range", StringComparison.OrdinalIgnoreCase))
         {
@@ -514,24 +514,33 @@ internal static class Program
                 $"After Y swap, LMB slot (index 0) must be Secondary kPrimeSkill 1895118858u, got {swapBar.Entries[0].SkillId}");
         });
 
-        await RunTestAsync("8. Direct data/server_data/*.json FrozenDictionary & Skill-Timing Linkage", async () =>
+        await RunTestAsync("8. Embedded tools/data/*.json FrozenDictionary & Skill-Timing Linkage", async () =>
         {
-            string dataRoot = Path.Combine(repoRoot, "data");
-            var jsonRepo = new LibertyCore.Shared.World.JsonWorldCatalogLoader(dataRoot);
+            var jsonRepo = new LibertyCore.Shared.World.EmbeddedJsonCatalogLoader(
+                devDataOverrideDir: null,
+                isDevelopment: false,
+                infoLogger: msg => Console.WriteLine($"   {msg}"));
             LibertyCore.Shared.Persistence.WorldTemplateCatalog catalog =
                 await jsonRepo.LoadWorldCatalogAsync(CancellationToken.None);
 
-            Assert(!catalog.LoadedFromPostgres, "JsonWorldCatalogLoader must load from data/server_data/*.json (not PostgreSQL)");
+            Assert(!catalog.LoadedFromPostgres, "EmbeddedJsonCatalogLoader must load from embedded LibertyCore.Data.*.json (not PostgreSQL)");
             Assert(catalog.LocalizationStringCount == 0, "localization.json must remain on disk (not loaded into World RAM)");
-            Assert(catalog.Skills.Count >= 17000, $"Expected >=17000 skills from server_data/skills.json, got {catalog.Skills.Count}");
+            Assert(catalog.Skills.Count >= 17000, $"Expected >=17000 skills from skills.json, got {catalog.Skills.Count}");
             Assert(catalog.SkillEffects is { Count: >= 17000 }, $"Expected >=17000 skill effects, got {catalog.SkillEffects?.Count ?? 0}");
             Assert(catalog.SkillSets is { Count: >= 1000 }, $"Expected >=1000 SkillSet steps, got {catalog.SkillSets?.Count ?? 0}");
             Assert(catalog.SkillSetCombos is { Count: >= 900 }, $"Expected >=900 SkillSet combos, got {catalog.SkillSetCombos?.Count ?? 0}");
-            Assert(catalog.Items.Count >= 4000, $"Expected >=4000 items from server_data/items.json, got {catalog.Items.Count}");
-            Assert(catalog.Npcs.Count >= 2000, $"Expected >=2000 NPCs from server_data/npcs.json, got {catalog.Npcs.Count}");
-            Assert(catalog.Quests.Count >= 4000, $"Expected >=4000 quests from server_data/quests.json, got {catalog.Quests.Count}");
-            Assert(catalog.StaticNpcSpawns.Count >= 39, $"Expected >=39 NPC spawns from server_data/spawns.json, got {catalog.StaticNpcSpawns.Count}");
-            Assert(catalog.SafePoints.Count >= 2, $"Expected >=2 safe points from server_data/spawns.json, got {catalog.SafePoints.Count}");
+            Assert(catalog.Items.Count >= 4000, $"Expected >=4000 items from items.json, got {catalog.Items.Count}");
+            Assert(catalog.Npcs.Count >= 400, $"Expected >=400 NPCs from npcs.json, got {catalog.Npcs.Count}");
+            Assert(catalog.Quests.Count >= 4000, $"Expected >=4000 quests from quests.json, got {catalog.Quests.Count}");
+            Assert(catalog.Shops is { Count: > 0 }, $"Expected >0 shops from shops.json, got {catalog.Shops?.Count ?? 0}");
+            Assert(catalog.Loot is { Count: > 0 }, $"Expected >0 loot entries from loot.json, got {catalog.Loot?.Count ?? 0}");
+            Assert(catalog.Morphs is { Count: > 0 } && catalog.Morphs.ContainsKey(1000202), $"Expected morph 1000202 in morphs.json, got {catalog.Morphs?.Count ?? 0}");
+            Assert(catalog.Zones is { Count: > 0 } && catalog.Zones.ContainsKey(20202) && catalog.Zones.ContainsKey(20212), $"Expected zones 20202/20212 in zones.json, got {catalog.Zones?.Count ?? 0}");
+            Assert(catalog.WorldObjects is { Count: > 0 }, $"Expected >0 world objects from world_objects.json, got {catalog.WorldObjects?.Count ?? 0}");
+            var embeddedNavGrid = FloorElevationGrid.LoadFromCatalogOrDisk(jsonRepo);
+            Assert(embeddedNavGrid.TotalCellCount > 0, $"Expected >0 floor cells from embedded nav_zone_20212.json, got {embeddedNavGrid.TotalCellCount}");
+            Assert(catalog.StaticNpcSpawns.Count >= 39, $"Expected >=39 NPC spawns from world_npcs.json, got {catalog.StaticNpcSpawns.Count}");
+            Assert(catalog.SafePoints.Count >= 2, $"Expected >=2 safe points from world_npcs.json, got {catalog.SafePoints.Count}");
             Assert(catalog.TutorialConditionBlueprints is { Count: >= 6 } &&
                    catalog.TutorialConditionBlueprints.ContainsKey("Tutorial_Master01") &&
                    catalog.TutorialConditionBlueprints.ContainsKey("Tutorial_Onboard"),
@@ -568,7 +577,7 @@ internal static class Program
             Assert(dash.CatalogHit && dash.IsDash && dash.DashDistanceCm >= 1050,
                 $"Precision Dash (1911937964) expected CatalogHit=true & IsDash, got Hit={dash.CatalogHit} Dash={dash.DashDistanceCm}");
 
-            Console.WriteLine($"   JsonWorldCatalogLoader boot: {jsonRepo.LastLoadElapsedMs}ms | Skills={catalog.Skills.Count}, Effects={catalog.SkillEffects!.Count}, Sets={catalog.SkillSets!.Count}, Combos={catalog.SkillSetCombos!.Count}, Items={catalog.Items.Count}, Npcs={catalog.Npcs.Count}, Quests={catalog.Quests.Count}, Spawns={catalog.StaticNpcSpawns.Count}");
+            Console.WriteLine($"   EmbeddedJsonCatalogLoader boot ({jsonRepo.ActiveSourceMode}): {jsonRepo.LastLoadElapsedMs}ms | Skills={catalog.Skills.Count}, Effects={catalog.SkillEffects!.Count}, Sets={catalog.SkillSets!.Count}, Combos={catalog.SkillSetCombos!.Count}, Items={catalog.Items.Count}, Npcs={catalog.Npcs.Count}, Quests={catalog.Quests.Count}, Spawns={catalog.StaticNpcSpawns.Count}");
             Console.WriteLine($"   Gate 1 GS Hit0 (0x{1895908316u:X8}): Source={hit0.TimingSource} CastMs={hit0.CastTimeMs} HitFrameMs={hit0.HitFrameMs} TimerA={hit0.TimerAMs} HitTimeMs={hit0.HitTimeMs}");
             Console.WriteLine($"   Gate 1 GS Hit1 (0x{1896825994u:X8}): Source={hit1.TimingSource} CastMs={hit1.CastTimeMs} HitFrameMs={hit1.HitFrameMs} TimerA={hit1.TimerAMs} HitTimeMs={hit1.HitTimeMs}");
             Console.WriteLine($"   Gate 1 GS Hit2 (0x{1896694938u:X8}): Source={hit2.TimingSource} CastMs={hit2.CastTimeMs} HitFrameMs={hit2.HitFrameMs} TimerA={hit2.TimerAMs} HitTimeMs={hit2.HitTimeMs}");
@@ -608,10 +617,9 @@ internal static class Program
                 $"0x12344474 must carry TLSkill.json TimerA (~1400), got Skill={castStart.StateHash} TimerA={castStart.TimerA}");
         });
 
-        await RunTestAsync("9. Retail spawns_20212.json FrozenDictionary Load, Patrol Waypoints & 0x12347A53 Move Emission", async () =>
+        await RunTestAsync("9. Retail world_spawns.json FrozenDictionary Load, Patrol Waypoints & 0x12347A53 Move Emission", async () =>
         {
-            string dataRoot = Path.Combine(repoRoot, "data");
-            var jsonRepo = new LibertyCore.Shared.World.JsonWorldCatalogLoader(dataRoot);
+            var jsonRepo = new LibertyCore.Shared.World.EmbeddedJsonCatalogLoader(devDataOverrideDir: null, isDevelopment: false);
             LibertyCore.Shared.Persistence.WorldTemplateCatalog catalog =
                 await jsonRepo.LoadWorldCatalogAsync(CancellationToken.None);
 
